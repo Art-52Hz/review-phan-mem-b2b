@@ -1,7 +1,7 @@
 ---
-title: "TradingView Webhook Alerts to a VPS Bot (2026): Setup and Cost"
+title: "TradingView Webhook Alerts to a VPS Bot (2026): Plan Needed, Setup and Monthly Cost"
 date: 2026-10-29
-lastmod: 2026-10-29
+lastmod: 2026-11-29
 slug: "tradingview-webhook-alerts-bot-vps-2026"
 summary: "How to receive TradingView webhook alerts on your own VPS: the plan you need, TradingView's port, timeout and 2FA rules, a minimal receiver, and what the setup costs per month."
 draft: false
@@ -16,144 +16,118 @@ cover:
   relative: false
 ---
 
-**Short answer: you need a paid TradingView plan (Essential or higher), two-factor authentication on your TradingView account, and an always-on server that answers HTTPS on port 443 within 3 seconds.** A small Linux VPS covers the server side for under $10 a month; the TradingView plan is the bigger cost.
+**For a self-hosted TradingView webhook receiver, start with Essential, enable 2FA, and use an always-on Linux VPS with HTTPS on port 443.** The current TradingView offer prices Essential at $126 for 13 months; Hostinger KVM 1 adds a $155.76 upfront 24-month commitment, so the first checkout is $281.76 before tax. A webhook sends a message to your endpoint; your own code or a separate execution service decides what to do with it.
 
-**[See TradingView plans (new subscribers get a $15 discount through this link)](https://www.tradingview.com/?aff_id=1173587)** · **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[Choose a TradingView subscription](https://www.tradingview.com/?aff_id=1173587)** · **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
 
-*Affiliate disclosure: links marked above are referral links. We may earn a commission if you buy, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
+*Affiliate disclosure: links above are referral links. We may earn a commission if you subscribe, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-TradingView rules below come from the official [webhook help article](https://www.tradingview.com/support/solutions/43000529348-how-to-configure-webhook-alerts/?aff_id=1173587) and [pricing page](https://www.tradingview.com/pricing/?aff_id=1173587), checked October 29, 2026. VPS prices come from our [VPS price index](/vps-price-index-2026/). This guide covers plumbing, not trading strategy or results.
+## Which one should you pick?
 
-## How a TradingView webhook works
+{{< picks title="Which one should you pick?" checked="Nov 29, 2026" >}}
+{{% pick label="Choose Essential if" name="TradingView Essential" price="$126 for 13 months" renew="$155.40 per year at the current annual price" note="The extra month applies to website purchases" %}}You need webhook alerts and fit within 20 price alerts and 20 technical alerts. [Choose a TradingView subscription](https://www.tradingview.com/?aff_id=1173587).{{% /pick %}}
+{{% pick label="Choose a small Linux VPS if" name="Hostinger KVM 1" price="$155.76 for 24 months" renew="$11.99/mo for a 24-month term" note="Billed upfront; Linux needs no Windows license" %}}You want to receive alerts on your own server and can maintain a Linux service. [Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO).{{% /pick %}}
+{{% pick label="Choose a hosted webhook service if" name="A managed receiver" price="Check provider quote" renew="Check provider quote" note="No VPS administration" %}}You do not want to patch a server or manage process restarts. Compare the provider's per-alert limits, retry policy, broker support and total subscription cost before connecting a live account.{{% /pick %}}
+{{% pick label="Keep alerts on TradingView if" name="App, email or push alerts" price="$0 on Basic" renew="$0" note="No VPS or webhook receiver" %}}You only need a notification to review manually; a server is unnecessary for that workflow.{{% /pick %}}
+{{< /picks >}}
 
-When an alert fires, TradingView sends an HTTP POST request to a URL you entered in the alert. The body of the request is the alert message. If the message is valid JSON, TradingView sends it with an `application/json` content type; otherwise it is sent as `text/plain`.
+## What the webhook needs
 
-Your server receives that request and does something with it: logs it, forwards it to Telegram, or calls your broker's or exchange's API. TradingView does not place the order for you through the webhook; your code does.
+TradingView sends an HTTP POST to the URL saved in an alert. A valid JSON message is sent as `application/json`; other message text is sent as `text/plain`. Webhooks require 2FA. TradingView accepts ports 80 and 443, cancels a request if the remote server takes over three seconds, and does not currently support IPv6. It also warns that delivery can occasionally fail, so check the alert log's Webhook status. These details are from the [official webhook setup instructions](https://www.tradingview.com/support/solutions/43000529348-how-to-configure-webhook-alerts/?aff_id=1173587), checked Nov 29, 2026.
 
-## TradingView's rules your server must meet
+The official [TradingView plan page](https://www.tradingview.com/pricing/?aff_id=1173587), checked Nov 29, lists Essential at 20 price alerts and 20 technical alerts. The webhook setup is an alert action; the plan's alert limits, rather than a separate VPS license, set how many active alerts fit. For plan limits by workload, see [TradingView plans explained](/posts/tradingview-plans-explained-2026/).
 
-| Rule | What it means for your setup |
-|---|---|
-| Paid plan required | Webhook notifications start at **Essential**; Basic (free) has none. See our [plan comparison](/posts/tradingview-plans-explained-2026/). |
-| 2FA required | Webhook alerts are only allowed when two-factor authentication is enabled on your TradingView account. |
-| Ports 80 and 443 only | A URL like `http://1.2.3.4:5000/hook` is rejected. Put a web server or reverse proxy on 443. |
-| 3-second timeout | If your server takes longer than 3 seconds, TradingView cancels the request. Reply first, do slow work after. |
-| No IPv6 | Your domain needs an IPv4 (A) record. |
-| Fixed sender IPs | TradingView sends from 52.89.214.238, 34.212.75.30, 54.218.53.128 and 52.32.178.7, so you can allowlist them in your firewall. |
-| Delivery can fail | Check the "Webhook status" column in the alert log; design the bot so a missed or duplicate alert does not cause damage. |
+## Real cost for 12, 24 and 36 months
 
-## Which VPS is enough?
+This model uses today's US public prices, before tax, and assumes the listed renewal rates stay unchanged. The [TradingView sale offer](https://www.tradingview.com/black-friday/?aff_id=1173587), checked Nov 29, is $126 for 13 months for Essential when bought on the website. The official [plan pricing](https://www.tradingview.com/pricing/?aff_id=1173587), checked Nov 29, shows Essential at $12.95 per month billed annually, or $155.40 for 12 months at the current annual price. TradingView says discounts apply to the first 12 months only and annual subscriptions renew at a regular rate; this estimate uses the current annual displayed rate for each renewal. Hostinger's [KVM 1 plan card](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked Nov 29, says $155.76 today for 24 months, then $11.99 per month for another 24-month term.
 
-A webhook receiver is light. It waits for a few requests a day and answers in milliseconds. Memory matters only if the same server also runs a backtest, a database or a full trading bot.
+| Horizon | TradingView paid invoices | VPS paid invoices | Total cash paid by that point | What it covers |
+|---|---:|---:|---:|---|
+| 12 months | $126.00 | $155.76 | **$281.76** | TV provides 13 months; VPS is prepaid for 24 months |
+| 24 months | $281.40 | $155.76 | **$437.16** | $126 sale + one $155.40 annual renewal; original VPS term still active |
+| 36 months | $436.80 | $443.52 | **$880.32** | Two $155.40 TV renewals; VPS renews for another 24 months at month 25 |
 
-| Plan (Linux) | RAM | First term, per month | Renewal, per month | Fits |
-|---|---|---|---|---|
-| UltaHost VPS Basic | 1 GB | $5.52 | $5.52 | Receiver + small script |
-| Hostinger KVM 1 | 4 GB | $6.49 (24-month term) | $11.99 | Receiver + bot + logs |
-| UltaHost VPS Business | 2 GB | $9.78 | $9.78 | Receiver + bot |
-| Hostinger KVM 2 | 8 GB | $8.79 (24-month term) | $14.99 | Several bots or a database |
+The 36-month cash figure includes a full 24-month VPS renewal invoice paid at month 25, so it prepays months 37-48. Of that VPS invoice, $143.88 is the 12-month share through month 36; the other half covers months 37-48. The equivalent cost attributable to the first 36 months is therefore $736.44, while **$880.32 is the actual cash paid by month 36**. This distinction matters because a one-year webhook project still requires the VPS 24-month commitment at the quoted price.
 
-Prices checked October 29, 2026; the first-term price requires paying the whole term up front. Use the [VPS cost calculator](/tools/vps-cost-calculator/) to see the day-one invoice and the renewal.
+Linux is the chosen operating system, so there is no Windows license in this estimate. A domain is optional if you already have one; TLS certificates can be issued by Caddy at no charge. The TradingView sale price is for website checkout, and tax can be added depending on location. The sale and regular prices can change; confirm both renewal amounts and the payment period shown at checkout. For other server sizes, see the [VPS cost calculator](/tools/vps-cost-calculator/).
 
-**[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)** · **[See UltaHost VPS plans](https://ultahost.com/#art52hz)**
+## Setup a receiver without holding up the alert
 
-## Setup in six steps
+1. Enable 2FA in TradingView. Its [2FA guide](https://www.tradingview.com/support/solutions/43000572460-how-to-configure-2fa/?aff_id=1173587), checked Nov 29, recommends keeping backup codes safely.
+2. Point a DNS A record such as `bot.example.com` to the VPS IPv4 address.
+3. Put a reverse proxy on HTTPS port 443. [Caddy's reverse proxy quick start](https://caddyserver.com/docs/quick-starts/reverse-proxy) documents automatic certificate handling.
+4. Receive the POST, validate it, write it to a durable queue or log, then return promptly. TradingView's three-second limit is for the response, not for your downstream broker work.
+5. Send only the fields your receiver needs. TradingView says not to put passwords or login credentials in a webhook body. Treat a shared secret as an additional filter, not as proof that the request came from TradingView.
+6. Check the alert's Webhook status and your server log after a test. Design for a missed or duplicate delivery: persist an event identifier or deduplication key and require separate safeguards before any order can be submitted.
 
-### 1. Turn on 2FA and pick a plan
+For example, set the alert message to JSON that matches the receiver's expected keys:
 
-Enable two-factor authentication in your TradingView account settings, then subscribe to Essential or higher. Without both, the webhook option is not available.
-
-### 2. Point a domain at the VPS
-
-Create an A record such as `bot.example.com` pointing to the VPS's IPv4 address. A domain lets you get a free TLS certificate so the alert travels over HTTPS.
-
-### 3. Put HTTPS on port 443
-
-[Caddy](https://caddyserver.com/docs/quick-starts/reverse-proxy) gets and renews a certificate automatically. A two-line Caddyfile forwards public HTTPS traffic to your app on a local port:
-
-```
-bot.example.com {
-    reverse_proxy 127.0.0.1:8000
-}
+```json
+{"secret":"long-random-value","symbol":"{{ticker}}","price":"{{close}}","action":"notify"}
 ```
 
-### 4. Run a minimal receiver
-
-TradingView cannot add custom headers, so put a shared secret inside the alert message and check it on the server. This Flask example answers immediately and leaves the slow work to a queue:
+A minimal Flask receiver can acknowledge quickly and hand off later work. Keep the process supervised by systemd or another service manager and store secrets in environment configuration, not in source control.
 
 ```python
-import json, os, queue, threading
+import os
+import queue
+import threading
 from flask import Flask, request, abort
 
-SECRET = os.environ["HOOK_SECRET"]
-jobs = queue.Queue()
 app = Flask(__name__)
+jobs = queue.Queue()
+SECRET = os.environ["HOOK_SECRET"]
 
 @app.post("/hook")
 def hook():
-    data = request.get_json(silent=True) or {}
-    if data.get("secret") != SECRET:
+    data = request.get_json(silent=True)
+    if not isinstance(data, dict) or data.get("secret") != SECRET:
         abort(403)
-    jobs.put(data)          # reply fast; TradingView gives up after 3 s
+    jobs.put(data)
     return "", 204
 
 def worker():
     while True:
-        alert = jobs.get()
-        # Call your broker/exchange API or send a notification here.
-        print("alert", json.dumps({k: v for k, v in alert.items() if k != "secret"}))
+        event = jobs.get()
+        # Validate and route the event in your own downstream code.
+        print("received", event.get("symbol"), event.get("action"))
 
 threading.Thread(target=worker, daemon=True).start()
 app.run(host="127.0.0.1", port=8000)
 ```
 
-Run it as a service (systemd or a process manager) so it restarts after a reboot.
-
-### 5. Write the alert message as JSON
-
-In the TradingView alert dialog, set the webhook URL to `https://bot.example.com/hook` and the message to JSON, for example:
-
-```json
-{"secret": "long-random-string", "symbol": "{{ticker}}", "price": "{{close}}", "action": "buy"}
-```
-
-`{{ticker}}` and `{{close}}` are TradingView placeholders filled in when the alert fires. Do not put exchange API keys or passwords in the message; TradingView's own guidance warns against sending credentials in the webhook body.
-
-### 6. Lock down and test
-
-- Allow inbound 443 only from TradingView's four IPs (plus your own IP for SSH).
-- Fire a test alert and confirm the "Webhook status" in TradingView's alert log and the line in your server log.
-- Make the order logic idempotent: if the same alert arrives twice, the bot should not open two positions.
-
-## Monthly cost
-
-| Item | Low end | Notes |
-|---|---|---|
-| TradingView Essential | $12.95 (annual) / $14.95 (monthly) | Required for webhooks |
-| Linux VPS | $5.52–$9.78 | First-term price; check renewal |
-| Domain | ~$1 | Optional if you already own one |
-| **Total** | **about $20–$26 per month** | Before taxes |
-
-If you only need notifications on your phone, TradingView's own push and email alerts work on every plan, and you do not need a VPS at all.
+This in-memory queue is only a small example; it loses pending events on a process restart. Use a durable queue and idempotent handling for a real receiver. A TradingView alert does not itself place an order; the external service or code would do that. See [VPS options for trading bots](/posts/best-vps-for-crypto-trading-bots-2026/) if your server will also run heavier bot workloads.
 
 ## FAQ
 
-### Can I use the free TradingView plan for webhooks?
+### Does Essential include webhook alerts?
 
-No. Webhook notifications start at Essential, and two-factor authentication must be on.
+Essential lists 20 price alerts and 20 technical alerts, and TradingView's webhook setup uses the alert's Webhook URL action. A user asked this same Essential-plan question in [r/TradingView](https://www.reddit.com/r/TradingView/comments/1rz4bab/essential_plan_and_webhook/); verify the Webhook URL option appears in your account before relying on a subscription purchase.
 
-### Why does TradingView reject my webhook URL?
+### Can I run TradingView webhooks on the free plan?
 
-The most common causes are a port other than 80 or 443, an IPv6-only address, or a server that takes more than 3 seconds to answer.
+The free Basic plan does not list webhook alert capacity. If you need outbound webhook alerts, budget for a paid plan and enable 2FA; the official setup instructions require 2FA.
 
-### Do I need Windows?
+### Why does my webhook say delivery failed?
 
-No. A webhook receiver runs on Linux. You need Windows only if the same machine also runs MetaTrader; see our [forex VPS guide](/posts/best-vps-for-forex-trading-2026/).
+Check that the URL is reachable on port 80 or 443, resolves to IPv4, responds in under three seconds, and returns a successful status. Compare TradingView's alert log with your receiver log to see whether the request arrived. The delivery and timeout rules are in the [official webhook guide](https://www.tradingview.com/support/solutions/43000529348-how-to-configure-webhook-alerts/?aff_id=1173587).
 
-### How do I stop strangers from triggering my bot?
+### Does the webhook execute a trade automatically?
 
-Check a long random secret in the message, allow only TradingView's IP addresses on port 443, and never let the webhook alone move funds without limits in your own code.
+No. It sends a POST message to your endpoint. Your receiver must validate the payload and call a broker or exchange API if you choose to build that connection. A user asking whether webhook alerts can automate trading raised this distinction in [r/TradingView](https://www.reddit.com/r/TradingView/comments/1vb13xk/automated_trading_through_webhook_or_other_ways/).
 
-### Is a bigger VPS faster for alerts?
+### Do I need a Windows VPS or a domain?
 
-Not in a way that matters. The alert's delay is mostly TradingView's processing and network time; a 1–4 GB VPS answers a webhook in milliseconds. See [running trading bots on a VPS](/posts/best-vps-for-crypto-trading-bots-2026/) for heavier workloads.
+No for a Linux receiver. A domain is convenient for HTTPS but is not a TradingView requirement if you can provide a reachable HTTPS endpoint another way. Hostinger's quoted KVM 1 price is for a Linux VPS; Windows licensing is not included and is not needed here.
+
+### What happens if TradingView or my server misses an alert?
+
+TradingView says webhook delivery may occasionally fail and exposes a Webhook status in the alert log. Monitor that status and your server logs, and do not assume a request will be retried. Keep the receiver idempotent so duplicate messages cannot trigger duplicate actions.
+
+## Sources checked Nov 29, 2026
+
+- [TradingView webhook configuration and delivery limits](https://www.tradingview.com/support/solutions/43000529348-how-to-configure-webhook-alerts/?aff_id=1173587), official support.
+- [TradingView plan pricing and alert limits](https://www.tradingview.com/pricing/?aff_id=1173587) and [current subscription offer](https://www.tradingview.com/black-friday/?aff_id=1173587), official pages.
+- [TradingView renewal pricing policy](https://www.tradingview.com/support/solutions/43000473377-i-got-charged-without-receiving-a-second-year-discount/?aff_id=1173587), official support.
+- [Hostinger VPS pricing and billing terms](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), official plan page.
+- User questions: [Essential and webhook access](https://www.reddit.com/r/TradingView/comments/1rz4bab/essential_plan_and_webhook/) and [automated trading via webhook](https://www.reddit.com/r/TradingView/comments/1vb13xk/automated_trading_through_webhook_or_other_ways/), Reddit. Used as examples of real user questions, not as product or pricing evidence.

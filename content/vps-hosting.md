@@ -70,7 +70,7 @@ Already know the provider? These guides compare individual plans, discounts and 
 | [Best VPS for AI Agents](/posts/best-vps-for-ai-agents/) | Always-On Bots Without a GPU |
 | [Best VPS for Ollama (2026): RAM, CPU-Only Speed and Real Monthly Cost](/posts/best-vps-for-ollama/) | Ollama memory fit, CPU-only limits and 24/36-month cost |
 | [Best VPS for a Minecraft Server](/posts/best-vps-for-minecraft-server/) | RAM by Player Count |
-| [TradingView Webhook Alerts to a VPS Bot](/posts/tradingview-webhook-alerts-bot-vps-2026/) | Setup and Monthly Cost |
+| [TradingView Webhook Alerts to a VPS Bot](/posts/tradingview-webhook-alerts-bot-vps-2026/) | TradingView plan, 12/24/36-month cost and self-hosted setup |
 
 ## Turn a shortlist into a purchase decision
 
