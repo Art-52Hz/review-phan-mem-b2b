@@ -33,7 +33,7 @@ Start with the job, not the brand. Write down what you have to deliver this mont
 | [TradingView for Forex Traders](/posts/tradingview-for-forex-traders/) | Forex feed checks, Basic-to-Premium alert limits, 12/24/36-month cost and MT4/MT5 fit |
 | [TradingView for Crypto Traders](/posts/tradingview-for-crypto-traders/) | Choose a plan by crypto chart and alert workload; compare Kraken Pro |
 | [TradingView Webhook Alerts to a VPS Bot](/posts/tradingview-webhook-alerts-bot-vps-2026/) | Choose the TradingView plan, VPS commitment and receiver setup for a self-hosted webhook |
-| [Hostinger AI Review](/posts/hostinger-ai-review-2026/) | Builder, Export and Client Handoff |
+| [Hostinger AI Website Builder Review](/posts/hostinger-ai-review-2026/) | 48-month price and renewal totals, manual vs agentic mode, export limits and plan picks by client job |
 | [Freelance Tool Costs](/posts/freelance-tool-project-cost/) | Compare the Whole Project |
 | [AI and Software Tools Directory](/posts/best-ai-tools-2026/) | Every Review in One List |
 
