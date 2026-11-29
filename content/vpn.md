@@ -20,6 +20,7 @@ For a freelancer, the useful question is whether the service fits an ordinary wo
 | [NordVPN vs Surfshark](/posts/nordvpn-vs-surfshark-2026/) | Black Friday price, renewal and work fit |
 | [NordVPN vs Proton VPN](/posts/nordvpn-vs-protonvpn-2026/) | Check Free-Plan Limits Before Paying |
 | [VPN for Crypto Accounts](/posts/best-vpn-for-crypto-trading-2026/) | Connections and Login Safety |
+| [Self-Host WireGuard on a VPS](/posts/self-host-wireguard-vpn-vps/) | VPS billing, bandwidth disclosure and UDP reachability |
 
 
 ## Choose the comparison that answers your buying question
