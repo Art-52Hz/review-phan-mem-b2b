@@ -1,14 +1,14 @@
 ---
-title: "AI Voiceover Evaluation: A Scorecard for Client Work"
+title: "AI Voiceover for Client Work (2026): ElevenLabs vs Murf Scorecard and Commercial Rights"
 robotsNoIndex: true
 date: 2026-10-03T10:00:00+07:00
-lastmod: 2026-10-09
+lastmod: 2026-11-29
 draft: false
 author: "Vincent Pham"
 slug: "voiceover-evaluation-scorecard"
 categories: ["Guides"]
 tags: ["voiceover", "freelancers", "evaluation"]
-description: "Compare AI voiceover samples using one script, recorded revisions and separate checks for licensing, consent and export. Download the evaluation scorecard."
+description: "Compare ElevenLabs and Murf for paid voiceover projects with a scorecard, real renewal totals, commercial rights and client-ready plan picks."
 toc: true
 cover:
   image: "/images/thumbs/voiceover-evaluation-scorecard.webp"
@@ -16,56 +16,83 @@ cover:
   relative: false
 ---
 
-A convincing voice demo is a starting point. For a freelance project, the more useful test is whether the voice can pronounce your script, survive revisions and meet the client's delivery requirements. Use a repeatable scorecard before choosing a subscription.
+For a paid client voiceover, choose ElevenLabs Starter if you need a low-cost commercial license and credit-based TTS; choose Murf Creator if timeline editing and a predictable annual voice-generation allowance fit your workflow. Murf Business is for buyers who need its Business License. Before selecting either, test the same client-safe script and price the renewal, not only the first invoice.
 
-Once the sample meets your delivery requirements, use the [ElevenLabs buying guide](/posts/elevenlabs-ai-review-2026/) to check plan limits, downloads and the paid commitment.
+**Affiliate disclosure:** We may earn a commission if you buy through our ElevenLabs or Murf links, at no extra cost to you.
 
-This guide provides an evaluation method, not a hands-on ranking. We have not measured the tools against this scorecard yet. A high listening score also does not establish commercial rights or permission to clone a person's voice.
+**[Compare ElevenLabs and Murf plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
 
-**Disclosure:** This page links to reviews that contain affiliate links. Those reviews identify the referral relationship. There is no paid recommendation in the blank scorecard.
+Prices and terms below are from the vendors' official pages checked November 29, 2026. ElevenLabs' Creator annual promotion is shown through December 1, 2026; later renewal totals use the listed regular annual price. Prices are USD before taxes.
 
-[Download the free voiceover evaluation scorecard](/downloads/voiceover-evaluation-scorecard.txt).
+## Client-work scorecard
 
-## Choose your next step
+Use a short script that represents the actual job. Replace client names and confidential details with approved or invented text. Keep the text identical in both tools, and note the voice, model, language, export format and date for each take.
 
-- **Still comparing output?** Start with the sample and scorecard below. Keep pronunciation and revision observations before choosing a plan.
-- **Already considering ElevenLabs?** Use the [ElevenLabs buying checklist](/posts/elevenlabs-ai-review-2026/) to check commercial-use requirements and billing, then fill in the [project budget worksheet](/downloads/voiceover-project-budget.txt). It includes space for retries and client rewrites.
-- **Not ready to subscribe?** Download the blank scorecard and record requirements first. A worksheet does not require a paid account.
+| Check | What to record | Stop condition |
+|---|---|---|
+| Pronunciation | Names, brands, numbers and specialist terms, with the exact sentence | A required name stays wrong after a reasonable correction |
+| Delivery | Pace, pauses, emphasis and tone against the brief | The read changes the intended meaning or sounds unsuitable for the audience |
+| Revision effort | Active minutes, regenerations and any credits or generation time used | The revision allowance or quote becomes uneconomic |
+| Export | Required file type, sample rate and whether the client can receive the file | The needed download or output quality is unavailable on the selected plan |
+| Rights | Plan active on generation date, intended use, attribution and voice permission | The license or voice consent does not cover the delivery |
 
-## Start with one representative script
+Rate each item from 1 to 5 for this particular brief and add a note with the evidence. Do not average away a failed pronunciation or rights check. A voice is ready only when every required delivery and permission gate passes.
 
-Choose a short script that resembles the work you actually deliver. Include a person's name, a specialist term, a number, an abbreviation and a sentence that needs a deliberate pause. Keep the script identical across tools so that changes in the text do not distort the comparison.
+## Real subscription totals, including renewal
 
-Use invented project details or material you have permission to process. Do not upload confidential client information merely to obtain a more realistic demo. Record the language, accent, intended audience and required output format alongside the script.
+| Plan | Published annual invoice | 12 months | 24 months | 36 months | Required license/add-on |
+|---|---:|---:|---:|---:|---|
+| ElevenLabs Starter | $60/year | $60 | $120 | $180 | $0 extra; commercial license included |
+| ElevenLabs Creator, current offer | $99 first year, then $220/year | $99 | $319 | $539 | $0 extra; commercial license included |
+| Murf Creator | $228/year | $228 | $456 | $684 | $0 extra; commercial rights included |
+| Murf Business | $792/year | $792 | $1,584 | $2,376 | Business License included |
 
-Keep each original output. A later edited sample cannot tell you how much work the first version required. Label files with the tool, selected voice and date rather than overwriting them.
+These totals multiply the published yearly invoice by each renewal year. The ElevenLabs Creator offer is $99 for the first year only and ends December 1, 2026; the $220 standard annual price applies to each later year. If you buy after the offer ends, budget $220 per year instead. ElevenLabs Starter uses the regular annual $60 price. Murf's listed annual invoices include its paid-plan commercial rights and Business License where shown, so the required add-on line is $0. No optional credits, custom terms, tax or currency conversion are included.
 
-## Listen for the problems that create revisions
+Sources: [ElevenLabs official pricing and promotion](https://elevenlabs.io/pricing), [ElevenLabs billing and commercial-use documentation](https://elevenlabs.io/docs/overview/administration/billing), [Murf official Studio pricing](https://murf.ai/pricing), and [Murf commercial rights guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created), checked November 29, 2026.
 
-Score pronunciation, numbers, pacing, tone and consistency from one to five. Define five as ready for this specific project, not universally perfect. Write down the sentence or timestamp that supports each score.
+ElevenLabs measures TTS use in credits: its pricing FAQ says web Text to Speech costs 1 credit per character, and its paid plans grant commercial rights to generated content. The current price page lists 30,000 monthly credits on Starter and 121,000 on Creator. Murf sells Studio generation time and project editing; the price table lists Creator's commercial rights and Business License on Business. Free Murf Studio has no project downloads or commercial rights, and ElevenLabs Free output is non-commercial with attribution. Sources: [ElevenLabs pricing FAQ](https://elevenlabs.io/pricing) and [Murf Studio pricing](https://murf.ai/pricing), checked November 29, 2026.
 
-For names and technical terms, listen to the entire sentence rather than an isolated word. For numbers, check what the listener would understand: an account identifier, a price and a year can need different delivery. For pacing, ask whether the pauses help the audience follow the explanation.
+## Which one should you pick?
 
-Avoid averaging away a critical failure. If an important product name remains wrong after revision, the sample may be unsuitable even when its tone sounds polished. Record that blocker explicitly.
+- **You have a short client narration and want the lowest published paid annual cost:** Choose ElevenLabs Starter at $60/year if its 30,000 monthly credits cover the script and revisions. Paid output has a commercial license; check the model's credit rate before quoting a fixed fee.
+- **You need professional voice cloning or a larger monthly credit pool:** Choose ElevenLabs Creator if the feature requirement justifies $220/year after the current $99 first-year offer. Do not use the expiring offer as your renewal budget.
+- **You revise voiceovers on a timeline and want a yearly generation-time allowance:** Choose Murf Creator at $228/year if its Studio editor, export and commercial terms fit the job. Preview the actual script before committing to annual billing.
+- **You represent a registered business that requires Murf's Business License:** Choose Murf Business at $792/year, with the license in the listed invoice. Ask Murf for a written fit check if your deliverable is for television or commercial radio, which Murf says requires Enterprise broadcasting rights.
+- **You are only deciding whether a voice works:** Use free access to preview, but do not deliver the resulting audio commercially. Recreate the approved take under the paid plan whose license covers the project.
 
-## Measure the revision workflow
+For workflow detail, see our [ElevenLabs vs Murf comparison](/posts/elevenlabs-vs-murf-ai-2026/), [ElevenLabs pricing guide](/posts/elevenlabs-pricing-plans-explained/) and [Murf pricing guide](/posts/murf-ai-pricing-explained/). The scorecard is also listed in our [AI voice tools hub](/ai-voice-tools/).
 
-Change one sentence and try to preserve the surrounding delivery. Record your active editing time, the number of regenerations and the usage consumed if the interface shows it. These observed values are more useful than a general claim that a tool saves hours.
+## FAQ
 
-Separate active editing time from waiting for generation. Also separate the first output from the final acceptable output. If you estimate project cost, state the plan, allowance and number of expected revisions; do not treat the introductory subscription price as the entire production cost.
+These questions reflect real user discussions about credits, commercial use and free-plan limits, including [ElevenLabs API billing questions on Reddit](https://www.reddit.com/r/ElevenLabs/comments/1uiupl5/confused_about_api_billing/) and [Murf trial questions in a Reddit AMA](https://www.reddit.com/r/GenAI4all/comments/1lkxulk), checked November 29, 2026.
 
-Use the [freelance tool cost worksheet](/posts/freelance-tool-project-cost/) to combine those revision hours with the billing commitment and required add-ons. Keep the subscription payment due now separate from the share allocated to this voiceover project.
+### Can I use ElevenLabs Free output in paid client work?
 
-## Treat rights and exports as separate gates
+No. ElevenLabs says Free output is for non-commercial use with attribution. Generate the deliverable while an eligible paid plan is active and follow its license terms.
 
-Before delivery, verify the selected plan's current commercial-use terms, the client's distribution channel and the required download format. Record the source and the date checked. A trial that lets you generate speech may not let you download or commercially use that output.
+### Does ElevenLabs Starter include API credits and commercial rights?
 
-For uploaded or cloned voices, document the relevant permission before testing. A quality score cannot replace consent, and access to a voice feature does not itself prove that a particular person's voice may be used.
+ElevenLabs says paid plans grant commercial rights, and the Starter plan includes 30,000 monthly credits. Credit rates can differ between the website and API models, so check the current route before estimating a job.
 
-Our [ElevenLabs buying checklist](/posts/elevenlabs-ai-review-2026/) and [Murf trial and licensing checklist](/posts/murf-ai-review-2026/) explain the plan questions to investigate. Read the current vendor documentation before committing to a client deliverable.
+### Can I download audio from Murf's free Studio plan?
 
-## Make a project-specific decision
+No. Murf's Studio pricing page lists no downloads and no commercial rights on Free. Use Free to preview, then confirm the paid plan and license before creating a client deliverable.
 
-Use four possible outcomes: reject, revise, shortlist or ready for the specified project. Keep the remaining blockers visible. Repeat the evaluation when the script, voice, model or plan changes substantially.
+### Does Murf Creator allow commercial client work?
 
-The scorecard becomes useful evidence when filled with real observations. Until then, it is a planning template and should not be presented as proof that one provider outperforms another.
+Murf says all paid Studio plans offer commercial rights for voiceovers. It recommends the Business License for registered businesses; TV and commercial radio broadcasting rights require Enterprise.
+
+### Is Murf's $19 Creator price charged monthly?
+
+The $19 figure is the monthly equivalent of the $228 annual invoice shown on the pricing page. Budget $228 upfront for an annual term, before tax.
+
+### What should I do if revisions use more credits or generation time than expected?
+
+Record the amount used on the same script before quoting the next job. Add planned pronunciation fixes and client rewrites to your estimate, then move up a plan only when that workload repeatedly exceeds the smaller allowance.
+
+## Make the decision auditable
+
+Keep the approved test script, score notes, plan receipt and permission record with the project. Recheck the official license if the client changes the distribution channel or requests voice cloning. The free [voiceover evaluation scorecard](/downloads/voiceover-evaluation-scorecard.txt) helps you save those observations for the next brief.
+
+**[Start with an ElevenLabs plan](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")** or [start with Murf](https://get.murf.ai/hebxeow3cn2z "affiliate") after matching the paid plan to the delivery and rights requirements.
