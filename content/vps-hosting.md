@@ -26,8 +26,7 @@ A low monthly headline can hide a substantial upfront commitment. Put the initia
 | [Hostinger VPS Review 2026](/posts/hostinger-vps-review-2026/) | KVM Plans, Prices and Fit |
 | [UltaHost vs Hostinger VPS 2026](/posts/ultahost-vs-hostinger-vps-2026/) | Which Should You Buy? |
 | [Best Forex VPS 2026](/posts/best-vps-for-forex-trading-2026/) | MT4/MT5 Specs and Prices |
-| [Pay for VPS with Crypto](/posts/cheapest-vps-crypto-payment-2026/) | Invoice, Network and Refunds |
-| [Cheapest VPS with Crypto Payment](/posts/cheapest-vps-crypto-payment-2026/) | Compare Full Costs |
+| [Cheapest VPS with Crypto Payment (2026): Real Monthly Cost, Renewal and Accepted Coins](/posts/cheapest-vps-crypto-payment-2026/) | 12, 24 and 36-month totals, accepted coins and crypto refund rules |
 | [DMCA Ignored Hosting (2026)](/posts/dmca-ignored-hosting-2026/) | What Providers Actually Promise |
 | [Best VPS for Crypto Bots 2026](/posts/best-vps-for-crypto-trading-bots-2026/) | UltaHost vs Hostinger |
 | [Anonymous VPS Providers 2026](/posts/best-anonymous-vps-providers-2026/) | Billing and Verification |
