@@ -30,7 +30,7 @@ Start with the job, not the brand. Write down what you have to deliver this mont
 | [Keyword Shortlist Worksheet](/posts/keyword-research-for-freelancers/) | Intent and Results for Client SEO |
 | [TradingView Black Friday 2026](/posts/tradingview-black-friday-2026/) | Official launch status, 12/24/36 month totals with renewal rates and plan picks |
 | [TradingView Plans Explained](/posts/tradingview-plans-explained-2026/) | Basic vs Essential vs Plus vs Premium |
-| [TradingView for Forex Traders](/posts/tradingview-for-forex-traders/) | Charts, Alerts and MT4/MT5 |
+| [TradingView for Forex Traders](/posts/tradingview-for-forex-traders/) | Forex feed checks, Basic-to-Premium alert limits, 12/24/36-month cost and MT4/MT5 fit |
 | [TradingView for Crypto Traders](/posts/tradingview-for-crypto-traders/) | Choose a plan by crypto chart and alert workload; compare Kraken Pro |
 | [TradingView Webhook Alerts to a VPS Bot](/posts/tradingview-webhook-alerts-bot-vps-2026/) | Choose the TradingView plan, VPS commitment and receiver setup for a self-hosted webhook |
 | [Hostinger AI Review](/posts/hostinger-ai-review-2026/) | Builder, Export and Client Handoff |
