@@ -29,7 +29,7 @@
       "try.elevenlabs.io": "elevenlabs", "get.surfshark.net": "surfshark", "beautifulai.partnerlinks.io": "beautifulai",
       "ultahost.com": "ultahost", "www.hostinger.com": "hostinger",
       "systeme.io": "systeme", "www.tradingview.com": "tradingview",
-      "seranking.com": "seranking", "www.forexvps.net": "forexvps"
+      "seranking.com": "seranking", "www.forexvps.net": "forexvps", "www.interserver.net": "interserver"
     };
     var article = link.getAttribute("data-article");
     var content = link.closest(".post-content");

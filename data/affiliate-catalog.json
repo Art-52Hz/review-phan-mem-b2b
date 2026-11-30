@@ -402,6 +402,30 @@
         "note": "Affiliate account created 30/11/2026 (instant). 10% recurring on every payment; terms ban PPC and brand bidding.",
         "captured_at": "2026-11-30"
       }
+    },
+    {
+      "cookie_days": 90,
+      "intent": "review",
+      "source_url": "https://www.interserver.net/vps/",
+      "referral_url": "https://www.interserver.net/r/1234786",
+      "label": "InterServer VPS",
+      "offer_id": "vps-hosting",
+      "program_id": "interserver",
+      "commission": {
+        "value": "up to 300",
+        "kind": "flat",
+        "currency": "USD"
+      },
+      "status": "account_link_verified",
+      "keywords": [
+        "cheap vps",
+        "vps under 10"
+      ],
+      "evidence": {
+        "source_url": "https://my.interserver.net/index.php?choice=none.affiliate",
+        "note": "In-house affiliate, account created 30/11/2026 (instant). Terms ban links in third-party message boards/blogs/newsgroups and spam; own site only.",
+        "captured_at": "2026-11-30"
+      }
     }
   ]
 }
