@@ -1,10 +1,10 @@
 ---
-title: "Systeme.io Pricing (2026): Free Plan Limits and When to Upgrade"
+title: "Systeme.io Pricing (2026): Free Plan Limits, Paid Tiers and When to Upgrade"
 date: 2026-11-07
-lastmod: 2026-11-15
+lastmod: 2026-11-30
 slug: "systeme-io-pricing-explained"
 draft: false
-description: "Compare Systeme.io Free, Startup, Webinar and Unlimited prices, contact limits and sales caps. Find the upgrade that fits your next launch and budget."
+description: "See Systeme.io's 2026 prices, Free plan caps, 12/24/36-month totals, renewal assumptions, and the right upgrade for your contact list."
 keywords: ["systeme.io pricing", "systeme.io free plan limits", "systeme.io startup plan", "when to upgrade systeme.io"]
 categories: ["Marketing Tools", "AI Tools"]
 tags: ["systeme.io", "funnel builder", "email marketing", "pricing"]
@@ -14,34 +14,28 @@ cover:
   relative: false
 ---
 
-Systeme.io costs $0, $17, $47, or $97 per month, depending on the plan; annual billing is $170, $470, or $970 upfront for the paid plans. Start on Free for up to 2,000 contacts, move to Startup when you need more room, and choose Webinar only if evergreen webinars or its larger limits solve a current need. No required add-on appears in the official plan prices; card or PayPal processing fees are separate.
+Systeme.io costs $0, $17, $47, or $97 per month, with annual bills of $0, $170, $470, or $970. Free works up to 2,000 contacts and $10,000 in lifetime sales; choose a paid tier when a specific contact, automation, funnel, or webinar cap blocks your next step. **[Start with Systeme.io Free](https://systeme.io/?sa=sa0240953427819ac8307d665a325f6afb57632d70)** and upgrade only when the limit matters.
 
 *Disclosure: Some links are affiliate links. We may earn a commission if you purchase through them, at no extra cost to you.*
 
-> **Black Friday 2026:** Systeme.io's official offer page is live and labels the annual plans as a promotion, but its prices match standard annual billing: Startup $170/year, Webinar $470/year, Unlimited $970/year. [See the sale status and 12/24/36-month totals](/posts/systeme-io-black-friday-2026/).
+Prices and limits below were checked November 30, 2026 on the [official Systeme.io pricing page](https://systeme.io/pricing?sa=sa0240953427819ac8307d665a325f6afb57632d70). It lists USD prices, a two-month annual discount, and 0% Systeme.io transaction fees. The totals below include the subscription and any required Systeme.io license or add-on shown on that page; no separate required license or add-on is listed. They exclude taxes and payment-provider processing charges, which depend on your provider and transactions.
 
-**[Start with Systeme.io Free](https://systeme.io/?sa=sa0240953427819ac8307d665a325f6afb57632d70)**
+## Current prices and plan limits
 
-Based on official pricing and help pages checked November 15, 2026.
+Choose by the first limit you are likely to hit. Free is a usable plan without a time limit or credit card requirement. Webinar is the first tier with evergreen webinars.
 
-## Current prices and limits
+| Plan | Monthly price | Annual bill | Contacts | Funnels | Automation rules | Evergreen webinars |
+|---|---:|---:|---:|---:|---:|---:|
+| Free | $0 | $0 | 2,000 | 3 | 1 | 0 |
+| Startup | $17 | $170 | 5,000 | 10 | 10 | 0 |
+| Webinar | $47 | $470 | 10,000 | 50 | 100 | 10 |
+| Unlimited | $97 | $970 | Unlimited | Unlimited | Unlimited | Unlimited |
 
-The practical difference is capacity, not a different product at every tier. All plans include unlimited email sends and list 0% Systeme.io transaction fees. The processor you connect may still charge its own fee.
+The Free plan also caps email campaigns at 1; Startup includes 10 and Webinar 100. Systeme.io lists unlimited email sends and 0% platform transaction fees on every plan. Source: [official prices and feature limits](https://systeme.io/pricing?sa=sa0240953427819ac8307d665a325f6afb57632d70), checked November 30, 2026. The annual option is ten monthly payments billed upfront, advertised as two months free.
 
-| Plan | Monthly | Annual bill | Contacts | Funnels | Evergreen webinars |
-|---|---:|---:|---:|---:|---:|
-| Free | $0 | $0 | 2,000 | 3 | 0 |
-| Startup | $17 | $170 | 5,000 | 10 | 0 |
-| Webinar | $47 | $470 | 10,000 | 50 | 10 |
-| Unlimited | $97 | $970 | Unlimited | Unlimited | Unlimited |
+## What the subscription costs over 12, 24, or 36 months
 
-Source: [Systeme.io's plan prices and feature limits](https://systeme.io/pricing?sa=sa0240953427819ac8307d665a325f6afb57632d70), checked November 15, 2026. Annual billing is advertised as 2 months free. The page also says Free needs no credit card and lists 1 automation rule and 1 email campaign on Free. The Webinar tier is the first one that includes evergreen webinars.
-
-One less-visible Free limit can matter before the contact cap: the official subscription guide sets a $10,000 lifetime sales revenue cap. It says a warning appears at $8,000; once the cap is reached, payment pages stop accepting new sales until you upgrade. Affiliate commissions do not count toward this limit. Source: [official subscription plan rules](https://help.systeme.io/article/1509-how-systeme-io-s-subscription-plans-are-moderated?sa=sa0240953427819ac8307d665a325f6afb57632d70), checked November 15, 2026.
-
-## What the subscription actually costs over time
-
-The annual bill equals 10 monthly payments. The table below shows the total subscription amount across 12, 24, or 36 months, assuming the currently listed price repeats at each renewal. Monthly totals assume the same monthly rate for every month. This is a price comparison, not a promise that future prices cannot change.
+These are total subscription payments if today's listed rate repeats at each renewal. Annual billing assumes one upfront bill per 12 months. No required Systeme.io license or add-on is listed, so its required add-on total is $0 in each row.
 
 | Plan | 12 months monthly | 12 months annual | 24 months monthly | 24 months annual | 36 months monthly | 36 months annual |
 |---|---:|---:|---:|---:|---:|---:|
@@ -50,52 +44,54 @@ The annual bill equals 10 monthly payments. The table below shows the total subs
 | Webinar | $564 | $470 | $1,128 | $940 | $1,692 | $1,410 |
 | Unlimited | $1,164 | $970 | $2,328 | $1,940 | $3,492 | $2,910 |
 
-Annual billing saves $34, $94, or $194 per year at today's listed Startup, Webinar, or Unlimited price, but charges the full year in advance. I found no required Systeme.io license or add-on fee in the official pricing and plan help pages. Budget separate payment processing charges from Stripe or PayPal, and any optional external services you choose to keep.
+Annual billing saves $34 per year on Startup, $94 on Webinar, and $194 on Unlimited at the current rates. Those savings require paying the full annual bill upfront. The totals are before taxes and third-party payment processing, and do not predict future renewal prices.
 
-For perspective, someone who needs 6,000 contacts but no webinar pays $47 per month for Webinar, or $470 annually. The extra $30 monthly over Startup buys 5,000 additional contacts and the Webinar feature set; if the contact limit is the only issue, that is the actual step-up cost. If you are still validating the offer, the $0 Free tier avoids paying for capacity before you need it.
+The Free plan has an additional business limit that is easy to miss: $10,000 in lifetime sales revenue. Systeme.io says it warns at $8,000, then payment pages stop accepting new sales at $10,000 until you upgrade. Affiliate commissions are excluded from that cap. Source: [official Free plan sales limit and subscription rules](https://help.systeme.io/article/1509-how-systeme-io-s-subscription-plans-are-moderated?sa=sa0240953427819ac8307d665a325f6afb57632d70), checked November 30, 2026.
 
 ## Which one should you pick?
 
-- You are building your first lead magnet or offer and have fewer than 2,000 contacts: pick **Free** and upgrade only when a real limit blocks the next launch.
-- You have 2,000 to 5,000 contacts, or need more than one automation rule: pick **Startup** at $17 monthly, or $170 annual if you already expect to use it for the year.
-- You sell through an evergreen presentation or need 5,001 to 10,000 contacts: pick **Webinar** at $47 monthly or $470 annual.
-- You already exceed 10,000 contacts or need unlimited funnel and automation capacity: pick **Unlimited** at $97 monthly or $970 annual.
-- You are moving an active business from another platform and do not know whether the rebuilt checkout and email flow work: stay on **Free** while checking the workflow, then pay for the smallest tier that fits. For migration terms, see Systeme.io's [official migration eligibility and process](https://help.systeme.io/article/2010-how-to-benefit-from-a-free-migration-to-systeme-io?sa=sa0240953427819ac8307d665a325f6afb57632d70), checked November 15, 2026.
+- **Testing a first funnel with fewer than 2,000 contacts and less than $8,000 in sales:** choose Free. It includes 3 funnels and 1 automation rule, so check those limits before building several workflows.
+- **Growing to 2,001-5,000 contacts or needing more than 1 automation rule:** choose Startup at $17 monthly or $170 annually. Annual is $34 cheaper at today's price if you can pay upfront.
+- **Running an evergreen webinar or holding 5,001-10,000 contacts:** choose Webinar at $47 monthly or $470 annually. This is the first plan with evergreen webinars and it includes 10.
+- **Already above 10,000 contacts or needing uncapped plan capacity:** choose Unlimited at $97 monthly or $970 annually. Use annual billing only if the $970 upfront amount fits your cash flow.
+- **Approaching $8,000 in Free plan sales:** plan the upgrade before the $10,000 lifetime cap. The cap applies to total sales, not just a single month.
 
-If your decision is mainly about course delivery, compare the [Systeme.io course limits and setup](/posts/systeme-io-for-online-courses/) with [Systeme.io vs Kajabi](/posts/systeme-io-vs-kajabi/). If your main concern is keeping an existing funnel business intact, use our [Systeme.io vs ClickFunnels comparison](/posts/systeme-io-vs-clickfunnels-2026/).
+For course delivery limits, see [Systeme.io for Online Courses](/posts/systeme-io-for-online-courses/). If you are choosing between an all-in-one funnel and a dedicated course platform, compare [Systeme.io vs Kajabi](/posts/systeme-io-vs-kajabi/) and [Systeme.io vs ClickFunnels](/posts/systeme-io-vs-clickfunnels-2026/).
 
-## Fees, annual billing, and downgrades
+## Changing plans and payment fees
 
-Systeme.io states that its own transaction fee is 0% on all plans. That does not remove the separate charge from a payment processor such as Stripe or PayPal. Annual prices are paid upfront, so choose that option only if the lower total is worth the larger payment today.
+Systeme.io advertises 0% transaction fees charged by the platform. Stripe, PayPal, or another payment provider may still charge its own processing fee; that variable amount cannot be included in a fixed subscription total. Check your processor's rate for your country and payment method before setting a product price.
 
-Before downgrading, check the plan's contact, funnel, campaign, and automation limits against what is active in your account. Systeme.io's [subscription help guide](https://help.systeme.io/article/1509-how-systeme-io-s-subscription-plans-are-moderated?sa=sa0240953427819ac8307d665a325f6afb57632d70), checked November 15, 2026, says to contact support to request a lower plan and confirms that accounts above the new limits may be upgraded or restricted. Ask support about the effective date and remaining subscription time before changing plans mid-cycle.
+Systeme.io says to contact support to request a downgrade. If you cancel, the [cancellation help page](https://help.systeme.io/article/264-cancel-subscription-systeme?sa=sa0240953427819ac8307d665a325f6afb57632d70) says the paid plan stays active until just before the next payment date. Before dropping to Free, compare your contacts and active items with its limits: excess contacts or features can trigger restrictions. Sources: [official downgrade instructions](https://help.systeme.io/article/1509-how-systeme-io-s-subscription-plans-are-moderated?sa=sa0240953427819ac8307d665a325f6afb57632d70) and [official account restriction rules](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted?sa=sa0240953427819ac8307d665a325f6afb57632d70), checked November 30, 2026.
 
 ## FAQ
 
-These are recurring buyer questions reflected in Systeme.io's public pricing FAQ and community discussions, including a [Reddit question about choosing the annual plan](https://www.reddit.com/r/systeme_io/comments/1lpzay7/systemeio_just_slashed_their_prices_massive_drop/). Answers below use current official plan information checked November 15, 2026.
-
 ### Is Systeme.io Free a trial?
 
-No. The official pricing page lists Free at $0 with no credit card required, up to 2,000 contacts, 3 funnels, 1 automation rule, and 1 email campaign. It is enough to build a small first offer; it does not include evergreen webinars.
+No. The Free plan is listed at $0 with no expiry and no credit card required. It supports up to 2,000 contacts, 3 funnels, 1 automation rule, and 1 email campaign. [Official pricing FAQ](https://systeme.io/pricing?sa=sa0240953427819ac8307d665a325f6afb57632d70), checked November 30, 2026.
 
-### How much will I pay for Startup over one year?
+### Can I sell on Free, and what happens at $10,000?
 
-Pay $204 as 12 monthly payments of $17, or $170 upfront with annual billing. At the currently listed rate, two years cost $408 monthly or $340 on two annual renewals.
+Yes, but Free has a lifetime sales cap of $10,000. Systeme.io says it displays a warning at $8,000; at $10,000, payment pages stop accepting new sales until you upgrade. Affiliate commissions do not count toward the cap. [Official subscription rules](https://help.systeme.io/article/1509-how-systeme-io-s-subscription-plans-are-moderated?sa=sa0240953427819ac8307d665a325f6afb57632d70), checked November 30, 2026.
 
-### Does 0% transaction fees mean there are no payment fees?
+### What plan do I need for 6,000 contacts?
 
-No. Systeme.io lists 0% platform transaction fees, while Stripe or PayPal may charge their own processing fee. Check the processor's current rates for your country and payment method.
+Webinar is the first listed tier above 5,000 contacts and supports up to 10,000. It costs $47 monthly or $470 annually. The annual total is lower only if you are comfortable paying upfront.
 
-### Which plan includes evergreen webinars?
+### Does 0% transaction fees mean payment processing is free?
 
-Webinar is the first tier that lists evergreen webinars: 10, along with up to 10,000 contacts and 50 funnels. Choose it when the webinar is part of the sales flow, not just because it is the middle paid tier.
+No. The 0% figure is Systeme.io's platform fee. Your connected payment provider can charge a separate processing fee based on location, payment method, and transaction amount.
 
-### Is annual billing worth it?
+### Does my old price automatically change at renewal?
 
-It saves the equivalent of two monthly payments at today's listed prices, but requires the full annual bill upfront. Start monthly while you are still proving the workflow; switch to annual once the tool has a defined job in your business.
+Do not assume an existing subscription will switch to a newer public price. A [Reddit discussion about Systeme.io's price change](https://www.reddit.com/r/systeme_io/comments/1lpzay7/systemeio_just_slashed_their_prices_massive_drop/) includes this exact renewal question, but the answer there is a user's comment, not an official policy. Check your account's billing details or ask support for the renewal amount.
+
+### Can I downgrade or cancel instead of keeping the paid plan?
+
+Systeme.io says to contact support for a downgrade. A cancellation takes effect just before the next payment date; check contacts and active features against Free limits before the account reverts. [Official downgrade rules](https://help.systeme.io/article/1509-how-systeme-io-s-subscription-plans-are-moderated?sa=sa0240953427819ac8307d665a325f6afb57632d70) and [cancellation instructions](https://help.systeme.io/article/264-cancel-subscription-systeme?sa=sa0240953427819ac8307d665a325f6afb57632d70), checked November 30, 2026.
 
 ## The short buying rule
 
-Begin on Free. Upgrade when a specific contact, automation, funnel, or webinar limit blocks work that is already planned. Choose annual only when you can justify the upfront total, and include payment-processor fees in your operating budget.
+Start on Free while you validate the funnel. Move to Startup when its contacts or automation limits are too small, to Webinar when you need evergreen webinars or more than 5,000 contacts, and to Unlimited only when the higher capacity is already useful. Compare the 12/24/36-month totals before choosing an annual bill.
 
-**[Start with the Systeme.io plan that fits your offer](https://systeme.io/?sa=sa0240953427819ac8307d665a325f6afb57632d70)**
+**[Start with the Systeme.io plan that fits your business](https://systeme.io/?sa=sa0240953427819ac8307d665a325f6afb57632d70)**
