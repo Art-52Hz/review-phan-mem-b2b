@@ -1,11 +1,11 @@
 ---
-title: "UltaHost VPS Basic vs Business (2026): Is 1 GB RAM Enough? Real Workloads and Monthly Cost"
+title: "UltaHost VPS Basic vs Business (2026): Is 1 GB RAM Enough? Workloads and Renewal Cost"
 date: 2026-10-29
-lastmod: 2026-11-09
+lastmod: 2026-11-30
 slug: "ultahost-vps-basic-vs-business-2026"
-summary: "UltaHost's two cheapest managed VPS plans compared on every billing term: what you pay on day one, what fits in 1 GB versus 2 GB, what the Basic card leaves out, and why the refund rule should decide your first term."
+summary: "Choose UltaHost Basic for one light Linux service; choose Business for a small WordPress site or a few concurrent services. Compare the 24-month invoice, first renewal and workload limits before you commit."
 draft: false
-description: "UltaHost VPS Basic (from $4.59/mo, 1 GB) vs Business (from $8.04/mo, 2 GB): price on monthly, 1, 2 and 3-year terms, real workloads per plan, DDoS and bandwidth differences, and refund rules."
+description: "Compare UltaHost VPS Basic and Business by workload, 24-month invoice, renewal cost, free panel options and refund terms. See when 1 GB RAM is enough."
 keywords: ["ultahost vps basic vs business", "ultahost vps basic", "ultahost 1gb vps", "ultahost vps plans", "ultahost vps price"]
 categories: ["VPS Hosting", "Hosting Guide"]
 tags: ["vps", "ultahost", "hosting"]
@@ -16,129 +16,111 @@ cover:
   relative: false
 ---
 
-**Short answer: VPS Basic (1 GB) is enough for one light job: a static site, a personal VPN, a webhook receiver or an uptime monitor. Pick VPS Business (2 GB) for WordPress, n8n, a trading bot or any public site that needs DDoS protection listed in writing.** Start on the monthly term ($6.89 or $12.29), because it is the only VPS term UltaHost refunds. Move to a long term once your workload has run for a few weeks.
+**Choose VPS Basic for one lightweight Linux job, such as a static site, personal VPN or webhook receiver. Choose Business for one small WordPress site or a few services that need memory headroom: it doubles RAM from 1 GB to 2 GB and CPU cores from one to two. The currently displayed 24-month totals are $132.48 for Basic and $234.72 for Business, with the same monthly rates shown for renewal.**
 
-**[See UltaHost VPS plans](https://ultahost.com/#art52hz)**
+{{< picks title="Which one should you pick?" checked="Nov 30, 2026" >}}
+{{% pick label="Choose Basic if" name="UltaHost VPS Basic" price="$5.52/mo - $132.48 for 24 months" renew="$5.52/mo for 24 months" note="The current refund policy allows a request within 30 days; longer-term VPS refunds deduct days used" %}}
+Choose Basic for one low-traffic static site, personal VPN, uptime monitor or webhook service that leaves room for Linux and its supporting services inside 1 GB. [See UltaHost plans](https://ultahost.com/#art52hz "affiliate") when you are ready to check the order summary.
+{{% /pick %}}
+{{% pick label="Choose Business if" name="UltaHost VPS Business" price="$9.78/mo - $234.72 for 24 months" renew="$9.78/mo for 24 months" note="The current refund policy allows a request within 30 days; longer-term VPS refunds deduct days used" %}}
+Choose Business for a small WordPress installation, a few modest containers, or a service plus database when 2 GB is a better fit than squeezing both into 1 GB. [Compare UltaHost plans](https://ultahost.com/#art52hz "affiliate") against your software requirements.
+{{% /pick %}}
+{{< /picks >}}
 
-*Affiliate disclosure: the links to UltaHost plans are referral links. We may earn a commission if you buy, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
+*Affiliate disclosure: this article contains UltaHost referral links. We may earn a commission if you buy, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Prices, specs and renewal lines come from the [UltaHost managed VPS pricing page](https://ultahost.com/vps-hosting#art52hz), checked November 4, 2026 (Linux, USD). Refund rules come from the [UltaHost cancellation and refund policy](https://ultahost.com/refund#art52hz), checked November 4, 2026.
+Based on UltaHost pricing and refund pages checked November 30, 2026. Totals use the displayed Linux VPS 24-month rates, a free Hestia or CyberPanel choice, an existing domain, and no optional paid software. Taxes and checkout-only charges are excluded.
 
-## Price on every billing term
+## What the 1 GB to 2 GB upgrade buys
 
-UltaHost shows a different monthly rate for each term. The plan cards say the renewal equals the rate you start on for that term, which is unusual: many hosts double the price at renewal.
+| Linux VPS plan | CPU | RAM | NVMe | Displayed 24-month monthly rate | First 24-month invoice | Displayed renewal rate |
+|---|---:|---:|---:|---:|---:|---:|
+| VPS Basic | 1 core | 1 GB DDR5 | 30 GB | $5.52 | $132.48 | $5.52/mo for 24 months |
+| VPS Business | 2 cores | 2 GB DDR5 | 50 GB | $9.78 | $234.72 | $9.78/mo for 24 months |
 
-| Billing term | VPS Basic | Paid on day one | VPS Business | Paid on day one |
-|---|---|---|---|---|
-| Monthly | $6.89/mo | $6.89 | $12.29/mo | $12.29 |
-| 1 year | $6.33/mo | $75.96 | $11.27/mo | $135.24 |
-| 2 years | $5.52/mo | $132.48 | $9.78/mo | $234.72 |
-| 3 years | $4.59/mo | $165.24 | $8.04/mo | $289.44 |
-| Refund if it does not work out | Monthly term only, first 30 days | | Monthly term only, first 30 days | |
+Business costs $102.24 more for the first 24 months, or $4.26 more per month on the displayed term. That buys one extra CPU core, 1 GB more RAM, 20 GB more storage, and listed unlimited bandwidth and DDoS protection. Those differences matter more than the plan names: a second service can compete with WordPress for RAM even when visits are low.
 
-Day-one payment is the monthly rate x the number of months in the term. Taxes and paid add-ons such as a control panel license are extra.
+The plan page also offers Monthly, Yearly, 2 Years and 3 Years selectors. It exposed the exact selected 2-year rates above. For the month-to-month comparison below, UltaHost's official August 1, 2026 price update lists $6.89 for Basic and $12.29 for Business as the current monthly prices. The plan selector labels percentage discounts for longer terms, but those labels do not reconcile cleanly with the displayed 2-year card rates, so this guide does not guess 12- or 36-month prepaid invoices. Confirm the selected term's amount due and renewal amount on the checkout summary before paying.
 
-**What the table means in practice:** the 3-year Basic plan is 33% cheaper per month than monthly billing, but you pay $165.24 up front with no refund. For a project you have not tested yet, the extra $1.30-$2.30 a month for monthly billing is cheap insurance.
+Sources: [UltaHost Linux VPS plan cards and term selectors](https://ultahost.com/vps-hosting#art52hz), checked November 30, 2026; [UltaHost's official monthly VPS price update](https://ultahost.com/blog/hosting-prices-ultahost-pricing-update/#art52hz), checked November 30, 2026. The plan page lists the specs and says each displayed 2-year rate renews at the same rate for 2 years. The update lists the monthly Basic and Business prices.
 
-## Specs side by side
+For a monthly-billed project, the same posted monthly price applies as the service continues. These totals use that rate for each month, not the lower 24-month promotional equivalent:
 
-Buying a server specifically for a personal VPN? Read our [WireGuard VPS specs, monthly cost and setup guide](/posts/self-host-wireguard-vpn-vps/) before choosing a billing term.
+| Plan | Monthly rate used | 12 months | 24 months | 36 months |
+|---|---:|---:|---:|---:|
+| VPS Basic, free panel | $6.89 | $82.68 | $165.36 | $248.04 |
+| VPS Business, free panel | $12.29 | $147.48 | $294.96 | $442.44 |
 
-| | VPS Basic | VPS Business |
-|---|---|---|
-| CPU cores | 1 | 2 |
-| RAM (DDR5) | 1 GB | 2 GB |
-| NVMe SSD | 30 GB | 50 GB |
-| Dedicated IPv4 / IPv6 | 1 / 4 | 1 / 6 |
-| Unlimited bandwidth listed on the card | No | Yes |
-| DDoS protection listed on the card | No | Yes |
-| Managed server | Yes | Yes |
+These are hosting charges before tax, calculated as monthly rate x months. They make the monthly option's flexibility comparable with the prepaid 24-month offer; they are not quotes for the prepaid Yearly or 3 Years selectors.
 
-The Basic card does not list unlimited bandwidth or DDoS protection, while Business and every higher plan do. Treat both as not included on Basic unless UltaHost support confirms otherwise in writing.
+## Real total through month 36
 
-## Real workloads: what fits in 1 GB and what needs 2 GB
+For a 36-month project, buying the displayed 24-month term means paying for two full years at signup, then buying another 24-month term to continue service through month 36. The second invoice covers months 25 to 48; the 36-month allocated cost below counts only 12 months of that renewal period. UltaHost does not promise a prorated refund for the unused final year.
 
-These are typical starting points based on the published minimum requirements of each tool, not our own benchmarks. Watch memory use in the first week and resize if needed.
+| Plan and included setup | First invoice: 24 x rate | Renewal invoice: 24 x displayed renewal rate | Cost allocated to 36 months of use | Cash paid to keep service through month 36 |
+|---|---:|---:|---:|---:|
+| VPS Basic with free Hestia or CyberPanel | $132.48 | $132.48 | $198.72 | $264.96 |
+| VPS Business with free Hestia or CyberPanel | $234.72 | $234.72 | $352.08 | $469.44 |
 
-| Workload | VPS Basic (1 GB) | VPS Business (2 GB) |
-|---|---|---|
-| Static site or landing page on Nginx | Fits | Fits, lots of headroom |
-| Personal WireGuard VPN for 1-5 devices | Fits | Fits |
-| Webhook receiver for [TradingView alerts](/posts/tradingview-webhook-alerts-bot-vps-2026/) | Fits | Fits |
-| Uptime monitor or cron scripts | Fits | Fits |
-| One small WordPress site with caching | Tight, little room for plugins | Good starting point |
-| WooCommerce or several WordPress sites | No | Small store only; consider 4 GB |
-| n8n with a few active workflows | Tight | Good starting point |
-| Crypto or forex bot holding market data in memory | Risky | Good starting point |
-| Docker with several containers | No | Small stacks only |
-| Windows VPS with MT4/MT5 | No | No, Windows needs more RAM; see [cheapest VPS for MT4](/posts/best-vps-for-forex-trading-2026/) |
+The arithmetic is 24 x $5.52 for Basic and 24 x $9.78 for Business per invoice. The month-36 allocated figure is the first 24-month invoice plus 12 months at the displayed renewal rate. Cash needed is two full 24-month invoices. Hestia and CyberPanel are the free panel choices listed on UltaHost's page; Plesk and cPanel are separately offered paid panels, so their unknown license costs are not silently counted as zero. Taxes, a new domain, paid panels, Windows and optional add-ons are outside this Linux setup.
 
-Two cores also matter more than they look. On one core, a backup, a package update and normal traffic all queue behind each other. On two, the site keeps answering while the backup runs.
+Source: [UltaHost VPS pricing and included free panel choices](https://ultahost.com/vps-hosting#art52hz), checked November 30, 2026. Verify selected currency, tax and required add-ons in the final cart.
 
-## Monthly cost for three common setups
+## Is 1 GB enough for your workload?
 
-**1. A freelancer's portfolio site plus a VPN.** VPS Basic covers both. Expect $6.89 a month while testing, then $4.59-$5.52 a month on a 2 or 3-year term.
+UltaHost's Basic card provides one core and 1 GB RAM; it does not publish a workload capacity guarantee. The table below is a sizing recommendation, not a benchmark. Actual memory use depends on the operating system, panel, database, plugins, concurrent jobs and traffic spikes.
 
-**2. A client WordPress site.** VPS Business is the safer floor: 2 GB leaves room for PHP, MySQL and a caching plugin. Expect $12.29 monthly while you migrate, then $8.04-$9.78 a month long term. If the client will not pay for a managed plan, also read [managed WordPress vs VPS hosting](/posts/managed-wordpress-vps-hosting-2026/).
+| Workload | Basic, 1 GB | Business, 2 GB | Recommendation |
+|---|---|---|---|
+| Static site or landing page on Nginx | Suitable for a small, simple deployment | More spare capacity | Basic |
+| Personal WireGuard VPN for a few devices | Suitable if it is mainly routing traffic | More headroom for other services | Basic |
+| One webhook receiver or uptime monitor | Suitable for a small process | Room for companion services | Basic unless combined |
+| One small WordPress site with caching | Tight once PHP, database, panel and plugins share memory | More practical starting point, still monitor usage | Business |
+| WordPress plus database, n8n or another container | Little room for concurrent services | Better starting point for a modest stack | Business |
+| Several stores, busy sites or memory-heavy jobs | Not a fit | May also be undersized; compare a 4 GB tier | Neither without sizing |
 
-**3. An automation or trading bot running 24/7.** VPS Business, because a bot that runs out of memory stops silently. See [best VPS for AI agents](/posts/best-vps-for-ai-agents/) and [VPS for crypto trading bots](/posts/best-vps-for-crypto-trading-bots-2026/) for sizing.
+This separation reflects what consumes the memory: PHP workers, a database and background services need room alongside the website. A relevant [WordPress community discussion about memory needs](https://www.reddit.com/r/webhosting/comments/1uck6ey/how_much_ram_does_a_wordpress_site_actually_need/) includes users describing 2 GB for multiple low-traffic sites and recommending more when staging or heavier sites are involved. Those are individual setups, not a universal requirement.
 
-## How it compares to Hostinger at a similar price
+For a one-service server, the lower plan can be the sensible purchase. If your workload already combines an app, database, panel and scheduled jobs, the $4.26 monthly-equivalent difference on the displayed term buys room to start without immediately stacking everything into 1 GB.
 
-| Plan | RAM | Price (2-year term) | Renewal | Server management |
-|---|---|---|---|---|
-| UltaHost VPS Basic | 1 GB | $5.52/mo | $5.52/mo | Managed |
-| Hostinger KVM 1 | 4 GB | $6.49/mo | $11.99/mo | Self-managed |
-| UltaHost VPS Business | 2 GB | $9.78/mo | $9.78/mo | Managed |
-| Hostinger KVM 2 | 8 GB | $8.79/mo | $14.99/mo | Self-managed |
+## Refund terms change the cost of trying it
 
-Hostinger figures come from the [Hostinger VPS pricing page](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked October 29, 2026.
+UltaHost's cancellation policy was revised November 14, 2026. It lists a 30-day request window for a new Linux or Windows VPS. A monthly VPS can receive a full refund within that window; a yearly, 2-year or 3-year VPS refund is the amount paid minus days used, calculated using the monthly price of the same plan. The policy also says one refund per product type every 180 days, with other exclusions and payment-method rules.
 
-Hostinger gives far more RAM per dollar in the first term. UltaHost keeps the same price at renewal and includes server management. If you are comfortable running Linux yourself, compare the [Hostinger KVM 1 vs KVM 2 guide](/posts/hostinger-kvm1-vs-kvm2-2026/). If you want someone else to handle server problems, UltaHost's managed plans are the better fit. For the full matchup, read [UltaHost vs Hostinger](/posts/ultahost-vs-hostinger-vps-2026/).
+That differs from the older wording that excluded longer VPS terms. Read the current policy and save the checkout terms for your order. A [Reddit discussion about an UltaHost refund request](https://www.reddit.com/r/webhosting/comments/1hwqdtb/is_ultahost_safe/) illustrates why a banner should not replace reading the policy and keeping the order record; it is one customer's account, not proof of how every request is handled.
 
-## Refund rules that should decide your first term
+Source: [UltaHost cancellation and refunds policy](https://ultahost.com/refund#art52hz), revised November 14, 2026 and checked November 30, 2026.
 
-UltaHost's refund policy, checked November 4, 2026, says:
+## Related VPS buying guides
 
-- A VPS plan can be cancelled for a full refund within the first 30 days.
-- Refunds are not available for yearly, biennial or triennial VPS plans.
-- The offer is valid only for the first package on a billing account less than 30 days old.
-- Plans bought with a special promotion, promo code or special discount link are non-refundable.
-
-So the "30-day money-back" badge on the plan card only helps on a monthly VPS order. If refund eligibility matters to you, ask UltaHost support to confirm in writing how it applies to your exact order before you pay.
-
-## Before you buy
-
-1. **Start monthly** unless you have already run the same workload somewhere else.
-2. **Pick Business** if you need DDoS protection or unmetered bandwidth on paper.
-3. **Load your real workload** in the first weeks and watch memory use.
-4. **Switch to a 2 or 3-year term** once the plan size is confirmed, and budget for the full upfront payment.
-5. Run the numbers in the [VPS cost calculator](/tools/vps-cost-calculator/).
-
-**[Compare UltaHost VPS plans](https://ultahost.com/#art52hz)**
+- Compare maintenance responsibilities and renewal costs in [UltaHost VPS vs Hostinger](/posts/ultahost-vs-hostinger-vps-2026/).
+- For a Windows workload, see [UltaHost Windows VPS plans, licensing and RDP](/posts/ultahost-windows-vps/).
+- For the provider's broader plan and billing rules, read [UltaHost pricing and refund terms](/posts/ultahost-coupon-and-pricing/).
 
 ## FAQ
 
 ### Is 1 GB RAM enough for WordPress?
 
-For one very small site with page caching it can run, but there is little headroom for plugins, updates and traffic spikes. VPS Business with 2 GB is the safer starting point.
+It can suit a very small, carefully cached site, but leaves little room for the database, PHP workers, panel, plugins and traffic spikes. Business's 2 GB is the safer starting point for one small WordPress site.
 
-### Does UltaHost raise the price at renewal?
+### Can I run n8n on UltaHost VPS Basic?
 
-On the Linux VPS plans checked November 4, 2026, every term's card says it renews at the same rate. Confirm at checkout, because offers change.
+A single light service may fit, but 1 GB leaves little room for Docker, a database and other services together. Choose Business as the more practical starting point for a modest self-hosted stack, then monitor actual memory use. A [community question about a VPS for n8n and its database stack](https://www.reddit.com/r/n8n/comments/1udm079/what_vps_would_you_recommend_for_getting_started/) shows why the whole stack matters more than n8n alone.
 
-### What is the cheapest way to pay for UltaHost VPS Basic?
+### How much does UltaHost VPS Basic cost for two years?
 
-The 3-year term at $4.59 a month ($165.24 up front). It is the cheapest per month but cannot be refunded, so it only makes sense once you know 1 GB is enough.
+The page displayed $5.52 per month for 24 months, or $132.48 before tax and extras. It showed the same $5.52 monthly rate for the next 24-month renewal; confirm your cart before ordering.
 
-### Is UltaHost VPS managed?
+### Does UltaHost VPS Basic include DDoS protection and unlimited bandwidth?
 
-Yes. Every VPS plan card lists "Managed Server".
+The Basic card did not list either feature. The Business card listed both. Check with UltaHost if either is a requirement for your deployment.
 
-### Does VPS Basic include DDoS protection?
+### Can I get a refund on a two-year UltaHost VPS?
 
-The Basic card does not list it; Business and higher plans do. Ask support before relying on it.
+The policy revised November 14, 2026 says a new VPS request made within 30 days may receive the amount paid minus days used for yearly and longer terms. The calculation uses the same plan's monthly price. Check other eligibility rules and payment-method limits in the policy.
 
-### Can I get a refund on a 2-year UltaHost VPS?
+### Is VPS Basic or Business better for a freelancer?
 
-Not according to the refund policy checked November 4, 2026: yearly and longer VPS terms are excluded. Only a monthly VPS plan cancelled within the first 30 days qualifies.
+Choose Basic for one light service with no competing workload. Choose Business if the same server will run WordPress and its database, or combine more than one service. If the task is a public client site, compare the full 24-month invoice and recovery plan before choosing.
+
+**[Start with UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**
