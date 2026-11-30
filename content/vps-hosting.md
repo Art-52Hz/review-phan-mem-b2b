@@ -66,7 +66,7 @@ Already know the provider? These guides compare individual plans, discounts and 
 | [Hostinger vs Contabo VPS](/posts/hostinger-vs-contabo-vps/) | Price, Support and Fit |
 | [UltaHost vs Contabo (2026)](/posts/ultahost-vs-contabo-2026/) | 24-month totals, renewal uncertainty, management scope and plan picks |
 | [Cheapest VPS for MT4](/posts/best-vps-for-forex-trading-2026/) | Minimum Specs and Monthly Cost |
-| [Best VPS for n8n](/posts/best-vps-for-n8n/) | RAM Needs for Self-Hosted Automation |
+| [Best VPS for Self-Hosted n8n (2026): RAM per Workflow, Queue Mode and Monthly Cost](/posts/best-vps-for-n8n/) | RAM by workload, queue-mode stack, license and 12/24/36-month cash totals |
 | [Best VPS for AI Agents](/posts/best-vps-for-ai-agents/) | Always-On Bots Without a GPU |
 | [Best VPS for Ollama (2026): RAM, CPU-Only Speed and Real Monthly Cost](/posts/best-vps-for-ollama/) | Ollama memory fit, CPU-only limits and 24/36-month cost |
 | [Best VPS for a Minecraft Server](/posts/best-vps-for-minecraft-server/) | RAM by Player Count |

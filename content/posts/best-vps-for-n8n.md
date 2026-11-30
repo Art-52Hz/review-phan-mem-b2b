@@ -1,7 +1,7 @@
 ---
-title: "Best VPS for Self-Hosted n8n (2026): RAM Needs and Monthly Cost"
+title: "Best VPS for Self-Hosted n8n (2026): RAM per Workflow, Queue Mode and Monthly Cost"
 date: 2026-10-30
-lastmod: 2026-11-15
+lastmod: 2026-11-30
 slug: "best-vps-for-n8n"
 summary: "Choose a VPS for n8n by memory, upfront payment, renewal and maintenance responsibility, with Hostinger and UltaHost compared."
 draft: false
@@ -16,81 +16,81 @@ cover:
   relative: false
 ---
 
-**For a lean n8n workflow, start with Hostinger KVM 1 at $6.49/month equivalent, but choose KVM 2 at $8.99 if you need the 2 vCPU and 4 GB RAM specified by n8n's current Assistant sandbox Compose guide. If you want a managed-server option with 4 GB, UltaHost Professional costs $15.87/month equivalent.** The first Hostinger payment covers 24 months upfront, and renewal changes the long-term bill.
+**For most self-hosters, Hostinger KVM 2 is the practical starting pick: it lists 2 vCPU and 8 GB RAM for $8.79/month equivalent, billed as $210.96 for 24 months. Choose KVM 1 for one light workflow, or KVM 4 when you will run a database and queue workers together.** There is no reliable RAM-per-workflow number: payload size, Code nodes and overlapping executions matter more than workflow count.
 
-**[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
 
 *Affiliate disclosure: purchase links may earn us a commission at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Prices below are USD and were checked on November 15, 2026. These are plan comparisons, not performance tests. The n8n Compose guide's 4 GB and 2 vCPU requirement applies to its Assistant sandbox stack, which n8n says is for development and testing and uses a privileged runner. It is not a universal minimum for every n8n installation.
+Based on official provider prices and n8n documentation checked November 30, 2026. This is a sizing and cost comparison, not a performance test.
 
-## Pick by the deployment you plan to run
+{{< picks title="Which one should you pick?" checked="Nov 30, 2026" >}}
+{{% pick rank="1" label="Best for daily production workflows" name="Hostinger KVM 2" price="$8.79/mo equivalent; $210.96 for 24 months" renew="$14.99/mo; $359.76 per 24 months" note="24-month term is paid upfront" %}}Choose this for a self-managed n8n instance with a local database and occasional overlapping jobs. It lists 2 vCPU and 8 GB RAM, while the smaller KVM 1 has one vCPU. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
+{{% pick label="Choose a lean first server" name="Hostinger KVM 1" price="$6.49/mo equivalent; $155.76 for 24 months" renew="$11.99/mo; $287.76 per 24 months" note="24-month term is paid upfront" %}}Pick this for one low-volume workflow that mostly calls external APIs and has little execution overlap. It lists 4 GB RAM but only one vCPU, so leave room for Linux and Docker. **[Start with Hostinger KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
+{{% pick label="Choose more room for a local queue stack" name="Hostinger KVM 4" price="$12.99/mo equivalent; $311.76 for 24 months" renew="$28.99/mo; $695.76 per 24 months" note="24-month term is paid upfront" %}}Choose it when monitoring shows that n8n, PostgreSQL, Redis and worker containers need more room on one VPS. Queue mode separates work into workers, but one machine still shares its CPU, RAM and failure risk. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
+{{% pick label="Choose managed-server support" name="UltaHost VPS Professional" price="$15.87/mo equivalent; $380.88 for 24 months" renew="$15.87/mo; $380.88 per 24 months" note="The provider lists a 2-year term and managed server" %}}Choose this only if you value a managed-server offer and confirm that its support covers your Docker and n8n tasks. It lists 3 CPU cores and 4 GB RAM. **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
+{{< /picks >}}
 
-| Deployment | Plan to evaluate | Why |
+## Size memory by workload, not workflow count
+
+n8n does not publish a fixed RAM allowance per workflow. Its [memory troubleshooting guide](https://docs.n8n.io/hosting/scaling/memory-errors/), checked November 30, 2026, identifies large JSON or binary payloads, Code nodes, execution data loaded in the editor and simultaneous executions as sources of memory pressure. A small webhook workflow and a file-processing workflow do not use the same amount of memory.
+
+| What you will run | Plan to evaluate | The decision |
 |---|---|---|
-| One small workflow, external APIs, little overlap | Hostinger KVM 1 | 4 GB RAM, low initial bill; only 1 vCPU, so it misses the Assistant Compose guide's CPU requirement |
-| Several active workflows, Postgres or more room for overlap | Hostinger KVM 2 | 2 vCPU and 8 GB RAM; most room per dollar in this shortlist |
-| You want server support and 4 GB RAM | UltaHost Professional | 3 CPU cores and 4 GB RAM, marketed as a managed server; confirm support covers your Docker setup |
-| You plan to run the privileged Assistant sandbox in production | Do not place that stack beside valuable services on a shared host | n8n warns that the guide's sandbox has weak isolation; use an isolated host and a production sandbox design |
+| One low-volume automation using external APIs, little overlap | Hostinger KVM 1, 1 vCPU / 4 GB | Lowest first invoice here; watch memory and CPU before adding jobs |
+| n8n plus PostgreSQL and daily business workflows | Hostinger KVM 2, 2 vCPU / 8 GB | More room for the database and overlapping work; no execution-count guarantee |
+| Main process, PostgreSQL, Redis and one or more workers on the same VPS | Hostinger KVM 4, 4 vCPU / 16 GB | Consider when load monitoring justifies the extra allocation; services still share one host |
+| You want server administration help and can accept a higher bill | UltaHost Professional, 3 cores / 4 GB | Ask support to confirm Docker and n8n coverage before ordering |
 
-The n8n documentation does not publish one RAM number for every workload. It identifies large payloads, binary data, Code nodes and concurrent executions as memory pressure sources. A workflow count alone cannot tell you which tier will fit. See the [n8n memory troubleshooting guide](https://docs.n8n.io/hosting/scaling/memory-errors/), checked November 15, 2026.
+Treat those as shortlists, not minimums for every instance. Start with one representative workload, check host and container memory during the largest payload and overlapping runs, then adjust concurrency or batch size before paying for a larger VPS. For a broader Docker resource checklist, see [Best Cheap VPS for Docker](/posts/best-vps-for-docker/); for app-by-app memory sizing, see [How Much VPS RAM Do You Need?](/posts/how-to-choose-vps-ram/).
 
-## The bill through 12, 24 and 36 months
+## Queue mode changes the stack
 
-The provider cards show a two-year offer and a two-year renewal. This table shows cumulative cash paid by each checkpoint. At month 12 you have already paid the full first 24-month term. At month 24 the first term ends; the month-24 renewal charge covers the next 24 months, so the month-36 column includes the entire renewal invoice and pays through month 48.
+Queue mode uses Redis to pass jobs from the main n8n process to workers. n8n's [queue-mode guide](https://docs.n8n.io/hosting/scaling/queue-mode/), checked November 30, 2026, says SQLite is not recommended in queue mode and documents Redis plus PostgreSQL. These can run as containers on the same VPS, so Redis and PostgreSQL have no separate software license charge in this cost model; they still consume the VPS memory, CPU and disk. A separate managed database or Redis service would add a provider charge and is not included.
 
-| Plan | First 24 months due today | Renewal invoice at month 24 | Cash paid by month 12 | Cash paid by month 24 | Cash paid by month 36 |
+Queue mode is available in Community Edition, while n8n lists Business features such as queue-mode scaling separately. The [official pricing page](https://n8n.io/pricing/), checked November 30, 2026, lists the self-hosted Business plan at EUR 667/month billed annually, with 40,000 workflow executions. Do not add this plan just to install Redis and a worker; price it if you specifically need Business features. A [Community Edition queue-mode discussion](https://community.n8n.io/t/are-workers-available-in-community-edition/128169) confirms the distinction between setting up queue mode and the licensed workers monitoring screen.
+
+## The real bill through 12, 24 and 36 months
+
+The totals below show cash invoices, not a monthly average multiplied by elapsed months. The provider cards offer 24-month terms paid upfront. At month 24, the renewal invoice pays for the next 24 months, so the month-36 column includes that full invoice and covers service through month 48.
+
+| Plan | First 24-month invoice | Renewal at month 24 | Cash by month 12 | Cash by month 24 | Cash by month 36 |
 |---|---:|---:|---:|---:|---:|
 | Hostinger KVM 1, 1 vCPU / 4 GB | $155.76 ($6.49 x 24) | $287.76 ($11.99 x 24) | $155.76 | $155.76 | $443.52 |
-| Hostinger KVM 2, 2 vCPU / 8 GB | $215.76 ($8.99 x 24) | $359.76 ($14.99 x 24) | $215.76 | $215.76 | $575.52 |
+| Hostinger KVM 2, 2 vCPU / 8 GB | $210.96 ($8.79 x 24) | $359.76 ($14.99 x 24) | $210.96 | $210.96 | $570.72 |
+| Hostinger KVM 4, 4 vCPU / 16 GB | $311.76 ($12.99 x 24) | $695.76 ($28.99 x 24) | $311.76 | $311.76 | $1,007.52 |
 | UltaHost Professional, 3 cores / 4 GB | $380.88 ($15.87 x 24) | $380.88 ($15.87 x 24) | $380.88 | $380.88 | $761.76 |
 
-These are calculated from [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz) and the terms shown on those plan cards, checked November 15, 2026. Rates are monthly equivalents, while each two-year amount is billed upfront. Taxes and checkout changes are not included; confirm the final order total.
+The price inputs come from [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked November 30, 2026. UltaHost's pricing selector lists a 2-year term and shows the same monthly rate at renewal. Taxes and any checkout-only changes are excluded; confirm the final invoice before paying.
 
-For the stated self-hosted Community Edition use case, the n8n software license is $0. Hostinger's VPS template includes the Docker deployment, and its n8n app gets automatic HTTPS; no paid panel or SSL purchase is required for this setup. A custom domain, separate offsite backups and external model/API usage are not mandatory VPS add-ons and are excluded. n8n's [license guidance](https://support.n8n.io/article/can-i-use-your-license-for-my-use-case), checked November 15, 2026, allows free use when you or your organization build and edit workflows, including client work, as long as clients cannot access or change the editor. Hosting n8n for customers or letting them configure workflows needs a commercial license.
+For a qualifying personal or organizational deployment, n8n Community Edition costs $0. The n8n [license guidance](https://support.n8n.io/article/can-i-use-your-license-for-my-use-case), checked November 30, 2026, also allows client work when you build and edit workflows on your own instance and clients only receive outputs. If clients can build or configure workflows, n8n says a commercial license is required; its Enterprise pricing is quote-based, so that use case cannot be added to these totals from a public price. The cost table assumes Community Edition and Redis/PostgreSQL running on the VPS. Separate backups, a custom domain, paid API/model usage, taxes and managed add-on services are optional or workload-specific and are excluded.
 
-**[See Hostinger plans for your n8n workload](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+If you need n8n's self-hosted Business features, the current public price is EUR 667/month on annual billing, or EUR 8,004 per 12 months. That adds EUR 16,008 over 24 months or EUR 24,012 over 36 months, before tax. Keep this license cost separate from the USD VPS invoices above. A commercial license for a customer-facing product may need a sales quote, so confirm the required tier with n8n rather than treating Business as a universal license price.
 
-## Which one should you pick?
+**[Compare Hostinger VPS plans for n8n](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
 
-- **You are learning with one scheduled workflow and external APIs:** choose Hostinger KVM 1 if you can manage Linux and accept one vCPU. Upgrade only after resource monitoring shows a constraint.
-- **You need the exact n8n Assistant sandbox Compose setup:** choose Hostinger KVM 2 as the lower-cost plan in this comparison that clears the documented 2 vCPU and 4 GB baseline. Keep that development/testing sandbox isolated because its runner is privileged.
-- **You are moving daily business workflows and want more headroom:** choose Hostinger KVM 2. Its 8 GB allocation gives more space for n8n, a database and overlapping jobs, but it does not promise a certain execution count.
-- **You need server-side help more than a low bill:** choose UltaHost Professional only after support confirms in writing that its managed service covers your Docker and n8n server tasks. Its 4 GB plan costs $15.87 per month equivalent and is billed for two years at a time.
-- **You cannot patch, back up or restore the server:** choose a managed n8n product instead of a self-managed VPS. Hostinger says its separate Managed n8n product handles security and automatic updates; verify its current price and included service before buying.
+## Questions n8n users ask
 
-## RAM and database decisions that change the plan
+These short answers address recurring public questions about 2 GB VPS failures, queue-mode costs and hosting the database beside n8n: [2 GB server install killed](https://www.reddit.com/r/n8n/comments/1u4k7ar/which_is_the_best_server_to_deploy_n8n_workflow_on/), [queue mode and extra costs](https://www.reddit.com/r/n8n/comments/1qkw9xz/do_i_need_to_pay_additional_costs_for_selfhosted/) and [n8n with Postgres on one VPS](https://www.reddit.com/r/n8n/comments/1jcvfxb).
 
-For modest workflows that pass small records between APIs, 4 GB is a reasonable starting allocation to evaluate, not a guarantee. Large file processing, manual runs that load results into the editor, Code nodes and simultaneous executions can increase memory use. Reduce oversized payloads and inspect the container and host memory before upgrading.
+### Is 2 GB RAM enough for self-hosted n8n?
 
-The current [n8n Docker Compose guide](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose/), checked November 15, 2026, requires at least 4 GB RAM and 2 vCPUs for its Assistant sandbox stack. It says the included sandbox is for development and testing, not production, because the runner uses privileged Docker-in-Docker with weak isolation. Do not treat KVM 2 meeting the headline specs as a production security approval.
+It can run a small setup, but leaves less room for Linux, Docker and a database. One community post describes an install killed on a 2 GB server. Start at 4 GB if the workflows matter, then size up from observed peak usage rather than workflow count.
 
-SQLite is suitable for trying n8n. The same guide recommends PostgreSQL for a production instance with more than a handful of users or workflows running around the clock. PostgreSQL does not have a separate license fee, but it uses disk, memory and backup capacity. KVM 2's extra resources make it the more sensible starting point if you will run both services together. For a general container checklist, see [Best Cheap VPS for Docker](/posts/best-vps-for-docker/); for memory sizing across workloads, see [How Much RAM Does Your VPS Need?](/posts/how-to-choose-vps-ram/).
+### Does queue mode require a paid n8n plan?
 
-## FAQ
+The documented queue setup uses Redis, PostgreSQL and worker processes; the software can run on the same VPS. Community Edition supports queue mode. n8n's Business plan adds separately licensed scaling and collaboration features, so check the feature list before treating Business as a required cost.
 
-These questions are based on real public discussions, including [a recent 2 vCPU and 4 GB sizing question](https://www.reddit.com/r/VPS/comments/1x863vt/anyone_running_n8n_on_a_vps_what_specs_do_you_recommend/), [a report of n8n failing on a 2 GB server](https://www.reddit.com/r/n8n/comments/1u4k7ar/which_is_the_best_server_to_deploy_n8n_workflow_on/) and [a discussion of hosting Postgres beside n8n](https://www.reddit.com/r/n8n/comments/1jcvfxb). The answers below are buying guidance, not claims about those users' performance.
+### Do Redis and PostgreSQL need separate servers?
 
-### Would 2 vCPU and 4 GB RAM be enough to start?
+No. For a small deployment they can run beside n8n as containers on one VPS, with no separate software license cost. They do use the same host resources. Separate servers make sense only when you need that isolation and have included their service fees in your budget.
 
-For light workflows, it is a practical starting size, but load depends on payload size and overlap. It also meets the current n8n Assistant sandbox guide's listed hardware baseline; that development sandbox should run on an isolated host.
+### Why can memory run out when I have only a few workflows?
 
-### Can n8n run on a 2 GB VPS?
+Workflow count misses the size and timing of each execution. Large binary or JSON data, Code nodes, editor history and concurrent runs can raise memory use. Reduce payloads or concurrency and check memory during a busy run before upgrading.
 
-It can run a small setup, but 2 GB leaves less room for the operating system, Docker and a database. A community thread reports an install killed on a 2 GB server. Choose 4 GB when the service matters, and measure your own executions.
+### Can I use Community Edition for client automations?
 
-### Should I run PostgreSQL on the same VPS as n8n?
+Yes, when you operate the workflows and clients receive only their outputs. If clients can access n8n or configure workflow logic, the license guidance requires a commercial license. Confirm the exact arrangement with n8n before selling access.
 
-For a small private deployment, you can, if the plan has room and you maintain both services and their backups. n8n recommends Postgres for production with more than a handful of users or always-on workflows. Keep the database out of the n8n Assistant development sandbox host.
-
-### Why does n8n run out of memory with only a few workflows?
-
-One run can carry large JSON or binary payloads, use a Code node, or overlap another run. Reduce data passed between nodes, avoid loading large execution results in the editor, and check memory use before adding RAM.
-
-### Is the self-hosted n8n software free for client work?
-
-The Community Edition is free when you build and operate workflows for clients on your instance and clients only receive the outputs. If clients can access n8n or configure workflows, check n8n's license rules and get the required commercial license.
-
-If you want to compare Hostinger plan sizes before committing, read [KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/). For this n8n shortlist, choose by deployment, support responsibility and the renewal invoice, not the workflow count alone.
-
-**[Compare Hostinger VPS plans for self-hosted n8n](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+For a plan-only comparison, read [Hostinger KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/). Keep the decision tied to your largest payload, concurrency, renewal invoice and who will maintain backups.
