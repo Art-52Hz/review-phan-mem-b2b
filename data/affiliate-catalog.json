@@ -377,6 +377,31 @@
         "checked_at": "2026-11-25",
         "note": "Redirect carries an empty aff_sub parameter (HasOffers standard); not tested further."
       }
+    },
+    {
+      "cookie_days": 90,
+      "intent": "review",
+      "source_url": "https://www.forexvps.net/",
+      "referral_url": "https://www.forexvps.net/?aff=142891",
+      "label": "ForexVPS",
+      "offer_id": "forex-vps",
+      "program_id": "forexvps",
+      "commission": {
+        "value": "10",
+        "kind": "percent",
+        "currency": null
+      },
+      "status": "account_link_verified",
+      "keywords": [
+        "forex vps",
+        "vps for mt4",
+        "vps for mt5"
+      ],
+      "evidence": {
+        "source_url": "https://portal.forexvps.net/affiliates.php",
+        "note": "Affiliate account created 30/11/2026 (instant). 10% recurring on every payment; terms ban PPC and brand bidding.",
+        "captured_at": "2026-11-30"
+      }
     }
   ]
 }
