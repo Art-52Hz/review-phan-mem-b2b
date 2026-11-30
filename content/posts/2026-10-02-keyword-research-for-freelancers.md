@@ -1,7 +1,7 @@
 ---
-title: "Keyword Research for Freelancers (2026): A Free Workflow with KWFinder"
+title: "Keyword Research for Freelancers (2026): Free Workflow, KWFinder Limits and Cost"
 date: 2026-10-02
-lastmod: 2026-10-29
+lastmod: 2026-11-30
 slug: "keyword-research-for-freelancers"
 aliases: ["/posts/keyword-shortlist-worksheet/"]
 draft: false
@@ -14,123 +14,87 @@ cover:
   relative: false
 ---
 
-**Best for a small keyword shortlist: KWFinder Free, paired with our worksheet.**
-Choose Search Console first if your existing pages already receive search impressions; use Ahrefs Free Keyword Generator for another source of ideas.
-Pay for Mangools only when a repeatable research task outgrows the free allowance.
+Start with Google Search Console for your own pages, Google autocomplete and Keyword Planner for new ideas, then check the search results before promising a client a target. KWFinder Free is enough for a small shortlist at 5 keyword and 5 SERP lookups per 24 hours; paid Mangools Basic is a $452.40 annual commitment or $61 each month, and KWFinder is not sold separately.
 
-[Start with KWFinder Free](https://mangools.com/kwfinder#a5d5c1d50feebf852f6d6f462 "affiliate").
+**[Start with the free KWFinder account](https://mangools.com/kwfinder#a5d5c1d50feebf852f6d6f462 "affiliate")** to test a real client brief before deciding whether the paid bundle earns its cost. *Affiliate disclosure: This guide contains a Mangools affiliate link. We may earn a commission from a qualifying purchase at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-**Affiliate disclosure:** We may earn a commission through marked Mangools links. [Read our disclosure](/affiliate-disclosure/).
+US dollar prices and plan details checked November 30, 2026. Mangools says price depends on country and billing term; taxes are not included in the totals below.
 
-Based on official documentation checked October 29, 2026; recommendations below are editorial judgments.
+## A free workflow that ends in a client decision
 
-## Which keyword research option should a freelancer choose?
+Use this sequence to deliver one clear recommendation, not a spreadsheet of disconnected phrases.
 
-The useful output is a decision about your next page: who it helps, which question it answers, and what evidence you can add. A subscription is worthwhile when it makes that decision easier across recurring work. It is unnecessary when you still need to define your audience.
+1. **Write the assignment in one line.** Name the client's audience, market and decision. Example: "Help independent wedding photographers in Austin choose a proofing gallery for client delivery." Keep confidential client data out of third-party tools.
+2. **Check the client's existing evidence.** In Search Console, filter to the closest page and record the date range, country, queries, impressions and clicks. Queries with impressions but weak page fit may support an update; they do not prove a new page will rank.
+3. **Build a small seed list.** Take customer wording from approved briefs, sales questions and support requests. Add autocomplete and Keyword Planner ideas. Label each source so a client can distinguish observed queries from suggestions.
+4. **Use KWFinder selectively.** Pick the target country and language, search only distinct intents, and record the displayed volume, difficulty and date. The free account permits 5 keyword and 5 SERP lookups per 24 hours. A KWFinder search spends one of each; clicking suggestions for live difficulty can use more SERP lookups.
+5. **Inspect the live results.** Record the dominant page type, audience and unanswered buyer question. A phrase is a poor brief if the results are product pages and the proposed deliverable is a generic tutorial, even when a tool shows a promising score.
+6. **Choose update, new page or defer.** Give each URL a different reader question. If the site has no evidence or expertise for the claim, defer instead of selling an unsupported content gap.
 
-| Option | Starting price / free access | Main constraint | Best fit |
-|---|---|---|---|
-| KWFinder Free | $0; 5 keyword lookups per 24 hours, 15 related and 5 competitor keywords per lookup | Small allowance; shortlist before searching | Solo freelancers researching a narrow topic |
-| Mangools paid subscription | Check current pricing; paid amounts were not visible in the official page retrieved for this update | KWFinder is bundled rather than sold separately | Recurring research that exceeds free access |
-| Ahrefs Free Keyword Generator | Free public tool | Idea discovery is distinct from the broader paid research suite | Getting another set of seed-based suggestions |
-| Google Search Console | Free service | Reports your site's search visibility rather than the whole market | Improving pages that already appear in Google |
+Google's [Search Console performance report documentation](https://support.google.com/webmasters/answer/7576553?hl=en), [Keyword Planner overview](https://support.google.com/google-ads/answer/7337243?hl=en), Mangools' [free lookup limits](https://help.mangools.com/en/articles/17450714-free-and-free-plans-explained#a5d5c1d50feebf852f6d6f462), and its [lookup counting rules](https://help.mangools.com/en/articles/17450713-how-lookups-and-limits-work-and-when-they-reset#a5d5c1d50feebf852f6d6f462) were checked November 30, 2026.
 
-Sources, checked October 29, 2026: [KWFinder free allowance documentation](https://mangools.com/kwfinder/features/long-tail-keyword-research/#a5d5c1d50feebf852f6d6f462), [Mangools pricing and billing policies](https://mangools.com/plans-and-pricing#a5d5c1d50feebf852f6d6f462), [Mangools bundle FAQ](https://mangools.com/faq#a5d5c1d50feebf852f6d6f462), [Ahrefs generator documentation](https://ahrefs.com/keyword-generator), and [Google's Search Console overview](https://support.google.com/webmasters/answer/9128668?hl=en).
+### The one-page brief to hand a client
 
-The free allowance is enough to explore a deliberately small brief. For paid plans, record the billing period, total due, renewal terms and actual research limits before purchasing. A monthly equivalent on an annual subscription is a different commitment from a monthly payment.
+| Field | Record this | Why it belongs in the deliverable |
+|---|---|---|
+| Reader and job | Audience, location and decision | Stops broad keywords from defining the assignment |
+| Candidate phrase | Exact wording and source | Separates customer evidence from tool suggestions |
+| Search evidence | Country, date, tool and displayed value | Makes estimates traceable and comparable |
+| Result-page pattern | Common page type and missing answer | Shows whether the planned format fits what searchers see |
+| Page action | Update, create or defer, with URL | Prevents two client pages targeting the same job |
+| Commercial fit | Service, product or client offer it supports | Connects research to a business outcome |
+| Confidence and next check | Evidence gap plus review date | Avoids presenting an estimate as a ranking promise |
 
-Our [Mangools and KWFinder review](/posts/mangools-kwfinder-review/) helps with that subscription decision. For a broader suite, read the [Ahrefs?Semrush workflow comparison](/posts/ahrefs-vs-semrush-2026/) and compare the outputs you need rather than the length of each feature list.
+Keep numeric tool estimates separate from Search Console observations and your own result-page notes. A blank or unavailable value should stay blank; it is not zero demand.
 
-## Who should choose KWFinder, and who should not?
+## KWFinder limits and the real subscription cost
 
-**Choose KWFinder Free** when you have a defined topic and want to compare related phrases, inspect the search results, and record a manageable shortlist. Its keyword and domain research routes suit different starting points: a customer question or a competing page. The [official KWFinder guide](https://mangools.com/blog/kwfinder-guide/#a5d5c1d50feebf852f6d6f462) documents those workflows, checked October 29, 2026.
+Mangools currently lists Basic at $37.70 per month when billed annually, charged as $452.40 for each year, or $61 when billed monthly. Basic includes 100 keyword lookups and 100 SERP lookups per 24 hours, up to 200 keyword suggestions per search, and 200 tracked keywords. The Free plan has 5 keyword and 5 SERP lookups per 24 hours. Mangools bundles its SEO tools, so there is no KWFinder-only license in its public offer.
 
-**Consider a paid Mangools plan** when you repeatedly stop useful research because your allowance runs out. Keep a record of the task you could not finish. An upgrade should solve that specific capacity problem; more suggestions alone do not make a better content brief.
+| Billing choice | 12 months | 24 months | 36 months | What renews |
+|---|---:|---:|---:|---|
+| Basic, annual billing at $452.40/year | $452.40 | $904.80 | $1,357.20 | $452.40 at each annual renewal |
+| Basic, monthly billing at $61/month | $732.00 | $1,464.00 | $2,196.00 | $61 each month |
+| Free | $0 | $0 | $0 | No paid renewal |
 
-**Stay with Search Console** when the immediate task is improving a page already receiving impressions. Its query and page reports give you a starting point grounded in your own visibility. Buying another keyword database will not explain an unclear introduction or a missing answer on that page.
+These totals multiply the public subscription amount by complete years or months at the same displayed price. They include the bundled tools and no separate required license or paid add-on because Mangools does not list one for Basic. They exclude taxes and currency conversion because the public page says prices vary by country and does not show an account-specific checkout total. Annual billing is paid upfront, not in monthly installments. The [official Mangools pricing page](https://mangools.com/plans-and-pricing#a5d5c1d50feebf852f6d6f462), [plan limits](https://help.mangools.com/en/articles/17450706-mangools-plans-compared-what-each-plan-includes#a5d5c1d50feebf852f6d6f462), and [monthly versus annual billing explanation](https://help.mangools.com/en/articles/17450709-monthly-or-annual-billing#a5d5c1d50feebf852f6d6f462) were checked November 30, 2026.
 
-**Skip the subscription for now** if your audience is undefined, you need occasional ideas only, or a team requires purchasing KWFinder as a standalone product. Mangools says its tools are bundled. Its pricing page also states automatic renewal and a refund window of 48 hours, with an exclusion for consecutive subscriptions; these are buying constraints worth reading before payment. Sources: [bundle documentation](https://mangools.com/faq#a5d5c1d50feebf852f6d6f462) and [billing/refund policy](https://mangools.com/plans-and-pricing#a5d5c1d50feebf852f6d6f462), checked October 29, 2026.
+For a solo freelancer who bills $50 per hour, the annual plan equals about 9.1 hours of billable work per year before tax; monthly billing equals 14.64 hours. This is a break-even illustration, not a claim about typical freelance rates. If your client work does not need the bundle's other tools or recurring lookups, use the free workflow or buy monthly only during booked research work. Mangools says subscriptions auto-renew until disabled, and its FAQ describes a 48-hour refund policy that excludes two consecutive subscriptions. Read the [official billing and refund FAQ](https://mangools.com/faq#a5d5c1d50feebf852f6d6f462), checked November 30, 2026.
 
-## A free workflow: from customer question to page brief
+## Which one should you pick?
 
-### Define the reader before opening a tool
+- **You have one client brief and uncertain cash flow:** choose the free workflow first. Five keyword and five SERP lookups per 24 hours can validate a tightly scoped shortlist without a subscription.
+- **You deliver keyword briefs every week and need one place for keyword, SERP and rank tracking:** choose Mangools Basic annually if 100 daily lookups, weekly rank updates and 200 tracked keywords fit the contract. Budget $452.40 upfront each year.
+- **You have a short project but expect the client to end soon:** choose Basic monthly for the active months at $61 per month, then disable renewal before the next billing date. Its cost reaches $732 over a full year.
+- **You need KWFinder alone or several analysts with larger shared daily limits:** skip Basic. KWFinder is bundled, Basic has one login and no sub-users; compare your actual seat and volume needs against Mangools Premium or another tool before committing.
+- **The client's pages already show relevant impressions:** choose Search Console and an update brief first. A new paid keyword database cannot answer why the current page misses an existing query.
 
-Write one sentence: ?This page helps [reader] decide [specific question].? A freelance writer choosing transcription software has a different need from a designer comparing portfolio platforms. Keep the research focused on one of those decisions.
+For plan-level lookup details and updated totals, see [Mangools pricing explained](/posts/mangools-pricing-explained/). For the choice between a focused bundle and a broader SEO suite, read [Mangools vs Semrush for freelancers](/posts/mangools-vs-semrush-for-freelancers/). Our [KWFinder review](/posts/mangools-kwfinder-review/) covers data freshness and where its estimates need a second check.
 
-Collect seed phrases from real questions, your own notes, and existing page headings. Remove confidential client information. Treat an idea such as ?transcription software for interview writers? as a hypothesis until you inspect the results; it is not a verified demand estimate.
+## Questions freelancers actually ask
 
-### Start with an existing page when possible
+These questions reflect a public r/SEO discussion about keyword research on a reasonable budget and the questions in Mangools' own FAQ, checked November 30, 2026. The forum discussion shows individual workflows, not verified product performance.
 
-If you have Search Console access, select a relevant page in the Performance report and inspect its queries. Record the date range and country so the next review uses comparable conditions. Google's [Performance report documentation](https://support.google.com/webmasters/answer/7576553?hl=en), checked October 29, 2026, explains query, page and traffic reporting.
+### Can I do keyword research without paying for an SEO tool?
 
-Look for a question the page nearly answers. Perhaps a software guide explains features but leaves out export formats, cancellation or suitability for occasional work. Improving that answer can be a clearer assignment than publishing another overlapping introduction.
+Yes. Use Search Console for your site's query data, then autocomplete, Keyword Planner and live result pages to form and check ideas. The free Mangools account adds 5 keyword and 5 SERP lookups per 24 hours without requiring a card.
 
-A new website can proceed without query history: start from the reader's problem and leave observed search performance blank.
+### Is KWFinder worth paying for if I only research occasionally?
 
-### Spend free lookups on distinct questions
+Usually start free. At $61 monthly, Basic costs $732 over 12 months; use monthly billing only for the months when booked client work needs its extra lookups. Choose annual billing at $452.40 only when recurring work justifies paying upfront.
 
-Prepare your seeds before searching. Group close variations so you do not spend the session researching the same intent repeatedly. Select the intended country and language, then record useful phrases and their displayed context in the free [keyword shortlist worksheet](/posts/keyword-research-for-freelancers/).
+### Can I buy KWFinder by itself?
 
-Keep separate columns for vendor estimates and your own observations. If a value is unavailable, leave it unknown. A blank cell is more useful than a made-up zero.
+No. Mangools says its SEO tools are bundled in its subscription plans. Compare the price against the tools and limits you will actually use, not a KWFinder-only license that is not offered. [Mangools FAQ](https://mangools.com/faq#a5d5c1d50feebf852f6d6f462), checked November 30, 2026.
 
-### Inspect what the searcher actually wants
+### How do I find keywords on a tight budget?
 
-Read the result titles and open relevant pages. Are people being offered tutorials, comparisons, product pages or directories? Use that pattern to decide what your page needs to accomplish.
+Combine one source of your own site evidence with free suggestions and manual result-page review. In a [Reddit discussion about a reasonable keyword research budget](https://www.reddit.com/r/SEO/comments/1n6l36f/keyword_research_on_a_reasonable_budget/), contributors describe mixes such as Search Console, autocomplete and a paid tool; those comments are personal advice, not proof that one data source is accurate. Checked November 30, 2026.
 
-For an affiliate comparison, note the buying questions competitors answer and the ones they omit. Export restrictions, renewal terms and the difference between free and paid access can matter more to a freelancer than another feature summary. Add a product recommendation only when it helps resolve the reader's decision.
+### When do KWFinder lookup limits reset?
 
-### Give each URL a distinct job
+Mangools says limits reset on a rolling 24-hour clock that starts with your first request, not at midnight. A KWFinder search uses one keyword lookup and one SERP lookup; clicking a suggestion to load its difficulty uses another SERP lookup. [Official lookup rules](https://help.mangools.com/en/articles/17450713-how-lookups-and-limits-work-and-when-they-reset#a5d5c1d50feebf852f6d6f462), checked November 30, 2026.
 
-Choose whether to update, create or defer. Update when the existing page serves the same reader and question. Create when the new page has a different purpose. Defer when you cannot yet provide the evidence the question requires.
+### Does a low keyword difficulty score mean a client can rank?
 
-For example, a voice-tool comparison and a sample-evaluation worksheet have different jobs. Our [voiceover scorecard](/posts/voiceover-evaluation-scorecard/) supports the evaluation task without requiring another near-duplicate review.
-
-**Ready to apply this to your own topic?** [Start your shortlist in KWFinder](https://mangools.com/kwfinder#a5d5c1d50feebf852f6d6f462 "affiliate") and keep only candidates that lead to a useful page decision.
-
-## How to test it yourself in 15 minutes
-
-This is a suggested exercise. Begin with an account ready to use and the worksheet open; setup time is separate.
-
-1. **Minutes 0–3:** Write the audience, market and one decision. Add a seed phrase and an existing URL if relevant.
-2. **Minutes 3–6:** Search the seed in KWFinder with the intended location and language. Record promising related phrases and the displayed date/context alongside any estimates.
-3. **Minutes 6–10:** Inspect a candidate's result panel and relevant ranking pages. Note the dominant page type and an unanswered buying question. Record missing or unavailable results explicitly.
-4. **Minutes 10–13:** Choose one page to update, create or defer. Draft a title, opening answer, comparison criteria and the evidence you need.
-5. **Minutes 13–15:** Save the brief and record whether a tool limit prevented completion. Upgrade only if that blocked task is likely to recur.
-
-<!-- FIRST-HAND: evidence still needed: capture a permitted KWFinder session showing the selected market, available allowance, seed, suggestions and usable SERP panel; redact account details; save the matching worksheet and dated page decision before adding first-hand claims. -->
-
-Your success criterion is a usable brief. If the session produces a long list without a clear reader or page purpose, refine the question before repeating the search.
-
-## Measure the page after the research
-
-Before editing, record the page and the search-performance window you will compare later. Note the material change: a clearer answer, a pricing comparison, a missing policy explanation, or a more relevant internal link.
-
-Review impressions and organic clicks separately from affiliate clicks. Then check approved conversions and payments in the affiliate platform. These describe different stages of the reader's journey; a research-tool score is not a substitute for any of them.
-
-Use equivalent comparison windows and keep a change log. If visits arrive but readers do not take the next step, examine offer fit and the recommendation before buying more research capacity.
-
-## Frequently asked questions
-
-<!-- FAQ topics adapted from the public questions in Mangools' long-tail keyword research documentation and FAQ; no Search Console query evidence is claimed. -->
-
-### Is KWFinder free for keyword research?
-
-Yes. Mangools documents a free account with a limited allowance, shown in the comparison above. Use it for a focused shortlist before considering paid access. Source: [free-plan documentation](https://mangools.com/kwfinder/features/long-tail-keyword-research/#a5d5c1d50feebf852f6d6f462), checked October 29, 2026.
-
-### What is the difference between a seed and a long-tail keyword?
-
-A seed is the broad starting topic. A long-tail phrase narrows the question or situation, such as a transcription tool for occasional interviews. Specific wording helps you define the page's purpose; inspect the results before deciding it is a worthwhile target. Source: [Mangools' keyword definitions](https://mangools.com/kwfinder/features/long-tail-keyword-research/#a5d5c1d50feebf852f6d6f462), checked October 29, 2026.
-
-### How do I find good long-tail keywords?
-
-Start with the reader's problem, explore related suggestions, and check the result pages for intent and gaps. Choose a phrase you can answer with useful evidence. The workflow above turns that process into a recorded editorial decision rather than a list sorted only by volume.
-
-### Can I buy KWFinder without the other Mangools tools?
-
-No. Mangools says the tools are sold together. Judge the subscription against the work you will actually do with the package. Source: [official bundle FAQ](https://mangools.com/faq#a5d5c1d50feebf852f6d6f462), checked October 29, 2026.
-
-### When do lookup limits refresh?
-
-Mangools describes a rolling 24-hour period starting with your first request, rather than a universal midnight reset. Check your available resources before planning a research session. Source: [limits and lookups FAQ](https://mangools.com/faq#a5d5c1d50feebf852f6d6f462), checked October 29, 2026.
-
-**Next step:** use the [free keyword shortlist worksheet](/posts/keyword-research-for-freelancers/) to define your next page, then [start with KWFinder Free or compare paid options](https://mangools.com/kwfinder#a5d5c1d50feebf852f6d6f462 "affiliate") if your research needs more capacity.
+No. Treat it as one tool estimate. Inspect the current result pages, the site's existing authority and the client's ability to deliver a more useful answer before setting expectations. Do not promise a position from a difficulty score.
