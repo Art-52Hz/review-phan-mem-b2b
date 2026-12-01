@@ -1,7 +1,7 @@
 ---
 title: "Hostinger Black Friday VPS 2026: Real Prices vs October"
 date: 2026-11-04
-lastmod: 2026-11-19
+lastmod: 2026-12-01
 slug: "hostinger-black-friday-vps-2026"
 aliases: ["/posts/hostinger-vps-coupon-discount/"]
 summary: "Hostinger's Black Friday 2026 VPS cards (rechecked November 19) show KVM 1 at $6.49/mo and KVM 2 at $8.79/mo on 24 months, the same as October. Real day-one payment, renewal cost and which plan to pick."
@@ -16,6 +16,8 @@ cover:
   alt: "Hostinger Black Friday VPS: aiprofreelancer.com guide cover"
   relative: false
 ---
+
+> **Update December 1, 2026:** Hostinger has relabeled the sale "Cyber Week" and its VPS page countdown showed about 5 days 14 hours left (ending around December 6). KVM 1 is still listed at $6.49/mo against a $19.49 list price, with the 30-day money-back guarantee. **[Check the Cyber Week VPS prices](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
 
 Hostinger's Black Friday 2026 VPS sale is live, but the public USD prices checked November 15 match our October 29 baseline. Choose KVM 2 for a Linux app plus database if you need the extra memory: $210.96 upfront covers 24 months, and one same-length renewal brings the modeled four-year bill to $570.72. Choose KVM 1 for a lean single-service deployment; the seasonal label alone is no reason to buy a larger server.
 
