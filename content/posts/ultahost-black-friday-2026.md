@@ -1,11 +1,11 @@
 ---
 title: "UltaHost Black Friday 2026: VPS Deal Price vs Renewal, Which Plan to Buy"
 date: 2026-11-04
-lastmod: 2026-11-26
+lastmod: 2026-12-01
 slug: "ultahost-black-friday-2026"
 summary: "UltaHost's Black Friday VPS sale is live. Compare 24 and 36 month upfront bills, current regular rates, renewal scenarios and which plan fits."
 draft: false
-description: "UltaHost Black Friday VPS prices checked Nov 26, 2026. Compare upfront totals, regular renewals, optional licenses and the right plan for your workload."
+description: "UltaHost Black Friday sale extended to Dec 5, 2026: VPS $3.67/mo, shared and WordPress $2.01/mo on 3-year terms. Compare upfront totals, regular renewals, optional licenses and the right plan for your workload."
 keywords: ["ultahost black friday 2026", "ultahost vps deals", "ultahost black friday coupon"]
 categories: ["VPS Hosting", "Hosting Guide"]
 tags: ["ultahost", "vps", "pricing", "deals"]
@@ -17,6 +17,8 @@ cover:
 ---
 
 **UltaHost's Black Friday 2026 Linux VPS sale is live: VPS Basic costs $112.59 upfront for 24 months or $132.19 for 36 months. Choose the 36-month offer only if you expect to use the server for all three years; its regular listed rate is $9.29 per month at renewal.**
+
+> **Update December 1, 2026: the sale runs until December 5.** UltaHost's November 30 announcement lists these 3-year prices, locked for the whole term: **Linux VPS $3.67/mo** (60% off $9.29), **Shared Hosting $2.01/mo** (70% off $6.89), **WordPress Hosting $2.01/mo** (63% off $5.59), **Linux VDS $28.46/mo** (55% off $63.29) and UltaMail Premium $3.01/mo. The VPS figure matches the $132.19 36-month VPS Basic bill below ($132.19 / 36 = $3.67). Prices are per month but billed upfront for 36 months; check the cart total before paying. **[See the UltaHost Black Friday plans](https://ultahost.com/#art52hz)**
 
 {{< picks title="Which one should you pick?" checked="Nov 26, 2026" >}}
 {{% pick label="Choose Basic if" name="VPS Basic" price="$112.59 / 24 months or $132.19 / 36 months" renew="24-month card: $5.52/mo; campaign list: $9.29/mo" note="The two official pages differ; verify the renewal quote in checkout" %}}
