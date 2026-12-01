@@ -450,7 +450,9 @@
         "source_url": "https://secure.rosehosting.com/clientarea/index.php?/affiliates/",
         "note": "In-house affiliate, instant approval 01/12/2026, affid=2831, PayPal min $50, 65-day hold, 90-day cookie. No PPC / brand bidding, no self-referrals. Own website allowed.",
         "captured_at": "2026-12-01"
-      }
+      },
+      "subid_parameter": "campaign",
+      "subid_documentation": "https://secure.rosehosting.com/clientarea/index.php?/affiliates/ (affiliate center lists campaign links: odoo-hosting, nextcloud-hosting, wordpress-hosting, ...)"
     }
   ]
 }
