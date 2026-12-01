@@ -18,7 +18,7 @@
   });
   document.addEventListener("click", function (event) {
     var link = event.target && event.target.closest ? event.target.closest("a[data-affiliate='true']") : null;
-    if (!link || typeof window.gtag !== "function") return;
+    if (!link) return;
     var dnt = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
     if (dnt === "1" || dnt === "yes") return;
     var target;
@@ -37,6 +37,12 @@
     var bounds = content.getBoundingClientRect();
     var ratio = bounds.height > 0 ? (link.getBoundingClientRect().top - bounds.top) / bounds.height : 0;
     var position = ratio < 1 / 3 ? "top" : ratio < 2 / 3 ? "middle" : "bottom";
+    // 01/12/2026: dem phia may chu (Cloudflare Worker) - adblock chan GA4 nen GA4 dem thieu; bot khong chay JS nen khong bi dem.
+    try {
+      var beacon = "https://aipf-clicks.clickcounter.workers.dev/c?p=" + programs[target.hostname] + "&a=" + article + "&pos=" + position;
+      if (navigator.sendBeacon) navigator.sendBeacon(beacon);
+    } catch (_) {}
+    if (typeof window.gtag !== "function") return;
     window.gtag("event", "affiliate_click", {
       program: programs[target.hostname],
       article: article,

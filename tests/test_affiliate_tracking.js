@@ -44,3 +44,23 @@ console.log('Affiliate tracking: positions, host mapping, privacy, DNT, nested t
   assert.deepEqual(JSON.parse(JSON.stringify(uet)), [['event', 'affiliate_click', {event_category: 'murf', event_label: 'example'}]]);
   console.log('UET affiliate_click passed');
 }
+{
+  // 01/12/2026: beacon may chu van gui khi GA4 bi adblock chan (khong co gtag); khong gui khi DNT
+  const run = (gtag, dnt) => {
+    const listeners = [], beacons = [];
+    const window = {location: {href: 'https://aiprofreelancer.com/posts/example/', hostname: 'aiprofreelancer.com'}};
+    if (gtag) window.gtag = () => {};
+    const content = {getBoundingClientRect: () => ({top: 0, height: 900})};
+    const link = {href: 'https://www.hostinger.com/vps?REFERRALCODE=X', getAttribute: () => 'example', closest: () => content,
+                  getBoundingClientRect: () => ({top: 10})};
+    vm.runInNewContext(source, {window, navigator: {doNotTrack: dnt, sendBeacon: u => beacons.push(u)}, URL,
+      document: {addEventListener: (_, cb) => listeners.push(cb)}});
+    listeners.forEach(l => l({target: {closest: sel => sel.includes('data-affiliate') ? link : null}}));
+    return beacons;
+  };
+  assert.deepEqual(run(false), ['https://aipf-clicks.clickcounter.workers.dev/c?p=hostinger&a=example&pos=top']);
+  assert.equal(run(true).length, 1);
+  assert.equal(run(false, '1').length, 0);
+  assert.ok(!run(false)[0].includes('REFERRALCODE'));
+  console.log('Server-side click beacon passed');
+}
