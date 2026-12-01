@@ -478,6 +478,31 @@
         "note": "In-house affiliate joined 01/12/2026 (Performance/Slab: $40/sale at 1-5 per month, min spend $5, 30-day hold, min payout $100 PayPal, 90-day cookie). Promotion on blog allowed.",
         "captured_at": "2026-12-01"
       }
+    },
+    {
+      "cookie_days": 0,
+      "intent": "review",
+      "source_url": "https://tnahosting.net/hybrid-vps/",
+      "referral_url": "https://tnahosting.net/billing/aff.php?aff=466",
+      "label": "TNAHosting VPS",
+      "offer_id": "budget-vps",
+      "program_id": "tnahosting",
+      "commission": {
+        "value": "10% recurring",
+        "kind": "percent",
+        "currency": "USD"
+      },
+      "status": "account_link_verified",
+      "keywords": [
+        "cheap vps",
+        "vps under 10",
+        "high ram vps"
+      ],
+      "evidence": {
+        "source_url": "https://tnahosting.net/billing/affiliates.php",
+        "note": "WHMCS in-house affiliate activated 01/12/2026 (aff=466), 10% recurring, PayPal min $35. Cookie length not stated.",
+        "captured_at": "2026-12-01"
+      }
     }
   ]
 }
