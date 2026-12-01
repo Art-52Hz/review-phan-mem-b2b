@@ -14,6 +14,7 @@ Start with the job, not the brand. Write down what you have to deliver this mont
 
 | Your next reading | Use it to decide |
 |---|---|
+| [Affiliate Site Case Study: 2 Months of Real Numbers](/posts/affiliate-site-case-study-2026/) | Traffic by channel, indexing, network rejections and the one program that paid |
 | [Systeme.io for Affiliate Marketers](/posts/systeme-io-for-affiliate-marketers/) | Build a Free bridge-page funnel, connect email and identify when to upgrade |
 | [Systeme.io vs Kajabi](/posts/systeme-io-vs-kajabi/) | Course platform prices, learning features and payment fees |
 | [Systeme.io for Online Courses](/posts/systeme-io-for-online-courses/) | Free course limits, lesson setup, checkout and when to upgrade |

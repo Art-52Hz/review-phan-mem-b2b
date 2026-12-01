@@ -59,6 +59,8 @@ Before you change plans, write down which page or automation is blocked, how man
 
 If you are comparing plan totals rather than building a specific affiliate journey, use our [Systeme.io Pricing Explained](/posts/systeme-io-pricing-explained/) breakdown. If your funnel includes a paid course, compare [Systeme.io's course setup](/posts/systeme-io-for-online-courses/). For an existing sales funnel with more advanced needs, see our [Systeme.io vs ClickFunnels](/posts/systeme-io-vs-clickfunnels-2026/) comparison.
 
+Want to see what a new affiliate site actually earns early on? Read our [affiliate site case study with 2 months of real numbers](/posts/affiliate-site-case-study-2026/).
+
 ## FAQ
 
 These questions reflect recurring discussions in the [Systeme.io community about what the Free plan can handle](https://www.reddit.com/r/systeme_io/comments/1x4tzve/is_systeme_ios_free_plan_enough_to_sell_your/) and [whether a free funnel should use email opt-in or direct sales](https://www.reddit.com/r/systeme_io/comments/1x6ra5b/free_email_optin_or_direct_sale_on_systeme_io/). Answers use official plan details checked November 29, 2026.

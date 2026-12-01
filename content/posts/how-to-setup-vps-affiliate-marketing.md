@@ -73,6 +73,8 @@ There is no universal traffic limit in these plan cards. After launch, record me
 
 Do not treat a control panel, an included weekly backup or a provider's managed label as a complete operating plan. Verify the support boundary and rehearse restoring a copy before relying on the VPS for client work.
 
+Want to see what a new affiliate site actually earns early on? Read our [affiliate site case study with 2 months of real numbers](/posts/affiliate-site-case-study-2026/).
+
 ## FAQ
 
 These questions reflect discussions such as [whether a low-traffic WordPress site needs a VPS](https://www.reddit.com/r/webhosting/comments/1qjduaa/is_vps_really_required_to_host_a_static_wp_website/) and [how many small client sites to place on one VPS](https://www.reddit.com/r/Hosting/comments/1xdequz/running_30_small_business_wordpress_sites_on/). The forum examples show different workloads and responsibilities, not universal capacity tests.
