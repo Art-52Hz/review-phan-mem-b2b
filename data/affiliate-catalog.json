@@ -426,6 +426,31 @@
         "note": "In-house affiliate, account created 30/11/2026 (instant). Terms ban links in third-party message boards/blogs/newsgroups and spam; own site only.",
         "captured_at": "2026-11-30"
       }
+    },
+    {
+      "cookie_days": 90,
+      "intent": "review",
+      "source_url": "https://www.rosehosting.com/odoo-hosting/",
+      "referral_url": "https://secure.rosehosting.com/clientarea/?affid=2831",
+      "label": "RoseHosting Managed VPS",
+      "offer_id": "managed-vps",
+      "program_id": "rosehosting",
+      "commission": {
+        "value": "50-500 per sale + 10% recurring",
+        "kind": "flat",
+        "currency": "USD"
+      },
+      "status": "account_link_verified",
+      "keywords": [
+        "managed vps",
+        "odoo hosting",
+        "nextcloud hosting"
+      ],
+      "evidence": {
+        "source_url": "https://secure.rosehosting.com/clientarea/index.php?/affiliates/",
+        "note": "In-house affiliate, instant approval 01/12/2026, affid=2831, PayPal min $50, 65-day hold, 90-day cookie. No PPC / brand bidding, no self-referrals. Own website allowed.",
+        "captured_at": "2026-12-01"
+      }
     }
   ]
 }
