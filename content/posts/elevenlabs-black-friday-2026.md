@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true
 title: "ElevenLabs Black Friday 2026: Is There a Discount and the Cheapest Way to Pay"
 date: 2026-11-04T09:00:00+07:00
 lastmod: 2026-11-20

@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true
 title: "Systeme.io Black Friday 2026: Is There a Deal and Which Plan to Pick"
 date: 2026-11-04
 lastmod: 2026-11-26

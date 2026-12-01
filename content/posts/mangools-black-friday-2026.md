@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true
 title: "Mangools Black Friday 2026: KWFinder Discount, Dates and Which Plan"
 date: 2026-11-04
 lastmod: 2026-11-26

@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true
 title: "Notion AI Review 2026: Is the $10/Month Add-On Actually Worth It?"
 date: 2026-06-12
 slug: "notion-ai-review-2026"

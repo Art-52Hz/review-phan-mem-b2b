@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true
 title: "Jasper AI Review 2026: Is It Still Worth the Hype?"
 date: 2026-06-12
 slug: "jasper-ai-review-2026"

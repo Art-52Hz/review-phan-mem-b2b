@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true
 title: "TradingView Black Friday 2026: Premium $252, Up to 80% Off"
 date: 2026-11-04
 lastmod: 2026-11-23

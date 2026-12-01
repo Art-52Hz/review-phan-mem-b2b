@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true
 title: "Murf AI Black Friday 2026: Is There a Discount and Which Plan to Buy"
 date: 2026-11-06
 lastmod: 2026-11-26
