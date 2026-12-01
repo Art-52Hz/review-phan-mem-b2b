@@ -51,6 +51,8 @@ The first 24-month total is the provider's displayed introductory total. The 36-
 
 UltaHost lists Hestia and CyberPanel as free panel choices. Its [cPanel VPS page](https://ultahost.com/cpanel-vps-hosting#art52hz), checked Nov 27, 2026, says cPanel licenses are optional and start at $19.99/mo. If you specifically need cPanel, add at least $479.76 for 24 months or $719.64 for 36 months at that starting rate. The pricing page does not identify a required paid license for a basic WordPress install, so these totals use a free panel. WordPress itself does not require a paid license.
 
+CyberPanel itself is free, open-source software built on OpenLiteSpeed, so you can install it on any compatible Ubuntu or AlmaLinux VPS. If you would rather not install it yourself, [CyberPanel Cloud](https://cyberpanel.net/?ref=fvxangrsa9tp) sells servers with the panel ready, listed from $14.99/mo on AMD EPYC with NVMe, hourly billing and 5 locations (checked December 1, 2026). That is more than the cheapest unmanaged plans above, so it fits when the time saved on setup is worth the difference.
+
 For a quick decision: Hostinger KVM 1 costs $120.84 more than UltaHost Basic through month 36, but lists 3 GB more RAM. That is a plan-spec comparison, not a claim about site capacity or speed. UltaHost VPS Basic has the lower bill if its 1 GB RAM and available support scope fit your site. **Winner for more listed memory per dollar: Hostinger KVM 1; winner for the lowest modeled 36-month bill: UltaHost VPS Basic.**
 
 ## Which one should you pick?

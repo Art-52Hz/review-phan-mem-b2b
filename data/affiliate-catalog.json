@@ -453,6 +453,31 @@
       },
       "subid_parameter": "campaign",
       "subid_documentation": "https://secure.rosehosting.com/clientarea/index.php?/affiliates/ (affiliate center lists campaign links: odoo-hosting, nextcloud-hosting, wordpress-hosting, ...)"
+    },
+    {
+      "cookie_days": 90,
+      "intent": "review",
+      "source_url": "https://cyberpanel.net/",
+      "referral_url": "https://cyberpanel.net/?ref=fvxangrsa9tp",
+      "label": "CyberPanel Cloud",
+      "offer_id": "cloud-vps",
+      "program_id": "cyberpanel",
+      "commission": {
+        "value": "40-100 per sale (slab)",
+        "kind": "flat",
+        "currency": "USD"
+      },
+      "status": "account_link_verified",
+      "keywords": [
+        "cyberpanel",
+        "openlitespeed",
+        "wordpress vps"
+      ],
+      "evidence": {
+        "source_url": "https://cyberpanel.net/affiliate/",
+        "note": "In-house affiliate joined 01/12/2026 (Performance/Slab: $40/sale at 1-5 per month, min spend $5, 30-day hold, min payout $100 PayPal, 90-day cookie). Promotion on blog allowed.",
+        "captured_at": "2026-12-01"
+      }
     }
   ]
 }
