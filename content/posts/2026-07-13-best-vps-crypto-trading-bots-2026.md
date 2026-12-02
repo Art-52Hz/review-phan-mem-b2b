@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for a Crypto Trading Bot (2026): Latency, Uptime and Cost"
 date: 2026-07-13
-lastmod: 2026-11-15
+lastmod: 2026-12-02
 slug: "best-vps-for-crypto-trading-bots-2026"
 draft: false
 description: "Compare VPS options for a crypto bot: workload policies, connectivity, credentials, monitoring and recovery. Check the full cost before buying."
@@ -13,13 +13,13 @@ cover:
   relative: false
 ---
 
-For a self-managed Freqtrade bot, **Hostinger KVM 2 is my starting pick** because it clears the project's published CPU and memory minimums; KVM 1 does not clear the CPU recommendation. Choose **UltaHost VPS Business** if server support matters more than memory headroom, after confirming support for your stack. Establish that your exchange permits and serves your account from the chosen region before buying a long term.
+For a self-managed Freqtrade bot, **Hostinger KVM 2 is my starting pick** because it clears the project's published CPU and memory minimums; KVM 1 does not clear the CPU recommendation. Choose **UltaHost VPS Business** if server support matters more than memory headroom, after confirming support for your stack. If you would rather not pay 24 months upfront, **InterServer 4 slices** (2 cores, 8 GB RAM) bills $12 a month with no term, which makes it the cheapest way to run a one-month dry run before committing. Establish that your exchange permits and serves your account from the chosen region before buying a long term.
 
-[Compare Hostinger plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate") | [Compare UltaHost plans](https://ultahost.com/#art52hz "affiliate")
+[Compare Hostinger plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate") | [Compare UltaHost plans](https://ultahost.com/#art52hz "affiliate") | [See InterServer VPS slices](https://www.interserver.net/r/1234786 "affiliate")
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases. [Read our disclosure](/affiliate-disclosure/).
 
-Based on official prices and documentation checked November 15, 2026; the calculations below are a purchasing model, not measured trading performance.
+Based on official prices and documentation checked November 15 and December 2, 2026; the calculations below are a purchasing model, not measured trading performance.
 
 ## Start with the bot's requirements
 
@@ -32,8 +32,9 @@ That changes the cheapest-plan comparison: spare RAM cannot replace a missing re
 | Hostinger KVM 1 | 1 / 4 GB / 50 GB | $6.49 | $11.99 | Lightweight custom Linux process; below Freqtrade CPU recommendation |
 | Hostinger KVM 2 | 2 / 8 GB / 100 GB | $8.79 | $14.99 | Freqtrade shortlist with spare memory |
 | UltaHost VPS Business | 2 / 2 GB / 50 GB | $9.78 | $9.78 | Meets the stated minimum; smaller memory margin |
+| InterServer VPS, 4 slices | 2 / 8 GB / 160 GB SSD | $12.00, billed monthly (no term) | $12.00 | Same CPU and RAM as KVM 2; no upfront term, but no money-back on VPS |
 
-Price/specification sources: [Hostinger VPS pricing and billing terms](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 15, 2026; [UltaHost Linux VPS plan specifications](https://ultahost.com/vps-hosting#art52hz), checked November 15, 2026. These are USD public offers, without assuming an extra referral discount. Hostinger is self-managed and Linux-only: [supported server capabilities](https://www.hostinger.com/support/which-server-capabilities-are-supported-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 15, 2026. UltaHost labels its VPS managed, but ask explicitly whether support covers your runtime and deployment.
+Price/specification sources: [Hostinger VPS pricing and billing terms](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 15 and again December 2, 2026 (the Cyber Week banner was live and KVM 1/KVM 2 were unchanged at $155.76 and $210.96 for 24 months); [InterServer cloud VPS slice table and FAQ](https://www.interserver.net/r/1234786 "source"), checked December 2, 2026 (one slice is $3/mo with 1 core and 2 GB; 4 slices are $12/mo; locations NYC, Dallas and Los Angeles; billed month to month with no trial or money-back guarantee on VPS); [UltaHost Linux VPS plan specifications](https://ultahost.com/vps-hosting#art52hz), checked November 15, 2026. These are USD public offers, without assuming an extra referral discount. Hostinger is self-managed and Linux-only: [supported server capabilities](https://www.hostinger.com/support/which-server-capabilities-are-supported-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 15, 2026. UltaHost labels its VPS managed, but ask explicitly whether support covers your runtime and deployment.
 
 ## Total money paid: the renewal bill changes the winner
 
@@ -46,10 +47,23 @@ The calculation uses the plan-card rates above, held constant for the illustrati
 | KVM 1 | 24 x $6.49 = **$155.76** | 24 x $11.99 = **$287.76** | $155.76 + 12 x $11.99 = **$299.64** | **$443.52** |
 | KVM 2 | 24 x $8.79 = **$210.96** | 24 x $14.99 = **$359.76** | $210.96 + 12 x $14.99 = **$390.84** | **$570.72** |
 | VPS Business | 24 x $9.78 = **$234.72** | 24 x $9.78 = **$234.72** | $234.72 + 12 x $9.78 = **$352.08** | **$469.44** |
+| InterServer 4 slices | 24 x $12 = **$288.00**, paid monthly | 24 x $12 = **$288.00**, paid monthly | 36 x $12 = **$432.00** | **$432.00** (covers 36 months, nothing prepaid) |
 
 All totals are our arithmetic from the linked official rates; the $0 software/add-on configuration is included. The 36-month allocation is **not a checkout option or a refund entitlement**. Continuing on the same billing cycle requires the full renewal payment at month 25. Recalculate if the provider changes the renewal offer.
 
 The useful purchasing difference: KVM 2 costs **$23.76 less initially**, while VPS Business costs **$101.28 less across two full terms**. Those are different resource/support packages, so the cheaper renewal is valuable only if the smaller machine fits. Do not lock in a long term merely to avoid a future price rise before validating the workload.
+
+InterServer changes the shape of the decision rather than the price ranking. Over 36 months it costs **$41.16 more than KVM 2** on an allocated basis ($432.00 vs $390.84), but at month 36 you have paid **$138.72 less cash** ($432.00 vs $570.72) because nothing is prepaid for months 37-48. If you might stop the bot within a year, that flexibility is worth more than the per-month discount.
+
+### Test for one month before paying for 24
+
+A bot's real resource use is unknown until it runs your strategy and pair list. A practical order of operations:
+
+1. Rent InterServer 4 slices for one month ($12; there is no refund on VPS, so treat it as the cost of the test).
+2. Run the bot in dry-run mode and fill in the acceptance sheet further down this page.
+3. If peak memory stays well under 8 GB and the exchange route is stable, either stay monthly or move to a 24-month plan such as KVM 2 for the lower monthly equivalent.
+
+InterServer's locations are NYC, Dallas and Los Angeles only. Confirm that your exchange serves your account and API traffic from a US IP address before ordering; some global exchanges restrict US access. [See InterServer VPS slices](https://www.interserver.net/r/1234786 "affiliate").
 
 ### Refund policy can outweigh the discount
 
@@ -61,6 +75,7 @@ Hostinger's VPS policy requires a request within 30 days and more than 180 days 
 
 - **One Freqtrade execution bot, comfortable administering Linux:** pick KVM 2. Keep research jobs elsewhere initially. Install your actual strategy in dry-run mode before deciding that the available headroom is sufficient.
 - **A small custom Python bot with known resource use:** pick KVM 1 if its measured startup and normal workload fit. Do not use this recommendation to override a framework's higher requirements.
+- **You want monthly billing or are not sure the bot will last a year:** pick InterServer 4 slices. Same 2 cores and 8 GB as KVM 2, $12 a month, cancel any time, but no refund for the first month.
 - **You need server administration help:** shortlist UltaHost VPS Business, conditional on a written answer covering your OS, packages and restore support. If you need someone to debug strategy code, obtain a separate application-support arrangement before ordering.
 - **Multiple bots plus heavy hyperopt:** separate research from execution. Start the execution shortlist with KVM 2; size a separate research machine from a representative run. Freqtrade warns that hyperopt keeps data in memory per parallel process and suggests reducing workers or data, or increasing memory. Source: [hyperopt memory troubleshooting](https://www.freqtrade.io/en/stable/hyperopt/), checked November 15, 2026.
 - **A bot that requires a Windows desktop terminal:** choose a licensed Windows VPS, not either Linux offer in this comparison. Use the [Windows VPS licensing checklist](/posts/best-windows-vps-hosting-2026/) before paying.
@@ -104,6 +119,10 @@ Choose self-management if you can maintain Linux and recover the application. Bu
 ### Can I keep the bot on my home computer instead?
 
 Yes, if you can keep its power, network and process available and respond to failures. A VPS removes dependence on that home computer, but you still need application alerts. Question source: [operators discussing hosting algorithms at home](https://www.reddit.com/r/algotrading/comments/1ww9z5j/do_you_guys_host_your_algos_at_home/).
+
+### Can I pay monthly instead of 24 months upfront?
+
+Yes. Hostinger and UltaHost show their low rates on 24-month prepaid terms. InterServer bills VPS slices month to month ($12 for the 2-core, 8 GB size checked December 2, 2026), with no money-back guarantee. Monthly billing costs more per month over a long period but keeps you from prepaying for a bot you might shut down.
 
 ### Do I need Windows and an IDE on the VPS?
 
