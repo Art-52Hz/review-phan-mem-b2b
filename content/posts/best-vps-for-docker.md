@@ -57,6 +57,8 @@ Use 4 GB as a shortlist for one modest service, not a promise that any stack wil
 
 Budget storage for images, writable layers, database volumes, logs and backups. Persistent Docker volumes can outlive a container, but a volume on the same server is not an independent backup. Docker explains the [volume lifecycle](https://docs.docker.com/engine/storage/volumes/), checked November 26, 2026. Keep a separate recovery copy and test restoring it. For a provider-level comparison that includes operating responsibilities, see [UltaHost vs Hostinger VPS](/posts/ultahost-vs-hostinger-vps-2026/).
 
+Two common Docker stacks have their own sizing pages: the [Nextcloud VPS guide](/posts/best-vps-for-nextcloud/) (storage-heavy) and the [Odoo ERP VPS guide](/posts/best-vps-for-odoo-erp/), which also covers a managed option if nobody on your team will patch the server.
+
 ## Questions Docker VPS buyers ask
 
 These questions reflect discussions such as a [Node.js and Redis VPS sizing question](https://www.reddit.com/r/SideProject/comments/1rfigmc/small_vps_suggestion_for_docker_nodejs_redis_34k/), a [self-hosted stack shared on a 4 GB VPS](https://www.reddit.com/r/selfhosted/comments/1scb596/i_dockerized_my_entire_self-hosted_stack_and/), and a [production e-commerce VPS setup discussion](https://www.reddit.com/r/selfhosted/comments/1r12u4b/production_ecom_selfhosted_vps_setup_review/), checked November 26, 2026.

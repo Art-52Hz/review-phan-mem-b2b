@@ -50,6 +50,8 @@ Queue mode uses Redis to pass jobs from the main n8n process to workers. n8n's [
 
 Queue mode is available in Community Edition, while n8n lists Business features such as queue-mode scaling separately. The [official pricing page](https://n8n.io/pricing/), checked November 30, 2026, lists the self-hosted Business plan at EUR 667/month billed annually, with 40,000 workflow executions. Do not add this plan just to install Redis and a worker; price it if you specifically need Business features. A [Community Edition queue-mode discussion](https://community.n8n.io/t/are-workers-available-in-community-edition/128169) confirms the distinction between setting up queue mode and the licensed workers monitoring screen.
 
+If the same server will also run business apps next to n8n, size them separately: see the [Odoo ERP VPS guide](/posts/best-vps-for-odoo-erp/) for an ERP with PostgreSQL, or the [Nextcloud VPS guide](/posts/best-vps-for-nextcloud/) for file sync, where storage, not RAM, usually sets the plan.
+
 ## The real bill through 12, 24 and 36 months
 
 The totals below show cash invoices, not a monthly average multiplied by elapsed months. The provider cards offer 24-month terms paid upfront. At month 24, the renewal invoice pays for the next 24 months, so the month-36 column includes that full invoice and covers service through month 48.

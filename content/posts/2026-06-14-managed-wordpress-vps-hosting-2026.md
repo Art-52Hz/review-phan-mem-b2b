@@ -47,7 +47,7 @@ The table below adds the first renewal of the same length to each upfront commit
 | Hostinger KVM 1, 24 + 24 months | $155.76 | $287.76 | **$443.52 for 48 months** |
 | UltaHost VPS Basic, 24 + 24 months | $132.48 | $132.48 | **$264.96 for 48 months** |
 
-The time commitment can reverse the cheapest-looking option. A self-managed VPS is only cheaper for your project if the value of your maintenance hours, any panel or backup tools, and incident cover still leaves it below the managed WordPress total. Hostinger calls its KVM VPS self-managed: the customer is responsible for internal software. UltaHost markets VPS plans as managed and describes different management modes; get the exact scope in writing.
+If you decide a VPS is right, the [WordPress VPS guide](/posts/best-vps-for-wordpress-2026/) compares self-managed plans with a CyberPanel-based option. The time commitment can reverse the cheapest-looking option. A self-managed VPS is only cheaper for your project if the value of your maintenance hours, any panel or backup tools, and incident cover still leaves it below the managed WordPress total. Hostinger calls its KVM VPS self-managed: the customer is responsible for internal software. UltaHost markets VPS plans as managed and describes different management modes; get the exact scope in writing.
 
 For server requirements, compare our [VPS choices for freelancers](/posts/ultahost-vs-hostinger-vps-2026/) and the [Hostinger VPS setup and buying checklist](/posts/hostinger-vps-review-2026/). For client ownership and migration, see the [WordPress site transfer checklist](/posts/wordpress-client-site-transfer-checklist/).
 
