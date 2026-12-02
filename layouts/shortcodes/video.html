@@ -1,0 +1,7 @@
+{{- $src := .Get "src" -}}{{- $poster := .Get "poster" -}}{{- $title := .Get "title" -}}
+<figure class="post-video" style="margin:1.5rem 0">
+  <video controls preload="none" playsinline width="1920" height="1080" style="width:100%;height:auto;border-radius:8px;background:#0f172a"{{ with $poster }} poster="{{ . | relURL }}"{{ end }} title="{{ $title }}">
+    <source src="{{ $src | relURL }}" type="video/mp4">
+  </video>
+  {{ with .Inner }}<figcaption style="font-size:.9rem;opacity:.8;margin-top:.4rem">{{ . | markdownify }}</figcaption>{{ end }}
+</figure>
