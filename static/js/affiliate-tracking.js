@@ -29,7 +29,7 @@
       "try.elevenlabs.io": "elevenlabs", "get.surfshark.net": "surfshark", "beautifulai.partnerlinks.io": "beautifulai",
       "ultahost.com": "ultahost", "www.hostinger.com": "hostinger",
       "systeme.io": "systeme", "www.tradingview.com": "tradingview",
-      "seranking.com": "seranking", "www.forexvps.net": "forexvps", "www.interserver.net": "interserver", "secure.rosehosting.com": "rosehosting", "cyberpanel.net": "cyberpanel", "tnahosting.net": "tnahosting"
+      "seranking.com": "seranking", "www.forexvps.net": "forexvps", "www.interserver.net": "interserver", "secure.rosehosting.com": "rosehosting", "cyberpanel.net": "cyberpanel", "tnahosting.net": "tnahosting", "go.cloudwm.com": "kamatera"
     };
     var article = link.getAttribute("data-article");
     var content = link.closest(".post-content");

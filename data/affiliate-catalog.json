@@ -503,6 +503,57 @@
         "note": "WHMCS in-house affiliate activated 01/12/2026 (aff=466), 10% recurring, PayPal min $35. Cookie length not stated.",
         "captured_at": "2026-12-01"
       }
+    },
+    {
+      "cookie_days": null,
+      "intent": "review",
+      "source_url": "https://www.kamatera.com/",
+      "referral_url": "https://go.cloudwm.com/visit/?bta=37743&brand=kamatera",
+      "label": "Kamatera",
+      "offer_id": "kamatera-cloud",
+      "program_id": "kamatera",
+      "commission": {
+        "value": "75",
+        "kind": "flat",
+        "currency": "USD"
+      },
+      "status": "account_link_verified",
+      "keywords": [
+        "kamatera",
+        "cloud vps",
+        "hourly vps",
+        "windows vps"
+      ],
+      "evidence": {
+        "source_url": "https://go.cloudwm.com/partner/commission-plan",
+        "note": "Cellxpert partner account 37743 approved 02/12/2026 (email landed in spam). CPA by country: $10 in listed lower-tier countries, $75 shown as the higher tier; sub-affiliate $5. One account covers Kamatera and VPSServer brands. Cookie length not shown.",
+        "captured_at": "2026-12-02"
+      }
+    },
+    {
+      "cookie_days": null,
+      "intent": "review",
+      "source_url": "https://www.vpsserver.com/",
+      "referral_url": "https://go.cloudwm.com/visit/?bta=37743&brand=vpsserver",
+      "label": "VPSServer",
+      "offer_id": "vpsserver",
+      "program_id": "kamatera",
+      "commission": {
+        "value": "75",
+        "kind": "flat",
+        "currency": "USD"
+      },
+      "status": "account_link_verified",
+      "keywords": [
+        "vpsserver",
+        "cheap vps",
+        "hourly vps"
+      ],
+      "evidence": {
+        "source_url": "https://go.cloudwm.com/partner/commission-plan",
+        "note": "Cellxpert partner account 37743 approved 02/12/2026 (email landed in spam). CPA by country: $10 in listed lower-tier countries, $75 shown as the higher tier; sub-affiliate $5. One account covers Kamatera and VPSServer brands. Cookie length not shown.",
+        "captured_at": "2026-12-02"
+      }
     }
   ]
 }
