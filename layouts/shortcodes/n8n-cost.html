@@ -1,0 +1,20 @@
+<link rel="stylesheet" href="/css/vps-cost.css">
+<section class="vps-tool" aria-label="n8n Cloud vs self-hosted cost calculator">
+<p class="vps-eyebrow">THE n8n COST DESK &middot; PRICES CHECKED 2026-12-03 &middot; EUR/USD ECB 2026-12-02</p>
+<div class="vps-controls">
+<label>Workflow executions per month<input id="n8n-exec" type="number" min="0" step="500" value="5000"></label>
+<label>n8n Cloud billing<select id="n8n-bill"><option value="annual" selected>Annual (prepaid)</option><option value="monthly">Monthly</option></select></label>
+<label>Compare over<select id="n8n-months"><option value="12">12 months</option><option value="24" selected>24 months</option><option value="36">36 months</option></select></label>
+<label>Hostinger VPS (24-month term)<select id="n8n-vps"><option value="kvm1">KVM 1 &middot; 4 GB</option><option value="kvm2" selected>KVM 2 &middot; 8 GB</option><option value="kvm4">KVM 4 &middot; 16 GB</option></select></label>
+<label>Your upkeep hours per month<input id="n8n-hours" type="number" min="0" step="0.5" value="1"></label>
+<label>Value of one hour (USD)<input id="n8n-rate" type="number" min="0" step="5" value="0"></label>
+</div>
+<p><label>EUR to USD rate <input id="n8n-fx" type="number" min="0.5" step="0.0001" value="1.0856" style="width:7em"></label></p>
+<p id="n8n-status" role="status" aria-live="polite"></p>
+<div id="n8n-results" class="vps-results"></div>
+<noscript>Enable JavaScript to run the calculator. The price table below lists every number it uses.</noscript>
+<p class="vps-note">n8n Cloud: Starter 2,500 executions (EUR 20/mo annual, EUR 24/mo monthly), Pro 10,000 executions (EUR 50/mo annual, EUR 60/mo monthly), from <a href="https://n8n.io/pricing/">n8n pricing</a>, checked Dec 3, 2026. Above 10,000 executions n8n lists Business as self-hosted only, so the calculator does not price Cloud there. Hostinger: base price for a 24-month term paid upfront, renewal after month 24, from <a href="https://www.hostinger.com/vps-hosting">Hostinger VPS pricing</a>, checked Dec 3, 2026. Taxes excluded. Self-hosting means the free Community Edition; it has no Cloud-plan execution cap, but you run updates and backups.</p>
+</section>
+<script src="/js/n8n-cost-calculator.js" defer></script>
+<p><strong>Affiliate disclosure:</strong> the Hostinger link below is a referral link. An eligible purchase may earn us a commission.</p>
+<p class="vps-ctas">{{ range (index site.Data "affiliate-catalog").records }}{{ if eq .program_id "hostinger" }}<a href="{{ .referral_url }}" rel="sponsored nofollow noopener noreferrer" data-affiliate="true" data-article="{{ $.Page.File.ContentBaseName }}">Compare Hostinger VPS plans &rarr;</a>{{ end }}{{ end }}</p>

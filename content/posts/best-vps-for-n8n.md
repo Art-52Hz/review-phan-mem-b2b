@@ -95,4 +95,4 @@ Workflow count misses the size and timing of each execution. Large binary or JSO
 
 Yes, when you operate the workflows and clients receive only their outputs. If clients can access n8n or configure workflow logic, the license guidance requires a commercial license. Confirm the exact arrangement with n8n before selling access.
 
-For a plan-only comparison, read [Hostinger KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/). Keep the decision tied to your largest payload, concurrency, renewal invoice and who will maintain backups.
+Not sure self-hosting beats n8n Cloud for your volume? Run the [n8n Cloud vs self-hosted cost calculator](/tools/n8n-cloud-vs-self-hosted-cost/). For a plan-only comparison, read [Hostinger KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/). Keep the decision tied to your largest payload, concurrency, renewal invoice and who will maintain backups.

@@ -81,4 +81,4 @@ Use the payment and privacy guides when those details affect your order. Treat s
 
 ## Compare the full VPS commitment
 
-Use our [VPS cost calculator](/tools/vps-cost-calculator/) to compare upfront base costs and renewals, then cite the dated [VPS price index](/vps-price-index-2026/) for entry prices and RAM per dollar.
+Use our [VPS cost calculator](/tools/vps-cost-calculator/) to compare upfront base costs and renewals (or the [n8n Cloud vs self-hosted calculator](/tools/n8n-cloud-vs-self-hosted-cost/) if you are deciding where to run n8n), then cite the dated [VPS price index](/vps-price-index-2026/) for entry prices and RAM per dollar.
