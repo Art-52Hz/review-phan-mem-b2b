@@ -1,7 +1,7 @@
 ---
 title: "TradingView Plans (2026): Free vs Essential vs Plus vs Premium, What Each Unlocks"
 date: 2026-10-29
-lastmod: 2026-11-23
+lastmod: 2026-12-04
 slug: "tradingview-plans-explained-2026"
 summary: "What each TradingView plan costs per month and per year, which limits change between tiers, and the cheapest plan that covers webhook alerts, multi-condition alerts and backtesting."
 draft: false
@@ -49,6 +49,36 @@ The annual page marks each figure as a special price and states annual savings o
 **What is included in the total:** annual software charges calculated from the official page's special price and stated saving. **What is not included:** sales tax, optional AI Copilot, exchange market data or any separate broker/receiver service. TradingView says AI Copilot is a paid add-on on these tiers, but the price varies or is not displayed on the pricing page. Market data fees depend on the exchange and account status, so there is no single mandatory add-on total to add for every user. The correct base plan total therefore has no compulsory add-on line; add only the costs shown for your location, selected data and services at checkout. See [TradingView's market data instructions](https://www.tradingview.com/support/solutions/43000471705-how-to-purchase-additional-market-data/?aff_id=1173587), checked November 23, 2026.
 
 Annual plans are billed in advance, and subscriptions renew until cancelled. TradingView says cancelling stops the next billing cycle but does not refund unused annual months, subject to its stated refund conditions. Read its [subscription and cancellation terms](https://www.tradingview.com/policies/?aff_id=1173587), checked November 23, 2026, before starting a trial or annual plan.
+
+## TradingView Free vs Essential: what the first paid plan adds
+
+Going from Basic (free) to Essential at $12.95 per month billed annually changes four numbers:
+
+| Limit | Basic (free) | Essential |
+|---|---:|---:|
+| Charts per tab | 1 | 2 |
+| Indicators per chart | 2 | 5 |
+| Active price alerts | 3 | 20 |
+| Technical alerts | not shown | 20 |
+| Real-time data subscriptions you can add | none listed | up to 2 |
+
+Upgrade only if one of those limits interrupts you every week. If you rarely hit three alerts and one chart, Basic is enough. The normal price for Essential, without the annual special, works out to about $179.40 per year ($14.95 per month): the $155.40 first-year charge plus the $24 saving TradingView shows.
+
+## TradingView Essential vs Plus: when the extra $17 a month is worth it
+
+Plus costs $29.95 per month billed annually, $17 more than Essential. You get:
+
+- **4 charts per tab** instead of 2.
+- **10 indicators per chart** instead of 5.
+- **100 price and 100 technical alerts** instead of 20 each.
+- **Multi-condition alerts.** This is the one feature Essential does not have at all; the others are just higher limits.
+- Room for up to 4 real-time data subscriptions instead of 2.
+
+If you only need more indicators, test whether combining them into fewer scripts solves it first. If your strategy needs one alert to check two conditions, Plus is the lowest plan that does it.
+
+## What does TradingView Plus include?
+
+Plus includes 4 charts per tab, 10 indicators per chart, 100 price alerts, 100 technical alerts, multi-condition alerts and up to 4 real-time market data subscriptions (data itself is billed separately per exchange). It costs $359.40 for the first year on the annual special, with an implied regular rate of $419.40 per year after that. Premium doubles the charts to 8 and raises alerts to 400 each for $719.40 in year one.
 
 ## Which one should you pick?
 
