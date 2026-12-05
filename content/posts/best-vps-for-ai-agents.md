@@ -1,11 +1,11 @@
 ---
 title: "Best VPS for AI Agents (2026): RAM, Docker and Monthly Cost"
 date: 2026-10-30
-lastmod: 2026-11-27
+lastmod: 2026-12-05
 slug: "best-vps-for-ai-agents"
 summary: "Pick a VPS for an API-based agent by its full Docker stack and renewal bill: Hostinger KVM 2 for 4 GB+ workloads, or UltaHost Professional for managed support."
 description: "Compare VPS RAM, Docker fit and 12, 24 and 36-month costs for AI agents, including prepaid terms and renewal rates for Hostinger and UltaHost."
-keywords: ["best vps for ai agents", "vps for ai bots", "hostinger ai agent hosting", "24/7 bot hosting"]
+keywords: ["best vps for ai agents", "vps for ai bots", "hostinger ai agent hosting", "24/7 bot hosting", "hermes agent vps", "claude n8n tailscale vps"]
 categories: ["VPS Hosting", "Hosting Guide"]
 tags: ["vps", "hostinger", "ai", "automation"]
 draft: false
@@ -69,6 +69,32 @@ If a database, browser worker, vector store or several concurrent runs share the
 
 UltaHost advertises managed VPS service, but confirm what that means for your specific deployment: OS updates, Docker, database recovery and custom application debugging are distinct tasks. Hostinger's VPS is self-managed; its [VPS management documentation](https://www.hostinger.com/support/8311982-what-is-managed-hosting-in-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 27, 2026, describes that responsibility. Do not assume either host will maintain agent prompts or integrations unless the written service scope says so.
 
+## Running a Claude + Hermes + n8n + Tailscale stack on one VPS
+
+A popular "assistant that never sleeps" setup combines Claude (or another model API) for reasoning, Hermes Agent for memory and schedules, n8n for app-to-app workflows, Tailscale for private access, Obsidian notes as long-term memory and GitHub for backup. Only some of those pieces actually run on the server:
+
+| Piece | Runs on the VPS? | What it needs from the server |
+|---|---|---|
+| Claude or another model API | No, called over the internet | Outbound HTTPS and an API key; model spend is billed separately |
+| Hermes Agent | Yes, as a long-running gateway | Light on its own: Nous Research says it can run on "a $5 VPS"; memory grows with tools and sessions |
+| n8n (Docker Compose with Assistant sandbox) | Yes | 2 vCPU and 4 GB RAM per n8n's published requirements |
+| Postgres or another database | Usually, if n8n or the agent stores state | Extra RAM and disk; size it from your own data |
+| Tailscale | Yes, a small background service | Lets you reach the server from your phone without opening public ports |
+| Obsidian | No, it is a desktop and mobile app | The agent reads the vault as plain markdown, synced to the server with Git |
+| GitHub | No | Stores the agent config and notes so you can rebuild the server |
+
+That gives three practical sizes:
+
+- **Hermes Agent alone, plus Tailscale:** Hostinger KVM 1 (1 vCPU, 4 GB RAM) at $6.49/mo for 24 months ($155.76 upfront, renews at $11.99/mo) leaves room above the "$5 VPS" class the Hermes docs mention.
+- **Hermes Agent plus n8n with the Assistant sandbox:** Hostinger KVM 2 (2 vCPU, 8 GB RAM) at $8.79/mo for 24 months ($210.96 upfront, renews at $14.99/mo) is the smallest Hostinger plan that clears n8n's 2-vCPU, 4-GB figure with memory to spare.
+- **Everything above plus a database, a browser worker or several agents:** Hostinger KVM 4 (4 vCPU, 16 GB RAM) at $12.99/mo for 24 months ($311.76 upfront, renews at $28.99/mo).
+
+**[Compare Hostinger KVM plans for an agent stack](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
+
+Sources: [Hermes Agent README](https://github.com/NousResearch/hermes-agent), checked December 5, 2026; [Hostinger VPS plan prices and specifications](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 5, 2026. These are requirement and price comparisons, not performance tests.
+
+Keep secrets off the notes vault: API keys belong in the agent's environment file, not in markdown that syncs to GitHub. If the repository holding your notes is public, anything the agent writes there is public too.
+
 ## Before you commit to an always-on agent
 
 Write down who patches the server, rotates API keys, checks failed jobs and restores the database. Put the backup somewhere independent of the VPS and test a restore with harmless data. Add a stop condition for repeated retries and an alert for a worker that stops completing jobs. A process can stay online while its API key has expired or its queue is stuck.
@@ -96,6 +122,14 @@ Yes, if its runtime, credentials and required files are on the VPS and the proce
 ### Does the VPS price include model usage or a Docker license?
 
 The plan prices cover the VPS shown on each provider's page. They do not show a model API subscription as included, and the compared VPS offers do not list a paid Docker license as required. Budget model usage separately and check optional control panels, taxes and backups at checkout.
+
+### Can Hermes Agent and n8n share one VPS?
+
+Yes, if the plan covers n8n's published 2 vCPU and 4 GB RAM for the Assistant sandbox setup and still leaves memory for Hermes Agent and any database. Hostinger KVM 2 lists 2 vCPU and 8 GB RAM; KVM 1 does not meet n8n's CPU figure.
+
+### Do I need to run Obsidian on the server?
+
+No. Obsidian runs on your computer or phone. The agent only needs the vault's markdown files, which you can sync to the server with Git, so the VPS never runs the Obsidian app itself.
 
 ### Is UltaHost managed support enough to fix my custom agent?
 
