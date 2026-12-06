@@ -1,7 +1,7 @@
 ---
 title: "DMCA Ignored Hosting (2026): What Providers Actually Promise"
 date: 2026-06-29
-lastmod: 2026-11-15
+lastmod: 2026-12-06
 slug: "dmca-ignored-hosting-2026"
 draft: false
 description: "Evaluate DMCA ignored hosting claims against actual provider policies. Check complaint handling, content permissions, backups and migration before buying."
@@ -19,7 +19,7 @@ UltaHost and Hostinger both publish procedures for acting on copyright complaint
 
 [Compare UltaHost plans](https://ultahost.com/#art52hz "affiliate") once the policy and commitment below fit your site.
 
-*Based on official pricing and policies checked November 15, 2026; this is a document comparison, not a service-performance test.*
+*Based on official pricing checked December 6, 2026 and policies checked November 15, 2026; this is a document comparison, not a service-performance test.*
 
 ## What the providers actually promise
 
@@ -37,28 +37,43 @@ For your shortlist, write one acceptance condition: "I need to know whether a co
 
 ## Total real cost: usage budget versus cash paid
 
-The verified UltaHost **VPS Basic** card shows **$5.52/month for 24 months**, renewing at **$5.52/month for another 24 months**. It lists 1 CPU core, 1 GB RAM and 30 GB NVMe. Hestia/CyberPanel are free panel options. Use the plan card, rather than the page's slightly different $5.51 starting-price banner. Source: [UltaHost VPS pricing and panel options](https://ultahost.com/vps-hosting#art52hz), checked November 15, 2026.
+The UltaHost **VPS Basic** card now shows **$4.69/month, billed $112.59 every 2 years**, renewing at **$5.52/month for another 2 years**. On November 15 the same card showed $5.52/month for the first term too, so the first-term discount is newer than the renewal rate; budget on the renewal. It lists 1 CPU core, 1 GB RAM and 30 GB NVMe. Hestia/CyberPanel are free panel options. Source: [UltaHost VPS pricing and panel options](https://ultahost.com/vps-hosting#art52hz), checked December 6, 2026.
 
-For comparison, Hostinger KVM 1 displays **$155.76 upfront for 24 months** ($6.49/month), then **$11.99/month for the same term**. It includes 4 GB RAM and 50 GB NVMe, so these are different configurations, not a performance-equivalent price contest. Source: [Hostinger VPS pricing and renewal terms](https://www.hostinger.com/pricing/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 15, 2026.
+For comparison, Hostinger KVM 1 displays **$124.56 upfront for 24 months** ($5.19/month, shown with our referral code applied), then **$11.99/month for the same term**. It includes 4 GB RAM and 50 GB NVMe, so these are different configurations, not a performance-equivalent price contest. Source: [Hostinger VPS pricing and renewal terms](https://www.hostinger.com/pricing/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 6, 2026.
 
 The following calculation uses UltaHost Basic, Linux and a free panel, retaining the same two-year billing cycle. It assumes an existing domain and no optional paid software. Mandatory paid add-ons shown for this configuration: none; panel license: $0. Taxes depend on the buyer and are excluded. Future renewals use today's published rate, not a guaranteed future invoice.
 
 | Planning horizon | Hosting allocated to months used | Required panel/add-ons | Cumulative hosting cash paid | Prepaid service left at horizon |
 |---|---|---|---|---|
-| 12 months | 12 x $5.52 = $66.24 | $0 | $132.48 initial payment | 12 months |
-| 24 months | 24 x $5.52 = $132.48 | $0 | $132.48 | None, immediately before renewal |
-| 36 months | $132.48 + 12 x $5.52 = $198.72 | $0 | $264.96 including renewal | 12 months |
-| 48 months | $132.48 + 24 x $5.52 = $264.96 | $0 | $264.96 | None, immediately before next renewal |
+| 12 months | $112.59 / 2 = $56.30 | $0 | $112.59 initial payment | 12 months |
+| 24 months | $112.59 | $0 | $112.59 | None, immediately before renewal |
+| 36 months | $112.59 + 12 x $5.52 = $178.83 | $0 | $245.07 including renewal | 12 months |
+| 48 months | $112.59 + 24 x $5.52 = $245.07 | $0 | $245.07 | None, immediately before next renewal |
 
-These are our calculations, not separate 12- or 36-month offers. **A one-year project using this two-year offer needs $132.48 of hosting cash, not $66.24.** Changing the billing term requires a new quote; do not carry the discounted rate into a monthly plan.
+These are our calculations, not separate 12- or 36-month offers. **A one-year project using this two-year offer needs $112.59 of hosting cash, not $56.30.** Changing the billing term requires a new quote; do not carry the discounted rate into a monthly plan.
 
-The comparable Hostinger two-term hosting calculation is $155.76 + (24 x $11.99) = **$443.52 over 48 months**, before tax and optional extras. The difference is $178.56, but buying the cheaper configuration only makes sense if its smaller memory and storage fit your application.
+The comparable Hostinger two-term hosting calculation is $124.56 + (24 x $11.99) = **$412.32 over 48 months**, before tax and optional extras. The difference is $167.25, but buying the cheaper configuration only makes sense if its smaller memory and storage fit your application.
 
 A real operating budget also needs an independent backup destination, domain renewal and any paid application licenses you actually use. Those costs are not priced here because the selection is buyer-specific. Enter their quotes before calling this your complete website budget. For a paid panel, add its full renewal cost across every billed month; do not assume an installation option means the license is included. The [UltaHost buying guide](/posts/ultahost-vps-review/) covers the wider deployment decision.
 
 ### The refund detail that changes the decision
 
 UltaHost's refund page contains both a general first-30-days VPS refund statement and an explicit exclusion for yearly, biennial and triennial VPS cancellation. It also excludes paid panel extras from refunds. Consequently, the table assumes **no refund of unused months**. Obtain written clarification for the exact term before relying on the marketing guarantee. Source: [UltaHost VPS cancellation and refund exclusions](https://ultahost.com/refund#art52hz), checked November 15, 2026.
+
+## Received a notice today? A 48-hour plan
+
+Most people searching for hosting that ignores DMCA notices are not planning piracy; they just received a notice and want the site back. Moving hosts in a panic is usually the most expensive response. This order keeps your options open:
+
+| When | Do this | Why it matters |
+|---|---|---|
+| First hour | Save the full notice, the case or ticket ID, the exact URLs named and a screenshot of any restriction in your panel | Every later step, including a counter-notice, depends on matching the exact URLs |
+| First hour | Download a current backup of files and database to your own machine | UltaHost and Hostinger both describe restricting hosted material; a backup you hold cannot be locked with the account |
+| Same day | Check what the URLs actually contain: your original work, licensed material, a user upload, or something you cannot prove you may use | The right reply differs: removal, a counter-notice, or asking the uploader for their license |
+| Same day | Reply in the same provider case, briefly: what was named, what you did, and what you need restored | A new chat or a second ticket often restarts the queue instead of moving the first one |
+| Day 2 | If you believe the notice is wrong, read the provider's counter-notice section and get advice before signing it | A counter-notice is a sworn statement, and restoration still takes the 10-14 business day window both policies describe |
+| Day 2 | Only now compare hosts, using the policy table above | A new host will receive the same kind of notice for the same content; the policy question is how fairly it is handled, not whether it is ignored |
+
+If the content was removed and the site is back, add one habit: keep a simple log of where each image, clip or quote came from. Most repeat notices on small sites come from reused media, and a source log turns the next notice into a quick reply instead of an outage.
 
 ## Which one should you pick?
 
