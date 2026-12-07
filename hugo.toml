@@ -6,6 +6,7 @@ googleAnalytics = "G-FHNLXVNY7R"
 enableRobotsTXT = true
 
 [params]
+  storeAPI = "https://aipf-store.clickcounter.workers.dev"  # Worker cua hang (tools/store), 07/12/2026
   mainSections = ["posts"]
   description = "Honest reviews of B2B software, SaaS tools, and AI products to help freelancers and businesses make smarter decisions."
   author = "Vincent Phạm"

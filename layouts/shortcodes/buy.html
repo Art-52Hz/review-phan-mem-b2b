@@ -1,0 +1,19 @@
+{{- /* Nut mua san pham rieng (07/12/2026). Dung: {{< buy product="n8n-freelancer-pack" >}}
+   Goi Worker aipf-store (site.Params.storeAPI): tao don + thu tien PayPal phia may chu, tra link tai ngay. */ -}}
+{{- $api := site.Params.storeAPI -}}
+<div class="buy-box" data-store-api="{{ $api }}" data-product="{{ .Get "product" }}">
+  <div class="buy-price"><span class="buy-amount">${{ .Get "price" }}</span> <span class="buy-note">one-time · instant download · USD</span></div>
+  <div class="buy-paypal"><p class="buy-loading">Loading secure checkout…</p></div>
+  <div class="buy-result" hidden></div>
+  <p class="buy-fine">Pay with PayPal or a debit/credit card (handled by PayPal; we never see your card). Your download link appears here right after payment; PayPal emails you the receipt with your order ID, which gets the link back any time. 14-day refund if the workflows don't import on your n8n.</p>
+  <details class="buy-recover">
+    <summary>Already paid? Get your link again</summary>
+    <form>
+      <input name="id" placeholder="PayPal order or transaction ID" required autocomplete="off">
+      <input name="email" type="email" placeholder="Your PayPal email" required>
+      <button class="btn btn-ghost" type="submit">Send me the link</button>
+      <p class="buy-recover-msg" aria-live="polite"></p>
+    </form>
+  </details>
+</div>
+<script defer src="{{ "js/store.js" | relURL }}"></script>
