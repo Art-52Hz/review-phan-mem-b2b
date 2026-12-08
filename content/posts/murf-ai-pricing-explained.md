@@ -1,5 +1,5 @@
 ---
-title: "Murf AI Pricing (2026): Creator vs Business, Annual Cost and Commercial Rights"
+title: "Murf AI Pricing 2026: Creator vs Business and Free Test"
 date: 2026-11-12T09:00:00+07:00
 lastmod: 2026-12-08
 draft: false
@@ -54,6 +54,21 @@ Before choosing, estimate three numbers from recent jobs: finished script durati
 - **TV or commercial radio distribution:** Ask Murf about Enterprise. Murf reserves broadcasting rights for Enterprise, so Creator or Business should not be treated as covering broadcast airwaves.
 
 Murf's [commercial use guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created) distinguishes paid-plan commercial use from broadcast rights; its [pricing table](https://murf.ai/pricing) lists the editor limit and Business features. Both checked November 26, 2026.
+
+## Free plan test: same script as our ElevenLabs test (December 8, 2026)
+
+We opened a Free Murf Studio account and ran the exact 193-character script we used in our [ElevenLabs Free test](/posts/elevenlabs-pricing-plans-explained/), so the two meters can be compared side by side.
+
+- **Setup:** one block, voice "Ruby (F)", default Gen 2 rendering model, default pitch and speed.
+- **Output:** 13.5 seconds of audio.
+- **Meter:** the account started at 10:00 of 10 minutes and showed **9:46** after reloading, so Murf charged generated time (about 14 seconds), not characters.
+- **Export:** the Export dialog offers MP3, WAV and FLAC, but on Free it shows "Unlock unlimited downloads: You are on free plan", so the file cannot be downloaded.
+
+![Murf Studio editor on the Free plan after a 193-character test: one block, 13.5 seconds of audio, 9:46 of 10 minutes left](/images/murf-free-test-editor-2026-12-08.webp)
+
+![Murf export dialog on the Free plan with formats listed and a notice to upgrade to download](/images/murf-free-export-locked-2026-12-08.webp)
+
+At that rate, Free's 10 minutes cover roughly 40 previews of a short script like this one. It is enough to compare voices against ElevenLabs before paying; it is not enough to deliver anything, because there is no download. If you need a file for a client this month, that is the real difference: ElevenLabs Starter gives you downloadable, commercially licensed audio for [$1 for the first month until December 15](https://try.elevenlabs.io/01vzwhie5ubt "affiliate"), while on Murf the first downloadable plan is [Creator](https://get.murf.ai/hebxeow3cn2z), listed at $228 a year billed annually.
 
 ## Commercial rights and cancellation
 
