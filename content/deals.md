@@ -1,7 +1,7 @@
 ---
 title: "Black Friday 2026 Deals for Freelancers: VPS, AI Voice and SEO Tools"
 date: 2026-11-23
-lastmod: 2026-11-23
+lastmod: 2026-12-08
 url: "/deals/"
 description: "Black Friday 2026 deals we track for freelancers: Hostinger and UltaHost VPS, ElevenLabs, TradingView, Murf, Mangools and Systeme.io. Sale status, real prices and renewal rates, each with the date we checked."
 summary: "Current Black Friday 2026 status for the VPS, AI voice, trading and SEO tools we cover, with the price you pay now and what it renews at."
@@ -33,10 +33,10 @@ About 15% below UltaHost's October prices. Managed VPS; check the refund rules f
 ## AI voice
 
 {{< deals >}}
-{{% deal name="ElevenLabs" status="live" offer="Up to 55% off annual plans, through Dec 1" checked="Nov 20, 2026" guide="/posts/elevenlabs-black-friday-2026/" %}}
-Creator is listed at $99 for the first year. Choose the annual sale only if you will keep the plan through renewal; for one short job, Starter monthly is cheaper.
+{{% deal name="ElevenLabs" status="live" offer="Starter $1 for the first month, until Dec 15" checked="Dec 8, 2026" guide="/posts/elevenlabs-pricing-plans-explained/" %}}
+The Black Friday annual sale ended Dec 1. The pricing page now shows Starter at $1 for month one until December 15, then $6 per month (30,000 credits, commercial license, Instant Voice Cloning). Creator shows $11 for month one, then $22. Twelve Starter months come to $67 instead of $72.
 
-**[See ElevenLabs sale](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
+**[Get ElevenLabs Starter for $1](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
 {{% /deal %}}
 {{% deal name="Murf AI" status="waiting" offer="No sale shown yet · Creator $19/mo billed yearly" checked="Nov 23, 2026" guide="/posts/murf-ai-black-friday-2026/" %}}
 No sale banner on the official Studio pricing page. Creator is $228 billed yearly (24 hours of voice a year, commercial rights); Business is $792 a year.

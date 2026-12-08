@@ -1,0 +1,13 @@
+{{- /* 08/12/2026 Claude: uu dai ElevenLabs Starter $1 thang dau (kiem elevenlabs.io/pricing 08/12, "Until Dec 15").
+   Tu an sau 15/12 (site build hang ngay). Chi hien o bai co link ElevenLabs/Murf. Nam TRONG .post-content de affiliate-tracking.js dem. */ -}}
+{{- if and (eq .Section "posts") (lt now.Unix ("2026-12-16T00:00:00+07:00" | time).Unix) (or (in .RawContent "try.elevenlabs.io") (in .RawContent "get.murf.ai")) (ne .Params.robotsnoindex true) -}}
+{{- $slug := "" }}{{ with .File }}{{ $slug = .ContentBaseName }}{{ end -}}
+<aside class="voice-promo" aria-label="ElevenLabs offer">
+  <div class="vp-text">
+    <strong>ElevenLabs Starter: $1 for the first month, until Dec 15</strong>
+    <span>Then $6/month. Starter adds the commercial license and Instant Voice Cloning, with 30,000 credits a month. Cancel before month two if it isn't a fit. Checked on the official pricing page Dec 8, 2026.</span>
+  </div>
+  <a class="vp-btn" href="https://try.elevenlabs.io/01vzwhie5ubt?sid={{ $slug | urlquery }}" rel="sponsored nofollow noopener noreferrer" data-affiliate="true" data-article="{{ $slug }}">Get Starter for $1</a>
+  <a class="vp-more" href="/posts/elevenlabs-pricing-plans-explained/">Full price breakdown</a>
+</aside>
+{{- end -}}

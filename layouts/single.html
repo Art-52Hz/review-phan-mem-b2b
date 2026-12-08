@@ -46,6 +46,7 @@
 
   {{- if .Content }}
   <div class="post-content md-content">
+    {{- partial "voice-promo.html" . }}
     {{- if not (.Param "disableAnchoredHeadings") }}
     {{- partial "anchored_headings.html" .Content -}}
     {{- else }}{{ .Content }}{{ end }}

@@ -23,6 +23,14 @@
 </aside>
 {{- end }}
 
+{{- if lt now.Unix ("2026-12-16T00:00:00+07:00" | time).Unix }}
+<aside class="deal-strip" aria-label="ElevenLabs offer">
+  <strong>ElevenLabs Starter $1</strong>
+  <span>First month $1 until Dec 15, then $6/month (commercial license + voice cloning). Checked Dec 8 on the official pricing page.</span>
+  <a href="/posts/elevenlabs-pricing-plans-explained/">See the full price breakdown</a>
+</aside>
+{{- end }}
+
 {{- /* 23/11/2026: bang Quick Look kieu WebsitePlanet. Gia lay tu bai da kiem; doi gia thi sua o day + bai. */}}
 <section class="home-quicklook post-content" aria-label="Best VPS deals right now">
   <div class="hq-head">

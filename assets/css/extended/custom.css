@@ -408,3 +408,14 @@ aside[aria-label="Related reading"] li a:hover { border-color: var(--accent); co
 .store-card .store-tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); margin-bottom: 10px; }
 .post-content img[src*="/images/store/"] { display: block; max-width: min(100%, 560px); margin: 18px auto; border: 1px solid var(--border); border-radius: 10px; box-shadow: var(--card-shadow); }
 .post-content img[src*="n8n-client-intake-form"], .post-content img[src*="n8n-quote-form"] { max-width: min(100%, 420px); }
+
+/* ---------- Voice promo (2026-12-08, ElevenLabs $1 first month until Dec 15) ---------- */
+.post-content .voice-promo { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 0 0 24px; padding: 14px 18px;
+  border-radius: var(--card-radius); border: 1px solid var(--accent); background: var(--accent-soft); font-size: 14px; }
+.post-content .voice-promo .vp-text { flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px; }
+.post-content .voice-promo strong { color: var(--accent); font-size: 15px; }
+.post-content .voice-promo span { color: var(--secondary); }
+.post-content .voice-promo a { box-shadow: none; text-decoration: none; }
+.post-content .voice-promo .vp-btn { font-weight: 700; color: #fff; background: var(--accent); padding: 8px 16px; border-radius: 999px; white-space: nowrap; }
+.post-content .voice-promo .vp-btn:hover { filter: brightness(1.1); }
+.post-content .voice-promo .vp-more { font-weight: 600; color: var(--accent); }
