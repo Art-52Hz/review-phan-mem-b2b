@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Pricing (2026): Plans, Credits and Overage Cost"
 date: 2026-10-30T09:00:00+07:00
-lastmod: 2026-12-07
+lastmod: 2026-12-08
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-pricing-plans-explained"
@@ -59,6 +59,22 @@ For standard Multilingual v2 text-to-speech, the FAQ says one text character use
 | Total planned generation | 6,000 |
 
 This is an arithmetic example, not a product test or promise. It leaves 24,000 credits in Starter if no other product draws from the pool. Four similar jobs would use 24,000 credits, leaving only 6,000 for extra revisions or other products. Use the displayed route and model rate in your account before quoting a fixed-price job.
+
+## Free plan test: what 193 characters actually cost (December 8, 2026)
+
+We opened a Free ElevenLabs account and ran one real text-to-speech job, so the credit math above is checked against the dashboard rather than only the FAQ.
+
+- **Script:** a 193-character VPS buying tip (34 words), voice "Roger", default model **Eleven v4**, default settings.
+- **Output:** one click on *Generate speech* returned two variations; the first plays for **13 seconds**.
+- **Credits charged:** the subscription page moved from 0 to **193 credits of 10,000**, one credit per character, and the second variation did not add a separate charge.
+
+![ElevenLabs text-to-speech editor after a 193-character test on the Free plan, showing two generations and a 13-second clip](/images/elevenlabs-free-test-tts-2026-12-08.webp)
+
+At that pace (about 15 characters per second of finished audio for this voice and script), 10,000 Free credits come to roughly 11 minutes of speech a month and Starter's 30,000 to roughly 34 minutes, before any retries. Slower voices, pauses and regenerations lower that number, so treat it as one measured data point, not a quote.
+
+![ElevenLabs subscription page on the Free plan: 193 of 10,000 credits used, Starter shown at $1 for the first month, and the commercial license crossed out under Free](/images/elevenlabs-free-vs-starter-credits-2026-12-08.webp)
+
+The same page shows the line that decides most freelance purchases: under **Free**, "Commercial license for Speech and Music" is crossed out; **Starter** includes it. Our verdict from the test: Free is enough to judge voices and pacing on your own script, and Starter is the cheapest plan whose output you can deliver to a paying client. Until December 15, its first month is [$1 on the official pricing page](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
 ## Overage: what an extra minute costs on each plan
 
@@ -119,7 +135,7 @@ Credits reset with the plan's billing cycle. Reddit users commonly ask why a bal
 
 ### How many credits does one minute of speech use?
 
-There is no single fixed minute conversion for every model and route. On standard Multilingual v2 text-to-speech, budget about one credit per generated text character, then add retries and rewrites. Use the rate displayed for your selected model. Source: [official credit FAQ](https://elevenlabs.io/pricing), checked November 15, 2026.
+There is no single fixed minute conversion for every model and route. On standard Multilingual v2 text-to-speech, budget about one credit per generated text character, then add retries and rewrites. Use the rate displayed for your selected model. In our December 8 Free-plan test on Eleven v4, 193 characters cost 193 credits and produced about 13 seconds of audio, roughly 15 characters per second. Source: [official credit FAQ](https://elevenlabs.io/pricing), checked November 15, 2026.
 
 ### Can I use Free output in a monetized video or client project?
 
