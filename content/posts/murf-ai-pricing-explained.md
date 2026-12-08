@@ -1,7 +1,7 @@
 ---
 title: "Murf AI Pricing (2026): Creator vs Business, Annual Cost and Commercial Rights"
 date: 2026-11-12T09:00:00+07:00
-lastmod: 2026-11-27
+lastmod: 2026-12-08
 draft: false
 author: "Vincent Pham"
 slug: "murf-ai-pricing-explained"
@@ -95,6 +95,10 @@ Not automatically. Murf's terms say cancellation does not refund the latest subs
 ### How do I avoid an unwanted renewal?
 
 Cancel in Workspace Settings at least one day before the renewal date. Murf says subscriptions renew monthly or annually unless canceled.
+
+### Does Murf AI pay creators?
+
+Not for using the voices. Creator and Business are plans you pay for; Murf does not pay you for the voiceovers you make. What it does pay is an affiliate fee: under its public [affiliate program terms](https://murf.ai/legal/affiliate-program-terms-of-service), a referrer earns 20% of the revenue from each paying customer for two years after their first transaction, on the last link clicked within 90 days, approved around the 1st of each month after a 30-60 day refund window. Refunds cancel the fee, and bidding on Murf's trademark in search ads forfeits it. Checked December 8, 2026. (We are a Murf affiliate; see our disclosure.)
 
 ## Related voiceover guides
 
