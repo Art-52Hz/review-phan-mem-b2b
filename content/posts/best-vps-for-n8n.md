@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for Self-Hosted n8n (2026): RAM per Workflow, Queue Mode and Monthly Cost"
 date: 2026-10-30
-lastmod: 2026-11-30
+lastmod: 2026-12-09
 slug: "best-vps-for-n8n"
 summary: "Choose a VPS for n8n by memory, upfront payment, renewal and maintenance responsibility, with Hostinger and UltaHost compared."
 draft: false
@@ -73,6 +73,65 @@ If you need n8n's self-hosted Business features, the current public price is EUR
 
 Once n8n is running, the first useful thing for most freelancers is client admin: enquiries, quotes and invoice reminders. We built and tested three ready-to-import workflows for that, explained step by step in [n8n for freelancers: leads, quotes and invoice reminders](/posts/n8n-freelancer-client-workflows/).
 
+## n8n vs Make vs Zapier: what one client workflow costs
+
+The three tools count usage differently, so the same workflow can cost very different amounts. Checked December 9, 2026, on each vendor's pricing and help pages:
+
+- **Zapier** bills tasks. A task is a successfully completed action; triggers, polling, filters and failed actions are not counted.
+- **Make** bills credits. Its operations help page counts one run of each module, and one check by a trigger module, so a trigger that polls every 5 minutes makes about 8,640 checks in a 30-day month even when nothing new arrives. An instant (webhook) trigger avoids that.
+- **n8n Cloud** bills workflow executions: one run of the whole workflow is one execution, however many steps it has.
+- **Self-hosted n8n Community Edition** has no per-run fee. You pay for the VPS.
+
+Take one typical client workflow: a lead form triggers it, then four steps run (enrich the lead, add it to the CRM, post to Slack, send a welcome email). At 500 leads a month:
+
+| Platform | What 500 leads use | Fits in | Price checked Dec 9, 2026 |
+|---|---|---|---|
+| Zapier | 2,000 tasks (4 actions x 500) | More than Professional's 750 tasks | Professional is $19.99/mo billed annually for 750 tasks; 2,000 tasks needs a higher task tier |
+| Make | About 2,500 credits (5 modules x 500), plus about 8,640 checks if the trigger polls every 5 minutes | Depends on the plan's credit allowance | Make's pricing page did not show plan prices to our fetch; check the live page |
+| n8n Cloud | 500 executions | Starter (2,500 executions) | EUR 20/mo billed annually |
+| n8n self-hosted | No per-run count | Any VPS with enough RAM | Hostinger n8n VM 1: $4.99/mo for 24 months, renews at $9.99/mo |
+
+Now repeat it for five clients. Zapier and Make usage rises with every lead and every client, so you move up their tiers. On n8n Cloud, five clients at 500 leads each use exactly the 2,500 executions in Starter. A self-hosted VPS bill stays the same until the server itself runs short of RAM or CPU.
+
+Which one to choose:
+
+- **Zapier** when the client will edit the automation themselves and volume is low.
+- **Make** when you want visual scenarios and no server, and you use instant triggers to save credits.
+- **n8n Cloud** when you want per-run billing without maintaining a server.
+- **Self-hosted n8n** when you run many workflows for several clients, or client data should stay on a server you control. Read the client-work license note above first.
+
+Prices change often. Check the [Zapier](https://zapier.com/pricing), [Make](https://www.make.com/en/pricing) and [n8n](https://n8n.io/pricing/) pricing pages before you quote a client. To compare your own volume, use the [n8n Cloud vs self-hosted cost calculator](/tools/n8n-cloud-vs-self-hosted-cost/).
+
+## How to set up n8n on a Hostinger VPS in 15 minutes
+
+Hostinger also sells VM plans with n8n preinstalled on its [n8n hosting page](https://www.hostinger.com/vps/n8n-hosting?REFERRALCODE=ACFTUNGSAAEO "affiliate"). During the Cyber Week promotion we checked on December 9, 2026, they cost less upfront than the KVM plans above. They also come with less RAM and disk at each tier: VM 2 has 6 GB, KVM 2 has 8 GB. Every price below is for a 24-month term paid upfront:
+
+| Plan | vCPU / RAM / NVMe | Intro price | First invoice (24 months) | Renewal |
+|---|---|---:|---:|---:|
+| VM 1 | 1 / 4 GB / 40 GB | $4.99/mo | $119.76 | $9.99/mo |
+| VM 2 | 2 / 6 GB / 80 GB | $6.99/mo | $167.76 | $12.99/mo |
+| VM 3 | 3 / 8 GB / 120 GB | $9.99/mo | $239.76 | $15.99/mo |
+| VM 4 | 4 / 10 GB / 160 GB | $11.99/mo | $287.76 | $18.99/mo |
+
+VM 1 suits one freelancer running fewer than about 20 light workflows. Pick VM 2 for several clients or AI-agent workflows, and VM 3 or larger for queue mode with workers.
+
+1. **Choose the n8n template.** At checkout, pick the n8n template, or the "n8n with queue mode" template if you need workers.
+2. **Create the owner account.** Open the n8n address shown in hPanel and set up the owner login straight away. Until you do, anyone who finds the URL can claim the instance.
+3. **Point your own domain.** Add an A record from a subdomain such as `n8n.yourdomain.com` to the VPS IP, then follow Hostinger's guide to change the n8n domain so HTTPS and webhook URLs use it.
+4. **Keep secrets out of workflows.** Put API keys in the `.env` file next to n8n's `docker-compose.yml`, reference them as `${NAME}` in the compose file, then run `docker compose up -d`.
+5. **Update monthly, after a snapshot.** Take a VPS snapshot first, then run `docker compose pull && docker compose down && docker compose up -d` in the n8n folder.
+6. **Back up three things.** Keep a weekly snapshot, export workflows as JSON (or sync them to Git), and keep a copy of `.env` off the server.
+
+Common mistakes:
+
+- Running AI-agent workflows on 4 GB with no swap.
+- Testing with the test webhook URL and forgetting to activate the workflow, so the production URL never fires.
+- Sharing one set of credentials across several clients.
+
+**[See Hostinger n8n VPS plans](https://www.hostinger.com/vps/n8n-hosting?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
+
+Once the server is up, import ready-made client workflows instead of building from scratch. The [Freelancer Client Pack for n8n](/store/) ($19 one-time) covers lead scoring, quotes and invoice reminders.
+
 ## Questions n8n users ask
 
 These short answers address recurring public questions about 2 GB VPS failures, queue-mode costs and hosting the database beside n8n: [2 GB server install killed](https://www.reddit.com/r/n8n/comments/1u4k7ar/which_is_the_best_server_to_deploy_n8n_workflow_on/), [queue mode and extra costs](https://www.reddit.com/r/n8n/comments/1qkw9xz/do_i_need_to_pay_additional_costs_for_selfhosted/) and [n8n with Postgres on one VPS](https://www.reddit.com/r/n8n/comments/1jcvfxb).
@@ -96,5 +155,13 @@ Workflow count misses the size and timing of each execution. Large binary or JSO
 ### Can I use Community Edition for client automations?
 
 Yes, when you operate the workflows and clients receive only their outputs. If clients can access n8n or configure workflow logic, the license guidance requires a commercial license. Confirm the exact arrangement with n8n before selling access.
+
+### Is self-hosted n8n free?
+
+The Community Edition software costs $0 for qualifying use, with no per-execution fee. You still pay for the VPS, plus any domain, backups and paid APIs your workflows call.
+
+### Does Make charge for a trigger that finds no new data?
+
+Make's operations help page counts each trigger check as one operation, whether or not new data comes back. A trigger that polls every 5 minutes runs about 8,640 times a month, so use an instant webhook trigger where the app offers one.
 
 Not sure self-hosting beats n8n Cloud for your volume? Run the [n8n Cloud vs self-hosted cost calculator](/tools/n8n-cloud-vs-self-hosted-cost/). For a plan-only comparison, read [Hostinger KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/). Keep the decision tied to your largest payload, concurrency, renewal invoice and who will maintain backups.

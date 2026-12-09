@@ -1,7 +1,7 @@
 ---
 title: "n8n for Freelancers: Leads, Quotes and Invoice Reminders"
 date: 2026-12-07
-lastmod: 2026-12-07
+lastmod: 2026-12-09
 slug: "n8n-freelancer-client-workflows"
 draft: false
 summary: "Three n8n workflows that handle a freelancer's client admin: score new enquiries, send HTML quotes from a form, and chase late invoices on a schedule. How each one works, with real output."
@@ -97,3 +97,5 @@ The [Freelancer Client Pack](/store/) saves that afternoon: three importable JSO
 **Is my client data sent anywhere?** No. The workflows store nothing outside your n8n instance and only send the emails you configure.
 
 **How much server do I need?** These three workflows are light. A 2 GB RAM VPS is enough; see [our n8n VPS comparison](/posts/best-vps-for-n8n/) for current prices.
+
+**Is self-hosting cheaper than Zapier or Make for this?** Usually, once you run these workflows for several clients. Zapier bills every action and Make bills every module run, while self-hosted n8n has no per-run fee. See the [n8n vs Make vs Zapier cost example](/posts/best-vps-for-n8n/#n8n-vs-make-vs-zapier-what-one-client-workflow-costs) and the [15-minute Hostinger setup](/posts/best-vps-for-n8n/#how-to-set-up-n8n-on-a-hostinger-vps-in-15-minutes).
