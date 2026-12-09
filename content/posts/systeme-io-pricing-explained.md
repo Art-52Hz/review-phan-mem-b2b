@@ -33,6 +33,8 @@ Choose by the first limit you are likely to hit. Free is a usable plan without a
 
 The Free plan also caps email campaigns at 1; Startup includes 10 and Webinar 100. Systeme.io lists unlimited email sends and 0% platform transaction fees on every plan. Source: [official prices and feature limits](https://systeme.io/pricing?sa=sa0240953427819ac8307d665a325f6afb57632d70), checked November 30, 2026. The annual option is ten monthly payments billed upfront, advertised as two months free.
 
+Want to see those caps in a live account? In our [Systeme.io Free plan test](/posts/systeme-io-free-plan-test/) we built a 2-step opt-in funnel on December 9, 2026 and recorded what it used: the first limits most freelancers hit are the single tag, automation rule and email campaign, not the 2,000 contacts.
+
 ## What the subscription costs over 12, 24, or 36 months
 
 These are total subscription payments if today's listed rate repeats at each renewal. Annual billing assumes one upfront bill per 12 months. No required Systeme.io license or add-on is listed, so its required add-on total is $0 in each row.

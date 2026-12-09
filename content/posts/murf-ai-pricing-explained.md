@@ -1,7 +1,7 @@
 ---
 title: "Murf AI Pricing 2026: Creator vs Business and Free Test"
 date: 2026-11-12T09:00:00+07:00
-lastmod: 2026-12-08
+lastmod: 2026-12-09
 draft: false
 author: "Vincent Pham"
 slug: "murf-ai-pricing-explained"
@@ -110,6 +110,10 @@ Not automatically. Murf's terms say cancellation does not refund the latest subs
 ### How do I avoid an unwanted renewal?
 
 Cancel in Workspace Settings at least one day before the renewal date. Murf says subscriptions renew monthly or annually unless canceled.
+
+### Which Murf plan covers a product video voiceover with commercial rights?
+
+Any paid Studio plan. Murf says paid plans include commercial rights for voiceovers in original YouTube or streaming content, so a product demo for your own channel or a client's website works on [Creator](https://get.murf.ai/hebxeow3cn2z) ($228 a year). If the video is published by a registered business, Murf recommends the Business license ($792 a year). A product ad that will air on TV or commercial radio needs Enterprise broadcast rights. Free cannot be used: it has no downloads and no commercial rights. Sources: [Murf commercial rights guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created) and [Murf pricing](https://murf.ai/pricing), checked November 26, 2026.
 
 ### Does Murf AI pay creators?
 
