@@ -1,11 +1,11 @@
 ---
-title: "TradingView Plans (2026): Free vs Essential vs Plus vs Premium, What Each Unlocks"
+title: "TradingView Free vs Essential vs Plus 2026: What Each Plan Adds"
 date: 2026-10-29
-lastmod: 2026-12-04
+lastmod: 2026-12-09
 slug: "tradingview-plans-explained-2026"
 summary: "What each TradingView plan costs per month and per year, which limits change between tiers, and the cheapest plan that covers webhook alerts, multi-condition alerts and backtesting."
 draft: false
-description: "TradingView plan prices for 2026 (Essential $12.95, Plus $29.95, Premium $59.95 per month billed annually) and the limits that decide which plan you need."
+description: "Free vs Essential vs Plus vs Premium side by side: charts per tab, indicators, alerts, real-time data slots (2, 4 or 6) and the real yearly cost, plus the cheapest plan that covers webhook alerts."
 keywords: ["tradingview plans", "tradingview pricing 2026", "tradingview essential vs plus", "tradingview webhook alerts plan"]
 categories: ["Trading Tools"]
 tags: ["tradingview", "forex", "trading", "alerts"]
