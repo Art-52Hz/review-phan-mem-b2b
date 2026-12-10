@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs for YouTube Voiceover (2026): Credits per Video and Monetization Rights"
 date: 2026-11-12T09:00:00+07:00
-lastmod: 2026-12-09
+lastmod: 2026-12-10
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-for-youtube-voiceover"
@@ -37,18 +37,17 @@ Count the characters in your final script and keep a separate record of correcti
 
 ## Real subscription cost over 12, 24 and 36 months
 
-The table uses annual billing because ElevenLabs lists two months free on annual plans. As checked Nov 27, 2026, its Black Friday offer sets Creator's first annual invoice to $99 through Dec 1; the listed regular Creator annual renewal is $220. Starter is $60 per year with no offer shown. No separate commercial license or required voiceover add-on is listed for these plans, so the totals include the subscription invoices only. Taxes are excluded.
+The table uses annual billing because ElevenLabs lists two months free on annual plans. As checked December 10, 2026, the Black Friday annual discounts have ended: Starter is $60 a year, Creator $220 and Pro $990, with no annual offer shown. No separate commercial license or required voiceover add-on is listed for these plans, so the totals include the subscription invoices only. Taxes are excluded.
 
 | Plan and billing assumption | 12 months | 24 months | 36 months |
 |---|---:|---:|---:|
 | Starter annual, $60 each year | $60 | $120 | $180 |
-| Creator annual, $99 first year then $220 per renewal | $99 | $319 | $539 |
-| Creator annual at regular $220 renewal price throughout | $220 | $440 | $660 |
-| Pro annual, $445.50 first year then $990 per renewal | $445.50 | $1,435.50 | $2,425.50 |
+| Creator annual, $220 each year | $220 | $440 | $660 |
+| Pro annual, $990 each year | $990 | $1,980 | $2,970 |
 
-These are total cash costs across the stated term, not monthly averages. The Pro sale price is calculated as 55% off the listed $990 annual price; eligibility depends on the offer. Monthly prices are $6 Starter, $22 Creator and $99 Pro, with a one-time first-month offer advertised for Starter and Creator. Annual credits reset monthly rather than arriving as a full-year pool. Sources: [official annual and monthly prices, offer end date and credit rules](https://elevenlabs.io/pricing), checked Nov 27, 2026; [official annual credit allocation](https://elevenlabs.io/docs/overview/administration/billing), checked Nov 27, 2026.
+These are total cash costs across the stated term, not monthly averages. Monthly prices are $6 Starter, $22 Creator and $99 Pro. Until December 15, 2026 the first month is $1 on Starter and $11 on Creator, then the regular monthly price applies. Annual credits reset monthly rather than arriving as a full-year pool. Sources: [official annual and monthly prices, offer end date and credit rules](https://elevenlabs.io/pricing), checked December 10, 2026; [official annual credit allocation](https://elevenlabs.io/docs/overview/administration/billing), checked Nov 27, 2026.
 
-If you are still validating your voice and upload cadence, monthly billing has a smaller initial commitment. Annual Creator is the lowest listed first-year Creator total while the $99 offer is eligible, but plan the renewal at $220 before choosing it.
+If you are still validating your voice and upload cadence, monthly billing has a smaller initial commitment. A $1 Starter first month (until December 15) is the cheapest way to time one real script before you commit to a year.
 
 [Compare ElevenLabs plans for your channel](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
@@ -56,7 +55,7 @@ If you are still validating your voice and upload cadence, monthly billing has a
 
 - **You are testing a voice before launching:** Choose Free for private evaluation, but regenerate the final commercial narration after moving to a paid plan.
 - **You publish up to four 5,000-character videos a month:** Choose Starter if 28,000 planned credits leave enough room for your other ElevenLabs use.
-- **You publish eight to twelve videos of that size:** Choose Creator. Its 121,000 monthly credits fit the example budget, and its annual offer has a lower first invoice if you qualify and accept the renewal price.
+- **You publish eight to twelve videos of that size:** Choose Creator. Its 121,000 monthly credits fit the example budget, and annual billing saves two months against paying $22 monthly.
 - **You need Professional Voice Cloning:** Choose Creator or above; review our [voice cloning guide](/posts/elevenlabs-voice-cloning-explained/) for the plan and consent rules.
 - **Your primary need is presentation assembly and Canva integration:** Compare Murf using the same script and edit brief in our [ElevenLabs vs Murf comparison](/posts/elevenlabs-vs-murf-ai-2026/).
 
@@ -96,9 +95,9 @@ An AI voice alone does not decide YPP eligibility. YouTube evaluates the channel
 
 YouTube lists cloning your own voice for a voiceover or dub as an example that does not need disclosure. It requires disclosure when realistic altered or synthetic content makes a real person appear to say or do something they did not. Source: [YouTube disclosure rules](https://support.google.com/youtube/answer/14328491), checked Nov 27, 2026.
 
-### What will Creator cost after the Black Friday year?
+### What does Creator cost per year now that Black Friday is over?
 
-The current offer lists $99 for the first annual year through Dec 1, 2026, and $220 as the regular annual price. If that price remains at renewal, two years cost $319 and three cost $539 before taxes. Check the checkout renewal terms before paying. Source: [official ElevenLabs pricing](https://elevenlabs.io/pricing), checked Nov 27, 2026.
+As of December 10, 2026, Creator is $220 billed yearly (about $18.33 a month) or $22 monthly, with the first month at $11 until December 15. At $220 a year, two years cost $440 and three cost $660 before taxes. Source: [official ElevenLabs pricing](https://elevenlabs.io/pricing), checked December 10, 2026.
 
 For a broader plan and credit breakdown, read [ElevenLabs pricing explained](/posts/elevenlabs-pricing-plans-explained/). If you need to create a personal voice clone, see [Instant vs Professional Voice Cloning](/posts/elevenlabs-voice-cloning-explained/).
 
