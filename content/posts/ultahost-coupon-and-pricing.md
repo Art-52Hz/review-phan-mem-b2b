@@ -1,7 +1,7 @@
 ---
 title: "UltaHost Pricing (2026): Plans, Renewal and Refund Rules Explained"
 date: 2026-10-30
-lastmod: 2026-11-27
+lastmod: 2026-12-11
 slug: "ultahost-coupon-and-pricing"
 draft: false
 description: "Compare UltaHost shared and VPS prices, renewal wording and coupon refund exclusions before choosing a billing term. Includes a Hostinger price comparison."
@@ -21,7 +21,7 @@ cover:
 
 [See UltaHost plans](https://ultahost.com/#art52hz).
 
-> **Black Friday 2026:** UltaHost's Linux VPS sale is live. Compare 24- and 36-month upfront totals with today's regular rates and renewal scenarios in our [UltaHost Black Friday VPS guide](/posts/ultahost-black-friday-2026/).
+> **Black Friday 2026 ended December 5.** On December 11, VPS Basic costs $75.99 for 1 year or $165.29 for 3 years ($4.59/mo), against $132.19 for 3 years during the sale. Compare today's totals with the sale prices in our [UltaHost Black Friday VPS guide](/posts/ultahost-black-friday-2026/).
 
 Prices and policies checked November 15, 2026. Calculations below use USD and the displayed two-year configuration, not an unverified coupon.
 

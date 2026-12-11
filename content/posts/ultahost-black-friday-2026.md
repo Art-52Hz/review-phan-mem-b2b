@@ -1,12 +1,12 @@
 ---
-title: "UltaHost Black Friday 2026: VPS Deal Price vs Renewal, Which Plan to Buy"
+title: "UltaHost Black Friday 2026 Ended: VPS Prices Now vs Sale"
 date: 2026-11-04
-lastmod: 2026-12-01
+lastmod: 2026-12-11
 slug: "ultahost-black-friday-2026"
-summary: "UltaHost's Black Friday VPS sale is live. Compare 24 and 36 month upfront bills, current regular rates, renewal scenarios and which plan fits."
+summary: "UltaHost's Black Friday VPS sale ended December 5. Compare today's 1, 2 and 3-year VPS bills with the sale prices, renewal quotes and which plan fits."
 draft: false
-description: "UltaHost Black Friday sale extended to Dec 5, 2026: VPS $3.67/mo, shared and WordPress $2.01/mo on 3-year terms. Compare upfront totals, regular renewals, optional licenses and the right plan for your workload."
-keywords: ["ultahost black friday 2026", "ultahost vps deals", "ultahost black friday coupon"]
+description: "UltaHost Black Friday 2026 ended Dec 5. VPS Basic now costs $165.29 for 3 years ($4.59/mo) vs $132.19 in the sale. Current totals, renewals and which plan to buy."
+keywords: ["ultahost black friday 2026", "ultahost vps deals", "ultahost black friday coupon", "ultahost vps price", "ultahost deal after black friday"]
 categories: ["VPS Hosting", "Hosting Guide"]
 tags: ["ultahost", "vps", "pricing", "deals"]
 toc: true
@@ -16,11 +16,28 @@ cover:
   relative: false
 ---
 
-**UltaHost's Black Friday 2026 Linux VPS sale is live: VPS Basic costs $112.59 upfront for 24 months or $132.19 for 36 months. Choose the 36-month offer only if you expect to use the server for all three years; its regular listed rate is $9.29 per month at renewal.**
+**UltaHost's Black Friday 2026 sale ended on December 5. On December 11, VPS Basic costs $165.29 for 3 years ($4.59/mo), $132.49 for 2 years or $75.99 for 1 year, against $132.19 for 3 years during the sale. If you need a server now, buy the term you will really use; the sale price is no longer available.**
 
-> **Update December 1, 2026: the sale runs until December 5.** UltaHost's November 30 announcement lists these 3-year prices, locked for the whole term: **Linux VPS $3.67/mo** (60% off $9.29), **Shared Hosting $2.01/mo** (70% off $6.89), **WordPress Hosting $2.01/mo** (63% off $5.59), **Linux VDS $28.46/mo** (55% off $63.29) and UltaMail Premium $3.01/mo. The VPS figure matches the $132.19 36-month VPS Basic bill below ($132.19 / 36 = $3.67). Prices are per month but billed upfront for 36 months; check the cart total before paying. **[See the UltaHost Black Friday plans](https://ultahost.com/#art52hz)**
+> **Update December 11, 2026:** UltaHost's November 30 announcement extended Black Friday to December 5, and that date has passed. The [VPS pricing page](https://ultahost.com/vps-hosting#art52hz), checked December 11, shows regular multi-year prices with no Black Friday banner. A site-wide "Hosting Flash Sale: 40% off" banner is showing, but the VPS cards show 18-34% off the monthly price, so judge the cart total, not the banner. Shared hosting now starts at $2.88/mo on 3 years, against $2.01/mo in the sale. **[See current UltaHost VPS prices](https://ultahost.com/#art52hz)**
 
-{{< picks title="Which one should you pick?" checked="Nov 26, 2026" >}}
+## UltaHost VPS prices now vs the Black Friday price
+
+| Plan | Monthly | 1 year, billed upfront | 2 years, billed upfront | 3 years, billed upfront | Black Friday 3-year bill | Extra you pay now (3 years) |
+|---|---:|---:|---:|---:|---:|---:|
+| VPS Basic (1 core, 1 GB) | $6.89 | $75.99 | $132.49 | $165.29 ($4.59/mo) | $132.19 | $33.10 |
+| VPS Business (2 cores, 2 GB) | $12.29 | $135.29 | $234.69 | $289.39 ($8.04/mo) | $231.49 | $57.90 |
+| VPS Professional (3 cores, 4 GB) | $19.59 | $220.69 | $380.89 | $476.29 ($13.23/mo) | $380.99 | $95.30 |
+| VPS Enterprise (4 cores, 6 GB) | $25.89 | $289.69 | $496.59 | $620.59 ($17.24/mo) | $496.39 | $124.20 |
+
+Current prices from the official [UltaHost VPS page](https://ultahost.com/vps-hosting#art52hz), checked December 11, 2026, USD, before tax. Black Friday bills are from UltaHost's campaign page, checked November 26. The 2-year bill went up the least in dollars: Basic is $19.90 more than the sale's $112.59.
+
+What changed in practice:
+
+- **The 1-year plan is the cheapest way in.** $75.99 for Basic is less than half the 3-year bill, and it does not lock you in. On a new project, that is the safer buy now that the sale discount is gone.
+- **The 3-year plan cards now quote the same rate at renewal** ("Renews at $4.59/mo for 3 years" for Basic). The campaign page said renewals use the regular rate at the end of the term. Save the renewal line shown in your own checkout.
+- **Waiting for the next sale is a real option.** UltaHost ran a long Black Friday promotion and keeps running shorter flash sales. If the project can wait a few weeks, compare the cart total again before paying.
+
+{{< picks title="Which one should you pick? (Black Friday prices, ended Dec 5)" checked="Nov 26, 2026" >}}
 {{% pick label="Choose Basic if" name="VPS Basic" price="$112.59 / 24 months or $132.19 / 36 months" renew="24-month card: $5.52/mo; campaign list: $9.29/mo" note="The two official pages differ; verify the renewal quote in checkout" %}}
 Your documented Linux workload fits 1 CPU core, 1 GB RAM and 30 GB NVMe. Choose the 24-month term if you want to limit the commitment.
 
@@ -47,9 +64,9 @@ Your planned workload actually needs the Enterprise tier and you can fund the fu
 
 Based on UltaHost's official Black Friday, VPS pricing and refund pages checked November 26, 2026. USD totals exclude tax.
 
-## Is the UltaHost Black Friday 2026 sale live?
+## What the UltaHost Black Friday 2026 sale offered
 
-Yes. UltaHost's [November 24 campaign post](https://ultahost.com/blog/black-friday-hosting-deals-2026-2/#art52hz), checked November 26, 2026, lists Linux VPS prices for 24- and 36-month terms, paid upfront. The [official VPS pricing page](https://ultahost.com/vps-hosting#art52hz), checked November 26, 2026, also shows the Black Friday banner and a starting price of $3.67 per month. That starting figure is the 36-month Basic equivalent, not a monthly payment. The campaign page does not give an end date or a 2026 coupon code.
+The sale ended December 5; this section is kept as a record of the deal so you can compare it with the next one. UltaHost's [November 24 campaign post](https://ultahost.com/blog/black-friday-hosting-deals-2026-2/#art52hz), checked November 26, 2026, lists Linux VPS prices for 24- and 36-month terms, paid upfront. The [official VPS pricing page](https://ultahost.com/vps-hosting#art52hz), checked November 26, 2026, also shows the Black Friday banner and a starting price of $3.67 per month. That starting figure is the 36-month Basic equivalent, not a monthly payment. The campaign page does not give an end date or a 2026 coupon code.
 
 | Linux VPS plan | Regular listed monthly price | Black Friday 24-month equivalent | Pay upfront for 24 months | Black Friday 36-month equivalent | Pay upfront for 36 months | 24-month card's renewal quote |
 |---|---:|---:|---:|---:|---:|---:|
@@ -60,9 +77,9 @@ Yes. UltaHost's [November 24 campaign post](https://ultahost.com/blog/black-frid
 
 The regular column is UltaHost's listed non-promotional monthly rate on the campaign page. Its discount percentages compare the sale against that list rate. UltaHost says monthly, three-month, six-month and one-year plans do not receive an additional Black Friday cut. Treat the full prepaid total, not the rounded monthly equivalent multiplied by the term, as the amount due.
 
-## The real 12, 24 and 36-month bill
+## The real 12, 24 and 36-month bill (sale prices)
 
-Here is a cash budget for all four Linux VPS tiers. The 12-month column assumes month-to-month billing at the campaign page's regular listed rate for 12 months. The 24- and 36-month columns use the exact campaign prepaid amounts. The final columns model a 36-month alternative: pay for the 24-month sale, then budget 12 months at either the campaign's listed rate or the lower renewal amount currently shown on the plan cards. UltaHost does not explain the difference between these two published figures, so neither is a locked future renewal quote.
+These totals use the Black Friday prices that ended December 5; for today's bills, use the table at the top of this page. Here is a cash budget for all four Linux VPS tiers. The 12-month column assumes month-to-month billing at the campaign page's regular listed rate for 12 months. The 24- and 36-month columns use the exact campaign prepaid amounts. The final columns model a 36-month alternative: pay for the 24-month sale, then budget 12 months at either the campaign's listed rate or the lower renewal amount currently shown on the plan cards. UltaHost does not explain the difference between these two published figures, so neither is a locked future renewal quote.
 
 | Plan | 12 months monthly billing | 24-month Black Friday bill | 36-month Black Friday bill | 36 months: 24-month sale + 12 months at campaign list rate | 36 months: 24-month sale + 12 months at card renewal quote |
 |---|---:|---:|---:|---:|---:|
@@ -97,9 +114,13 @@ For a closer capacity decision between entry tiers, read [UltaHost VPS Basic vs 
 
 ## FAQ
 
-### When does the UltaHost Black Friday 2026 sale end?
+### When did the UltaHost Black Friday 2026 sale end?
 
-The official campaign page lists the sale but does not publish an end date. Check the order page before budgeting; do not assume the offer lasts through a particular holiday.
+On December 5, 2026. UltaHost's November 30 announcement extended the sale to that date, and the VPS pricing page checked December 11 shows regular prices: VPS Basic is $165.29 for 3 years instead of $132.19.
+
+### Is there an UltaHost deal after Black Friday?
+
+On December 11 the site shows a "Hosting Flash Sale: 40% off" banner, but the VPS cards show 18-34% off the monthly price on longer terms, with VPS Basic at $4.59/mo on 3 years and shared hosting from $2.88/mo. Compare the cart total for your plan and term; the banner percentage is not what you pay.
 
 ### Is there an UltaHost Black Friday coupon code?
 

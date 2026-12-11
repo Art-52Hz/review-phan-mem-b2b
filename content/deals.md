@@ -1,7 +1,7 @@
 ---
 title: "Black Friday 2026 Deals for Freelancers: VPS, AI Voice and SEO Tools"
 date: 2026-11-23
-lastmod: 2026-12-08
+lastmod: 2026-12-11
 url: "/deals/"
 description: "Black Friday 2026 deals we track for freelancers: Hostinger and UltaHost VPS, ElevenLabs, TradingView, Murf, Mangools and Systeme.io. Sale status, real prices and renewal rates, each with the date we checked."
 summary: "Current Black Friday 2026 status for the VPS, AI voice, trading and SEO tools we cover, with the price you pay now and what it renews at."
@@ -23,10 +23,10 @@ KVM 1 is $155.76 upfront for 24 months and renews at $11.99/mo. KVM 2 (2 vCPU, 8
 
 **[See Hostinger VPS deal](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
 {{% /deal %}}
-{{% deal name="UltaHost VPS" status="live" offer="VPS Basic $4.69/mo · Business $8.31/mo (24-month term)" checked="Nov 19, 2026" guide="/posts/ultahost-black-friday-2026/" %}}
-About 15% below UltaHost's October prices. Managed VPS; check the refund rules for long terms before you pay.
+{{% deal name="UltaHost VPS" status="ended" offer="Sale ended Dec 5 · VPS Basic now $75.99/yr or $165.29 for 3 years ($4.59/mo)" checked="Dec 11, 2026" guide="/posts/ultahost-black-friday-2026/" %}}
+The Black Friday 3-year price was $132.19 for Basic; today it is $33.10 more. The 1-year plan ($75.99) is the cheapest way in without a long lock-in. Managed VPS; check the refund rules for long terms before you pay.
 
-**[See UltaHost VPS deal](https://ultahost.com/#art52hz)**
+**[See current UltaHost VPS prices](https://ultahost.com/#art52hz)**
 {{% /deal %}}
 {{< /deals >}}
 
