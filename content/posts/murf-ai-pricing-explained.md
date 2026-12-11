@@ -1,7 +1,7 @@
 ---
 title: "Murf AI Pricing 2026: Creator vs Business and Free Test"
 date: 2026-11-12T09:00:00+07:00
-lastmod: 2026-12-09
+lastmod: 2026-12-11
 draft: false
 author: "Vincent Pham"
 slug: "murf-ai-pricing-explained"
@@ -9,18 +9,18 @@ categories: ["AI Tools", "Audio"]
 tags: ["murf ai", "pricing", "voiceover", "commercial rights"]
 keywords: ["murf ai pricing", "murf creator vs business", "murf annual cost", "murf commercial rights"]
 toc: true
-description: "Compare Murf Creator and Business prices, 12 to 36 month renewal totals, voice limits and commercial rights before choosing a plan in 2026."
+description: "Murf Creator is $228/yr and Business $792/yr. Compare limits, commercial rights, the 24-hour refund rule and API pricing before you pay."
 cover:
   image: "/images/thumbs/murf-ai-pricing-explained.webp"
   alt: "Murf AI Pricing Explained: aiprofreelancer.com guide cover"
   relative: false
 ---
 
-Murf Studio Creator costs $228 per year and Business costs $792 per year when billed annually. Creator suits an individual freelancer; choose Business when you need its business license or its extra generation capacity and production controls. The 12, 24 and 36 month totals below assume the annual plan renews at the same published price.
+Murf Studio Creator costs $228 per year and Business costs $792 per year when billed annually. Creator suits an individual freelancer; choose Business when you need its business license or its extra generation capacity and production controls. The 12, 24 and 36 month totals below assume the annual plan renews at the same published price. Refunds are narrow: Murf only refunds a new subscription within 24 hours of purchase and with under 10 minutes of voice generation used, so test on Free first.
 
-[See Murf plans and try your script](https://get.murf.ai/hebxeow3cn2z)
+**[Try your script on Murf free (no card)](https://get.murf.ai/hebxeow3cn2z)**
 
-**Affiliate disclosure:** We may earn a commission from purchases through the Murf links below, at no extra cost to you.
+**Affiliate disclosure:** We may earn a commission from purchases through the Murf and ElevenLabs links on this page, at no extra cost to you.
 
 Based on Murf's official pricing, help and terms pages checked November 26, 2026.
 
@@ -51,6 +51,8 @@ Before choosing, estimate three numbers from recent jobs: finished script durati
 - **Registered organization producing internal or external content:** Choose Business when you need Murf's business license. Murf recommends it for registered businesses; its listed extra fee is already part of the $792 annual plan price.
 - **Course or training team generating voiceovers every week:** Choose Business if the 96 hour allowance and features such as Emphasis, Variability, Say It My Way or PowerPoint integration match the workflow. Both self-serve plans list one editor, so do not buy Business expecting extra editor seats.
 - **One short project or an unapproved voice sample:** Use Murf's free plan to preview first, but do not budget it for delivery: the free tier has no downloads or commercial rights. If you need an export, compare the paid term and confirm the voice before paying.
+- **Developer who needs voice inside an app:** Murf's API is a separate product with its own pay-as-you-go pricing; it cannot be combined with a Studio subscription. Check the API tab on the [pricing page](https://murf.ai/pricing) instead of buying Creator.
+- **Student, school or non-profit:** Murf offers 20% off subscriptions. Students email a valid student ID to Murf's community team; schools and non-profits apply through Murf's [educators and non-profits page](https://murf.ai/educators-and-non-profits).
 - **TV or commercial radio distribution:** Ask Murf about Enterprise. Murf reserves broadcasting rights for Enterprise, so Creator or Business should not be treated as covering broadcast airwaves.
 
 Murf's [commercial use guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created) distinguishes paid-plan commercial use from broadcast rights; its [pricing table](https://murf.ai/pricing) lists the editor limit and Business features. Both checked November 26, 2026.
@@ -105,11 +107,27 @@ No. The listed $19 is the monthly equivalent of an annual $228 invoice. Use the 
 
 ### Will Murf refund me if I cancel?
 
-Not automatically. Murf's terms say cancellation does not refund the latest subscription charge; access lasts to the end of the paid period. Check the current terms before purchase.
+Only inside a tight window. Murf's [refund policy FAQ](https://murf.ai/faq/tags/refund-policy/), checked December 11, 2026, says a subscription is refundable only if you ask within 24 hours of paying and have used less than 10 minutes of voice generation. After that, cancellation does not refund the latest charge; access lasts to the end of the paid period. Don't use the account while a refund request is pending.
 
 ### How do I avoid an unwanted renewal?
 
 Cancel in Workspace Settings at least one day before the renewal date. Murf says subscriptions renew monthly or annually unless canceled.
+
+### Do unused minutes roll over?
+
+No. Murf says voice generation time is valid only for the current subscription cycle and resets at the end of every cycle. On an annual plan that means the yearly pool, so plan your heavy months inside one term.
+
+### Can I upgrade or downgrade later?
+
+You can upgrade any time from the pricing page; Murf charges the prorated difference and moves your billing date. There is no self-service downgrade: you cancel, wait for the cycle to end, then subscribe to the smaller plan. Projects and voices stay in the account.
+
+### Is the Murf API included in Creator or Business?
+
+No. Murf says the API is a separate offering with its own pricing, plans and interface, and cannot be combined with a Studio subscription.
+
+### Does Murf have a student or non-profit discount?
+
+Yes, 20% off subscriptions for students, educational institutions and non-profit organizations, per Murf's pricing FAQ checked December 11, 2026.
 
 ### Which Murf plan covers a product video voiceover with commercial rights?
 
