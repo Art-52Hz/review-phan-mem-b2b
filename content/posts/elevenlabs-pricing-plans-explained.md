@@ -147,7 +147,7 @@ ElevenLabs allows limited rollover for paid plans, subject to its billing rules.
 
 ### When do my credits reset?
 
-Credits reset with the plan's billing cycle. Reddit users commonly ask why a balance did not refresh on the first day of a calendar month; check the renewal date under Subscription and Billing in your account. Source for plan resets: [ElevenLabs billing documentation](https://elevenlabs.io/docs/overview/administration/billing), checked November 15, 2026; see also this [user question about Free-plan refresh timing](https://www.reddit.com/r/ElevenLabs/comments/1u91ukd/when_do-credits-refresh-under-free-plan/), posted in 2026.
+Credits reset on your own monthly cycle, not on the 1st of the calendar month. ElevenLabs says the cycle renews on the same day each month at around the time you signed up, and a paid plan's credits reset once that month's payment goes through. On a Free account the main Subscription page only shows credits used, so the date is easy to miss: open Subscription, click the small **Billing** button next to "You're currently on Free plan", and the popup shows a "Credits reset date" line (we checked this on our own Free account on December 11, 2026). Source: [When do my credits reset?](https://elevenlabs.io/docs/help-center/account/general/when-do-my-credits-reset), checked December 11, 2026. Source for plan resets: [ElevenLabs billing documentation](https://elevenlabs.io/docs/overview/administration/billing), checked November 15, 2026; see also this [user question about Free-plan refresh timing](https://www.reddit.com/r/ElevenLabs/comments/1u91ukd/when_do-credits-refresh-under-free-plan/), posted in 2026.
 
 ### How many credits does one minute of speech use?
 
