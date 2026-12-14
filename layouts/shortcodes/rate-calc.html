@@ -1,0 +1,16 @@
+<link rel="stylesheet" href="/css/vps-cost.css">
+<section class="vps-tool" aria-label="Freelance hourly rate calculator">
+<p class="vps-eyebrow">THE FREELANCE RATE DESK &middot; FREE, NO SIGNUP</p>
+<div class="vps-controls">
+<label>Take-home income you want per year (USD)<input id="frc-income" type="number" min="0" step="1000" value="40000"></label>
+<label>Business costs per year (USD)<input id="frc-costs" type="number" min="0" step="100" value="3000"></label>
+<label>Tax rate (%)<input id="frc-tax" type="number" min="0" max="90" step="1" value="20"></label>
+<label>Weeks you work per year<input id="frc-weeks" type="number" min="1" max="52" step="1" value="46"></label>
+<label>Billable hours per week<input id="frc-hours" type="number" min="1" max="80" step="1" value="25"></label>
+</div>
+<p id="frc-status" role="status" aria-live="polite"></p>
+<div id="frc-results" class="vps-results"></div>
+<noscript>Enable JavaScript to run the calculator. The formula is in the note below.</noscript>
+<p class="vps-note">Formula: (take-home income + business costs) &divide; (1 &minus; tax rate) &divide; (weeks &times; billable hours per week). Day rate assumes 8 billable hours. This is a floor, not a market price: check what clients in your niche pay before you quote.</p>
+</section>
+<script src="/js/freelance-rate-calculator.js" defer></script>
