@@ -86,7 +86,7 @@ To see what the rest of your freelance stack costs per project, use our [freelan
 
 The [Freelancer Client Pack](/store/) saves that afternoon: three importable JSON files, a single CONFIG block at the top of each Code node (your name, booking link, budget levels, payment note, reminder days) and a 15-minute setup guide. It costs $19 once, with no subscription.
 
-{{< buy product="n8n-freelancer-pack" price="19" >}}
+**Sales are paused for a short time while we publish version 1.1** with a fix to the invoice reminders. Details are on the [store page](/store/).
 
 ## FAQ
 
