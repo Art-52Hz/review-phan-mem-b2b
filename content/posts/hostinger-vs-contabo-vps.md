@@ -48,7 +48,7 @@ Based on official pricing and support documents checked November 20, 2026. Amoun
 | Administration | Self-managed VPS with dashboard tools; you maintain the OS and apps | Unmanaged VPS; you maintain the OS and apps |
 | Better fit | A solo operator who values a guided dashboard and a clear renewal rate | A Linux operator prioritizing listed RAM and storage per euro |
 
-Official sources checked November 20, 2026: [Hostinger VPS price, term and resources](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), [Contabo Cloud VPS price and term notes](https://contabo.com/en-us/vps/), [Contabo product specifications and support scope](https://docs.contabo.com/docs/products/cloud-vps/), [Hostinger backup schedule](https://www.hostinger.com/support/1583232-how-to-back-up-or-restore-a-vps-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), and [Contabo Auto Backup add-on](https://contabo.com/en-us/auto-backup/).
+Official sources checked November 20, 2026: [Hostinger VPS price, term and resources](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), [Contabo Cloud VPS price and term notes](https://contabo.com/en-us/vps/), [Contabo product specifications and support scope](https://docs.contabo.com/docs/servers-hosting/vps/), [Hostinger backup schedule](https://www.hostinger.com/support/1583232-how-to-back-up-or-restore-a-vps-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), and [Contabo Auto Backup add-on](https://contabo.com/en-us/auto-backup/).
 
 ## What the bill adds up to
 

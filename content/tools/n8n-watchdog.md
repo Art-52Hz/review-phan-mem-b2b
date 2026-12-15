@@ -16,6 +16,8 @@ This free pack covers both, with three workflows you import into your own n8n.
 
 **[Download n8n Watchdog (zip, free, no signup)](/downloads/n8n-watchdog.zip)**
 
+Prefer GitHub? The same files are at [github.com/Art-52Hz/n8n-watchdog](https://github.com/Art-52Hz/n8n-watchdog), where you can also report a bug.
+
 ## What each workflow does
 
 | Workflow | What you get |

@@ -95,4 +95,4 @@ For a solo developer comfortable with Linux, Hostinger KVM 1 is the value choice
 **[Compare Hostinger VPS options](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
 
 [hostinger-pricing]: https://www.hostinger.com/vps-hosting
-[ultahost-pricing]: https://ultahost.com/instant-vps/billing
+[ultahost-pricing]: https://ultahost.com/vps-hosting

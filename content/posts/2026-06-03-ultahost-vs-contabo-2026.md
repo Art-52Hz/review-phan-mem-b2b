@@ -40,7 +40,7 @@ Prices and terms below were checked November 27, 2026 on the providers' official
 | Backup shown | Not listed on the Basic card | One snapshot; Auto Backup is an optional paid add-on |
 | Refund detail | 30-day VPS window; 2-year refunds deduct the days used | Check the order's cancellation terms |
 
-Official pricing and policy sources, checked November 27, 2026: [UltaHost VPS prices and specifications](https://ultahost.com/instant-vps/billing#art52hz), [UltaHost refund policy](https://ultahost.com/refund#art52hz), [UltaHost automatic-renewal terms](https://ultahost.com/terms#art52hz), [Contabo unmanaged VPS prices and specifications](https://contabo.com/en-us/unmanaged-vps/), and [Contabo pricing, contract and setup-fee notes](https://contabo.com/en-us/vps/).
+Official pricing and policy sources, checked November 27, 2026: [UltaHost VPS prices and specifications](https://ultahost.com/vps-hosting#art52hz), [UltaHost refund policy](https://ultahost.com/refund#art52hz), [UltaHost automatic-renewal terms](https://ultahost.com/terms#art52hz), [Contabo unmanaged VPS prices and specifications](https://contabo.com/en-us/unmanaged-vps/), and [Contabo pricing, contract and setup-fee notes](https://contabo.com/en-us/vps/).
 
 ## What you actually pay over 12, 24 and 36 months
 
