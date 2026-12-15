@@ -18,7 +18,7 @@ We write about the tools freelancers pay for. This is the first thing we sell ou
 
 Three workflows you import into your own n8n, edit one settings block in each, and switch on. Tested end to end on self-hosted n8n 3.4.4 on December 7, 2026, with real form submissions and a test mailbox.
 
-{{< buy product="n8n-freelancer-pack" price="19" >}}
+**Sales are paused for a short time while we publish version 1.1.** Our own test on December 15 found that one refused email address could make the invoice workflow repeat reminders to other clients. It is fixed and passed the full test again. Want to know when it is back? Email contact@aiprofreelancer.com.
 
 ### What you get
 
