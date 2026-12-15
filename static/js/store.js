@@ -5,6 +5,10 @@
     var slot = box.querySelector(".buy-paypal"), out = box.querySelector(".buy-result");
     function show(html, cls) { out.hidden = false; out.className = "buy-result " + (cls || ""); out.innerHTML = html; }
     function track(name, extra) { if (window.gtag) gtag("event", name, Object.assign({ item_id: product }, extra || {})); }
+    // 15/12: neu Worker/PayPal treo (mang chan, adblock) thi khong de "Loading secure checkout…" mai mai.
+    var stuck = setTimeout(function () {
+      if (slot.querySelector(".buy-loading")) slot.innerHTML = "<p class=\"buy-loading\">Checkout is taking longer than usual. Reload the page, turn off ad blockers for this site, or email contact@aiprofreelancer.com and we'll send a PayPal invoice.</p>";
+    }, 15000);
     try {
       var cfg = await (await fetch(api + "/api/config")).json();
       var p = cfg.products[product];
@@ -14,6 +18,7 @@
         s.src = "https://www.paypal.com/sdk/js?client-id=" + encodeURIComponent(cfg.clientId) + "&currency=" + p.currency + "&intent=capture";
         s.onload = ok; s.onerror = bad; document.head.appendChild(s);
       });
+      clearTimeout(stuck);
       slot.innerHTML = "";
       paypal.Buttons({
         style: { layout: "vertical", shape: "rect", label: "pay" },
@@ -38,6 +43,7 @@
         onError: function () { show("PayPal checkout failed to load or was interrupted. Please try again, or email contact@aiprofreelancer.com.", "err"); }
       }).render(slot);
     } catch (e) {
+      clearTimeout(stuck);
       slot.innerHTML = "<p class=\"buy-loading\">Checkout is temporarily unavailable. Email contact@aiprofreelancer.com and we'll send a PayPal invoice.</p>";
     }
     var form = box.querySelector(".buy-recover form");
