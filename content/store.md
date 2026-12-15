@@ -1,7 +1,7 @@
 ---
 title: "Store: Freelancer Client Pack for n8n"
 date: 2026-12-07
-lastmod: 2026-12-07
+lastmod: 2026-12-15
 url: "/store/"
 draft: false
 description: "Freelancer Client Pack for n8n: three tested workflows for client enquiries, quotes and late-invoice reminders. $19 one-time, instant download."
@@ -49,5 +49,7 @@ If you don't run n8n yet, our [VPS guide for self-hosted n8n](/posts/best-vps-fo
 **What if it doesn't work on my n8n?** Email contact@aiprofreelancer.com with your n8n version and the error. If we can't get it working, you get a full refund within 14 days.
 
 **License:** one freelancer or one small business, on your own n8n instances. Please don't resell or share the files.
+
+Want to try our workflows first? [n8n Watchdog](/tools/n8n-watchdog/) is free: error alerts, a heartbeat check and a daily report.
 
 Read how the pack works in detail: [Automate client enquiries, quotes and invoice reminders with n8n](/posts/n8n-freelancer-client-workflows/).
