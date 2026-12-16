@@ -16,7 +16,7 @@ We write about the tools freelancers pay for. This is the first thing we sell ou
 
 ## Freelancer Client Pack for n8n
 
-Three workflows you import into your own n8n, edit one settings block in each, and switch on. Version 1.1 was tested end to end on self-hosted n8n 2.50.11 on December 15, 2026, with real form submissions and a test mailbox.
+Three workflows you import into your own n8n, edit one settings block in each, and switch on. Version 1.1 was tested end to end on self-hosted n8n 3.6.4 (December 16, 2026) and 2.50.11 (December 15), with real form submissions and a test mailbox.
 
 {{< buy product="n8n-freelancer-pack" price="19" >}}
 

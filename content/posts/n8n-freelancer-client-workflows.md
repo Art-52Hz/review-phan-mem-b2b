@@ -5,7 +5,7 @@ lastmod: 2026-12-09
 slug: "n8n-freelancer-client-workflows"
 draft: false
 summary: "Three n8n workflows that handle a freelancer's client admin: score new enquiries, send HTML quotes from a form, and chase late invoices on a schedule. How each one works, with real output."
-description: "Three n8n workflows for freelancers: lead scoring from a form, HTML quotes by email, and invoice reminders at -3, 0, +7 and +14 days. Tested on n8n 2.50.11."
+description: "Three n8n workflows for freelancers: lead scoring from a form, HTML quotes by email, and invoice reminders at -3, 0, +7 and +14 days. Tested on n8n 3.6.4."
 keywords: ["n8n workflows for freelancers", "n8n invoice reminder", "n8n quote generator", "n8n lead scoring form", "freelancer client automation"]
 categories: ["Freelancer Tools"]
 tags: ["n8n", "automation", "freelancing"]
@@ -16,7 +16,7 @@ cover:
   relative: false
 ---
 
-**Most freelance admin is the same three jobs: answering new enquiries, sending quotes and chasing unpaid invoices. All three fit in n8n with one form or one schedule each, and no paid apps beyond the email account you already have.** This guide shows how each workflow works, the rules behind it and the real emails it sent in our tests (n8n 3.4.4 on December 7, 2026; version 1.1 of the pack on n8n 2.50.11 on December 15). You can build them yourself from the logic below, or get our ready-to-import versions in the [Freelancer Client Pack for n8n](/store/) ($19 one-time, price checked December 7, 2026).
+**Most freelance admin is the same three jobs: answering new enquiries, sending quotes and chasing unpaid invoices. All three fit in n8n with one form or one schedule each, and no paid apps beyond the email account you already have.** This guide shows how each workflow works, the rules behind it and the real emails it sent in our tests (n8n 3.4.4 on December 7, 2026; version 1.1 of the pack on n8n 2.50.11 and 3.6.4 on December 15 and 16). You can build them yourself from the logic below, or get our ready-to-import versions in the [Freelancer Client Pack for n8n](/store/) ($19 one-time, price checked December 7, 2026).
 
 *Disclosure: the pack is our own product, and the VPS guide linked below contains affiliate links. [Read our disclosure](/affiliate-disclosure/).*
 
