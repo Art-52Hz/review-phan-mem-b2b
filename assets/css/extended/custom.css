@@ -358,6 +358,9 @@ aside[aria-label="Related reading"] li a:hover { border-color: var(--accent); co
 .sf-col h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--primary); margin: 0 0 4px; }
 .sf-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-top: 32px;
   padding-top: 18px; border-top: 1px solid var(--border); font-size: 13px; }
+.sf-vn { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 13px; }
+.sf-vn h2 { font-size: 13px; color: var(--primary); margin: 0 0 8px; }
+.sf-vn p { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 8px; }
 .sf-legal a { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 760px) {
   .sf-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -390,6 +393,10 @@ aside[aria-label="Related reading"] li a:hover { border-color: var(--accent); co
 .buy-price { margin-bottom: 14px; }
 .buy-amount { font-size: 34px; font-weight: 800; color: var(--primary); }
 .buy-note { font-size: 14px; color: var(--secondary); }
+.buy-summary { font-size: 14px; line-height: 1.7; margin: 0 0 12px; }
+.buy-consent { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.6; margin: 0 0 14px; cursor: pointer; }
+.buy-consent input { flex: none; width: 18px; height: 18px; margin-top: 3px; accent-color: var(--accent); }
+.buy-consent.need { outline: 2px solid #dc2626; outline-offset: 6px; border-radius: 4px; }
 .buy-paypal { min-height: 60px; }
 .buy-loading { color: var(--secondary); font-size: 14px; }
 .buy-result { margin-top: 14px; padding: 14px; border-radius: 8px; background: var(--accent-soft); line-height: 1.7; }

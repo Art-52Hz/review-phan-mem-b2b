@@ -3,9 +3,11 @@
 {{- $api := site.Params.storeAPI -}}
 <div class="buy-box" data-store-api="{{ $api }}" data-product="{{ .Get "product" }}">
   <div class="buy-price"><span class="buy-amount">${{ .Get "price" }}</span> <span class="buy-note">one-time · instant download · USD</span></div>
+  <p class="buy-summary"><strong>Your order:</strong> {{ .Get "name" | default "Freelancer Client Pack for n8n" }} × 1. Total <strong>${{ .Get "price" }}.00 USD</strong>; we add no tax, shipping or other fees. Paid through PayPal, delivered as a zip download right after payment.</p>
+  <label class="buy-consent"><input type="checkbox" class="buy-agree"><span>I have read and agree to the <a href="{{ "terms/" | relURL }}#buying-from-our-store" target="_blank">terms of sale</a>, <a href="{{ "privacy-policy/" | relURL }}" target="_blank">privacy policy</a> and <a href="{{ "terms/" | relURL }}#refunds" target="_blank">refund policy</a> (<a href="{{ "dieu-khoan-giao-dich/" | relURL }}" target="_blank" lang="vi">bản tiếng Việt</a>).</span></label>
   <div class="buy-paypal"><p class="buy-loading">Loading secure checkout…</p></div>
   <div class="buy-result" hidden></div>
-  <p class="buy-fine">Pay with PayPal or a debit/credit card (handled by PayPal; we never see your card). Your download link appears here right after payment; PayPal emails you the receipt with your order ID, which gets the link back any time. 14-day refund if the workflows don't import on your n8n.</p>
+  <p class="buy-fine">Pay with PayPal or a debit/credit card (handled by PayPal; we never see your card). Your download link appears here right after payment; PayPal emails you the receipt with your order ID, which gets the link back any time. Full refund within 14 days if we can't get the pack working on your n8n.</p>
   <details class="buy-recover">
     <summary>Already paid? Get your link again</summary>
     <form>

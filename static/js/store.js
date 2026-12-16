@@ -3,6 +3,7 @@
   document.querySelectorAll(".buy-box").forEach(async function (box) {
     var api = box.dataset.storeApi, product = box.dataset.product;
     var slot = box.querySelector(".buy-paypal"), out = box.querySelector(".buy-result");
+    var agree = box.querySelector(".buy-agree"), label = box.querySelector(".buy-consent");
     function show(html, cls) { out.hidden = false; out.className = "buy-result " + (cls || ""); out.innerHTML = html; }
     function track(name, extra) { if (window.gtag) gtag("event", name, Object.assign({ item_id: product }, extra || {})); }
     // 15/12: neu Worker/PayPal treo (mang chan, adblock) thi khong de "Loading secure checkout…" mai mai.
@@ -22,6 +23,17 @@
       slot.innerHTML = "";
       paypal.Buttons({
         style: { layout: "vertical", shape: "rect", label: "pay" },
+        // 16/12: phai danh dau o dong y (Luat TMDT D.12) moi mo duoc PayPal.
+        onInit: function (data, actions) {
+          if (!agree.checked) actions.disable();
+          agree.addEventListener("change", function () {
+            label.classList.remove("need");
+            if (agree.checked) { actions.enable(); out.hidden = true; } else actions.disable();
+          });
+        },
+        onClick: function () {
+          if (!agree.checked) { label.classList.add("need"); show("Please tick the box above to accept the terms before paying.", "err"); }
+        },
         createOrder: async function () {
           track("begin_checkout", { value: Number(p.price), currency: p.currency });
           var r = await fetch(api + "/api/orders", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ product: product }) });

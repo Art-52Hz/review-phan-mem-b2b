@@ -1,0 +1,10 @@
+{{- /* Thong tin chu quan theo D.4 ND 248/2026. Dia chi cu tru va ma so thue chi hien khi chu da dien trong hugo.toml [params.chuQuan]. */ -}}
+{{- with site.Params.chuQuan -}}
+<ul>
+  <li>Chủ quản: {{ .ten }} (cá nhân kinh doanh)</li>
+  {{- with .diaChi }}<li>Địa chỉ cư trú: {{ . }}</li>{{ end }}
+  {{- with .maSoThue }}<li>Mã số thuế cá nhân: {{ . }}</li>{{ end }}
+  <li>Email: <a href="mailto:{{ .email }}">{{ .email }}</a></li>
+  <li>Website: aiprofreelancer.com</li>
+</ul>
+{{- end -}}

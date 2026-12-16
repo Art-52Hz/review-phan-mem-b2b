@@ -22,6 +22,13 @@ enableRobotsTXT = true
   uetTagID = "343288254"
   googleSiteVerification = "6zx8ayAQl6MTjYDpIFX7IkNt-IvRhtmUyGGvFeiFVpI"
 
+  # Chu quan website (ND 248/2026 D.4), hien o chan trang va trang chinh sach. diaChi + maSoThue: CHI chu dien, se cong khai.
+  [params.chuQuan]
+    ten = "Phạm Quang Tùng"
+    email = "contact@aiprofreelancer.com"
+    diaChi = ""
+    maSoThue = ""
+
   [params.label]
     text = "AI Pro Freelancer"
     icon = "/images/logo-mark.svg"

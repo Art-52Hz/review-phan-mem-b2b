@@ -30,6 +30,22 @@
       <a href="{{ "contact/" | relURL }}">Contact</a>
     </nav>
   </div>
+  <nav class="sf-vn" lang="vi" aria-label="Chính sách (tiếng Việt)">
+    <h2>Chính sách mua hàng</h2>
+    <p>
+      <a href="{{ "dieu-khoan-giao-dich/" | relURL }}">Điều kiện giao dịch</a>
+      <a href="{{ "chinh-sach-bao-mat/" | relURL }}">Bảo mật</a>
+      <a href="{{ "giai-quyet-khieu-nai/" | relURL }}">Giải quyết khiếu nại</a>
+      <a href="{{ "chinh-sach-gia/" | relURL }}">Giá</a>
+      <a href="{{ "phuong-thuc-thanh-toan/" | relURL }}">Thanh toán</a>
+      <a href="{{ "dieu-kien-cung-cap-dich-vu/" | relURL }}">Điều kiện cung cấp</a>
+      <a href="{{ "chinh-sach-doi-tra/" | relURL }}">Đổi trả, hoàn tiền</a>
+      <a href="{{ "chinh-sach-van-chuyen/" | relURL }}">Giao hàng</a>
+    </p>
+    {{- with site.Params.chuQuan }}
+    <p>Chủ quản: {{ .ten }}{{ with .diaChi }} · Địa chỉ: {{ . }}{{ end }}{{ with .maSoThue }} · Mã số thuế: {{ . }}{{ end }} · Email: {{ .email }}</p>
+    {{- end }}
+  </nav>
   <div class="sf-bottom">
     <span>&copy; {{ now.Year }} {{ site.Title }}. Some links are affiliate links; we may earn a commission at no extra cost to you.</span>
     <span class="sf-legal"><a href="{{ "privacy-policy/" | relURL }}">Privacy</a> · <a href="{{ "terms/" | relURL }}">Terms</a> · Built with <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">Hugo PaperMod</a></span>
