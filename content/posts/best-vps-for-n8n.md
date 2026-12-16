@@ -132,6 +132,8 @@ Common mistakes:
 
 Once the server is up, import ready-made client workflows instead of building from scratch. The [Freelancer Client Pack for n8n](/store/) ($19 one-time) covers lead scoring, quotes and invoice reminders.
 
+Already running AI steps? OpenAI retires `gpt-4o`, `gpt-4.1` and `whisper-1` from January 2027. Our free scanner [finds them in your n8n workflows](/posts/n8n-openai-model-shutdown/).
+
 ## Questions n8n users ask
 
 These short answers address recurring public questions about 2 GB VPS failures, queue-mode costs and hosting the database beside n8n: [2 GB server install killed](https://www.reddit.com/r/n8n/comments/1u4k7ar/which_is_the_best_server_to_deploy_n8n_workflow_on/), [queue mode and extra costs](https://www.reddit.com/r/n8n/comments/1qkw9xz/do_i_need_to_pay_additional_costs_for_selfhosted/) and [n8n with Postgres on one VPS](https://www.reddit.com/r/n8n/comments/1jcvfxb).
