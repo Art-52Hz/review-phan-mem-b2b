@@ -1,7 +1,7 @@
 ---
 title: "Store: Freelancer Client Pack for n8n"
 date: 2026-12-07
-lastmod: 2026-12-15
+lastmod: 2026-12-16
 url: "/store/"
 draft: false
 description: "Freelancer Client Pack for n8n: three tested workflows for client enquiries, quotes and late-invoice reminders. $19 one-time, instant download."
@@ -16,9 +16,11 @@ We write about the tools freelancers pay for. This is the first thing we sell ou
 
 ## Freelancer Client Pack for n8n
 
-Three workflows you import into your own n8n, edit one settings block in each, and switch on. Tested end to end on self-hosted n8n 3.4.4 on December 7, 2026, with real form submissions and a test mailbox.
+Three workflows you import into your own n8n, edit one settings block in each, and switch on. Version 1.1 was tested end to end on self-hosted n8n 2.50.11 on December 15, 2026, with real form submissions and a test mailbox.
 
-**Sales are paused for a short time while we publish version 1.1.** Our own test on December 15 found that one refused email address could make the invoice workflow repeat reminders to other clients. It is fixed and passed the full test again. Want to know when it is back? Email contact@aiprofreelancer.com.
+{{< buy product="n8n-freelancer-pack" price="19" >}}
+
+**New in version 1.1:** if a mail server refuses one client's address, the invoice workflow still records the reminders it sent to everyone else, so nobody gets the same reminder twice. Bought version 1.0? Use "Already paid? Get your link again" above to download 1.1.
 
 ### What you get
 
