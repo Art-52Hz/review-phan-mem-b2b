@@ -33,8 +33,8 @@ The Black Friday 3-year price was $132.19 for Basic; today it is $33.10 more. Th
 ## AI voice
 
 {{< deals >}}
-{{% deal name="ElevenLabs" status="live" offer="Starter $1 for the first month, until Dec 15" checked="Dec 8, 2026" guide="/posts/elevenlabs-pricing-plans-explained/" %}}
-The Black Friday annual sale ended Dec 1. The pricing page now shows Starter at $1 for month one until December 15, then $6 per month (30,000 credits, commercial license, Instant Voice Cloning). Creator shows $11 for month one, then $22. Twelve Starter months come to $67 instead of $72.
+{{% deal name="ElevenLabs" status="live" offer="Starter $1 for the first month, until Dec 29" checked="Dec 16, 2026" guide="/posts/elevenlabs-pricing-plans-explained/" %}}
+The Black Friday annual sale ended Dec 1. The pricing page now shows Starter at $1 for month one until December 29, then $6 per month (30,000 credits, commercial license, Instant Voice Cloning). Creator shows $11 for month one, then $22. Twelve Starter months come to $67 instead of $72.
 
 **[Get ElevenLabs Starter for $1](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
 {{% /deal %}}

@@ -47,7 +47,7 @@ The table uses annual billing because ElevenLabs lists two months free on annual
 
 These are total cash costs across the stated term, not monthly averages. Monthly prices are $6 Starter, $22 Creator and $99 Pro. Until December 15, 2026 the first month is $1 on Starter and $11 on Creator, then the regular monthly price applies. Annual credits reset monthly rather than arriving as a full-year pool. Sources: [official annual and monthly prices, offer end date and credit rules](https://elevenlabs.io/pricing), checked December 10, 2026; [official annual credit allocation](https://elevenlabs.io/docs/overview/administration/billing), checked Nov 27, 2026.
 
-If you are still validating your voice and upload cadence, monthly billing has a smaller initial commitment. A $1 Starter first month (until December 15) is the cheapest way to time one real script before you commit to a year.
+If you are still validating your voice and upload cadence, monthly billing has a smaller initial commitment. A $1 Starter first month (until December 29) is the cheapest way to time one real script before you commit to a year.
 
 [Compare ElevenLabs plans for your channel](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
@@ -97,7 +97,7 @@ YouTube lists cloning your own voice for a voiceover or dub as an example that d
 
 ### What does Creator cost per year now that Black Friday is over?
 
-As of December 10, 2026, Creator is $220 billed yearly (about $18.33 a month) or $22 monthly, with the first month at $11 until December 15. At $220 a year, two years cost $440 and three cost $660 before taxes. Source: [official ElevenLabs pricing](https://elevenlabs.io/pricing), checked December 10, 2026.
+As of December 16, 2026, Creator is $220 billed yearly (about $18.33 a month) or $22 monthly, with the first month at $11. At $220 a year, two years cost $440 and three cost $660 before taxes. Source: [official ElevenLabs pricing](https://elevenlabs.io/pricing), checked December 16, 2026.
 
 For a broader plan and credit breakdown, read [ElevenLabs pricing explained](/posts/elevenlabs-pricing-plans-explained/). If you need to create a personal voice clone, see [Instant vs Professional Voice Cloning](/posts/elevenlabs-voice-cloning-explained/).
 

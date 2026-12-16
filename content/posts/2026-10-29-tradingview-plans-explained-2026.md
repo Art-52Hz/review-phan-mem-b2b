@@ -52,7 +52,7 @@ Annual plans are billed in advance, and subscriptions renew until cancelled. Tra
 
 ## TradingView Free vs Essential: what the first paid plan adds
 
-Going from Basic (free) to Essential at $12.95 per month billed annually changes four numbers:
+Going from Basic (free) to Essential at $12.95 per month billed annually changes these limits:
 
 | Limit | Basic (free) | Essential |
 |---|---:|---:|
@@ -109,7 +109,7 @@ Before you cancel or let a plan expire:
 - **You are learning charts, check markets occasionally, and have fewer than three active price alerts:** stay on Basic. Pay only after you can name a restriction that interrupts your regular routine.
 - **You follow a short list and need two charts side by side or around 20 price and technical alerts:** choose Essential. It is the lowest-cost paid fit for that workload at today's annual special price.
 - **Your alert condition needs multiple conditions, or you routinely need four charts and close to 100 alerts:** choose Plus. TradingView's [multi-condition alert guide](https://www.tradingview.com/support/solutions/43000761492-multi-condition-alerts/?aff_id=1173587), checked November 23, 2026, says the builder starts at Plus; verify that your script is supported before subscribing.
-- **You monitor many setups at once and actually use 8 charts, 25 indicators per chart or hundreds of alerts:** choose Premium. If the extra capacity would sit idle, Plus costs $839.40 less over 12 months at the current annual special prices.
+- **You monitor many setups at once and actually use 8 charts, 25 indicators per chart or hundreds of alerts:** choose Premium. If the extra capacity would sit idle, Plus costs $360 less in the first year ($359.40 instead of $719.40).
 - **You are a professional user:** check eligibility before choosing; TradingView says only Ultimate is available to professional users.
 
 For sale pricing and seasonal renewal comparisons, see our [TradingView Black Friday cost guide](/posts/tradingview-black-friday-2026/). If the use case is currency analysis, the [TradingView forex guide](/posts/tradingview-for-forex-traders/) covers the separate broker-feed and MT4/MT5 decision. For crypto charts, see [TradingView for crypto traders](/posts/tradingview-for-crypto-traders/).
