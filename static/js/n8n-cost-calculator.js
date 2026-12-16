@@ -1,12 +1,12 @@
 (function () {
-  // Prices checked 2026-12-03 on n8n.io/pricing and hostinger.com/vps-hosting.
+  // n8n.io/pricing checked 2026-12-03; hostinger.com/vps-hosting checked 2026-12-16.
   var CLOUD = [
     { name: "Starter", execs: 2500, annual: 20, monthly: 24 },
     { name: "Pro", execs: 10000, annual: 50, monthly: 60 }
   ];
   var VPS = {
     kvm1: { name: "Hostinger KVM 1", intro: 6.49, renew: 11.99 },
-    kvm2: { name: "Hostinger KVM 2", intro: 8.79, renew: 14.99 },
+    kvm2: { name: "Hostinger KVM 2", intro: 8.99, renew: 14.99 },
     kvm4: { name: "Hostinger KVM 4", intro: 12.99, renew: 28.99 }
   };
   var TERM = 24;

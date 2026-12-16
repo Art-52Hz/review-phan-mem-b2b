@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for Self-Hosted n8n (2026): RAM per Workflow, Queue Mode and Monthly Cost"
 date: 2026-10-30
-lastmod: 2026-12-09
+lastmod: 2026-12-16
 slug: "best-vps-for-n8n"
 summary: "Choose a VPS for n8n by memory, upfront payment, renewal and maintenance responsibility, with Hostinger and UltaHost compared."
 draft: false
@@ -16,7 +16,7 @@ cover:
   relative: false
 ---
 
-**For most self-hosters, Hostinger KVM 2 is the practical starting pick: it lists 2 vCPU and 8 GB RAM for $8.79/month equivalent, billed as $210.96 for 24 months. Choose KVM 1 for one light workflow, or KVM 4 when you will run a database and queue workers together.** There is no reliable RAM-per-workflow number: payload size, Code nodes and overlapping executions matter more than workflow count.
+**For most self-hosters, Hostinger KVM 2 is the practical starting pick: it lists 2 vCPU and 8 GB RAM for $8.99/month equivalent, billed as $215.76 for 24 months. Choose KVM 1 for one light workflow, or KVM 4 when you will run a database and queue workers together.** There is no reliable RAM-per-workflow number: payload size, Code nodes and overlapping executions matter more than workflow count.
 
 **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
 
@@ -25,11 +25,13 @@ cover:
 Based on official provider prices and n8n documentation checked November 30, 2026. This is a sizing and cost comparison, not a performance test.
 
 {{< picks title="Which one should you pick?" checked="Nov 30, 2026" >}}
-{{% pick rank="1" label="Best for daily production workflows" name="Hostinger KVM 2" price="$8.79/mo equivalent; $210.96 for 24 months" renew="$14.99/mo; $359.76 per 24 months" note="24-month term is paid upfront" %}}Choose this for a self-managed n8n instance with a local database and occasional overlapping jobs. It lists 2 vCPU and 8 GB RAM, while the smaller KVM 1 has one vCPU. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
+{{% pick rank="1" label="Best for daily production workflows" name="Hostinger KVM 2" price="$8.99/mo equivalent; $215.76 for 24 months" renew="$14.99/mo; $359.76 per 24 months" note="24-month term is paid upfront" %}}Choose this for a self-managed n8n instance with a local database and occasional overlapping jobs. It lists 2 vCPU and 8 GB RAM, while the smaller KVM 1 has one vCPU. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
 {{% pick label="Choose a lean first server" name="Hostinger KVM 1" price="$6.49/mo equivalent; $155.76 for 24 months" renew="$11.99/mo; $287.76 per 24 months" note="24-month term is paid upfront" %}}Pick this for one low-volume workflow that mostly calls external APIs and has little execution overlap. It lists 4 GB RAM but only one vCPU, so leave room for Linux and Docker. **[Start with Hostinger KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
 {{% pick label="Choose more room for a local queue stack" name="Hostinger KVM 4" price="$12.99/mo equivalent; $311.76 for 24 months" renew="$28.99/mo; $695.76 per 24 months" note="24-month term is paid upfront" %}}Choose it when monitoring shows that n8n, PostgreSQL, Redis and worker containers need more room on one VPS. Queue mode separates work into workers, but one machine still shares its CPU, RAM and failure risk. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
 {{% pick label="Choose managed-server support" name="UltaHost VPS Professional" price="$15.87/mo equivalent; $380.88 for 24 months" renew="$15.87/mo; $380.88 per 24 months" note="The provider lists a 2-year term and managed server" %}}Choose this only if you value a managed-server offer and confirm that its support covers your Docker and n8n tasks. It lists 3 CPU cores and 4 GB RAM. **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
 {{< /picks >}}
+
+*Hostinger KVM prices rechecked December 16, 2026.*
 
 ## Size memory by workload, not workflow count
 
@@ -59,7 +61,7 @@ The totals below show cash invoices, not a monthly average multiplied by elapsed
 | Plan | First 24-month invoice | Renewal at month 24 | Cash by month 12 | Cash by month 24 | Cash by month 36 |
 |---|---:|---:|---:|---:|---:|
 | Hostinger KVM 1, 1 vCPU / 4 GB | $155.76 ($6.49 x 24) | $287.76 ($11.99 x 24) | $155.76 | $155.76 | $443.52 |
-| Hostinger KVM 2, 2 vCPU / 8 GB | $210.96 ($8.79 x 24) | $359.76 ($14.99 x 24) | $210.96 | $210.96 | $570.72 |
+| Hostinger KVM 2, 2 vCPU / 8 GB | $215.76 ($8.99 x 24) | $359.76 ($14.99 x 24) | $215.76 | $215.76 | $575.52 |
 | Hostinger KVM 4, 4 vCPU / 16 GB | $311.76 ($12.99 x 24) | $695.76 ($28.99 x 24) | $311.76 | $311.76 | $1,007.52 |
 | UltaHost Professional, 3 cores / 4 GB | $380.88 ($15.87 x 24) | $380.88 ($15.87 x 24) | $380.88 | $380.88 | $761.76 |
 

@@ -1,7 +1,7 @@
 ---
 title: "Black Friday 2026 Deals for Freelancers: VPS, AI Voice and SEO Tools"
 date: 2026-11-23
-lastmod: 2026-12-11
+lastmod: 2026-12-16
 url: "/deals/"
 description: "Black Friday 2026 deals we track for freelancers: Hostinger and UltaHost VPS, ElevenLabs, TradingView, Murf, Mangools and Systeme.io. Sale status, real prices and renewal rates, each with the date we checked."
 summary: "Current Black Friday 2026 status for the VPS, AI voice, trading and SEO tools we cover, with the price you pay now and what it renews at."
@@ -18,8 +18,8 @@ Every deal below comes from the provider's own pricing page, with the date we la
 ## VPS hosting
 
 {{< deals >}}
-{{% deal name="Hostinger VPS" status="live" offer="KVM 1 $6.49/mo · KVM 2 $8.79/mo (24-month term)" checked="Nov 19, 2026" guide="/posts/hostinger-black-friday-vps-2026/" %}}
-KVM 1 is $155.76 upfront for 24 months and renews at $11.99/mo. KVM 2 (2 vCPU, 8 GB RAM) is $210.96 upfront and renews at $14.99/mo.
+{{% deal name="Hostinger VPS" status="live" offer="KVM 1 $6.49/mo · KVM 2 $8.99/mo (24-month term)" checked="Dec 16, 2026" guide="/posts/hostinger-black-friday-vps-2026/" %}}
+KVM 1 is $155.76 upfront for 24 months and renews at $11.99/mo. KVM 2 (2 vCPU, 8 GB RAM) is $215.76 upfront and renews at $14.99/mo.
 
 **[See Hostinger VPS deal](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
 {{% /deal %}}
@@ -48,8 +48,8 @@ No sale banner on the official Studio pricing page. Creator is $228 billed yearl
 ## Trading and SEO tools
 
 {{< deals >}}
-{{% deal name="TradingView" status="live" offer="Up to 80% off + 1 free month · Premium $252 for 13 months" checked="Nov 23, 2026" guide="/posts/tradingview-black-friday-2026/" %}}
-Black Friday prices for 13 months: Essential $126 (−30%), Plus $251 (−40%), Premium $252 (−70%), Ultimate $576 (−80%). The free month applies to purchases on the website, not the mobile apps. Sale countdown ends around November 28.
+{{% deal name="TradingView" status="ended" offer="Black Friday sale over · check the current price" checked="Nov 23, 2026" guide="/posts/tradingview-black-friday-2026/" %}}
+The sale countdown was set to end around November 28. For reference, the 13-month sale prices were Essential $126, Plus $251, Premium $252 and Ultimate $576.
 
 **[See TradingView plans](https://www.tradingview.com/?aff_id=1173587)**
 {{% /deal %}}

@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for AI Agents (2026): RAM, Docker and Monthly Cost"
 date: 2026-10-30
-lastmod: 2026-12-05
+lastmod: 2026-12-16
 slug: "best-vps-for-ai-agents"
 summary: "Pick a VPS for an API-based agent by its full Docker stack and renewal bill: Hostinger KVM 2 for 4 GB+ workloads, or UltaHost Professional for managed support."
 description: "Compare VPS RAM, Docker fit and 12, 24 and 36-month costs for AI agents, including prepaid terms and renewal rates for Hostinger and UltaHost."
@@ -29,9 +29,9 @@ Based on official plan pages checked November 27, 2026. Costs below are arithmet
 | Plan | Current rate and term | Renewal | Resources | Practical fit |
 |---|---|---|---|---|
 | Hostinger KVM 1 | $6.49/mo, 24 months paid upfront ($155.76) | $11.99/mo for 24 months | 1 vCPU, 4 GB RAM, 50 GB NVMe | One light API bot without n8n Assistant sandbox |
-| Hostinger KVM 2 | $8.79/mo, 24 months paid upfront ($210.96) | $14.99/mo for 24 months | 2 vCPU, 8 GB RAM, 100 GB NVMe | Docker agent plus database and companion services |
-| UltaHost VPS Basic | $4.69/mo, 24 months; renews at $5.52/mo | $5.52/mo for 24 months | 1 CPU, 1 GB RAM, 30 GB NVMe | Tiny bot only; too little memory for the n8n Assistant requirement |
-| UltaHost VPS Professional | $13.49/mo, 24 months; renews at $15.87/mo | $15.87/mo for 24 months | 3 CPU, 4 GB RAM, 75 GB NVMe | 4-GB baseline when managed-server support is a priority |
+| Hostinger KVM 2 | $8.99/mo, 24 months paid upfront ($215.76) | $14.99/mo for 24 months | 2 vCPU, 8 GB RAM, 100 GB NVMe | Docker agent plus database and companion services |
+| UltaHost VPS Basic | $5.52/mo, 24 months; renews at $5.52/mo | $5.52/mo for 24 months | 1 CPU, 1 GB RAM, 30 GB NVMe | Tiny bot only; too little memory for the n8n Assistant requirement |
+| UltaHost VPS Professional | $15.87/mo, 24 months; renews at $15.87/mo | $15.87/mo for 24 months | 3 CPU, 4 GB RAM, 75 GB NVMe | 4-GB baseline when managed-server support is a priority |
 
 Sources: [Hostinger VPS plan prices and specifications](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 27, 2026; [UltaHost VPS plan prices and specifications](https://ultahost.com/vps-hosting#art52hz), checked November 27, 2026; [n8n Docker Compose requirements](https://docs.n8n.io/hosting/installation/server-setups/docker-compose/), checked November 27, 2026. Hostinger says its 24-month total is paid upfront. The UltaHost cards show a 2-year renewal price; this comparison treats the current card rate as the initial 24-month rate and the stated renewal rate as applying after it.
 
@@ -42,22 +42,24 @@ The table estimates service cost from the advertised monthly equivalent. For mon
 | Plan | 12 months of service | 24 months | 36 months, including 12 renewal months | Minimum initial term shown |
 |---|---:|---:|---:|---|
 | Hostinger KVM 1 | $77.88 | $155.76 | $299.64 | $155.76 upfront |
-| Hostinger KVM 2 | $105.48 | $210.96 | $390.84 | $210.96 upfront |
-| UltaHost VPS Basic | $56.28 | $112.56 | $178.80 | $112.56 on the 2-year setting |
-| UltaHost VPS Professional | $161.88 | $323.76 | $514.20 | $323.76 on the 2-year setting |
+| Hostinger KVM 2 | $107.88 | $215.76 | $395.64 | $215.76 upfront |
+| UltaHost VPS Basic | $66.24 | $132.49 | $198.73 | $132.49 on the 2-year setting |
+| UltaHost VPS Professional | $190.44 | $380.89 | $571.33 | $380.89 on the 2-year setting |
 
 Formula: initial monthly rate x up to 24 months, then renewal monthly rate x months after month 24. Prices are server hosting only. The compared pages do not list a paid Docker license or other mandatory add-on, so neither is added; model API usage, domain, optional control panel, tax and separately purchased backups are excluded. Hostinger lists weekly backups as included; verify the selected UltaHost backup and management scope at checkout. A quote can change with term, region or currency.
 
-**Cost check:** Hostinger KVM 2's current 24-month total is $210.96, then $359.76 for a further 24 months at renewal ($14.99 x 24), for $570.72 across 48 months. UltaHost Professional's 24-month total is $323.76, then $380.88 for the next 24 months ($15.87 x 24), for $704.64 across 48 months. The listed monthly renewal rate matters more than a large first-term discount if you plan to keep the agent running.
+**Cost check:** Hostinger KVM 2's current 24-month total is $215.76, then $359.76 for a further 24 months at renewal ($14.99 x 24), for $575.52 across 48 months. UltaHost Professional's 24-month total is $380.89, then $380.88 for the next 24 months ($15.87 x 24), for $761.77 across 48 months. The listed monthly renewal rate matters more than a large first-term discount if you plan to keep the agent running.
 
 ## Which one should you pick?
 
 {{< picks title="Which one should you pick?" checked="Nov 27, 2026" >}}
-{{% pick rank="1" label="Best for a Docker agent stack" name="Hostinger KVM 2" price="$8.79/mo for 24 months" renew="$14.99/mo" note="The 24-month term is paid upfront" %}}Choose it for an API-based agent with n8n Assistant sandbox, a database and other containers: its listed 2 vCPU and 8 GB RAM exceed n8n's published 2-vCPU, 4-GB baseline. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
+{{% pick rank="1" label="Best for a Docker agent stack" name="Hostinger KVM 2" price="$8.99/mo for 24 months" renew="$14.99/mo" note="The 24-month term is paid upfront" %}}Choose it for an API-based agent with n8n Assistant sandbox, a database and other containers: its listed 2 vCPU and 8 GB RAM exceed n8n's published 2-vCPU, 4-GB baseline. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
 {{% pick label="Choose a lean single bot" name="Hostinger KVM 1" price="$6.49/mo for 24 months" renew="$11.99/mo" note="Budget for $155.76 upfront" %}}Pick it when the agent calls a remote model API, runs alone and its own software requirements fit 1 vCPU and 4 GB RAM. It does not meet the cited full n8n Assistant Compose baseline. **[Start with Hostinger KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
-{{% pick label="Choose a managed 4-GB server" name="UltaHost VPS Professional" price="$13.49/mo for 24 months" renew="$15.87/mo" note="Confirm the support scope for your stack" %}}Choose it if 3 CPU cores and 4 GB RAM fit your agent and you value the provider's advertised server management; get the exact Docker, database and recovery tasks confirmed before purchase. **[Start with UltaHost VPS](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
+{{% pick label="Choose a managed 4-GB server" name="UltaHost VPS Professional" price="$15.87/mo for 24 months" renew="$15.87/mo" note="Confirm the support scope for your stack" %}}Choose it if 3 CPU cores and 4 GB RAM fit your agent and you value the provider's advertised server management; get the exact Docker, database and recovery tasks confirmed before purchase. **[Start with UltaHost VPS](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
 {{% pick label="Choose local model inference" name="A GPU or larger-memory server" price="Depends on model and hardware" renew="Check provider quote" note="These plans are not local-inference recommendations" %}}Do not buy one of these general-purpose plans for local model inference without first matching the model's RAM, accelerator and runtime requirements. Read our [Ollama VPS guide](/posts/best-vps-for-ollama/) before pricing that workload.{{% /pick %}}
 {{< /picks >}}
+
+*Hostinger KVM prices rechecked December 16, 2026.*
 
 ## Size the workload, not the word "AI"
 
@@ -86,7 +88,7 @@ A popular "assistant that never sleeps" setup combines Claude (or another model 
 That gives three practical sizes:
 
 - **Hermes Agent alone, plus Tailscale:** Hostinger KVM 1 (1 vCPU, 4 GB RAM) at $6.49/mo for 24 months ($155.76 upfront, renews at $11.99/mo) leaves room above the "$5 VPS" class the Hermes docs mention.
-- **Hermes Agent plus n8n with the Assistant sandbox:** Hostinger KVM 2 (2 vCPU, 8 GB RAM) at $8.79/mo for 24 months ($210.96 upfront, renews at $14.99/mo) is the smallest Hostinger plan that clears n8n's 2-vCPU, 4-GB figure with memory to spare.
+- **Hermes Agent plus n8n with the Assistant sandbox:** Hostinger KVM 2 (2 vCPU, 8 GB RAM) at $8.99/mo for 24 months ($215.76 upfront, renews at $14.99/mo) is the smallest Hostinger plan that clears n8n's 2-vCPU, 4-GB figure with memory to spare.
 - **Everything above plus a database, a browser worker or several agents:** Hostinger KVM 4 (4 vCPU, 16 GB RAM) at $12.99/mo for 24 months ($311.76 upfront, renews at $28.99/mo).
 
 **[Compare Hostinger KVM plans for an agent stack](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO "affiliate")**

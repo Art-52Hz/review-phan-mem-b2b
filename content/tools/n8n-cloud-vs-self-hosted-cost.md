@@ -13,9 +13,9 @@ Type your monthly workflow executions and the calculator picks the n8n Cloud pla
 
 n8n Cloud charges by workflow executions, not by steps or users. Starter covers 2,500 executions a month for EUR 20 billed annually (EUR 24 monthly); Pro covers 10,000 for EUR 50 annually (EUR 60 monthly). At the ECB rate of 1.0856 on December 2, 2026, two years of Starter on annual billing is about $521, and two years of Pro is about $1,303.
 
-Self-hosted n8n Community Edition has no licence fee, so the server is the bill. Hostinger KVM 1 is $155.76 for 24 months and KVM 2 is $210.96 for 24 months, both paid upfront. In the third year they renew at $11.99 and $14.99 a month, which is why the 36-month view costs more per month than the 24-month view.
+Self-hosted n8n Community Edition has no licence fee, so the server is the bill. Hostinger KVM 1 is $155.76 for 24 months and KVM 2 is $215.76 for 24 months, both paid upfront. In the third year they renew at $11.99 and $14.99 a month, which is why the 36-month view costs more per month than the 24-month view.
 
-The gap closes once you put a price on your time. One hour a month at $25 adds $600 over 24 months. With that, KVM 2 comes to about $811, still below Pro but above Starter. If you run fewer than 2,500 executions and do not enjoy server work, Starter is the honest answer. Past 10,000 executions there is no listed Cloud plan to compare: n8n shows Business as self-hosted only and Enterprise as contact sales.
+The gap closes once you put a price on your time. One hour a month at $25 adds $600 over 24 months. With that, KVM 2 comes to about $816, still below Pro but above Starter. If you run fewer than 2,500 executions and do not enjoy server work, Starter is the honest answer. Past 10,000 executions there is no listed Cloud plan to compare: n8n shows Business as self-hosted only and Enterprise as contact sales.
 
 ## What the calculator leaves out
 
@@ -26,4 +26,4 @@ The gap closes once you put a price on your time. One hour a month at $25 adds $
 
 ## How we checked
 
-Prices were read from [n8n's pricing page](https://n8n.io/pricing/) (annual and monthly toggles) and [Hostinger's VPS page](https://www.hostinger.com/vps-hosting) on December 3, 2026. The EUR/USD rate is the ECB reference rate for December 2, 2026; change it in the calculator if yours differs. For other providers and terms, use the [VPS cost calculator](/tools/vps-cost-calculator/).
+Prices were read from [n8n's pricing page](https://n8n.io/pricing/) (annual and monthly toggles) and [Hostinger's VPS page](https://www.hostinger.com/vps-hosting) on December 16, 2026. The EUR/USD rate is the ECB reference rate for December 2, 2026; change it in the calculator if yours differs. For other providers and terms, use the [VPS cost calculator](/tools/vps-cost-calculator/).

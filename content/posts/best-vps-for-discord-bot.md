@@ -1,7 +1,7 @@
 ---
 title: "Best Cheap VPS for a Discord or Telegram Bot (2026): RAM, Uptime and Monthly Cost"
 date: 2026-11-10
-lastmod: 2026-11-28
+lastmod: 2026-12-16
 slug: "best-vps-for-discord-bot"
 summary: "Hostinger KVM 1 is the cheapest sensible always-on home for a Discord or Telegram bot. Compare UltaHost, Black Friday upfront costs, renewals and the specs a bot really needs."
 description: "Compare cheap VPS plans for a Discord or Telegram bot: Hostinger vs UltaHost RAM, upfront Black Friday cost, renewal prices and a 24/7 setup checklist."
@@ -25,10 +25,12 @@ For one small bot with no local database, Basic costs $43.17 less upfront than H
 {{% pick label="Best for one bot plus a database" name="Hostinger KVM 1" price="$155.76 / 24 months" renew="$11.99/mo, billed for another 24 months" note="4 GB RAM and weekly backups" %}}
 Pick this if Postgres, Redis or a second service will share the machine. **[See Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
 {{% /pick %}}
-{{% pick label="Best for several services" name="Hostinger KVM 2" price="$210.96 / 24 months" renew="$14.99/mo, billed for another 24 months" note="8 GB RAM" %}}
+{{% pick label="Best for several services" name="Hostinger KVM 2" price="$215.76 / 24 months" renew="$14.99/mo, billed for another 24 months" note="8 GB RAM" %}}
 Choose it when your bot also needs a dashboard, cache or other apps on the same VPS. **[Start with Hostinger KVM 2](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
 {{% /pick %}}
 {{< /picks >}}
+
+*Hostinger KVM prices rechecked December 16, 2026.*
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [disclosure](/affiliate-disclosure/).
 
@@ -52,7 +54,7 @@ These are the actual public offer totals, not monthly prices multiplied by a gue
 | Provider and plan | 12-month horizon: cash billed | 24-month total | 36-month total and billing detail |
 |---|---:|---:|---|
 | Hostinger KVM 1 | $155.76 for 24 months | $155.76 | $443.52 cash by month 36: $155.76 offer plus $287.76 renewal for a new 24-month term; 12 months remain prepaid |
-| Hostinger KVM 2 | $210.96 for 24 months | $210.96 | $570.72 cash by month 36: $210.96 offer plus $359.76 renewal for a new 24-month term; 12 months remain prepaid |
+| Hostinger KVM 2 | $215.76 for 24 months | $215.76 | $575.52 cash by month 36: $215.76 offer plus $359.76 renewal for a new 24-month term; 12 months remain prepaid |
 | UltaHost VPS Basic | $112.59 for 24 months | $112.59 | $132.19 for a 36-month Black Friday term; no renewal falls within those 36 months |
 | UltaHost VPS Business | $199.49 for 24 months | $199.49 | $231.49 for a 36-month Black Friday term; no renewal falls within those 36 months |
 

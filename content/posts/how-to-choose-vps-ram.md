@@ -1,7 +1,7 @@
 ---
 title: "How Much VPS RAM Do You Need (2026): Sizing by App with Real Plan Prices"
 date: 2026-11-05
-lastmod: 2026-11-27
+lastmod: 2026-12-16
 slug: "how-to-choose-vps-ram"
 summary: "Choose VPS RAM around your app, database and overlapping jobs. Compare Hostinger plans with UltaHost and check memory before upgrading."
 description: "Choose VPS RAM for WordPress, Docker, n8n and databases. Compare Hostinger prices, renewal costs and practical checks before buying more memory."
@@ -34,7 +34,7 @@ Both providers display monthly-equivalent rates on 24-month terms paid upfront. 
 | UltaHost VPS Business | 2 GB / 2 cores | $199.44 ($8.31 x 24) | $234.72 ($9.78 x 24) | $199.44 | $199.44 | $434.16 |
 | UltaHost VPS Professional | 4 GB / 3 cores | $323.76 ($13.49 x 24) | $380.88 ($15.87 x 24) | $323.76 | $323.76 | $704.64 |
 | Hostinger KVM 1 | 4 GB / 1 vCPU | $155.76 ($6.49 x 24) | $287.76 ($11.99 x 24) | $155.76 | $155.76 | $443.52 |
-| Hostinger KVM 2 | 8 GB / 2 vCPU | $210.96 ($8.79 x 24) | $359.76 ($14.99 x 24) | $210.96 | $210.96 | $570.72 |
+| Hostinger KVM 2 | 8 GB / 2 vCPU | $215.76 ($8.99 x 24) | $359.76 ($14.99 x 24) | $215.76 | $215.76 | $575.52 |
 | Hostinger KVM 4 | 16 GB / 4 vCPU | $311.76 ($12.99 x 24) | $695.76 ($28.99 x 24) | $311.76 | $311.76 | $1,007.52 |
 
 Sources: [Hostinger VPS plan prices, resources and billing terms](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 27, 2026; [UltaHost VPS plan prices, resources and billing terms](https://ultahost.com/vps-hosting#art52hz), checked November 27, 2026. The 36-month cash total includes the full 24-month renewal invoice even though 12 months of that renewed term remain unused at month 36. Taxes and checkout changes are excluded.
