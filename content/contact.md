@@ -2,6 +2,7 @@
 title: "Contact"
 date: 2026-05-27
 lastmod: 2026-11-23
+description: "Contact AI Pro Freelancer about a price correction, a guide, the n8n Freelancer Client Pack or a partnership."
 url: "/contact/"
 ShowToc: false
 ShowReadingTime: false

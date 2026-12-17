@@ -2,6 +2,7 @@
 title: "Affiliate Disclosure"
 date: 2026-05-27
 lastmod: 2026-10-03
+description: "How affiliate links on aiprofreelancer.com work and how commissions relate to what we recommend."
 url: "/affiliate-disclosure/"
 ShowToc: false
 ShowReadingTime: false

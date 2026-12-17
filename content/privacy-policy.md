@@ -2,6 +2,7 @@
 title: "Privacy Policy"
 date: 2026-05-27
 lastmod: 2026-12-16
+description: "How aiprofreelancer.com handles analytics, cookies, affiliate links and your data requests."
 url: "/privacy-policy/"
 ShowToc: false
 ShowReadingTime: false

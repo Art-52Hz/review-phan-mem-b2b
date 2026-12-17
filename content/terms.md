@@ -2,6 +2,7 @@
 title: "Terms of Service"
 date: 2026-05-27
 lastmod: 2026-12-16
+description: "Terms of service for aiprofreelancer.com: how you may use our guides, calculators and downloads."
 url: "/terms/"
 ShowToc: false
 ShowReadingTime: false

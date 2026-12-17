@@ -3,7 +3,7 @@ title: "Black Friday 2026 Deals for Freelancers: VPS, AI Voice and SEO Tools"
 date: 2026-11-23
 lastmod: 2026-12-16
 url: "/deals/"
-description: "Black Friday 2026 deals we track for freelancers: Hostinger and UltaHost VPS, ElevenLabs, TradingView, Murf, Mangools and Systeme.io. Sale status, real prices and renewal rates, each with the date we checked."
+description: "Sale status, real prices and renewal rates for Hostinger, UltaHost, ElevenLabs, TradingView, Murf, Mangools and Systeme.io, with the date we checked."
 summary: "Current Black Friday 2026 status for the VPS, AI voice, trading and SEO tools we cover, with the price you pay now and what it renews at."
 ShowToc: false
 ShowReadingTime: false
