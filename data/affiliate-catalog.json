@@ -554,6 +554,37 @@
         "note": "Cellxpert partner account 37743 approved 02/12/2026 (email landed in spam). CPA by country: $10 in listed lower-tier countries, $75 shown as the higher tier; sub-affiliate $5. One account covers Kamatera and VPSServer brands. Cookie length not shown.",
         "captured_at": "2026-12-02"
       }
+    },
+    {
+      "cookie_days": 30,
+      "intent": "comparison",
+      "source_url": "https://www.make.com/en/pricing",
+      "referral_url": "https://www.make.com/en/register?pc=aiprofreelancer",
+      "label": "Make",
+      "offer_id": "make-core",
+      "program_id": "make",
+      "commission": {
+        "value": "35",
+        "kind": "percent",
+        "currency": null
+      },
+      "status": "account_link_verified",
+      "keywords": [
+        "make vs n8n",
+        "make vs zapier",
+        "n8n alternatives"
+      ],
+      "evidence": {
+        "source_url": "https://eu1.make.com/user/affiliate",
+        "note": "Joined 17/12/2026 (instant). 35% of the first 12 payments, 12 months. Payout via Wise from $100 and 3 paying users. Terms: no keyword ads or metadata bidding on Make, no coupon-site use, no spam, privacy policy required.",
+        "captured_at": "2026-12-17"
+      },
+      "subid_parameter": "",
+      "subid_documentation": {
+        "source_url": "https://help.make.com/affiliate-program",
+        "checked_at": "2026-12-17",
+        "note": "affiliateSource parameter exists; left blank until tested."
+      }
     }
   ]
 }

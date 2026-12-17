@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for Self-Hosted n8n (2026): RAM per Workflow, Queue Mode and Monthly Cost"
 date: 2026-10-30
-lastmod: 2026-12-16
+lastmod: 2026-12-17
 slug: "best-vps-for-n8n"
 summary: "Choose a VPS for n8n by memory, upfront payment, renewal and maintenance responsibility, with Hostinger and UltaHost compared."
 draft: false
@@ -77,7 +77,7 @@ Once n8n is running, the first useful thing for most freelancers is client admin
 
 ## n8n vs Make vs Zapier: what one client workflow costs
 
-The three tools count usage differently, so the same workflow can cost very different amounts. Checked December 9, 2026, on each vendor's pricing and help pages:
+The three tools count usage differently, so the same workflow can cost very different amounts. Checked December 9, 2026, on each vendor's pricing and help pages (Make prices checked December 17):
 
 - **Zapier** bills tasks. A task is a successfully completed action; triggers, polling, filters and failed actions are not counted.
 - **Make** bills credits. Its operations help page counts one run of each module, and one check by a trigger module, so a trigger that polls every 5 minutes makes about 8,640 checks in a 30-day month even when nothing new arrives. An instant (webhook) trigger avoids that.
@@ -89,16 +89,16 @@ Take one typical client workflow: a lead form triggers it, then four steps run (
 | Platform | What 500 leads use | Fits in | Price checked Dec 9, 2026 |
 |---|---|---|---|
 | Zapier | 2,000 tasks (4 actions x 500) | More than Professional's 750 tasks | Professional is $19.99/mo billed annually for 750 tasks; 2,000 tasks needs a higher task tier |
-| Make | About 2,500 credits (5 modules x 500), plus about 8,640 checks if the trigger polls every 5 minutes | Depends on the plan's credit allowance | Make's pricing page did not show plan prices to our fetch; check the live page |
+| Make | About 2,500 credits (5 modules x 500), plus about 8,640 checks if the trigger polls every 5 minutes | Core (10,000 credits) with a webhook trigger; polling every 5 minutes goes over it | Core is $10.59/mo, or $9/mo billed annually, for 10,000 credits (checked Dec 17) |
 | n8n Cloud | 500 executions | Starter (2,500 executions) | EUR 20/mo billed annually |
 | n8n self-hosted | No per-run count | Any VPS with enough RAM | Hostinger n8n VM 1: $4.99/mo for 24 months, renews at $9.99/mo |
 
-Now repeat it for five clients. Zapier and Make usage rises with every lead and every client, so you move up their tiers. On n8n Cloud, five clients at 500 leads each use exactly the 2,500 executions in Starter. A self-hosted VPS bill stays the same until the server itself runs short of RAM or CPU.
+Now repeat it for five clients. Zapier and Make usage rises with every lead and every client, so you move up their tiers. On Make, five clients at 500 leads each need about 12,500 credits, which is past Core's 10,000. On n8n Cloud, five clients at 500 leads each use exactly the 2,500 executions in Starter. A self-hosted VPS bill stays the same until the server itself runs short of RAM or CPU.
 
 Which one to choose:
 
 - **Zapier** when the client will edit the automation themselves and volume is low.
-- **Make** when you want visual scenarios and no server, and you use instant triggers to save credits.
+- **Make** when you want visual scenarios and no server, and you use instant triggers to save credits. For one client at this volume, Core is enough. New accounts opened through our link get one month of Core with 10,000 credits free, according to Make's affiliate dashboard on December 17, 2026. **[Try Make Core free for a month](https://www.make.com/en/register?pc=aiprofreelancer "affiliate")**
 - **n8n Cloud** when you want per-run billing without maintaining a server.
 - **Self-hosted n8n** when you run many workflows for several clients, or client data should stay on a server you control. Read the client-work license note above first.
 

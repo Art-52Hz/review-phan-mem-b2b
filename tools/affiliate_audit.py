@@ -79,6 +79,8 @@ def audit(build, catalog):
                  link.get('data-affiliate') == 'true') and
                 (key[1] != 'www.hostinger.com' or 'referralcode' in query_keys or
                  link.get('data-affiliate') == 'true') and
+                (key[1] != 'www.make.com' or 'pc' in query_keys or
+                 link.get('data-affiliate') == 'true') and
                 (key[1] != 'systeme.io' or 'sa' in query_keys or
                  link.get('data-affiliate') == 'true') and
                 (key[1] != 'www.tradingview.com' or 'aff_id' in query_keys or

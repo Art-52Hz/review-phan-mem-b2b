@@ -18,7 +18,7 @@ cover:
 
 **Most freelance admin is the same three jobs: answering new enquiries, sending quotes and chasing unpaid invoices. All three fit in n8n with one form or one schedule each, and no paid apps beyond the email account you already have.** This guide shows how each workflow works, the rules behind it and the real emails it sent in our tests (n8n 3.4.4 on December 7, 2026; version 1.1 of the pack on n8n 2.50.11 and 3.6.4 on December 15 and 16). You can build them yourself from the logic below, or get our ready-to-import versions in the [Freelancer Client Pack for n8n](/store/) ($19 one-time, price checked December 7, 2026).
 
-*Disclosure: the pack is our own product, and the VPS guide linked below contains affiliate links. [Read our disclosure](/affiliate-disclosure/).*
+*Disclosure: the pack is our own product, and the VPS guide and the Make link below are affiliate links or contain them. [Read our disclosure](/affiliate-disclosure/).*
 
 ## Why n8n for client admin
 
@@ -98,4 +98,4 @@ The [Freelancer Client Pack](/store/) saves that afternoon: three importable JSO
 
 **How much server do I need?** These three workflows are light. A 2 GB RAM VPS is enough; see [our n8n VPS comparison](/posts/best-vps-for-n8n/) for current prices.
 
-**Is self-hosting cheaper than Zapier or Make for this?** Usually, once you run these workflows for several clients. Zapier bills every action and Make bills every module run, while self-hosted n8n has no per-run fee. See the [n8n vs Make vs Zapier cost example](/posts/best-vps-for-n8n/#n8n-vs-make-vs-zapier-what-one-client-workflow-costs) and the [15-minute Hostinger setup](/posts/best-vps-for-n8n/#how-to-set-up-n8n-on-a-hostinger-vps-in-15-minutes).
+**Is self-hosting cheaper than Zapier or Make for this?** Usually, once you run these workflows for several clients. Zapier bills every action and Make bills every module run, while self-hosted n8n has no per-run fee. For one client and no server to look after, [Make](https://www.make.com/en/register?pc=aiprofreelancer "affiliate") can still be the simpler choice. See the [n8n vs Make vs Zapier cost example](/posts/best-vps-for-n8n/#n8n-vs-make-vs-zapier-what-one-client-workflow-costs) and the [15-minute Hostinger setup](/posts/best-vps-for-n8n/#how-to-set-up-n8n-on-a-hostinger-vps-in-15-minutes).
