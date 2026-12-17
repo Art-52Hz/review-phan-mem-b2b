@@ -1,5 +1,5 @@
 ---
-title: "Free Cost Calculators and Tools for Freelancers"
+title: "Free Calculators for Freelancers"
 description: "Free tools for freelancers: ElevenLabs credit calculator, freelance rate calculator, VPS cost calculator, n8n Cloud vs self-hosted cost and n8n Watchdog."
 ---
 
