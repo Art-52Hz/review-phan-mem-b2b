@@ -72,4 +72,4 @@ The free plan covers 3 funnels and 2,000 contacts. Startup ($17/mo) raises that 
 - **Pick the shortest term you're sure about.** A bigger discount on 48 months is no bargain if you move in a year.
 - **Screenshot the price page with the date.** It's your proof if the invoice doesn't match.
 
-Not sure which VPS fits? Start with our [Hostinger vs UltaHost Black Friday comparison](/posts/black-friday-vps-deals-2026/).
+Not sure which VPS fits? Start with our [Hostinger vs UltaHost VPS comparison](/posts/ultahost-vs-hostinger-vps-2026/).

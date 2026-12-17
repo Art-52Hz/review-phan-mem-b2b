@@ -1,7 +1,7 @@
 ---
 title: "DMCA Ignored Hosting (2026): What Providers Actually Promise"
 date: 2026-06-29
-lastmod: 2026-12-06
+lastmod: 2026-12-17
 slug: "dmca-ignored-hosting-2026"
 draft: false
 description: "Evaluate DMCA ignored hosting claims against actual provider policies. Check complaint handling, content permissions, backups and migration before buying."
@@ -37,22 +37,22 @@ For your shortlist, write one acceptance condition: "I need to know whether a co
 
 ## Total real cost: usage budget versus cash paid
 
-The UltaHost **VPS Basic** card now shows **$4.69/month, billed $112.59 every 2 years**, renewing at **$5.52/month for another 2 years**. On November 15 the same card showed $5.52/month for the first term too, so the first-term discount is newer than the renewal rate; budget on the renewal. It lists 1 CPU core, 1 GB RAM and 30 GB NVMe. Hestia/CyberPanel are free panel options. Source: [UltaHost VPS pricing and panel options](https://ultahost.com/vps-hosting#art52hz), checked December 6, 2026.
+The UltaHost **VPS Basic** card shows **$5.52/month, billed $132.49 every 2 years**, renewing at **$5.52/month for another 2 years**. The lower first-term price we saw in early December has ended. It lists 1 CPU core, 1 GB RAM and 30 GB NVMe. Hestia/CyberPanel are free panel options. Source: [UltaHost VPS pricing and panel options](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026.
 
-For comparison, Hostinger KVM 1 displays **$124.56 upfront for 24 months** ($5.19/month, shown with our referral code applied), then **$11.99/month for the same term**. It includes 4 GB RAM and 50 GB NVMe, so these are different configurations, not a performance-equivalent price contest. Source: [Hostinger VPS pricing and renewal terms](https://www.hostinger.com/pricing/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 6, 2026.
+For comparison, Hostinger KVM 1 displays **$124.56 upfront for 24 months** ($5.19/month, shown with our referral code applied), then **$11.99/month for the same term**. It includes 4 GB RAM and 50 GB NVMe, so these are different configurations, not a performance-equivalent price contest. Source: [Hostinger VPS pricing and renewal terms](https://www.hostinger.com/pricing/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 17, 2026.
 
 The following calculation uses UltaHost Basic, Linux and a free panel, retaining the same two-year billing cycle. It assumes an existing domain and no optional paid software. Mandatory paid add-ons shown for this configuration: none; panel license: $0. Taxes depend on the buyer and are excluded. Future renewals use today's published rate, not a guaranteed future invoice.
 
 | Planning horizon | Hosting allocated to months used | Required panel/add-ons | Cumulative hosting cash paid | Prepaid service left at horizon |
 |---|---|---|---|---|
-| 12 months | $112.59 / 2 = $56.30 | $0 | $112.59 initial payment | 12 months |
-| 24 months | $112.59 | $0 | $112.59 | None, immediately before renewal |
-| 36 months | $112.59 + 12 x $5.52 = $178.83 | $0 | $245.07 including renewal | 12 months |
-| 48 months | $112.59 + 24 x $5.52 = $245.07 | $0 | $245.07 | None, immediately before next renewal |
+| 12 months | $132.49 / 2 = $66.25 | $0 | $132.49 initial payment | 12 months |
+| 24 months | $132.49 | $0 | $132.49 | None, immediately before renewal |
+| 36 months | $132.49 + 12 x $5.52 = $198.73 | $0 | $264.97 including renewal | 12 months |
+| 48 months | $132.49 + 24 x $5.52 = $264.97 | $0 | $264.97 | None, immediately before next renewal |
 
-These are our calculations, not separate 12- or 36-month offers. **A one-year project using this two-year offer needs $112.59 of hosting cash, not $56.30.** Changing the billing term requires a new quote; do not carry the discounted rate into a monthly plan.
+These are our calculations, not separate 12- or 36-month offers. **A one-year project using this two-year offer needs $132.49 of hosting cash, not $66.25.** Changing the billing term requires a new quote; do not carry the two-year rate into a monthly plan.
 
-The comparable Hostinger two-term hosting calculation is $124.56 + (24 x $11.99) = **$412.32 over 48 months**, before tax and optional extras. The difference is $167.25, but buying the cheaper configuration only makes sense if its smaller memory and storage fit your application.
+The comparable Hostinger two-term hosting calculation is $124.56 + (24 x $11.99) = **$412.32 over 48 months**, before tax and optional extras. The difference is $147.35, but buying the cheaper configuration only makes sense if its smaller memory and storage fit your application.
 
 A real operating budget also needs an independent backup destination, domain renewal and any paid application licenses you actually use. Those costs are not priced here because the selection is buyer-specific. Enter their quotes before calling this your complete website budget. For a paid panel, add its full renewal cost across every billed month; do not assume an installation option means the license is included. The [UltaHost buying guide](/posts/ultahost-vps-review/) covers the wider deployment decision.
 

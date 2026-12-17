@@ -1,11 +1,11 @@
 ---
-title: "Black Friday VPS Deals 2026: Hostinger vs UltaHost Prices"
+title: "Black Friday VPS Deals 2026 (Ended): Hostinger vs UltaHost Prices"
 date: 2026-11-04
-lastmod: 2026-11-19
+lastmod: 2026-12-17
 slug: "black-friday-vps-deals-2026"
-summary: "Hostinger and UltaHost Black Friday VPS prices rechecked Nov 19, 2026. Compare 24-month bills, first renewal totals, optional licenses and the right plan for your workload."
+summary: "The 2026 Black Friday VPS sales have ended. See the Nov 19 sale prices and what the same plans cost on Dec 17. Compare 24-month bills, first renewal totals, optional licenses and the right plan for your workload."
 draft: false
-description: "Hostinger vs UltaHost Black Friday VPS prices, rechecked Nov 19, 2026. See the 24-month bill, renewal, four-year total and which plan fits."
+description: "The 2026 Black Friday VPS sales have ended. Compare the Hostinger and UltaHost sale prices with what the same plans cost now, including renewal."
 keywords: ["black friday vps deals 2026", "hostinger vs ultahost black friday", "black friday vps prices"]
 categories: ["VPS Hosting", "Hosting Comparison"]
 tags: ["vps", "hostinger", "ultahost", "pricing", "deals"]
@@ -16,23 +16,36 @@ cover:
   relative: false
 ---
 
-Both providers show a Black Friday VPS offer today, November 19, 2026. Hostinger's 24-month KVM 1 and KVM 2 prices are $6.49 and $8.79 per month; UltaHost's 24-month VPS Basic and Business prices are $4.69 and $8.31. For a four-year budget, include the first renewal: that makes the totals $443.52, $570.72, $245.04 and $434.16 respectively, before optional licenses, taxes or add-ons.
+**Both Black Friday VPS sales have ended.** This is what the same 24-month plans cost now:
 
-{{< picks checked="Nov 19, 2026" >}}
+| Plan | Black Friday, Nov 19 | Now | Bill for 24 months | 48 months with one renewal |
+|---|---:|---:|---:|---:|
+| Hostinger KVM 1 | $6.49/mo | $6.49/mo | $155.76 | $443.52 |
+| Hostinger KVM 2 | $8.79/mo | $8.99/mo | $215.76 | $575.52 |
+| UltaHost VPS Basic | $4.69/mo | $5.52/mo | $132.49 | $264.97 |
+| UltaHost VPS Business | $8.31/mo | $9.78/mo | $234.69 | $469.41 |
+
+Hostinger prices were checked December 16, 2026, and [UltaHost prices](https://ultahost.com/vps-hosting#art52hz) December 17. If you missed the sale, Hostinger KVM 1 costs the same as it did then. See our current [UltaHost vs Hostinger comparison](/posts/ultahost-vs-hostinger-vps-2026/) before choosing.
+
+Everything below is the November 19 record of the sale, kept for reference.
+
+On November 19, 2026, Hostinger's 24-month KVM 1 and KVM 2 prices were $6.49 and $8.79 per month; UltaHost's 24-month VPS Basic and Business prices were $4.69 and $8.31. With the first renewal included, the four-year totals were $443.52, $570.72, $245.04 and $434.16 respectively, before optional licenses, taxes or add-ons.
+
+{{< picks title="Sale prices on November 19 (ended)" checked="Nov 19, 2026" >}}
 {{% pick rank="1" label="Lowest 4-year bill" name="UltaHost VPS Basic" price="$4.69/mo · 24-month term" renew="$5.52/mo" %}}
 Managed VPS. Four-year total with one renewal: $245.04.
 
-**[See UltaHost deal](https://ultahost.com/#art52hz)**
+**[See current UltaHost prices](https://ultahost.com/#art52hz)**
 {{% /pick %}}
 {{% pick rank="2" label="Most RAM for the money" name="Hostinger KVM 2" price="$8.79/mo · $210.96 for 24 months" renew="$14.99/mo" %}}
 2 vCPU, 8 GB RAM, self-managed. Four-year total: $570.72.
 
-**[See Hostinger deal](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[See current Hostinger prices](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
 {{% /pick %}}
 {{% pick rank="3" label="Cheapest Hostinger entry" name="Hostinger KVM 1" price="$6.49/mo · $155.76 for 24 months" renew="$11.99/mo" %}}
 1 vCPU, 4 GB RAM. Four-year total: $443.52.
 
-**[See KVM 1 deal](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[See current KVM 1 price](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
 {{% /pick %}}
 {{< /picks >}}
 
@@ -42,9 +55,9 @@ Managed VPS. Four-year total with one renewal: $245.04.
 
 Prices are USD, checked November 19, 2026. The displayed 24-month rate is paid upfront. Tax, currency conversion and checkout-specific extras can change an invoice.
 
-## Are these Black Friday prices lower than the ordinary offer?
+## Were these Black Friday prices lower than the ordinary offer?
 
-Hostinger's sale is live from October 19 to December 14, 2026, according to its [official Black Friday VPS page and campaign FAQ](https://www.hostinger.com/black-friday-vps-deals?REFERRALCODE=ACFTUNGSAAEO), checked November 19. UltaHost's [official VPS pricing page](https://ultahost.com/vps-hosting#art52hz), also checked November 19, carries a Black Friday banner and shows prices by term. Its page does not state campaign dates.
+Hostinger's sale ran from October 19 to December 14, 2026, according to its [official Black Friday VPS page and campaign FAQ](https://www.hostinger.com/black-friday-vps-deals?REFERRALCODE=ACFTUNGSAAEO), checked November 19. UltaHost's [official VPS pricing page](https://ultahost.com/vps-hosting#art52hz), also checked November 19, carried a Black Friday banner and showed prices by term, without campaign dates.
 
 The October baseline below is the dated 24-month snapshot in our [VPS price index](/vps-price-index-2026/), sourced from `website/data/vps-prices.json` checked October 29, 2026. That is an ordinary promotional snapshot, not a full retail price. The current crossed-out list prices are shown separately where the providers display them.
 
@@ -84,17 +97,17 @@ For a closer capacity comparison, see [Hostinger KVM 1 vs KVM 2](/posts/hostinge
 
 ## FAQ
 
-### Is the Hostinger Black Friday VPS sale live, and when does it end?
+### Is the Black Friday VPS sale still on?
 
-Yes. Hostinger's official campaign page says October 19 through December 14, 2026. UltaHost's VPS page shows a Black Friday banner today, but we did not find official campaign dates there.
+No. Hostinger's campaign page gave October 19 through December 14, 2026 as its dates. UltaHost's sale ended December 5.
 
 ### Do I need a coupon code for Hostinger's Black Friday VPS price?
 
-No. Hostinger says the Black Friday discount is applied in the order automatically and no extra code is needed. We have not verified a separate UltaHost coupon, so do not subtract an unconfirmed code from its total.
+No code was needed while the sale ran; Hostinger said the discount was applied in the order automatically. We have not verified a separate UltaHost coupon, so do not subtract an unconfirmed code from its total.
 
 ### How much do I pay upfront, and what happens at renewal?
 
-The 24-month invoice ranges from $112.56 for UltaHost Basic to $210.96 for Hostinger KVM 2. At the first renewal, the next 24-month bill ranges from $132.48 to $359.76 at today's listed rates. The four-year totals are in the table above.
+The 24-month invoice now ranges from $132.49 for UltaHost Basic to $234.69 for UltaHost Business. At the first renewal, the next 24-month bill ranges from $132.48 to $359.76. The four-year totals are in the first table.
 
 ### Which plan is enough for a small app or website?
 
