@@ -1,7 +1,7 @@
 ---
 title: "UltaHost vs Contabo (2026): Price, Renewal, Support and Which VPS to Pick"
 date: 2026-06-03
-lastmod: 2026-11-27
+lastmod: 2026-12-17
 slug: "ultahost-vs-contabo-2026"
 draft: false
 description: "Compare UltaHost vs Contabo VPS by current price, renewal, support scope and real prepaid cost. See which Linux VPS fits your workload."
@@ -14,10 +14,10 @@ cover:
   relative: false
 ---
 
-Choose Contabo Cloud VPS 4 if you can manage Linux and want 8 GB RAM for EUR 4.40/month equivalent over its first 24 months. Choose UltaHost VPS Basic if its managed-server offer and 1 GB RAM fit your project; the 2-year rate is $5.52/month and the page says it renews at that rate. Both prices require a long commitment, and Contabo does not publish a confirmed renewal price on its offer page.
+Choose Contabo Cloud VPS 4 if you can manage Linux and want 8 GB RAM for $6.93/month equivalent over its first 24 months ($166.32). Choose UltaHost VPS Basic if its managed-server offer and 1 GB RAM fit your project; the 2-year rate is $5.52/month ($132.49) and the page says it renews at that rate. Both prices require a long commitment, and Contabo does not publish a confirmed renewal price on its offer page.
 
-{{< picks title="Which one should you pick?" checked="Nov 27, 2026" >}}
-{{% pick label="Choose Contabo if" name="Cloud VPS 4" price="EUR 4.40/mo for 24 months" renew="EUR 5.50/mo reference price; renewal not confirmed" note="Linux base plan; one snapshot listed" %}}
+{{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
+{{% pick label="Choose Contabo if" name="Cloud VPS 4" price="$6.93/mo for 24 months" renew="$7.70/mo reference price; renewal not confirmed" note="Linux base plan; one snapshot listed" %}}
 You maintain Linux yourself and need 8 GB RAM, 4 vCPU and 100 GB SSD. **[View Contabo VPS options](https://contabo.com/en-us/unmanaged-vps/)**
 {{% /pick %}}
 {{% pick label="Choose UltaHost if" name="VPS Basic" price="$5.52/mo for 2 years" renew="$5.52/mo for 2 years, as listed" note="30-day VPS refund window; longer plans refund less days used" %}}
@@ -27,14 +27,14 @@ You want the listed managed-server service and your workload fits 1 CPU core, 1 
 
 **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz)** before ordering if you need its managed-server offer. These are affiliate links; an eligible purchase may earn us a commission. Contabo links are editorial sources. [Read our disclosure](/affiliate-disclosure/).
 
-Prices and terms below were checked November 27, 2026 on the providers' official pages. The comparison uses Linux base plans; it excludes optional backups and paid Windows or control-panel licenses because neither is required for this configuration.
+Prices below were checked December 17, 2026 on the providers' official pages in US dollars; refund and support terms were checked November 27, 2026. Contabo shows other currencies, with or without VAT, depending on your country, so your total may differ. The comparison uses Linux base plans; it excludes optional backups and paid Windows or control-panel licenses because neither is required for this configuration.
 
 ## The plans are not equivalent
 
 | Buying detail | UltaHost VPS Basic | Contabo Cloud VPS 4 |
 |---|---|---|
-| Listed price | $5.52/month for 2 years | EUR 4.40/month for first 24 months |
-| Renewal | $5.52/month for another 2 years, as shown on the plan page | Not stated as a renewal price; EUR 5.50 is displayed as the regular reference price |
+| Listed price | $5.52/month for 2 years | $6.93/month for first 24 months |
+| Renewal | $5.52/month for another 2 years, as shown on the plan page | Not stated as a renewal price; $7.70 is displayed as the regular reference price |
 | CPU, memory, storage | 1 CPU core, 1 GB DDR5, 30 GB NVMe | 4 vCPU, 8 GB RAM, 100 GB SSD |
 | Operating model | Plan card says Managed Server; confirm tasks covered for your application | Unmanaged; customer administers the operating system and software |
 | Backup shown | Not listed on the Basic card | One snapshot; Auto Backup is an optional paid add-on |
@@ -48,11 +48,11 @@ The totals below use the published 2-year offers. Both providers display monthly
 
 | Service horizon | UltaHost cash paid | Contabo cash paid | What the amount covers |
 |---|---:|---:|---|
-| 12 months | $132.48 | EUR 105.60 | Full first 24-month commitment is due: 24 x $5.52 or 24 x EUR 4.40. The remaining service time is prepaid. |
-| 24 months | $132.48 | EUR 105.60 | Published 2-year base offer total. No Windows or control-panel license is required for Linux. |
-| 36 months | $264.96 | EUR 237.60 estimated | UltaHost: first 24 months plus a second 24-month invoice at the listed $5.52/month renewal. Contabo: EUR 105.60 first term plus an estimated EUR 132 for the next 24 months at the displayed EUR 5.50 reference rate. Contabo has not confirmed that reference rate as its renewal price. |
+| 12 months | $132.49 | $166.32 | Full first 24-month commitment is due: the $132.49 UltaHost bill or 24 x $6.93 at Contabo. The remaining service time is prepaid. |
+| 24 months | $132.49 | $166.32 | Published 2-year base offer total. No Windows or control-panel license is required for Linux. |
+| 36 months | $264.97 | $351.12 estimated | UltaHost: first 24 months plus a second 24-month invoice at the listed $5.52/month renewal. Contabo: $166.32 first term plus an estimated $184.80 for the next 24 months at the displayed $7.70 reference rate. Contabo has not confirmed that reference rate as its renewal price. |
 
-For a 36-month horizon, the second invoice prepays months 25-48, so the cash paid covers 48 months, not exactly 36. Contabo's figure is a planning estimate, not a quote; get the renewal invoice in writing before ordering. The official pricing page says its EUR 4.40 rate is the effective monthly price for a 24-month subscription, and a one-month Cloud VPS 4 order has a one-time setup fee. The setup fee amount is not shown in the published offer, so it is not included. UltaHost's offer page explicitly lists $5.52/month renewal for two years, while its terms say services renew at the then-current non-promotional rate; recheck the order summary before payment.
+For a 36-month horizon, the second invoice prepays months 25-48, so the cash paid covers 48 months, not exactly 36. Contabo's figure is a planning estimate, not a quote; get the renewal invoice in writing before ordering. The official pricing page says its $6.93 rate is the effective monthly price for a 24-month subscription, and a one-month Cloud VPS 4 order has a one-time setup fee. The setup fee amount is not shown in the published offer, so it is not included. UltaHost's offer page explicitly lists $5.52/month renewal for two years, while its terms say services renew at the then-current non-promotional rate; recheck the order summary before payment.
 
 Contabo's offer includes one snapshot, but scheduled Auto Backup is a paid add-on. Add that only if you need it and the order page shows its price. Neither Linux comparison needs a Windows license or cPanel/Plesk. If you need either, add the actual checkout amount before comparing. Contabo lists Windows Server and paid panels as add-ons, while UltaHost's Basic plan card lists Linux/Windows options and separate paid panels.
 
@@ -74,13 +74,13 @@ Contabo calls Cloud VPS 4 unmanaged and describes the customer as responsible fo
 
 UltaHost's current refund policy, revised November 14, 2026, gives new VPS orders a 30-day refund window. For 2-year and 3-year VPS plans, it deducts the days used at the plan's monthly price; the result is not necessarily a full refund. The policy also has account and payment conditions, and lists control panels, extra IPs and several other add-ons among charges that are never refunded. Check the current policy against your exact order.
 
-The UltaHost offer page currently states a $5.52 monthly equivalent and says it renews at $5.52/month for two years. Its terms also say renewal uses the then-current non-promotional rate. Save the checkout summary and verify that it matches the plan page. Contabo shows EUR 5.50 next to the EUR 4.40 offer but does not label it a guaranteed renewal price. Ask for the actual next-term invoice, backup add-on and any license cost.
+The UltaHost offer page currently states a $5.52 monthly equivalent and says it renews at $5.52/month for two years. Its terms also say renewal uses the then-current non-promotional rate. Save the checkout summary and verify that it matches the plan page. Contabo shows $7.70 next to the $6.93 offer but does not label it a guaranteed renewal price. Ask for the actual next-term invoice, backup add-on and any license cost.
 
 ## FAQ
 
 ### Is Contabo cheaper than UltaHost after renewal?
 
-Contabo's first 24-month price is EUR 4.40/month equivalent. The public page shows EUR 5.50 as a reference price, not a confirmed renewal invoice, so the later total is unknown until Contabo quotes it. UltaHost currently lists a $5.52/month renewal for another two-year term. These are different currencies and should not be compared without your payment currency and tax total.
+No, not on the entry plans. Contabo's first 24 months cost $6.93/month against $5.52/month at UltaHost, and Contabo's $7.70 reference price is also higher than UltaHost's listed $5.52 renewal. Contabo has not confirmed $7.70 as its renewal price. What you get for the extra money is more hardware: 8 GB RAM and 4 vCPU against 1 GB and 1 core.
 
 ### Is Contabo Cloud VPS 4 managed?
 
