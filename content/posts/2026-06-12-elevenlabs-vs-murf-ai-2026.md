@@ -46,6 +46,8 @@ You specifically need Professional Voice Cloning or use enough shared credits to
 
 Prices, allowances and license statements below are from official vendor pages checked November 26, 2026. Taxes are excluded; ElevenLabs' annual Creator Black Friday price is shown separately from its renewal price.
 
+Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/elevenlabs-credit-calculator/) to see the credits and the cheapest plan for your volume.
+
 ## Compare prices, free plans and delivery limits
 
 | Decision | ElevenLabs | Murf Studio |

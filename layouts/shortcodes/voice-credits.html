@@ -1,0 +1,17 @@
+<link rel="stylesheet" href="/css/vps-cost.css">
+<section class="vps-tool" aria-label="ElevenLabs credit and cost calculator">
+<p class="vps-eyebrow">VOICEOVER COST CHECK &middot; FREE, NO SIGNUP</p>
+<label for="vcc-script" style="display:block">Paste your script (it stays in your browser)
+<textarea id="vcc-script" rows="6" style="width:100%;box-sizing:border-box;margin-top:.4em;padding:.6em;font:inherit" placeholder="Paste one script here, or leave it empty and type a character count below."></textarea></label>
+<div class="vps-controls">
+<label>Characters per script<input id="vcc-chars" type="number" min="0" step="100" value="4500"></label>
+<label>Scripts per month<input id="vcc-jobs" type="number" min="1" step="1" value="8"></label>
+<label>Extra for retakes (%)<input id="vcc-retake" type="number" min="0" max="300" step="5" value="25"></label>
+<label>Will you publish or sell it?<select id="vcc-use"><option value="yes">Yes, commercial use</option><option value="no">No, testing only</option></select></label>
+</div>
+<p id="vcc-status" role="status" aria-live="polite"></p>
+<div id="vcc-results" class="vps-results"></div>
+<noscript>Enable JavaScript to run the calculator. Credits = characters &times; (1 + retakes) &times; scripts per month.</noscript>
+<p class="vps-note">Assumes 1 credit per character and about 1,000 characters per minute of speech. Plan prices and extra-minute rates: elevenlabs.io/pricing, checked December 17, 2026, monthly billing, before tax. Top-ups start at $5.</p>
+</section>
+<script src="/js/voice-credit-calculator.js" defer></script>

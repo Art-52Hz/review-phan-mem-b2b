@@ -23,6 +23,8 @@ For monetized YouTube narration, use a paid plan for the final audio: Free outpu
 
 Based on official plan, billing and policy pages checked Nov 27, 2026.
 
+Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/elevenlabs-credit-calculator/) to see the credits and the cheapest plan for your volume.
+
 ## Credits per video: budget from the script
 
 The ElevenLabs website charges one credit per text character for Text to Speech across its listed models. A 5,000-character script therefore costs 5,000 credits for one generation. This example reserves another 2,000 credits for revised passages; it is a planning allowance, not a measured average. The website currently offers two free regenerations within two hours only when the text, voice and model stay the same. Sources: [official credit rates and regeneration rules](https://elevenlabs.io/pricing), checked Nov 27, 2026; [billing and credit rollover documentation](https://elevenlabs.io/docs/overview/administration/billing), checked Nov 27, 2026.

@@ -20,6 +20,8 @@ ElevenLabs Free gives you 10,000 monthly credits for non-commercial evaluation; 
 
 Prices, offer details and product terms below were checked on November 26, 2026. USD totals exclude tax and optional Pay As You Go credits.
 
+Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/elevenlabs-credit-calculator/) to see the credits and the cheapest plan for your volume.
+
 ## What the price buys
 
 | Plan | Regular monthly price | Credits per month | Decision-useful difference |

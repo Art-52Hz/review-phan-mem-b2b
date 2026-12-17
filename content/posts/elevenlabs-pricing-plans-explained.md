@@ -39,6 +39,8 @@ Minutes are ElevenLabs' own estimates for the web app; standard Text to Speech u
 
 *Cancel any time; the plan runs to the end of the billing cycle. Refunds: within 14 days of payment and only if no credits were used in that period ([refund policy](https://elevenlabs.io/docs/help-center/account/cancellation-refunds/what-is-your-refund-policy), checked December 11, 2026).*
 
+Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/elevenlabs-credit-calculator/) to see the credits and the cheapest plan for your volume.
+
 ## ElevenLabs monthly prices and credits
 
 | Plan | Regular monthly price | Intro price shown today | Credits each month | Decision point |
