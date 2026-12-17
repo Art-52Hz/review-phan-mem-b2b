@@ -89,7 +89,7 @@ Take one typical client workflow: a lead form triggers it, then four steps run (
 | Platform | What 500 leads use | Fits in | Price checked Dec 9, 2026 |
 |---|---|---|---|
 | Zapier | 2,000 tasks (4 actions x 500) | More than Professional's 750 tasks | Professional is $19.99/mo billed annually for 750 tasks; 2,000 tasks needs a higher task tier |
-| Make | About 2,500 credits (5 modules x 500), plus about 8,640 checks if the trigger polls every 5 minutes | Core (10,000 credits) with a webhook trigger; polling every 5 minutes goes over it | Core is $9/mo billed annually for 10,000 credits (checked Dec 17). Month to month it showed $10.59 from Vietnam; your region may show a different price |
+| Make | About 2,500 credits (5 modules x 500), plus about 8,640 checks if the trigger polls every 5 minutes | Core (10,000 credits) with a webhook trigger; polling every 5 minutes goes over it | US visitors see Core at $12/mo billed annually or $16 month to month for 10,000 credits (checked Dec 17). From Vietnam it showed $9 and $10.59 |
 | n8n Cloud | 500 executions | Starter (2,500 executions) | EUR 20/mo billed annually |
 | n8n self-hosted | No per-run count | Any VPS with enough RAM | Hostinger n8n VM 1: $4.99/mo for 24 months, renews at $9.99/mo |
 

@@ -1,10 +1,10 @@
 ---
-title: "Store: Freelancer Client Pack for n8n"
+title: "n8n Workflows for Freelancers: Enquiries, Quotes, Late Invoices"
 date: 2026-12-07
-lastmod: 2026-12-16
+lastmod: 2026-12-17
 url: "/store/"
 draft: false
-description: "Freelancer Client Pack for n8n: three tested workflows for client enquiries, quotes and late-invoice reminders. $19 one-time, instant download."
+description: "Three tested n8n workflows that answer new enquiries, send quotes from a form and chase late invoices. $19 one-time, instant download."
 summary: "Three ready-to-import n8n workflows for freelancers: lead intake and triage, HTML quotes, and invoice reminders."
 ShowToc: false
 ShowReadingTime: false
@@ -12,13 +12,17 @@ ShowShareButtons: true
 hidemeta: true
 ---
 
-We write about the tools freelancers pay for. This is the first thing we sell ourselves: a small pack of n8n workflows that takes care of client admin, so you spend less time on enquiries, quotes and chasing invoices.
+A new enquiry, a quote to send, an invoice that is late. The **Freelancer Client Pack for n8n** handles all three inside your own n8n and sends the emails from your own address.
 
-## Freelancer Client Pack for n8n
+- **New enquiry:** scored hot, warm or cold. The client gets a reply that fits, and you get an alert with the reasons.
+- **Quote:** you fill in a private form. The client gets an HTML quote with totals, a deposit and an expiry date.
+- **Late invoice:** reminders go out 3 days before the due date, on the day, and 7 and 14 days late. Paid invoices are skipped.
 
-Three workflows you import into your own n8n, edit one settings block in each, and switch on. Version 1.1 was tested end to end on self-hosted n8n 3.6.4 (December 16, 2026) and 2.50.11 (December 15), with real form submissions and a test mailbox.
+Import three workflows, edit one settings block in each and switch them on. Setup takes about 15 minutes.
 
 {{< buy product="n8n-freelancer-pack" price="19" >}}
+
+Version 1.1 was tested end to end on self-hosted n8n 3.6.4 (December 16, 2026) and 2.50.11 (December 15), with real form submissions and a test mailbox.
 
 **New in version 1.1:** if a mail server refuses one client's address, the invoice workflow still records the reminders it sent to everyone else, so nobody gets the same reminder twice. Bought version 1.0? Use "Already paid? Get your link again" above to download 1.1.
 
@@ -34,9 +38,34 @@ Three workflows you import into your own n8n, edit one settings block in each, a
 
 ![A quote email sent by workflow 2: line items, subtotal, total and a 50% deposit](/images/store/n8n-quote-email.webp)
 
+### What your clients will read
+
+These are the pack's own texts with sample details filled in. You can edit every word in the Code nodes.
+
+**Reply to a warm lead**
+
+> Hi Maya,
+>
+> Thanks for reaching out about your website project. I'll review your brief and reply within one business day with questions or a rough estimate. If it's easier to talk it through, you can book a short call here:
+> https://cal.com/your-name
+>
+> Best,
+> Alex
+
+**Invoice reminder, 14 days late (the firmest one)**
+
+> Subject: Second reminder: invoice INV-014 (14 days overdue)
+>
+> Hi Maya,
+>
+> I'm following up again on invoice INV-014 for USD 1,200.00, due 2026-12-01 (14 days overdue). Please arrange payment this week or reply so we can agree on a date.
+>
+> Best regards,
+> Alex Morgan
+
 ### What you need
 
-- n8n, self-hosted or n8n Cloud. Workflow 3 uses n8n Data tables, so use a recent version.
+- n8n, self-hosted or n8n Cloud. Workflow 3 uses n8n Data tables, which both tested versions (2.50.11 and 3.6.4) have.
 - An SMTP email account (Gmail with an app password, Zoho, Fastmail or your domain mail).
 - About 15 minutes for setup. Step-by-step instructions are in the README inside the zip.
 
@@ -44,13 +73,19 @@ If you don't run n8n yet, our [VPS guide for self-hosted n8n](/posts/best-vps-fo
 
 ### Questions
 
+**What happens after I pay?** Your download link appears on this page right after payment. PayPal emails you a receipt with your order ID, and "Already paid? Get your link again" brings the link back any time.
+
 **Is this a subscription?** No. You pay once and keep the files, including v1 fixes.
 
-**Can I change the emails and scoring?** Yes. Everything you would change sits in one CONFIG block at the top of each Code node: your name, booking link, minimum budget, payment note and reminder days.
+**Can I change the emails and scoring?** Yes. Your name, booking link, budget levels, payment note and reminder days sit in one CONFIG block at the top of each Code node. The email text is in the same nodes.
+
+**Why pay if I can build it myself?** You can, and [our article](/posts/n8n-freelancer-client-workflows/) explains every rule. The pack saves you writing and testing the Code nodes, including the parts that are easy to get wrong: each reminder goes out once even if n8n restarts, a few days offline doesn't send clients a pile of old reminders, and a quote with no valid lines is never sent.
 
 **What if it doesn't work on my n8n?** Email contact@aiprofreelancer.com with your n8n version and the error. If we can't get it working, you get a full refund within 14 days.
 
 **License:** one freelancer or one small business, on your own n8n instances. Please don't resell or share the files.
+
+**Who made this?** AI Pro Freelancer. We write buying guides on the tools freelancers pay for, and this is the first thing we sell ourselves.
 
 Want to try our workflows first? [n8n Watchdog](/tools/n8n-watchdog/) is free: error alerts, a heartbeat check and a daily report.
 
