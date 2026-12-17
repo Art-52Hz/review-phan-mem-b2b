@@ -102,7 +102,7 @@ Which one to choose:
 - **n8n Cloud** when you want per-run billing without maintaining a server.
 - **Self-hosted n8n** when you run many workflows for several clients, or client data should stay on a server you control. Read the client-work license note above first.
 
-Prices change often. Check the [Zapier](https://zapier.com/pricing), [Make](https://www.make.com/en/pricing) and [n8n](https://n8n.io/pricing/) pricing pages before you quote a client. To compare your own volume, use the [n8n Cloud vs self-hosted cost calculator](/tools/n8n-cloud-vs-self-hosted-cost/).
+Prices change often. Check the [Zapier](https://zapier.com/pricing), [Make](https://www.make.com/en/pricing) and [n8n](https://n8n.io/pricing/) pricing pages before you quote a client. For the bill at 1, 5 and 10 clients, see [Make vs n8n vs Zapier](/posts/make-vs-n8n-vs-zapier-freelancers/). To compare your own volume, use the [n8n Cloud vs self-hosted cost calculator](/tools/n8n-cloud-vs-self-hosted-cost/).
 
 ## How to set up n8n on a Hostinger VPS in 15 minutes
 

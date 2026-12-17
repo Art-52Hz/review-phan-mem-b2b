@@ -13,6 +13,27 @@ Paste a script and say how many like it you make each month. The calculator coun
 
 **[See the plans on ElevenLabs](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**. Until December 29, 2026, Starter's first month is $1 and then $6 a month. Creator's first month is $11, then $22. The calculator uses the regular prices.
 
+## The plans it compares
+
+| Plan | Monthly | Credits a month | About this much speech | Extra minute |
+|---|---:|---:|---:|---:|
+| Free | $0 | 10,000 | 10 min | ~$0.36 |
+| Starter | $6 | 30,000 | 30 min | ~$0.20 |
+| Creator | $22 | 121,000 | 121 min | ~$0.18 |
+| Pro | $99 | 600,000 | 600 min | ~$0.17 |
+
+Prices exclude tax. Yearly billing works out to two months free.
+
+## What common jobs use
+
+| Job | Characters | With 25% retakes | Starter | Creator | Pro |
+|---|---:|---:|---:|---:|---:|
+| 8-minute YouTube voiceover | ~8,000 | ~10,000 | 3 a month | 12 a month | 60 a month |
+| 10-minute course lesson | ~10,000 | ~12,500 | 2 a month | 9 a month | 48 a month |
+| 60,000-word audiobook | ~340,000 | ~426,000 | No | No | 1 a month |
+
+Only know the word count? Multiply it by about 5.7. Our 34-word test script was 193 characters with spaces and punctuation. Long words push that up, so paste the script when you can.
+
 ## How the credits are counted
 
 Standard text to speech uses about one credit per character, and spaces and punctuation count as characters. We checked this on a Free account on December 8, 2026: a 193-character script took exactly 193 credits and gave 13 seconds of audio.

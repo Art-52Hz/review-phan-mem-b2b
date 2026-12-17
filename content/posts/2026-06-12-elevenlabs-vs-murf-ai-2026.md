@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs vs Murf AI (2026): Pricing, Free Plans and Which to Choose"
 date: 2026-06-12
-lastmod: 2026-11-26
+lastmod: 2026-12-17
 slug: "elevenlabs-vs-murf-ai-2026"
 aliases: ["/posts/best-ai-voice-generator-2026/"]
 draft: false
@@ -19,7 +19,7 @@ For a small commercial voiceover, choose ElevenLabs Starter: it costs $6 month t
 
 [See ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt) or [compare Murf plans](https://get.murf.ai/hebxeow3cn2z).
 
-{{< picks title="Which one should you pick?" checked="Nov 26, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
 {{% pick label="Choose ElevenLabs if" name="Starter" price="$6/mo or $60/year" renew="$6/mo or $60/year" note="Paid Starter includes a commercial license; taxes excluded." %}}
 You make occasional client or monetized video narration, already edit elsewhere, and want the lowest published paid commitment.
 
@@ -35,7 +35,7 @@ Your registered organization needs the Business License and the larger annual vo
 
 **[Compare Murf plans](https://get.murf.ai/hebxeow3cn2z)**
 {{% /pick %}}
-{{% pick label="Choose ElevenLabs Creator if" name="Creator" price="$99 first year, then $220/year" renew="$220/year" note="Black Friday annual price shown through Dec 1, 2026; 121,000 credits/month." %}}
+{{% pick label="Choose ElevenLabs Creator if" name="Creator" price="$220/year or $22/month" renew="$220/year" note="First month is $11 on monthly billing; 121,000 credits/month." %}}
 You specifically need Professional Voice Cloning or use enough shared credits to justify the higher tier.
 
 **[See ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt)**
@@ -44,7 +44,7 @@ You specifically need Professional Voice Cloning or use enough shared credits to
 
 **Affiliate disclosure:** We may earn a commission from qualifying purchases through the ElevenLabs and Murf links in this article. [Read our disclosure](/affiliate-disclosure/).
 
-Prices, allowances and license statements below are from official vendor pages checked November 26, 2026. Taxes are excluded; ElevenLabs' annual Creator Black Friday price is shown separately from its renewal price.
+Prices, allowances and license statements below are from official vendor pages checked November 26, 2026. Plan prices were checked again on December 17, 2026. Taxes are excluded.
 
 Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/elevenlabs-credit-calculator/) to see the credits and the cheapest plan for your volume.
 
@@ -54,7 +54,7 @@ Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/ele
 |---|---|---|
 | Free evaluation | $0; 10,000 monthly credits; no commercial license | $0; 10 minutes voice generation; no download or commercial rights |
 | Lowest paid plan for this comparison | Starter: $6 monthly, or $60 billed yearly | Creator: $19 monthly equivalent, $228 billed yearly |
-| Higher plan useful for this comparison | Creator: $22 monthly, $220 yearly; $99 first year during listed Black Friday offer | Business: $66 monthly equivalent, $792 billed yearly |
+| Higher plan useful for this comparison | Creator: $22 monthly, $220 yearly; first month $11 | Business: $66 monthly equivalent, $792 billed yearly |
 | Published allowance | Starter 30,000 credits/month; Creator 121,000/month | Creator 24 hours/year; Business 96 hours/year |
 | Commercial permission | Paid plans include commercial license, with product and terms exceptions | Paid plans include commercial rights; Murf recommends Business License for registered businesses |
 | Delivery workflow | Voice generation plus Studio, with credits shared across products | Studio editor, Canva on Creator; PowerPoint and Business License on Business |
@@ -66,14 +66,14 @@ The allowance units are not interchangeable. ElevenLabs' official pricing FAQ sa
 
 ## What the subscriptions really cost over 12, 24 and 36 months
 
-The table uses listed yearly invoices when available and assumes the public renewal price stays unchanged. ElevenLabs Creator includes its currently displayed Black Friday first-year amount through December 1, 2026, then its listed $220 annual renewal. Murf's monthly equivalents are yearly commitments, not monthly invoices. Required add-on and license costs are zero for the listed voiceover use; optional usage top-ups, taxes and currency conversion are excluded.
+The table uses listed yearly invoices when available and assumes the public renewal price stays unchanged. Murf's $19 and $66 are yearly prices shown per month; paying month to month costs $29 (Creator) or $99 (Business), checked December 17, 2026. Required add-on and license costs are zero for the listed voiceover use; optional usage top-ups, taxes and currency conversion are excluded.
 
 | Plan and billing assumption | 12 months | 24 months | 36 months | License or required add-on |
 |---|---:|---:|---:|---|
 | ElevenLabs Starter, annual at $60/year | $60 | $120 | $180 | $0 additional license fee |
 | ElevenLabs Starter, monthly at $6/month | $72 | $144 | $216 | $0 additional license fee |
 | ElevenLabs Creator, regular annual at $220/year | $220 | $440 | $660 | $0 additional license fee |
-| ElevenLabs Creator, $99 first year then $220/year | $99 | $319 | $539 | $0 additional license fee |
+| ElevenLabs Creator, $220/year | $220 | $440 | $660 | $0 additional license fee |
 | Murf Creator, $228 annual invoice | $228 | $456 | $684 | Commercial rights included; no required add-on shown |
 | Murf Business, $792 annual invoice | $792 | $1,584 | $2,376 | Business License included; no required add-on shown |
 
@@ -84,9 +84,9 @@ If you need only one short delivery, start with a free preview and do not count 
 ## Pick by the job you need to deliver
 
 - **One or two short monetized videos:** Choose ElevenLabs Starter if the voice sample works. Its $60 yearly option is the lowest listed annual paid cost here, and paid plans include a commercial license. A free-plan ElevenLabs output is not licensed for commercial use.
-- **A presentation creator who uses Canva every week:** Choose Murf Creator if its editor and Canva integration remove a recurring handoff and you can use the annual 24-hour allowance. Budget $228 upfront, not $19 for a cancellable monthly plan.
+- **A presentation creator who uses Canva every week:** Choose Murf Creator if its editor and Canva integration remove a recurring handoff and you can use the annual 24-hour allowance. Budget $228 upfront for a year, or $29 a month with 2 hours of voice if you want to cancel any time.
 - **A registered company that needs Murf's business license:** Choose Murf Business after confirming the license fits the organization and distribution. It is $792 billed annually; Murf recommends this license for registered businesses.
-- **A creator who needs Professional Voice Cloning:** Choose ElevenLabs Creator only if that feature is required. Its currently displayed annual offer is $99 for year one and $220/year afterward. Use voices only with the necessary permission.
+- **A creator who needs Professional Voice Cloning:** Choose ElevenLabs Creator only if that feature is required. It is $220 a year, or $11 for the first month and then $22 monthly. Use voices only with the necessary permission.
 - **A trial user who needs a downloadable file today:** Choose neither free tier as the delivery plan. Murf says downloads require a paid plan; ElevenLabs Free excludes commercial use. Test first, then budget a paid plan before delivery.
 
 For detailed budgets, see [ElevenLabs pricing and credit plans](/posts/elevenlabs-pricing-plans-explained/) and [Murf pricing and annual invoices](/posts/murf-ai-pricing-explained/). Those guides cover each product's limits beyond this comparison.
@@ -113,7 +113,7 @@ The official pricing page presents $19 per month with a $228 annual invoice. Tre
 
 ### Which plan includes a Business License for a registered company?
 
-Murf's pricing lists Business with a Business License, and its rights guidance recommends that license for registered businesses. The listed annual invoice is $792. Confirm broadcast rights separately: Murf says those are Enterprise-only.
+Murf's pricing lists Business with a Business License, and its rights guidance recommends that license for registered businesses. The listed annual invoice is $792. Broadcast rights are not in either plan: Murf's pricing page lists them as an Enterprise add-on.
 
 ## The short recommendation
 

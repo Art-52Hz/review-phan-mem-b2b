@@ -11,24 +11,24 @@ cover:
   image: "/images/thumbs/beautiful-ai-review-2026.webp"
   alt: "Beautiful.ai Review: aiprofreelancer.com guide cover"
   relative: false
-lastmod: 2026-11-03
+lastmod: 2026-12-17
 ---
 
 **Beautiful.ai is worth paying for if you build client decks every month and your clients accept a shared link, a PDF or a PowerPoint file you have checked after export. Pro costs $174 for a year, or $45 for a single month you can cancel. Skip it if you only need one deck a year, or if your client must keep editing complex slides in PowerPoint without your help.**
 
-**Updated November 3, 2026:** Prices, trial terms and refund rules below were read from the [official pricing page](https://www.beautiful.ai/pricing) on November 3, 2026. Export behavior comes from the vendor's help center (checked October 5, 2026). This is a buying guide built from vendor documentation, not a hands-on benchmark, so there are no speed scores or star ratings here.
+**Updated December 17, 2026:** Prices, trial terms and refund rules below were read from the [official pricing page](https://www.beautiful.ai/pricing) and [Terms of Service](https://www.beautiful.ai/terms-of-service) on December 17, 2026. Export behavior comes from the vendor's help center (checked October 5, 2026). This is a buying guide built from vendor documentation, not a hands-on benchmark, so there are no speed scores or star ratings here.
 
 **Affiliate disclosure:** This page uses our account-issued Beautiful.ai referral link. We may receive commission on a qualifying purchase. Eligibility depends on current program terms; it is not a fixed payment promised for every signup. [Read our affiliate disclosure policy](/affiliate-disclosure/).
 
 [See current Beautiful.ai plans through our referral link](https://beautifulai.partnerlinks.io/g272chd8gv2e)
 
-## Beautiful.ai pricing at a glance (November 2026)
+## Beautiful.ai pricing at a glance (December 2026)
 
 | Plan | Price shown | What you actually commit to | Who it fits |
 |---|---|---|---|
 | Pro (annual) | $14.50 per month, billed annually | $174 paid upfront for 12 months, 1 user | Freelancers who make decks most months |
 | Pro (monthly, "for ad hoc projects") | $45 per month | One month at a time, cancel anytime, no refund once paid | A single client project |
-| Team | $40 per user per month billed annually, or $50 billed monthly | 2 to 20 seats; the plan card says "includes 3 users", so confirm the seat count at checkout | Small agencies sharing templates and brand themes |
+| Team | $40 per user per month billed annually, or $50 billed monthly | 2 to 20 seats, paid per seat; two people on yearly billing is $960 a year | Small agencies sharing templates and brand themes |
 | Enterprise | Custom | Demo and sales quote | Companies that need SSO, SCIM and audit logs |
 | Education | Free for one year | Requires a valid .edu email | Students |
 
@@ -44,7 +44,18 @@ The $14.50 headline is a monthly equivalent, not a monthly price. You pay $174 a
 
 Simple rule: if you expect to use Beautiful.ai in four or more months of the next twelve, buy annual. If you are not sure, start with one monthly payment for a real project, then decide.
 
-For a team, run the same math per seat. If billing is per user, three people on annual cost 3 x $40 x 12 = **$1,440 per year**, while three people on monthly cost **$150 per month**. The pricing page also says "fixed pricing for up to three users" on the Team card, which may mean a lower total. Because the page uses both labels, check the full invoice amount before you enter a card.
+For a team, run the same math per seat. Three people on annual cost 3 x $40 x 12 = **$1,440 per year**, while three people on monthly cost **$150 per month**. Check the full invoice amount before you enter a card: the page shows a per-month price, but yearly plans are charged up front.
+
+### What Beautiful.ai costs in year one and at renewal
+
+| Plan | Year one | Renewal year at today's price |
+|---|---:|---:|
+| Pro, billed yearly | $174, paid up front | $174 |
+| Pro, billed monthly ($45) | $45 for one month; $540 if kept 12 months | $540 |
+| Team, yearly, 2 seats | $960 | $960 |
+| Team, monthly, 2 seats | $1,200 if kept 12 months | $1,200 |
+
+Yearly totals are our arithmetic from the official per-month prices, before tax. The renewal column is today's list price, not a promise: the [Terms of Service](https://www.beautiful.ai/terms-of-service) say plans renew automatically "at Beautiful.ai's then-current pricing" (checked December 17, 2026).
 
 ## The 14-day free trial: read this before you start
 
@@ -60,14 +71,14 @@ You can cancel in the Billing section of your Profile. After cancelling a paid p
 
 ## Refund rules are strict
 
-Quoted from the vendor FAQ on November 3, 2026:
+Quoted from the vendor FAQ on December 17, 2026:
 
 - Annual subscriptions "may be eligible for a partial refund if a request is submitted within 24 hours of the initial purchase or renewal."
 - "Monthly subscriptions are non-refundable."
 - Cancelling after payment has been processed, whether for a trial or a renewal, is charged "the full monthly rate for that billing period."
 - "All refunds are subject to a processing fee."
 
-In practice, treat every payment as final. The 24-hour window on annual plans is short, and even then the refund is partial. This is the main reason to test properly during the trial instead of after paying.
+The Terms of Service are stricter than the FAQ: "All fees are non-refundable and non-cancellable." In practice, treat every payment as final. The 24-hour window on annual plans is short, and even then the refund is partial. This is the main reason to test properly during the trial instead of after paying.
 
 ## What you get for the money
 
@@ -117,4 +128,4 @@ Our [freelance tool cost worksheet](/posts/freelance-tool-project-cost/) helps y
 
 [Start the Beautiful.ai trial through our referral link](https://beautifulai.partnerlinks.io/g272chd8gv2e), set a reminder for the day before it ends, and run the checklist above on one real deck. Keep a short log: requirement, observed result, correction needed, final decision.
 
-Sources: [Beautiful.ai pricing and FAQ](https://www.beautiful.ai/pricing) (checked November 3, 2026), [export guide](https://support.beautiful.ai/hc/en-us/articles/30629528652685-Exporting-your-slides-and-presentations) and [editable PowerPoint help](https://support.beautiful.ai/hc/en-us/articles/360035562031-How-do-I-export-as-an-editable-PowerPoint) (checked October 5, 2026).
+Sources: [Beautiful.ai pricing and FAQ](https://www.beautiful.ai/pricing) and [Terms of Service](https://www.beautiful.ai/terms-of-service) (checked December 17, 2026), [export guide](https://support.beautiful.ai/hc/en-us/articles/30629528652685-Exporting-your-slides-and-presentations) and [editable PowerPoint help](https://support.beautiful.ai/hc/en-us/articles/360035562031-How-do-I-export-as-an-editable-PowerPoint) (checked October 5, 2026).

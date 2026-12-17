@@ -38,7 +38,7 @@ The Black Friday annual sale ended Dec 1. The pricing page now shows Starter at 
 
 **[Get ElevenLabs Starter for $1](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
 {{% /deal %}}
-{{% deal name="Murf AI" status="waiting" offer="No sale shown yet · Creator $19/mo billed yearly" checked="Nov 23, 2026" guide="/posts/murf-ai-black-friday-2026/" %}}
+{{% deal name="Murf AI" status="waiting" offer="No sale shown · Creator $29 month to month or $19/mo billed yearly" checked="Dec 17, 2026" guide="/posts/murf-ai-pricing-explained/" %}}
 No sale banner on the official Studio pricing page. Creator is $228 billed yearly (24 hours of voice a year, commercial rights); Business is $792 a year.
 
 **[See Murf plans](https://get.murf.ai/hebxeow3cn2z)**

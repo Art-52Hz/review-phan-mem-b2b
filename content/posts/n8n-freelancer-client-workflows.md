@@ -24,6 +24,8 @@ cover:
 
 Zapier and Make charge per task, and a reminder flow that runs every day burns through tasks even when nothing is due. Self-hosted n8n has no per-run cost: you pay for the server, and a 2 GB VPS runs these three workflows with room to spare. n8n also has the two building blocks these jobs need built in: **hosted forms** (the Form Trigger gives you a public URL, no website plugin required) and **Data tables** (a small spreadsheet inside n8n, enough for an invoice list).
 
+We worked out the bill for 1, 5 and 10 clients in [Make vs n8n vs Zapier](/posts/make-vs-n8n-vs-zapier-freelancers/).
+
 If you don't have n8n running yet, our [VPS guide for self-hosted n8n](/posts/best-vps-for-n8n/) compares plans by RAM and monthly cost. If you also run AI agents next to n8n, size the server with [our AI agent VPS guide](/posts/best-vps-for-ai-agents/) instead.
 
 ## Workflow 1: client intake with lead scoring

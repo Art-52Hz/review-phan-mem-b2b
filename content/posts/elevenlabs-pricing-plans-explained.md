@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Pricing (2026): Plans, Credits and Overage Cost"
 date: 2026-10-30T09:00:00+07:00
-lastmod: 2026-12-16
+lastmod: 2026-12-17
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-pricing-plans-explained"
@@ -173,7 +173,7 @@ We have not run a long ElevenLabs subscription for this section. It summarizes p
 
 ### Do unused credits carry over?
 
-ElevenLabs allows limited rollover for paid plans, subject to its billing rules. Free credits do not provide an accumulating long-term balance. The billing page says cancellation or downgrade can expire unused subscription credits. Check your account's billing period and rollover terms before delaying work. Source: [billing documentation](https://elevenlabs.io/docs/overview/administration/billing), checked November 15, 2026.
+Yes, within a limit. ElevenLabs lets up to two months' worth of unused credits roll over on self-serve paid plans. If you cancel or downgrade, the unused credits are gone, so use them before the billing period ends. Source: [billing documentation](https://elevenlabs.io/docs/overview/administration/billing), checked November 15, 2026.
 
 ### When do my credits reset?
 

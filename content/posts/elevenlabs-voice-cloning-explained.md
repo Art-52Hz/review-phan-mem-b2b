@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Voice Cloning (2026): Which Plan You Need, Limits and Consent Rules"
 date: 2026-11-09T09:00:00+07:00
-lastmod: 2026-11-27
+lastmod: 2026-12-17
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-voice-cloning-explained"
@@ -15,7 +15,7 @@ cover:
   relative: false
 ---
 
-For your own short narration, choose Starter and Instant Voice Cloning; choose Creator only when you need a Professional Voice Clone or its larger credit pool. As of Nov 27, 2026, Creator annual billing is advertised at $99 for year one and renews at $220 per year, while monthly billing is $11 for the first month, then $22.
+For your own short narration, choose Starter and Instant Voice Cloning; choose Creator only when you need a Professional Voice Clone or its larger credit pool. As of Dec 17, 2026, Creator is $220 per year on annual billing, or $11 for the first month and then $22 on monthly billing.
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission from qualifying purchases. [Read our disclosure](/affiliate-disclosure/).
 
@@ -37,16 +37,16 @@ Starter is enough for Instant cloning. Creator adds Professional cloning, not a 
 
 ## What will the subscription really cost?
 
-The pricing page currently shows a first-month offer of $1 for Starter and $11 for Creator, with the regular monthly renewal prices of $6 and $22. It also advertises Creator annual billing for $99 for the first year, then $220 per year, through Dec 1, 2026. The totals below assume the displayed first-payment offer applies to a new eligible subscription; they exclude tax and optional purchases.
+The pricing page currently shows a first-month offer of $1 for Starter and $11 for Creator, with the regular monthly renewal prices of $6 and $22. Creator annual billing is $220 per year. The Starter offer ends December 29, 2026. The totals below assume the displayed first-payment offer applies to a new eligible subscription; they exclude tax and optional purchases.
 
 | Cloning route | 12 months | 24 months | 36 months | License and required add-ons |
 |---|---:|---:|---:|---|
 | Starter monthly: $1 first month, then $6 | $67 | $139 | $211 | $0 additional; paid-plan commercial license included |
 | Starter annual: $60 each year | $60 | $120 | $180 | $0 additional; paid-plan commercial license included |
 | Creator monthly: $11 first month, then $22 | $253 | $517 | $781 | $0 additional; paid-plan commercial license included |
-| Creator annual: $99 first year, then $220 per renewal year | $99 | $319 | $539 | $0 additional; paid-plan commercial license included |
+| Creator annual: $220 per year | $220 | $440 | $660 | $0 additional; paid-plan commercial license included |
 
-**Calculation:** monthly totals use the first-month offer plus the regular monthly rate for each remaining month. Annual totals use the annual amount charged at the start of each year, including the listed Creator renewal price. Starter annual is $60 per year on the current pricing page. No mandatory add-on or separate commercial license fee is listed for either paid plan. The Creator annual promotion ends Dec 1, 2026; confirm the amount and renewal date at checkout. Source: [official monthly and annual prices](https://elevenlabs.io/pricing), checked Nov 27, 2026.
+**Calculation:** monthly totals use the first-month offer plus the regular monthly rate for each remaining month. Annual totals use the annual amount charged at the start of each year, including the listed Creator renewal price. Starter annual is $60 per year on the current pricing page. No mandatory add-on or separate commercial license fee is listed for either paid plan. Confirm the amount and renewal date at checkout. Source: [official monthly and annual prices](https://elevenlabs.io/pricing), checked Dec 17, 2026.
 
 If you need Professional cloning, the current annual offer costs $165 less for the first 12 months than twelve regular monthly payments at $22, but commits you to an annual term. The second year is $220, so the low introductory total does not continue at renewal.
 
@@ -64,7 +64,7 @@ Credits are shared across ElevenLabs products. A monthly credit allowance is not
 
 - **You want to hear your own voice on a short sample before deciding:** pick Free to explore available voices, then use Starter for an Instant clone. Free has no cloning entitlement, and Free output is not licensed for commercial use.
 - **You need one short paid narration in your own voice:** pick Starter if an Instant clone is good enough. Budget $67 for 12 monthly payments with the displayed $1 first-month offer, or $60 for a year on annual billing.
-- **You publish a recurring series and need a dedicated model of your own voice:** pick Creator. It is the entry plan for Professional cloning, with one PVC slot. The current annual offer totals $99 for year one and $319 through the second annual renewal.
+- **You publish a recurring series and need a dedicated model of your own voice:** pick Creator. It is the entry plan for Professional cloning, with one PVC slot. Annual billing is $220 a year.
 - **You need an employee or client's Professional clone in your account:** have that speaker create and verify the PVC on their own account, then share it privately. A permission form alone does not let you create another person's PVC.
 - **You only need already-generated audio and do not expect revisions:** generate and download the approved deliverables while the paid plan is active. After downgrading below Creator, a PVC stays in the account but is locked until Creator or above is restored.
 

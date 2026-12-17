@@ -11,10 +11,10 @@ cover:
   image: "/images/thumbs/elevenlabs-ai-review-2026.webp"
   alt: "ElevenLabs Review: aiprofreelancer.com guide cover"
   relative: false
-lastmod: 2026-11-26
+lastmod: 2026-12-17
 description: "Evaluate ElevenLabs for freelance voiceover work using a sample script, commercial-use requirements, revision budget and current plan details."
 ---
-ElevenLabs Free gives you 10,000 monthly credits for non-commercial evaluation; Starter at $6/month is the lowest public paid plan with a commercial license. For ongoing use, choose Creator only if you need Professional Voice Cloning or its 121,000-credit allowance: its Black Friday annual price is $99 for year one, then the listed regular renewal is $220/year. [Compare ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
+ElevenLabs Free gives you 10,000 monthly credits for non-commercial evaluation; Starter at $6/month is the lowest public paid plan with a commercial license. For ongoing use, choose Creator only if you need Professional Voice Cloning or its 121,000-credit allowance: it is $11 for the first month, then $22/month, or $220/year. [Compare ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
 **Affiliate disclosure:** We may earn a commission on qualifying purchases through marked links. [Read our disclosure](/affiliate-disclosure/).
 
@@ -33,7 +33,7 @@ Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/ele
 | Scale | $299 | 1,800,000 | 3 Full seats |
 | Business | $990 | 6,000,000 | 10 Full seats |
 
-The figures are from ElevenLabs' [official pricing page](https://elevenlabs.io/pricing), checked November 26, 2026. It says its Black Friday campaign ends December 1, 2026, lists Creator annual at $99 for the year, and advertises up to 55% off eligible annual plans. Its [billing documentation](https://elevenlabs.io/docs/overview/administration/billing), checked November 26, says paid generated content has commercial rights while Free use is non-commercial with attribution, subject to the applicable terms. The [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked November 26, is the relevant source for output restrictions. There is no separate license add-on listed for these plans.
+The figures are from ElevenLabs' [official pricing page](https://elevenlabs.io/pricing), checked December 17, 2026. The Black Friday annual sale has ended; Creator annual is back at $220. Its [billing documentation](https://elevenlabs.io/docs/overview/administration/billing), checked November 26, says paid generated content has commercial rights while Free use is non-commercial with attribution, subject to the applicable terms. The [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked November 26, is the relevant source for output restrictions. There is no separate license add-on listed for these plans.
 
 Credits are shared across products, and text-to-speech usage depends on model and route. ElevenLabs estimates 1 credit per character for standard text-to-speech; its [pricing FAQ](https://elevenlabs.io/pricing), checked November 26, notes different products and models may consume credits differently. A credit allowance therefore does not promise a fixed number of finished audio minutes.
 
@@ -43,20 +43,20 @@ Creator is the most relevant paid plan for buyers who need a professional clone 
 
 | Billing choice | 12 months | 24 months | 36 months | Commercial license / required add-on |
 |---|---:|---:|---:|---|
-| Creator annual: $99 sale year, then $220/year | $99 | $319 | $539 | Included; $0 required add-on |
+| Creator annual: $220/year | $220 | $440 | $660 | Included; $0 required add-on |
 | Creator regular annual: $220/year | $220 | $440 | $660 | Included; $0 required add-on |
 | Creator monthly: $22 x months | $264 | $528 | $792 | Included; $0 required add-on |
 | Starter monthly: $6 x months | $72 | $144 | $216 | Included; $0 required add-on |
 | Free | $0 | $0 | $0 | Commercial license not included |
 
-The totals are arithmetic from ElevenLabs' [pricing page](https://elevenlabs.io/pricing), checked November 26, 2026. For Creator sale terms, year one is the stated $99; each later year is assumed to renew at the current regular annual price of $220. The 24- and 36-month columns equal $99 + one or two $220 renewals. Monthly totals multiply the current monthly list price by the number of months. No seat upgrade or credit top-up is required for the listed individual plans. Taxes, price changes and any optional top-ups are excluded; confirm the renewal amount shown for your account before paying. The $99 annual sale is time-limited and the official page says it ends December 1, 2026.
+The totals are arithmetic from ElevenLabs' [pricing page](https://elevenlabs.io/pricing), checked December 17, 2026. Creator annual assumes every year renews at today's regular price of $220. Monthly totals multiply the current monthly list price by the number of months. No seat upgrade or credit top-up is required for the listed individual plans. Taxes, price changes and any optional top-ups are excluded; confirm the renewal amount shown for your account before paying.
 
 ## Which one should you pick?
 
 {{< picks title="Which one should you pick?" checked="Nov 26, 2026" >}}
 {{% pick label="Choose Free if" name="You are checking pronunciation" price="$0" renew="$0" note="Free output is non-commercial and requires attribution." %}}Use the 10,000 monthly credits to evaluate a short script with names, numbers and the language you expect to publish. Do not deliver Free output as paid client work.{{% /pick %}}
 {{% pick label="Choose Starter if" name="You have occasional commercial narration" price="$6/mo" renew="$6/mo" note="Monthly billing avoids an annual commitment." %}}Starter is the lowest listed paid plan with a commercial license and Instant Voice Cloning. It fits a small job that stays within 30,000 monthly credits. **[Start with Starter](https://try.elevenlabs.io/01vzwhie5ubt)**{{% /pick %}}
-{{% pick label="Choose Creator if" name="You need a professional clone" price="$99 annual sale" renew="$220/year regular" note="Sale ends Dec 1, 2026; check account eligibility and renewal." %}}Choose Creator when Professional Voice Cloning or 121,000 monthly credits answers a defined need. The modeled 12-month sale total is $99; budget $220 for each later year. **[Compare Creator plans](https://try.elevenlabs.io/01vzwhie5ubt)**{{% /pick %}}
+{{% pick label="Choose Creator if" name="You need a professional clone" price="$220/year or $22/month" renew="$220/year" note="First month is $11 on monthly billing; checked Dec 17, 2026." %}}Choose Creator when Professional Voice Cloning or 121,000 monthly credits answers a defined need. Budget $220 a year. **[Compare Creator plans](https://try.elevenlabs.io/01vzwhie5ubt)**{{% /pick %}}
 {{% pick label="Choose Pro if" name="You repeatedly exceed Creator capacity" price="$99/mo" renew="$990/year regular" note="Do not pay for unused credits." %}}Pro lists 600,000 monthly credits and higher-quality output options. Move up only when your real monthly usage or output requirement calls for it. **[See paid plans](https://try.elevenlabs.io/01vzwhie5ubt)**{{% /pick %}}
 {{< /picks >}}
 
@@ -66,7 +66,7 @@ Generation requests consume credits; downloads do not. The pricing FAQ says two 
 
 Free is a useful product evaluation tier, not a low-cost commercial license. Paid-plan output rights still depend on the applicable terms, the rights to the input material and product-specific restrictions. Verify those before client delivery, especially for a cloned or identifiable voice.
 
-If your decision depends on a competitor's editing workflow, compare the same script and delivery requirements in our [ElevenLabs vs Murf guide](/posts/elevenlabs-vs-murf-ai-2026/). For credit budgeting and plan feature detail, see the [ElevenLabs pricing guide](/posts/elevenlabs-pricing-plans-explained/). The [ElevenLabs Black Friday breakdown](/posts/elevenlabs-black-friday-2026/) tracks annual sale eligibility and renewal costs.
+If your decision depends on a competitor's editing workflow, compare the same script and delivery requirements in our [ElevenLabs vs Murf guide](/posts/elevenlabs-vs-murf-ai-2026/). For credit budgeting and plan feature detail, see the [ElevenLabs pricing guide](/posts/elevenlabs-pricing-plans-explained/).
 
 ## FAQ
 
@@ -86,9 +86,9 @@ No. ElevenLabs describes Free use as non-commercial with attribution. Generate c
 
 Unused paid credits do not remain available indefinitely. The billing guide says cancellation or downgrade takes effect at the end of the current cycle and unused paid credits do not roll over after that. Check your account's renewal date and balance before changing plans.
 
-### Is Creator still $99 when it renews?
+### Is the $99 Creator annual offer still available?
 
-The official page lists $99 for the current annual Black Friday offer and regular annual billing equivalent of $220. This cost model uses $220 for each renewal year; verify the renewal price and offer in your account before subscribing.
+No. That was the Black Friday price and it ended on December 1, 2026. Creator is now $220 a year, or $11 for the first month and then $22 a month (checked December 17, 2026).
 
 ### How many credits does one minute of voice use?
 

@@ -2,7 +2,7 @@
 title: "AI Voiceover for Client Work (2026): ElevenLabs vs Murf Scorecard and Commercial Rights"
 robotsNoIndex: true
 date: 2026-10-03T10:00:00+07:00
-lastmod: 2026-11-29
+lastmod: 2026-12-17
 draft: false
 author: "Vincent Pham"
 slug: "voiceover-evaluation-scorecard"
@@ -22,7 +22,7 @@ For a paid client voiceover, choose ElevenLabs Starter if you need a low-cost co
 
 **[Compare ElevenLabs and Murf plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
 
-Prices and terms below are from the vendors' official pages checked November 29, 2026. ElevenLabs' Creator annual promotion is shown through December 1, 2026; later renewal totals use the listed regular annual price. Prices are USD before taxes.
+Prices and terms below are from the vendors' official pages checked November 29, 2026. ElevenLabs and Murf prices were checked again on December 17, 2026; the totals use the regular annual prices. Prices are USD before taxes.
 
 ## Client-work scorecard
 
@@ -43,11 +43,11 @@ Rate each item from 1 to 5 for this particular brief and add a note with the evi
 | Plan | Published annual invoice | 12 months | 24 months | 36 months | Required license/add-on |
 |---|---:|---:|---:|---:|---|
 | ElevenLabs Starter | $60/year | $60 | $120 | $180 | $0 extra; commercial license included |
-| ElevenLabs Creator, current offer | $99 first year, then $220/year | $99 | $319 | $539 | $0 extra; commercial license included |
+| ElevenLabs Creator | $220/year | $220 | $440 | $660 | $0 extra; commercial license included |
 | Murf Creator | $228/year | $228 | $456 | $684 | $0 extra; commercial rights included |
 | Murf Business | $792/year | $792 | $1,584 | $2,376 | Business License included |
 
-These totals multiply the published yearly invoice by each renewal year. The ElevenLabs Creator offer is $99 for the first year only and ends December 1, 2026; the $220 standard annual price applies to each later year. If you buy after the offer ends, budget $220 per year instead. ElevenLabs Starter uses the regular annual $60 price. Murf's listed annual invoices include its paid-plan commercial rights and Business License where shown, so the required add-on line is $0. No optional credits, custom terms, tax or currency conversion are included.
+These totals multiply the published yearly invoice by each renewal year. ElevenLabs Starter uses the regular annual $60 price. Murf's listed annual invoices include its paid-plan commercial rights and Business License where shown, so the required add-on line is $0. No optional credits, custom terms, tax or currency conversion are included.
 
 Sources: [ElevenLabs official pricing and promotion](https://elevenlabs.io/pricing), [ElevenLabs billing and commercial-use documentation](https://elevenlabs.io/docs/overview/administration/billing), [Murf official Studio pricing](https://murf.ai/pricing), and [Murf commercial rights guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created), checked November 29, 2026.
 
@@ -56,7 +56,7 @@ ElevenLabs measures TTS use in credits: its pricing FAQ says web Text to Speech 
 ## Which one should you pick?
 
 - **You have a short client narration and want the lowest published paid annual cost:** Choose ElevenLabs Starter at $60/year if its 30,000 monthly credits cover the script and revisions. Paid output has a commercial license; check the model's credit rate before quoting a fixed fee.
-- **You need professional voice cloning or a larger monthly credit pool:** Choose ElevenLabs Creator if the feature requirement justifies $220/year after the current $99 first-year offer. Do not use the expiring offer as your renewal budget.
+- **You need professional voice cloning or a larger monthly credit pool:** Choose ElevenLabs Creator if the feature requirement justifies $220/year.
 - **You revise voiceovers on a timeline and want a yearly generation-time allowance:** Choose Murf Creator at $228/year if its Studio editor, export and commercial terms fit the job. Preview the actual script before committing to annual billing.
 - **You represent a registered business that requires Murf's Business License:** Choose Murf Business at $792/year, with the license in the listed invoice. Ask Murf for a written fit check if your deliverable is for television or commercial radio, which Murf says requires Enterprise broadcasting rights.
 - **You are only deciding whether a voice works:** Use free access to preview, but do not deliver the resulting audio commercially. Recreate the approved take under the paid plan whose license covers the project.
