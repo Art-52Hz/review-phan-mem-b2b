@@ -25,7 +25,7 @@ Choose this only when your tested client can play your files without server vide
 {{% pick label="Best for extra included disk and transfer" name="Hostinger KVM 2" price="$8.99/mo, $215.76 for 24 months" renew="$14.99/mo, $359.76 for the next 24 months" note="No listed GPU; check software transcode capacity before relying on it" %}}
 Choose this when 100 GB and 8 TB monthly transfer better fit your measured media and viewing budget, and you can administer Linux. [Choose Hostinger KVM 2](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)
 {{% /pick %}}
-{{% pick label="Best for provider-managed VPS scope" name="UltaHost VPS Professional" price="USD quote not displayed" renew="Confirm in checkout" note="75 GB disk; get written approval for private media and management scope" %}}
+{{% pick label="Best for provider-managed VPS scope" name="UltaHost VPS Professional" price="$15.87/mo, $380.89 for 24 months" renew="$15.87/mo for 2 years" note="75 GB disk; get written approval for private media and management scope" %}}
 Choose this only if UltaHost confirms your private Plex workload and the management tasks you need; the public listing does not establish GPU access. [Ask about UltaHost VPS](https://ultahost.com/#art52hz)
 {{% /pick %}}
 {{% pick label="Best for repeated video transcoding" name="A VPS with a confirmed supported GPU or Quick Sync" price="Provider quote required" renew="Provider quote required" note="Confirm device passthrough, driver support and Plex Pass requirements" %}}
@@ -41,7 +41,7 @@ Choose dedicated media hardware or a VPS provider that confirms the exact accele
 |---|---:|---:|---|---:|---:|---|
 | Hostinger KVM 1 | $6.49/mo, 24 months prepaid | $11.99/mo for 2 years | 1 vCPU, 4 GB | 50 GB NVMe | 4 TB/mo | Small library, Direct Play, low transfer |
 | Hostinger KVM 2 | $8.99/mo, 24 months prepaid | $14.99/mo for 2 years | 2 vCPU, 8 GB | 100 GB NVMe | 8 TB/mo | More system and metadata headroom |
-| UltaHost VPS Professional | USD price not displayed on the page checked | Confirm current renewal in checkout | 3 cores, 4 GB | 75 GB NVMe | Advertised unlimited | Management may matter more than disk; confirm media use and fair-use scope |
+| UltaHost VPS Professional | $380.89 for 24 months (checked Dec 17, 2026) | $15.87/mo for 2 years | 3 cores, 4 GB | 75 GB NVMe | Advertised unlimited | Management may matter more than disk; confirm media use and fair-use scope |
 
 Hostinger says its VPS monthly equivalent is paid upfront for the selected term. [Hostinger Plex VPS prices and plan specifications](https://www.hostinger.com/vps/vps-hosting-for-plex?REFERRALCODE=ACFTUNGSAAEO), checked November 28, 2026. UltaHost's page available for this check displayed localized prices in a non-USD currency, so this USD comparison omits a cash total rather than converting an unverified checkout amount. The page lists Professional with 3 CPU cores, 4 GB RAM and 75 GB NVMe. [UltaHost VPS pricing and specifications](https://ultahost.com/vps-hosting#art52hz), checked November 28, 2026.
 

@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for Node.js Apps (2026): RAM, PM2 Setup and Monthly Cost"
 date: 2026-11-09
-lastmod: 2026-11-28
+lastmod: 2026-12-18
 slug: "best-vps-for-nodejs-apps"
 summary: "Choose Hostinger KVM 1 for a lean Node.js API or KVM 2 for an app with a database. Compare UltaHost, upfront costs and a practical deployment checklist."
 description: "Compare cheap VPS plans for Node.js apps: Hostinger vs UltaHost specs, upfront costs, renewals and a practical setup checklist for APIs and web apps."
@@ -22,7 +22,7 @@ cover:
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [disclosure](/affiliate-disclosure/).
 
-Prices below are public US dollar offers checked November 28, 2026. Bills exclude tax, domain renewal and optional external services; workload recommendations are editorial judgments, not benchmark results.
+Prices below are public US dollar offers checked December 17, 2026. Bills exclude tax, domain renewal and optional external services; workload recommendations are editorial judgments, not benchmark results.
 
 ## Compare Node.js VPS plans and cash due
 
@@ -30,8 +30,8 @@ Prices below are public US dollar offers checked November 28, 2026. Bills exclud
 |---|---|---:|---:|---|
 | Hostinger KVM 1 | 4 GB / 1 vCPU / 50 GB | 24 months x $6.49 = **$155.76** | 24 x $11.99 = **$287.76** | None listed as required; weekly backups included |
 | Hostinger KVM 2 | 8 GB / 2 vCPU / 100 GB | 24 x $8.99 = **$215.76** | 24 x $14.99 = **$359.76** | None listed as required; weekly backups included |
-| UltaHost VPS Basic | 1 GB / 1 CPU / 30 GB | 24 x $5.52 = **$132.48** | 24 x $5.52 = **$132.48** | None listed as required; managed server and SSL included |
-| UltaHost VPS Professional | 4 GB / 3 CPU / 75 GB | 24 x $15.87 = **$380.88** | 24 x $15.87 = **$380.88** | None listed as required; managed server and SSL included |
+| UltaHost VPS Basic | 1 GB / 1 CPU / 30 GB | **$132.49** billed every 2 years | 24 x $5.52 = **$132.48** | None listed as required; managed server and SSL included |
+| UltaHost VPS Professional | 4 GB / 3 CPU / 75 GB | **$380.89** billed every 2 years | 24 x $15.87 = **$380.88** | None listed as required; managed server and SSL included |
 
 These are actual term totals, not a single monthly equivalent. Hostinger bills plans upfront and says the renewal rate is for a two-year term. UltaHost likewise shows a 24-month term and the same rate at renewal. The current Hostinger KVM 2 offer is $8.99 per month, not the older $8.79 figure. Taxes and checkout extras can change the final invoice; verify the order summary before purchase. No paid OS or control-panel license is required in the compared Linux VPS plan cards. UltaHost lists optional Plesk and cPanel, so do not add either unless you need it.
 
@@ -39,11 +39,11 @@ Sources: [Hostinger VPS plan prices, specifications and upfront billing][hosting
 
 ## Which one should you pick?
 
-{{< picks title="Which one should you pick?" checked="Nov 28, 2026" >}}
-{{% pick label="Best for a lean API" name="Hostinger KVM 1" price="$155.76 / 24 months" renew="$287.76 / 24 months" note="Weekly backups included" %}}Pick this when Node.js is the main process and the database is hosted separately. The 4 GB RAM offer costs less upfront than the 1 GB UltaHost Basic, while leaving more room for builds and logs. **[Choose Hostinger KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
+{{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
+{{% pick label="Best for a lean API" name="Hostinger KVM 1" price="$155.76 / 24 months" renew="$287.76 / 24 months" note="Weekly backups included" %}}Pick this when Node.js is the main process and the database is hosted separately. The 4 GB RAM offer costs $23.27 more upfront than the 1 GB UltaHost Basic, but it leaves more room for builds and logs. **[Choose Hostinger KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
 {{% pick label="Best for one VPS with app and data" name="Hostinger KVM 2" price="$215.76 / 24 months" renew="$359.76 / 24 months" note="8 GB RAM and weekly backups" %}}Choose KVM 2 for a modest app that also runs a database, Redis or a worker, and where you will administer Linux yourself. Validate memory use with your staging workload before moving production. **[Choose Hostinger KVM 2](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
-{{% pick label="Best for guided server administration" name="UltaHost VPS Professional" price="$380.88 / 24 months" renew="$380.88 / 24 months" note="Managed server and free SSL listed" %}}Shortlist this 4 GB plan if you value a managed-server offer and will first confirm support for your Node.js runtime, reverse proxy, PM2 or systemd, and database recovery. The plan card does not itself promise application debugging. **[Choose UltaHost VPS Professional](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
-{{% pick label="Best for a throwaway demo only" name="UltaHost VPS Basic" price="$132.48 / 24 months" renew="$132.48 / 24 months" note="Managed server and free SSL listed" %}}Use this low-cost 1 GB option only for a small demo or single light service with little else on the machine. Do not treat the low invoice as evidence it can also run a database, build pipeline and worker comfortably. **[Choose UltaHost VPS Basic](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
+{{% pick label="Best for guided server administration" name="UltaHost VPS Professional" price="$380.89 / 24 months" renew="$380.88 / 24 months" note="Managed server and free SSL listed" %}}Shortlist this 4 GB plan if you value a managed-server offer and will first confirm support for your Node.js runtime, reverse proxy, PM2 or systemd, and database recovery. The plan card does not itself promise application debugging. **[Choose UltaHost VPS Professional](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
+{{% pick label="Best for a throwaway demo only" name="UltaHost VPS Basic" price="$132.49 / 24 months" renew="$132.48 / 24 months" note="Managed server and free SSL listed" %}}Use this low-cost 1 GB option only for a small demo or single light service with little else on the machine. Do not treat the low invoice as evidence it can also run a database, build pipeline and worker comfortably. **[Choose UltaHost VPS Basic](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
 {{< /picks >}}
 
 For an exact resource comparison, see [Hostinger KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/). If you plan to package the app and its dependencies, read [our VPS Docker plan guide](/posts/best-vps-for-docker/). For small always-on bots, compare [VPS options for Discord or Telegram bots](/posts/best-vps-for-discord-bot/).

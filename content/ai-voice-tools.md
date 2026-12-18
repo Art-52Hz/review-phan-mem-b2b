@@ -15,7 +15,6 @@ Write down the script length, target language, delivery format and likely revisi
 | Your next reading | Use it to decide |
 |---|---|
 | [ElevenLabs Review 2026](/posts/elevenlabs-ai-review-2026/) | Pricing, Free Limits and Paid Plans |
-| [ElevenLabs Black Friday 2026](/posts/elevenlabs-black-friday-2026/) | Live annual offers, 12 to 36 month renewal totals and plan picks by project |
 | [ElevenLabs Pricing](/posts/elevenlabs-pricing-plans-explained/) | Free, Starter, Creator and Pro Credits |
 | [ElevenLabs Voice Cloning](/posts/elevenlabs-voice-cloning-explained/) | Instant vs Professional, required plans, recording preparation and voice rights |
 | [ElevenLabs for YouTube Voiceovers](/posts/elevenlabs-for-youtube-voiceover/) | Credits per video, 12 to 36 month renewal totals, commercial rights and YouTube monetization |
@@ -23,7 +22,6 @@ Write down the script length, target language, delivery format and likely revisi
 | [ElevenLabs vs Murf AI](/posts/elevenlabs-vs-murf-ai-2026/) | Real 12/24/36-month totals, commercial rights and picks by delivery job |
 | [Murf AI Review](/posts/murf-ai-review-2026/) | Trial Limits, Downloads and Client Usage |
 | [Murf AI Pricing (2026)](/posts/murf-ai-pricing-explained/) | Creator vs Business, 12 to 36 month renewal totals, generation limits and commercial rights |
-| [Murf AI Black Friday 2026](/posts/murf-ai-black-friday-2026/) | Sale status, 12 to 36 month totals including renewals, and a situation-based plan pick |
 | [Best AI Voice Generators](/posts/elevenlabs-vs-murf-ai-2026/) | Choose by Audio Task |
 | [AI Voiceover Evaluation](/posts/voiceover-evaluation-scorecard/) | A Scorecard for Client Work |
 | [Descript Review](/posts/descript-review-2026/) | Transcript Editing, Usage and Handoff |

@@ -55,6 +55,7 @@ BRANDS = [
     (r"loom", "loom", "Loom", None),
     (r"beautiful[ .-]?ai|beautifulai", "beautifulai", "Beautiful.ai", "2563EB"),
     (r"midjourney", "midjourney", "Midjourney", "111111"),
+    (r"\bmake\b(?= pricing| vs)", "make", "Make", "6D00CC"),
     (r"zapier", "zapier", "Zapier", None),
     (r"hubspot", "hubspot", "HubSpot", None),
     (r"clickup", "clickup", "ClickUp", None),

@@ -1,12 +1,12 @@
 ---
-title: "Hostinger Black Friday VPS 2026: Real Prices vs October"
+title: "Hostinger Black Friday VPS 2026 (Ended): Prices Now vs the Sale"
 date: 2026-11-04
-lastmod: 2026-12-01
+lastmod: 2026-12-18
 slug: "hostinger-black-friday-vps-2026"
 aliases: ["/posts/hostinger-vps-coupon-discount/"]
 summary: "Hostinger's Black Friday 2026 VPS cards (rechecked November 19) show KVM 1 at $6.49/mo and KVM 2 at $8.79/mo on 24 months, the same as October. Real day-one payment, renewal cost and which plan to pick."
 draft: false
-description: "Hostinger Black Friday VPS 2026, rechecked Nov 19: KVM 1 $6.49/mo ($155.76 for 24 months), KVM 2 $8.79/mo, renewal $11.99 and $14.99. Real totals."
+description: "Hostinger's Black Friday VPS sale has ended. KVM 1 is $6.49/mo ($155.76 for 24 months), KVM 2 $8.99/mo ($215.76). Renewals $11.99 and $14.99."
 keywords: ["hostinger black friday 2026", "hostinger black friday vps", "hostinger vps deal", "hostinger cyber monday vps", "hostinger kvm 2 black friday"]
 categories: ["VPS Hosting", "Hosting Guide"]
 tags: ["vps", "hostinger", "pricing", "deals"]
@@ -17,20 +17,20 @@ cover:
   relative: false
 ---
 
-> **Update December 1, 2026:** Hostinger has relabeled the sale "Cyber Week" and its VPS page countdown showed about 5 days 14 hours left (ending around December 6). KVM 1 is still listed at $6.49/mo against a $19.49 list price, with the 30-day money-back guarantee. **[Check the Cyber Week VPS prices](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+> **Update December 17, 2026:** The sale is over. Hostinger's VPS page no longer shows a Black Friday or Cyber Week banner. KVM 1, KVM 4 and KVM 8 kept their 24-month prices. KVM 2 went from $8.79/mo to $8.99/mo ($215.76 for 24 months). **[See current Hostinger VPS prices](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
 
-Hostinger's Black Friday 2026 VPS sale is live, but the public USD prices checked November 15 match our October 29 baseline. Choose KVM 2 for a Linux app plus database if you need the extra memory: $210.96 upfront covers 24 months, and one same-length renewal brings the modeled four-year bill to $570.72. Choose KVM 1 for a lean single-service deployment; the seasonal label alone is no reason to buy a larger server.
+Hostinger's Black Friday 2026 VPS sale has ended. On December 17 the public USD prices for KVM 1, KVM 4 and KVM 8 were the same as during the sale, and KVM 2 was $0.20/mo higher. Choose KVM 2 for a Linux app plus database if you need the extra memory: $215.76 upfront covers 24 months, and one same-length renewal ($359.76) brings the four-year bill to $575.52. Choose KVM 1 for a lean single-service deployment; the seasonal label alone is no reason to buy a larger server.
 
-{{< picks checked="Nov 19, 2026" >}}
+{{< picks checked="Dec 17, 2026" >}}
 {{% pick rank="1" label="Best for one app or site" name="Hostinger KVM 1" price="$6.49/mo · $155.76 for 24 months" renew="$11.99/mo" %}}
 1 vCPU, 4 GB RAM, 50 GB NVMe. Four-year total with one renewal: $443.52.
 
-**[See KVM 1 deal](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[See KVM 1 price](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
 {{% /pick %}}
-{{% pick rank="2" label="Best for app + database" name="Hostinger KVM 2" price="$8.79/mo · $210.96 for 24 months" renew="$14.99/mo" %}}
-2 vCPU, 8 GB RAM, 100 GB NVMe. Four-year total with one renewal: $570.72.
+{{% pick rank="2" label="Best for app + database" name="Hostinger KVM 2" price="$8.99/mo · $215.76 for 24 months" renew="$14.99/mo" %}}
+2 vCPU, 8 GB RAM, 100 GB NVMe. Four-year total with one renewal: $575.52.
 
-**[See KVM 2 deal](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[See KVM 2 price](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
 {{% /pick %}}
 {{< /picks >}}
 
@@ -53,7 +53,7 @@ Hostinger's Black Friday 2026 VPS sale is live, but the public USD prices checke
 
 *Affiliate disclosure: qualifying purchases through our referral links may earn us a commission at no extra cost to you.*
 
-> **Black Friday 2026:** Hostinger's official sale is live through December 14. Its current 24-month KVM 1 and KVM 2 prices match the October 29 baseline; see our [Hostinger vs UltaHost full-cost comparison](/posts/black-friday-vps-deals-2026/) for today's cross-provider totals.
+> **Black Friday 2026:** Hostinger's official sale ran through December 14 and has ended. KVM 1 still costs what it did on October 29, and KVM 2 is now $0.20/mo higher; see our [Hostinger vs UltaHost full-cost comparison](/posts/black-friday-vps-deals-2026/) for today's cross-provider totals.
 
 ## Black Friday prices vs October: what changed?
 
@@ -66,24 +66,24 @@ The [official Black Friday price cards and campaign FAQ](https://www.hostinger.c
 | KVM 4 | $12.99 | $12.99 | $311.76 | $0.00 |
 | KVM 8 | $25.99 | $25.99 | $623.76 | $0.00 |
 
-The earlier November 10 version of this article recorded lower offers. Those are not the public prices returned by today's check; do not budget using that older snapshot. This comparison uses the global USD pages, without an assumed extra referral discount or a country-specific checkout quote.
+The earlier November 10 version of this article recorded lower offers. Those were not the public prices on November 15; do not budget with that older snapshot. This comparison uses the global USD pages, without an assumed extra referral discount or a country-specific checkout quote.
 
 A percentage-off banner answers a different question from this table. For your purchase decision, subtract today's total from the amount you could actually have paid in October. Here that difference is zero for every tier. Save the selected term and invoice total when comparing offers; a lower monthly headline attached to a longer commitment is not automatically a cheaper purchase.
 
 ## Total money committed: 24 months plus renewal
 
-The [official VPS billing and renewal cards](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 15, 2026, specify upfront payment and renewal for the same term. The table models a plain Linux server with no paid panel and the included weekly backups. It is a pre-tax infrastructure budget; future renewal rates are assumed unchanged from today's published rates.
+The [official VPS billing and renewal cards](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 17, 2026, specify upfront payment and renewal for the same term. The table models a plain Linux server with no paid panel and the included weekly backups. It is a pre-tax infrastructure budget; future renewal rates are assumed unchanged from today's published rates.
 
 | Plan | Pay now: months 1-24 | Renewal/month | Next 24-month invoice | Total through month 48 | Effective monthly cost |
 |---|---|---|---|---|---|
 | KVM 1 | $155.76 | $11.99 | $287.76 | $443.52 | $9.24 |
-| KVM 2 | $210.96 | $14.99 | $359.76 | $570.72 | $11.89 |
+| KVM 2 | $215.76 | $14.99 | $359.76 | $575.52 | $11.99 |
 | KVM 4 | $311.76 | $28.99 | $695.76 | $1,007.52 | $20.99 |
 | KVM 8 | $623.76 | $49.99 | $1,199.76 | $1,823.52 | $37.99 |
 
-Calculation: **24 x introductory rate + 24 x renewal rate + required licenses/add-ons**. For KVM 2: 24 x $8.79 + 24 x $14.99 = $570.72. Dividing by 48 gives $11.89. This is our arithmetic from the published inputs, not a checkout quote.
+Calculation: **24 x introductory rate + 24 x renewal rate + required licenses/add-ons**. For KVM 2: 24 x $8.99 + 24 x $14.99 = $575.52. Dividing by 48 gives $11.99. This is our arithmetic from the published inputs, not a checkout quote.
 
-There is an important cash-flow trap at month 36: under this same-term renewal model, you have already paid the entire second invoice. KVM 2 cash paid is therefore $570.72 even though half the renewed term remains unused. A prorated 36-month service cost would be $390.84, but that is not what leaves your bank account. Likewise, stopping after the first year does not turn the initial invoice into twelve monthly payments. We do not invent separate 12- or 36-month offers from the advertised 24-month rate.
+There is an important cash-flow trap at month 36: under this same-term renewal model, you have already paid the entire second invoice. KVM 2 cash paid is therefore $575.52 even though half the renewed term remains unused. A prorated 36-month service cost would be $395.64, but that is not what leaves your bank account. Likewise, stopping after the first year does not turn the initial invoice into twelve monthly payments. We do not invent separate 12- or 36-month offers from the advertised 24-month rate.
 
 ### Licenses and extras: what the totals include
 
@@ -107,8 +107,8 @@ These are buying recommendations, not measured capacity guarantees. The [KVM 1 v
 | Your situation | Clear recommendation | Budget consequence |
 |---|---|---|
 | One small Linux bot or personal VPN, no substantial database | KVM 1 | Lowest upfront commitment in this comparison |
-| An app, database and scheduled workers share one server | KVM 2 | $55.20 more initially than KVM 1; $127.20 more over the modeled four years |
-| Existing monitoring shows the smaller tier is memory-constrained | KVM 4 | Budget $436.80 more over four years than KVM 2; buy only for an identified constraint |
+| An app, database and scheduled workers share one server | KVM 2 | $60.00 more initially than KVM 1; $132.00 more over four years |
+| Existing monitoring shows the smaller tier is memory-constrained | KVM 4 | Budget $432.00 more over four years than KVM 2; buy only for an identified constraint |
 | A short experiment with no confirmed long-term use | A short billing term before committing | Obtain its actual quote; do not annualize the two-year promotion |
 | A Windows-only trading application | A Windows VPS instead | Require an explicit Windows license and compatible application setup |
 
@@ -120,13 +120,13 @@ If nobody will maintain the OS and restore the application, resolve that respons
 
 The linked discussions supply the questions, not pricing evidence. Answers use the official sources above and policies checked November 15, 2026.
 
-### Is the sale live, or should I wait for Black Friday?
+### Is the Hostinger Black Friday sale still live?
 
-It is live. The official campaign FAQ lists October 19 through December 14, 2026. Today's table offers no saving over October, so wait only if your project can wait, not because a deeper discount is guaranteed. This addresses the timing concern in the [community's seasonal buying discussion](https://www.reddit.com/r/Hostinger/comments/1x7n9qw/black_friday_season_is_almost_here_whats_on_your/).
+No. The official campaign FAQ listed October 19 through December 14, 2026, and the VPS page no longer shows the sale (checked Dec 17, 2026). Prices after the sale are almost the same: KVM 2 costs $4.80 more over 24 months, the other plans did not change. Buy when your project needs the server, not because a deeper discount is guaranteed. This addresses the timing concern in the [community's seasonal buying discussion](https://www.reddit.com/r/Hostinger/comments/1x7n9qw/black_friday_season_is_almost_here_whats_on_your/).
 
 ### Do I need a coupon code, and can a referral stack?
 
-The campaign FAQ says the sale is automatically applied. Do not rely on codes copied from a [renewal-coupon thread](https://www.reddit.com/r/Hostinger/comments/1vp48bk/any_working_coupon_code_for_hosting_renewal/). The [referral agreement](https://www.hostinger.com/legal/referral-program-agreement), checked November 15, 2026, says incentives cannot be combined for the same purchase. We have not subtracted a second discount from any total.
+While the sale ran, the campaign FAQ said the discount was applied automatically. Do not rely on codes copied from a [renewal-coupon thread](https://www.reddit.com/r/Hostinger/comments/1vp48bk/any_working_coupon_code_for_hosting_renewal/). The [referral agreement](https://www.hostinger.com/legal/referral-program-agreement), checked November 15, 2026, says incentives cannot be combined for the same purchase. We have not subtracted a second discount from any total.
 
 ### Can an existing customer renew at the Black Friday price?
 

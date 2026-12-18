@@ -1,7 +1,7 @@
 ---
 title: "TradingView Free vs Essential vs Plus 2026: What Each Plan Adds"
 date: 2026-10-29
-lastmod: 2026-12-10
+lastmod: 2026-12-18
 slug: "tradingview-plans-explained-2026"
 summary: "What each TradingView plan costs per month and per year, which limits change between tiers, and the cheapest plan that covers webhook alerts, multi-condition alerts and backtesting."
 draft: false
@@ -112,7 +112,7 @@ Before you cancel or let a plan expire:
 - **You monitor many setups at once and actually use 8 charts, 25 indicators per chart or hundreds of alerts:** choose Premium. If the extra capacity would sit idle, Plus costs $360 less in the first year ($359.40 instead of $719.40).
 - **You are a professional user:** check eligibility before choosing; TradingView says only Ultimate is available to professional users.
 
-For sale pricing and seasonal renewal comparisons, see our [TradingView Black Friday cost guide](/posts/tradingview-black-friday-2026/). If the use case is currency analysis, the [TradingView forex guide](/posts/tradingview-for-forex-traders/) covers the separate broker-feed and MT4/MT5 decision. For crypto charts, see [TradingView for crypto traders](/posts/tradingview-for-crypto-traders/).
+TradingView's Black Friday sale has ended. The annual special prices above are what its pricing page shows now (checked December 18, 2026). If the use case is currency analysis, the [TradingView forex guide](/posts/tradingview-for-forex-traders/) covers the separate broker-feed and MT4/MT5 decision. For crypto charts, see [TradingView for crypto traders](/posts/tradingview-for-crypto-traders/).
 
 ## Separate data, webhook and execution costs
 

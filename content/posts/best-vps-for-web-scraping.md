@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for Web Scraping (2026): IP Rules, RAM and Cost per Month"
 date: 2026-11-13
-lastmod: 2026-11-28
+lastmod: 2026-12-18
 slug: "best-vps-for-web-scraping"
 summary: "Shortlist UltaHost for a lean crawler with server support, or Hostinger for more RAM. Compare IPs, bandwidth, prepaid costs and renewal before buying."
 description: "Compare UltaHost and Hostinger for web scraping: dedicated IPs, bandwidth, RAM, upfront bills and renewals, with a practical crawler buying checklist."
@@ -18,7 +18,7 @@ cover:
 
 For a small, permitted HTTP crawler, UltaHost VPS Basic costs less over its prepaid 24-month term and includes a dedicated IPv4 address. Choose Hostinger KVM 1 when 4 GB RAM matters more than server management; it costs more upfront and at renewal. Neither VPS supplies rotating residential IPs or permission to collect a site's data.
 
-{{< picks title="Which one should you pick?" checked="Nov 28, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
 {{% pick rank="1" label="Best for a lean HTTP crawler" name="UltaHost VPS Basic" price="$5.52/mo for 24 months" renew="$5.52/mo for 24 months" note="1 GB RAM and a dedicated IPv4; term billed upfront" %}}Choose this when your measured worker fits 1 GB and you value the listed managed-server support. [UltaHost VPS offer](https://ultahost.com/#art52hz){{% /pick %}}
 {{% pick label="Best for more RAM" name="Hostinger KVM 1" price="$6.49/mo for 24 months" renew="$11.99/mo for 24 months" note="4 GB RAM; $155.76 due upfront for 24 months" %}}Choose this when you administer Linux yourself and your worker benefits from the extra memory. [Hostinger VPS offer](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO){{% /pick %}}
 {{% pick label="Best for one browser worker" name="Hostinger KVM 1" price="$6.49/mo for 24 months" renew="$11.99/mo for 24 months" note="Start only if a measured run fits within 4 GB" %}}Choose this as a starting candidate for one scheduled browser worker, then check peak memory before increasing concurrency. [Hostinger VPS offer](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO){{% /pick %}}
@@ -33,10 +33,10 @@ Prices and included specifications below are from the providers' public VPS page
 
 | Plan | Initial price and invoice | Renewal invoice | CPU / RAM / storage | Listed IP and network | Fit |
 |---|---|---|---|---|---|
-| UltaHost VPS Basic | $5.52/mo x 24 = $132.48 upfront | $5.52/mo x 24 = $132.48 | 1 CPU / 1 GB DDR5 / 30 GB NVMe | 1 dedicated IPv4; bandwidth details are not explicit on the Basic card | Lean request-based worker |
+| UltaHost VPS Basic | $132.49 upfront ($5.52/mo) | $5.52/mo x 24 = $132.48 | 1 CPU / 1 GB DDR5 / 30 GB NVMe | 1 dedicated IPv4; bandwidth details are not explicit on the Basic card | Lean request-based worker |
 | Hostinger KVM 1 | $6.49/mo x 24 = $155.76 upfront | $11.99/mo x 24 = $287.76 | 1 vCPU / 4 GB / 50 GB NVMe | 4 TB bandwidth; the offer page does not describe this as a rotating proxy pool | Self-managed worker needing more RAM |
 
-UltaHost's [official VPS pricing page](https://ultahost.com/vps-hosting#art52hz), checked November 28, 2026, lists the Basic price, 24-month renewal, 1 CPU, 1 GB RAM, 30 GB NVMe and dedicated IPv4. Hostinger's [official VPS pricing page](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 28, 2026, lists KVM 1 at $6.49 per month, says $155.76 is due for 24 months, and lists renewal at $11.99 per month for the same term. Taxes and checkout extras are not included because the public plan cards do not state a universal tax amount.
+UltaHost's [official VPS pricing page](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026, lists the Basic price, 24-month renewal, 1 CPU, 1 GB RAM, 30 GB NVMe and dedicated IPv4. Hostinger's [official VPS pricing page](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 17, 2026, lists KVM 1 at $6.49 per month, says $155.76 is due for 24 months, and lists renewal at $11.99 per month for the same term. Taxes and checkout extras are not included because the public plan cards do not state a universal tax amount.
 
 ## The actual 12, 24 and 36 month bill
 
@@ -44,14 +44,14 @@ Both offers are priced and billed in 24-month terms. At month 12, you have paid 
 
 | Provider | Cash billed by month 12 | Cash billed by month 24 | Cash billed by month 36 | Coverage paid for by month 36 | Linux scraper software and required add-ons |
 |---|---:|---:|---:|---|---|
-| UltaHost VPS Basic | $132.48 | $132.48 | $264.96 = $132.48 + $132.48 renewal | 48 months; 12 months remain prepaid | $0 for Python/Scrapy; no paid panel is required for this setup |
+| UltaHost VPS Basic | $132.49 | $132.48 | $264.97 = $132.49 + $132.48 renewal | 48 months; 12 months remain prepaid | $0 for Python/Scrapy; no paid panel is required for this setup |
 | Hostinger KVM 1 | $155.76 | $155.76 | $443.52 = $155.76 + $287.76 renewal | 48 months; 12 months remain prepaid | $0 for Python/Scrapy; no paid panel is required for this setup |
 
-For a 36-month cost-per-used-month comparison, allocate only 12 months of the second term: UltaHost is $198.72 over 36 months, or $5.52 per used month; Hostinger is $299.64, or about $8.32 per used month. That allocation is not the cash due at month 36. The actual renewal invoice prepays months 25-48. Backup storage, proxy/API access and taxes are excluded because they depend on the source, workflow and checkout; neither provider's VPS plan makes a proxy or data license a required VPS add-on.
+For a 36-month cost-per-used-month comparison, allocate only 12 months of the second term: UltaHost is $198.73 over 36 months, or $5.52 per used month; Hostinger is $299.64, or about $8.32 per used month. That allocation is not the cash due at month 36. The actual renewal invoice prepays months 25-48. Backup storage, proxy/API access and taxes are excluded because they depend on the source, workflow and checkout; neither provider's VPS plan makes a proxy or data license a required VPS add-on.
 
 ## Which one should you pick?
 
-- **A scheduled HTTP crawler that fits in 1 GB, and you want listed server management:** choose UltaHost VPS Basic. Its current two-year invoice is $132.48. Winner for lowest verified 24-month hosting bill: UltaHost Basic.
+- **A scheduled HTTP crawler that fits in 1 GB, and you want listed server management:** choose UltaHost VPS Basic. Its current two-year invoice is $132.49. Winner for lowest verified 24-month hosting bill: UltaHost Basic.
 - **A self-managed Scrapy worker that needs more memory for parsing or local services:** choose Hostinger KVM 1 if 4 GB is enough for your measured peak. Its 24-month invoice is $155.76, with a $287.76 renewal term. Winner for included RAM: Hostinger KVM 1.
 - **One headless browser process on a schedule:** start with Hostinger KVM 1 only after checking peak memory with the browser, worker and operating system running together. A forum user asking about VPS CPU and RAM was advised that browser-based scraping is more resource intensive than request-based scraping; that is a reason to measure your own run, not a universal RAM benchmark.
 - **Several parallel browser contexts, a database and monitoring on the same server:** choose neither entry plan before measuring. Price a larger tier from observed peak usage and check its full upfront and renewal invoice first. Winner for avoiding an under-sized purchase: measure first, then choose a larger plan only if the run shows the need.
@@ -99,7 +99,7 @@ It may fit a small request-based worker, but it is a poor default for a browser,
 
 ### How much will I actually pay after three years?
 
-With today's displayed 24-month terms, UltaHost Basic has billed $264.96 by month 36 and Hostinger KVM 1 has billed $443.52. Those payments cover 48 months because the second term is paid upfront; they exclude tax and optional services.
+With today's displayed 24-month terms, UltaHost Basic has billed $264.97 by month 36 and Hostinger KVM 1 has billed $443.52. Those payments cover 48 months because the second term is paid upfront; they exclude tax and optional services.
 
 ### Can I use a VPS to scrape hundreds of thousands of pages a day for a fixed low price?
 

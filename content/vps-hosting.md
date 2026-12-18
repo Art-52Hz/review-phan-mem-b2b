@@ -19,7 +19,7 @@ A low monthly headline can hide a substantial upfront commitment. Put the initia
 | [Best VPS for Web Scraping](/posts/best-vps-for-web-scraping/) | Compare dedicated IPs, bandwidth, crawler RAM and the full hosting commitment |
 | [RDP vs Windows VPS: What You Actually Pay For](/posts/rdp-vs-windows-vps/) | Compare shared RDP, Windows VPS and MetaTrader hosting costs |
 | [How Much VPS RAM Do You Need (2026)?](/posts/how-to-choose-vps-ram/) | Size WordPress, Docker and n8n workloads, then compare 24-month invoices, renewal bills and 36-month cash paid |
-| [Black Friday VPS Deals 2026](/posts/black-friday-vps-deals-2026/) | Nov 19 prices, upfront bills, first renewal totals and plan picks |
+| [Black Friday VPS Deals 2026](/posts/black-friday-vps-deals-2026/) | Sale ended: Nov 19 sale prices vs today's bills and renewal totals |
 | [Best VPS Under $10 (2026): Real Renewal Cost and Specs Compared](/posts/best-vps-under-10-dollars-2026/) | Compare upfront invoices, 48-month totals, renewal rates and RAM for Hostinger KVM 1 vs UltaHost Basic |
 | [Best VPS for Freelancers 2026](/posts/ultahost-vs-hostinger-vps-2026/) | Hostinger vs UltaHost |
 | [Cheapest Windows VPS (2026): License Cost, RAM and Real Monthly Price](/posts/best-windows-vps-hosting-2026/) | 24-month bills, Windows license and RAM choices |
@@ -53,11 +53,11 @@ Already know the provider? These guides compare individual plans, discounts and 
 | [Best VPS for Plex (2026): Transcoding Limits, Storage and Bandwidth Cost](/posts/best-vps-for-plex-media-server/) | Four-year cash model with Plex Pass, Direct Play fit, GPU limits, storage and transfer costs |
 | [Self-Host a WireGuard VPN on a VPS](/posts/self-host-wireguard-vpn-vps/) | 24-month invoice and renewal math, published bandwidth, VPN permissions and UDP checks |
 | [Self-Host Email on a VPS](/posts/self-host-email-server-vps/) | Port 25 access, reverse DNS, sender authentication and the real monthly cost |
-| [Best Cheap VPS for a Discord or Telegram Bot](/posts/best-vps-for-discord-bot/) | Bot RAM needs, Black Friday upfront cost, renewals and a 24/7 setup checklist |
+| [Best Cheap VPS for a Discord or Telegram Bot](/posts/best-vps-for-discord-bot/) | Bot RAM needs, Upfront cost, renewals and a 24/7 setup checklist |
 | [Best Cheap VPS for Node.js Apps](/posts/best-vps-for-nodejs-apps/) | App and database specs, setup, upfront costs and renewals |
 | [UltaHost Windows VPS](/posts/ultahost-windows-vps/) | Windows plan sizes, included licensing, full cost and RDP setup |
 | [Best Cheap VPS for Docker](/posts/best-vps-for-docker/) | RAM, storage, prepaid costs and the right tier for your container stack |
-| [Hostinger Black Friday VPS 2026](/posts/hostinger-black-friday-vps-2026/) | November 15 vs October prices, license exclusions and total cash through renewal |
+| [Hostinger Black Friday VPS 2026 (Ended)](/posts/hostinger-black-friday-vps-2026/) | Sale ended Dec 14: sale prices vs what KVM plans cost now, with renewal totals |
 | [UltaHost Black Friday 2026](/posts/ultahost-black-friday-2026/) | Sale ended Dec 5: today's 1/2/3-year VPS totals vs the sale price, renewals and plan picks |
 | [Hostinger KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/) | Which Plan Size You Need |
 | [UltaHost VPS Basic vs Business](/posts/ultahost-vps-basic-vs-business-2026/) | Is 1 GB RAM Enough? |

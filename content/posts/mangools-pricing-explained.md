@@ -22,7 +22,7 @@ Basic costs $452.40 for 12 months when billed annually, or $61 month to month. P
 
 *Affiliate disclosure: This guide contains Mangools affiliate links. A qualifying purchase may earn us a commission at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-> **Black Friday 2026:** Mangools' official page says the deal is coming, with no dates or sale price posted as of November 26. See our [Mangools Black Friday guide](/posts/mangools-black-friday-2026/) for today's official prices and 12/24/36-month renewal totals.
+> **Black Friday 2026 is over.** Mangools' pricing page showed no sale banner on December 17, 2026.
 
 US-dollar prices and plan limits checked November 24, 2026. Mangools says displayed prices depend on country. Annual billing is paid upfront; the annual monthly figure is not an installment.
 

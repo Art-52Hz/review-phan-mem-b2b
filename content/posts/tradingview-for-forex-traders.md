@@ -1,7 +1,7 @@
 ---
 title: "TradingView for Forex Traders (2026): Which Plan, Alerts and MT4/MT5 Fit"
 date: 2026-10-29
-lastmod: 2026-11-29
+lastmod: 2026-12-18
 slug: "tradingview-for-forex-traders"
 summary: "Choose a TradingView plan for forex charts and alerts, compare it with MT4/MT5, and check your broker feed before paying for a second trading platform."
 draft: false
@@ -20,11 +20,11 @@ For forex, start with TradingView Basic if one chart and manual level checks are
 
 **[Compare TradingView plans](https://www.tradingview.com/?aff_id=1173587)**
 
-{{< picks title="Which one should you pick?" checked="Nov 29, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 18, 2026" >}}
 {{% pick label="Choose Basic if" name="Basic" price="Free" renew="No subscription renewal" note="One chart per tab; up to 3 price alerts and no technical alerts" %}}You are learning chart layouts or marking a few levels and can check them manually. Keep execution in your broker terminal. [Open TradingView](https://www.tradingview.com/?aff_id=1173587){{% /pick %}}
-{{% pick label="Choose Essential if" name="Essential" price="$12.95/mo billed annually; $155.40 for 12 months" renew="$155.40/year at the current displayed annual rate; future rate may change" note="2 charts per tab, 5 indicators per chart, 20 price alerts and 20 technical alerts" %}}You follow a small pair list and need a few concurrent technical or price alerts without a four-chart workspace. **[Start with TradingView Essential](https://www.tradingview.com/?aff_id=1173587)**{{% /pick %}}
-{{% pick label="Choose Plus if" name="Plus" price="$29.95/mo billed annually; $359.40 for 12 months" renew="$359.40/year at the current displayed annual rate; future rate may change" note="4 charts per tab, 10 indicators per chart, 100 price alerts and 100 technical alerts" %}}You monitor several pairs and routinely need more than 20 active price or technical alerts. **[Compare TradingView plans](https://www.tradingview.com/?aff_id=1173587)**{{% /pick %}}
-{{% pick label="Choose Premium if" name="Premium" price="$59.95/mo billed annually; $719.40 for 12 months" renew="$719.40/year at the current displayed annual rate; future rate may change" note="8 charts per tab, 25 indicators per chart, 400 price alerts and 400 technical alerts" %}}You can name a recurring workload that exceeds Plus limits. Do not upgrade just for a larger plan badge. **[See TradingView plan options](https://www.tradingview.com/?aff_id=1173587)**{{% /pick %}}
+{{% pick label="Choose Essential if" name="Essential" price="$12.95/mo billed annually; $155.40 for 12 months" renew="Annual special price; confirm the renewal amount at checkout" note="2 charts per tab, 5 indicators per chart, 20 price alerts and 20 technical alerts" %}}You follow a small pair list and need a few concurrent technical or price alerts without a four-chart workspace. **[Start with TradingView Essential](https://www.tradingview.com/?aff_id=1173587)**{{% /pick %}}
+{{% pick label="Choose Plus if" name="Plus" price="$29.95/mo billed annually; $359.40 for 12 months" renew="Annual special price; confirm the renewal amount at checkout" note="4 charts per tab, 10 indicators per chart, 100 price alerts and 100 technical alerts" %}}You monitor several pairs and routinely need more than 20 active price or technical alerts. **[Compare TradingView plans](https://www.tradingview.com/?aff_id=1173587)**{{% /pick %}}
+{{% pick label="Choose Premium if" name="Premium" price="$59.95/mo billed annually; $719.40 for 12 months" renew="Annual special price; confirm the renewal amount at checkout" note="8 charts per tab, 25 indicators per chart, 400 price alerts and 400 technical alerts" %}}You can name a recurring workload that exceeds Plus limits. Do not upgrade just for a larger plan badge. **[See TradingView plan options](https://www.tradingview.com/?aff_id=1173587)**{{% /pick %}}
 {{< /picks >}}
 
 *Affiliate disclosure: This article contains TradingView referral links. We may earn a commission from eligible purchases at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
@@ -40,7 +40,7 @@ Based on official pricing and help pages checked Nov 29, 2026. This is a platfor
 | Plus | $29.95/mo, $359.40 for 12 months | 4 | 10 | 100 | 100 |
 | Premium | $59.95/mo, $719.40 for 12 months | 8 | 25 | 400 | 400 |
 
-Source for current prices and plan limits: [TradingView pricing and plan comparison](https://www.tradingview.com/pricing/?aff_id=1173587), checked Nov 29, 2026. The Cyber Monday offer page showed Australian dollar amounts when checked, so those location-specific prices are not mixed into this USD comparison. Check the price and currency shown to you before checkout. The sale page also says tax may be added in some locations: [TradingView offer and terms](https://www.tradingview.com/black-friday/?aff_id=1173587), checked Nov 29, 2026.
+Source for current prices and plan limits: [TradingView pricing and plan comparison](https://www.tradingview.com/pricing/?aff_id=1173587), checked December 18, 2026. Check the price and currency shown to you before checkout; tax may be added in some locations.
 
 ### The real 12, 24 and 36-month subscription total
 

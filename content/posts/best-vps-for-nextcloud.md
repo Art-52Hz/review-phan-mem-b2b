@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for Nextcloud (2026): Storage, RAM and Real Monthly Cost"
 date: 2026-11-15
-lastmod: 2026-12-17
+lastmod: 2026-12-18
 slug: "best-vps-for-nextcloud"
 summary: "Choose a Nextcloud VPS by usable disk, memory headroom, recovery needs and the cash due at renewal."
 draft: false
@@ -18,7 +18,7 @@ cover:
 
 For a self-managed Nextcloud server, start with Hostinger KVM 2 if 100 GB fits your library; choose KVM 1 for a small sync-only pilot. Choose UltaHost Professional only if its written management scope includes the Nextcloud work you need covered. The biggest decision is often whether your files fit after retention and backup space, not a higher CPU tier.
 
-{{< picks title="Which one should you pick?" checked="Nov 28, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
 {{% pick label="Best for a small personal pilot" name="Hostinger KVM 1" price="$6.49/mo for 24 months" renew="$11.99/mo for 24 months" note="50 GB NVMe; weekly VPS backups included" %}}
 Choose this when your active files, versions and application data fit within 50 GB with room to grow. The first invoice is $155.76.
 [Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)

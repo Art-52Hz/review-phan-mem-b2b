@@ -72,12 +72,11 @@ The table uses listed yearly invoices when available and assumes the public rene
 |---|---:|---:|---:|---|
 | ElevenLabs Starter, annual at $60/year | $60 | $120 | $180 | $0 additional license fee |
 | ElevenLabs Starter, monthly at $6/month | $72 | $144 | $216 | $0 additional license fee |
-| ElevenLabs Creator, regular annual at $220/year | $220 | $440 | $660 | $0 additional license fee |
-| ElevenLabs Creator, $220/year | $220 | $440 | $660 | $0 additional license fee |
+| ElevenLabs Creator, annual at $220/year | $220 | $440 | $660 | $0 additional license fee |
 | Murf Creator, $228 annual invoice | $228 | $456 | $684 | Commercial rights included; no required add-on shown |
 | Murf Business, $792 annual invoice | $792 | $1,584 | $2,376 | Business License included; no required add-on shown |
 
-**How to read it:** Murf Creator is $19 per month only as an annual price equivalent; the invoice is $228. The official Murf comparison lists Creator's 24 hours per year and commercial rights. Business is $66 per month equivalent, billed $792 annually, with 96 hours and the Business License. For ElevenLabs, Starter's $60 annual invoice saves $12 versus paying $6 for each of 12 months. Creator's sale price is only for the first year shown on the current official page; its published renewal is $220 per year. These totals do not assume that the sale will repeat.
+**How to read it:** Murf Creator is $19 per month only as an annual price equivalent; the invoice is $228. The official Murf comparison lists Creator's 24 hours per year and commercial rights. Business is $66 per month equivalent, billed $792 annually, with 96 hours and the Business License. For ElevenLabs, Starter's $60 annual invoice saves $12 versus paying $6 for each of 12 months. Creator is $220 a year on annual billing, and the official page shows the same $220 at renewal.
 
 If you need only one short delivery, start with a free preview and do not count it as an exportable deliverable. For recurring work, compare the actual invoice against booked projects and the revisions your agreement allows. Our [freelance project cost worksheet](/posts/freelance-tool-project-cost/) helps assign a subscription to client work; the [voiceover scorecard](/posts/voiceover-evaluation-scorecard/) records script, pronunciation, export and revision checks.
 
@@ -117,6 +116,6 @@ Murf's pricing lists Business with a Business License, and its rights guidance r
 
 ## The short recommendation
 
-Choose ElevenLabs Starter for the smallest recurring paid commitment and a voice track that passes your own script. Choose Murf Creator for repeat Canva narration and Murf Business when its Business License is required. Only pay for ElevenLabs Creator when Professional Voice Cloning or its larger shared credit pool is worth the first-year offer and later renewal.
+Choose ElevenLabs Starter for the smallest recurring paid commitment and a voice track that passes your own script. Choose Murf Creator for repeat Canva narration and Murf Business when its Business License is required. Only pay for ElevenLabs Creator when Professional Voice Cloning or its larger shared credit pool is worth $220 a year.
 
 [Start with ElevenLabs Starter](https://try.elevenlabs.io/01vzwhie5ubt) or [compare Murf plans](https://get.murf.ai/hebxeow3cn2z).

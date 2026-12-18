@@ -1,11 +1,11 @@
 ---
 title: "UltaHost Black Friday 2026 Ended: VPS Prices Now vs Sale"
 date: 2026-11-04
-lastmod: 2026-12-11
+lastmod: 2026-12-18
 slug: "ultahost-black-friday-2026"
 summary: "UltaHost's Black Friday VPS sale ended December 5. Compare today's 1, 2 and 3-year VPS bills with the sale prices, renewal quotes and which plan fits."
 draft: false
-description: "UltaHost Black Friday 2026 ended Dec 5. VPS Basic now costs $165.29 for 3 years ($4.59/mo) vs $132.19 in the sale. Current totals, renewals and which plan to buy."
+description: "UltaHost Black Friday 2026 ended Dec 5. VPS Basic now costs $132.49 for 2 years ($5.52/mo), checked Dec 17, 2026. Current totals, renewals and which plan to buy."
 keywords: ["ultahost black friday 2026", "ultahost vps deals", "ultahost black friday coupon", "ultahost vps price", "ultahost deal after black friday"]
 categories: ["VPS Hosting", "Hosting Guide"]
 tags: ["ultahost", "vps", "pricing", "deals"]
@@ -18,7 +18,7 @@ cover:
 
 **UltaHost's Black Friday 2026 sale ended on December 5. On December 11, VPS Basic costs $165.29 for 3 years ($4.59/mo), $132.49 for 2 years or $75.99 for 1 year, against $132.19 for 3 years during the sale. If you need a server now, buy the term you will really use; the sale price is no longer available.**
 
-> **Update December 11, 2026:** UltaHost's November 30 announcement extended Black Friday to December 5, and that date has passed. The [VPS pricing page](https://ultahost.com/vps-hosting#art52hz), checked December 11, shows regular multi-year prices with no Black Friday banner. A site-wide "Hosting Flash Sale: 40% off" banner is showing, but the VPS cards show 18-34% off the monthly price, so judge the cart total, not the banner. Shared hosting now starts at $2.88/mo on 3 years, against $2.01/mo in the sale. **[See current UltaHost VPS prices](https://ultahost.com/#art52hz)**
+> **Update December 11, 2026:** UltaHost's November 30 announcement extended Black Friday to December 5, and that date has passed. The [VPS pricing page](https://ultahost.com/vps-hosting#art52hz), checked December 11, shows regular multi-year prices with no Black Friday banner. The site-wide "Hosting Flash Sale: 40% off" banner seen on December 11 is gone, and on December 17 the VPS page showed "Save up to 34% on 3-year plans vs monthly", but the VPS cards show 18-34% off the monthly price, so judge the cart total, not the banner. Shared hosting now starts at $2.88/mo on 3 years, against $2.01/mo in the sale. **[See current UltaHost VPS prices](https://ultahost.com/#art52hz)**
 
 ## UltaHost VPS prices now vs the Black Friday price
 
@@ -29,7 +29,7 @@ cover:
 | VPS Professional (3 cores, 4 GB) | $19.59 | $220.69 | $380.89 | $476.29 ($13.23/mo) | $380.99 | $95.30 |
 | VPS Enterprise (4 cores, 6 GB) | $25.89 | $289.69 | $496.59 | $620.59 ($17.24/mo) | $496.39 | $124.20 |
 
-Current prices from the official [UltaHost VPS page](https://ultahost.com/vps-hosting#art52hz), checked December 11, 2026, USD, before tax. Black Friday bills are from UltaHost's campaign page, checked November 26. The 2-year bill went up the least in dollars: Basic is $19.90 more than the sale's $112.59.
+Current prices from the official [UltaHost VPS page](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026, USD, before tax; the 1-year and 3-year totals were checked December 11. Black Friday bills are from UltaHost's campaign page, checked November 26. The 2-year bill went up the least in dollars: Basic is $19.90 more than the sale's $112.59.
 
 What changed in practice:
 
@@ -116,7 +116,7 @@ For a closer capacity decision between entry tiers, read [UltaHost VPS Basic vs 
 
 ### When did the UltaHost Black Friday 2026 sale end?
 
-On December 5, 2026. UltaHost's November 30 announcement extended the sale to that date, and the VPS pricing page checked December 11 shows regular prices: VPS Basic is $165.29 for 3 years instead of $132.19.
+On December 5, 2026. UltaHost's November 30 announcement extended the sale to that date, and the VPS pricing page checked December 17 shows VPS Basic at $132.49 for 2 years; the 3-year sale price was $132.19.
 
 ### Is there an UltaHost deal after Black Friday?
 

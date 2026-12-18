@@ -13,14 +13,14 @@ cover:
   relative: false
 ---
 
-UltaHost documents crypto billing, including XMR, but does not thereby promise anonymous signup or no logs. Contabo explicitly reserves customer-data verification, including proof of address. For a crypto-paying buyer who accepts those limits, UltaHost VPS Basic is currently $132.48 for 24 months and $264.96 across two equal 24-month terms at its displayed renewal rate; crypto orders are not refundable under its published policy.
+UltaHost documents crypto billing, including XMR, but does not thereby promise anonymous signup or no logs. Contabo explicitly reserves customer-data verification, including proof of address. For a crypto-paying buyer who accepts those limits, UltaHost VPS Basic is currently $132.49 for 24 months and $264.97 across two 24-month terms at its displayed renewal rate; crypto orders are not refundable under its published policy.
 
 **Some links are affiliate links.**
 
 **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**
 
 {{< picks title="Which one should you pick?" checked="Nov 29, 2026" >}}
-{{% pick label="Best for documented crypto checkout" name="UltaHost VPS Basic" price="$5.52/mo - $132.48 for 24 months" renew="$5.52/mo - $132.48 for the next 24 months at today's displayed rate" note="Crypto purchases are excluded from refunds" %}}
+{{% pick label="Best for documented crypto checkout" name="UltaHost VPS Basic" price="$5.52/mo - $132.49 for 24 months" renew="$5.52/mo - $132.48 for the next 24 months at today's displayed rate" note="Crypto purchases are excluded from refunds" %}}
 Choose this only if crypto checkout is useful and you accept the account, refund and workload terms. **[Compare UltaHost plans](https://ultahost.com/#art52hz "affiliate")**
 {{% /pick %}}
 {{% pick label="Best if identity verification is a hard stop" name="Provider with a written verification policy that fits your requirement" price="Get a current written quote" renew="Confirm before ordering" note="Payment method alone is not proof of no verification" %}}
@@ -89,7 +89,7 @@ Its public crypto guide lists XMR, but the actual invoice determines which curre
 
 ### How much is UltaHost VPS Basic over four years?
 
-At the page's checked rate of $5.52 per month for two 24-month terms, hosting totals $264.96 before tax and extras. The second term is a scenario using today's displayed renewal rate, not a promise that the rate will stay unchanged.
+At the page's checked rate of $5.52 per month for two 24-month terms, hosting totals $264.97 before tax and extras. The second term is a scenario using today's displayed renewal rate, not a promise that the rate will stay unchanged.
 
 ### Does a no-KYC VPS mean the provider keeps no logs?
 

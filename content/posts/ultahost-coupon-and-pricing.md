@@ -1,7 +1,7 @@
 ---
 title: "UltaHost Pricing (2026): Plans, Renewal and Refund Rules Explained"
 date: 2026-10-30
-lastmod: 2026-12-11
+lastmod: 2026-12-18
 slug: "ultahost-coupon-and-pricing"
 draft: false
 description: "Compare UltaHost shared and VPS prices, renewal wording and coupon refund exclusions before choosing a billing term. Includes a Hostinger price comparison."
@@ -15,15 +15,15 @@ cover:
   relative: false
 ---
 
-**UltaHost's displayed two-year plans work out to $82.56 for SHARED Starter or $132.48 for VPS Basic before tax and extras. Choose shared hosting for a simple website; buy a VPS only when your application needs server access. Neither two-year purchase qualifies for the published refund offer, despite the guarantee on the pricing cards.**
+**UltaHost's displayed two-year plans work out to $82.56 for SHARED Starter (checked Nov 15) or $132.49 for VPS Basic (checked Dec 17) before tax and extras. Choose shared hosting for a simple website; buy a VPS only when your application needs server access. Neither two-year purchase qualifies for the published refund offer, despite the guarantee on the pricing cards.**
 
 **Disclosure:** This article contains UltaHost affiliate links. An eligible purchase may earn us a commission at no extra cost to you.
 
 [See UltaHost plans](https://ultahost.com/#art52hz).
 
-> **Black Friday 2026 ended December 5.** On December 11, VPS Basic costs $75.99 for 1 year or $165.29 for 3 years ($4.59/mo), against $132.19 for 3 years during the sale. Compare today's totals with the sale prices in our [UltaHost Black Friday VPS guide](/posts/ultahost-black-friday-2026/).
+> **Black Friday 2026 ended December 5.** On December 17, VPS Basic costs $132.49 for 2 years ($5.52/mo), and the page shows 3 years from $4.59/mo, against $132.19 for 3 years during the sale. Compare today's totals with the sale prices in our [UltaHost Black Friday VPS guide](/posts/ultahost-black-friday-2026/).
 
-Prices and policies checked November 15, 2026. Calculations below use USD and the displayed two-year configuration, not an unverified coupon.
+VPS prices checked December 17, 2026; shared prices and policies checked November 15, 2026. Calculations below use USD and the displayed two-year configuration, not an unverified coupon.
 
 ## Current prices: use the plan card, not the banner
 
@@ -34,9 +34,9 @@ Prices and policies checked November 15, 2026. Calculations below use USD and th
 | UltaHost VPS Business | $9.78 | $9.78 / 24 months | 2 CPU cores, 2 GB RAM, 50 GB NVMe |
 | Hostinger KVM 1 | $6.49 | $11.99 / 24 months | 1 vCPU, 4 GB RAM, 50 GB NVMe |
 
-Sources: [UltaHost shared pricing](https://ultahost.com/shared-hosting#art52hz), checked November 15, 2026; [UltaHost VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked November 15, 2026; [Hostinger VPS pricing](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 15, 2026.
+Sources: [UltaHost shared pricing](https://ultahost.com/shared-hosting#art52hz), checked November 15, 2026; [UltaHost VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026; [Hostinger VPS pricing](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 17, 2026.
 
-The shared page's banner says $4.13 while its Starter card says $3.44. The VPS banner says $5.51 while Basic's card says $5.52. We use the cards with explicit renewal terms. Do not calculate an invoice from the discount percentage or assume the crossed-out amount is the renewal price. If the order summary differs, use that quote before paying.
+The shared page's banner says $4.13 while its Starter card says $3.44. The VPS page header says 'Starting at $4.59' (3-year term) while Basic's 2-year card says $5.52. We use the cards with explicit renewal terms. Do not calculate an invoice from the discount percentage or assume the crossed-out amount is the renewal price. If the order summary differs, use that quote before paying.
 
 ## Total real cost: what leaves your account?
 
@@ -47,8 +47,8 @@ For the UltaHost VPS rows, the configuration is Linux with the listed free Hesti
 | Configuration | First 24 months: rate x 24 | Next 24-month renewal: rate x 24 | Cost allocated to 36 months of use | Cash paid to continue through month 36, buying the same term again |
 |---|---|---|---|---|
 | SHARED Starter | $82.56 | $82.56 | $123.84 | $165.12, covers 48 months |
-| VPS Basic, free panel | $132.48 | $132.48 | $198.72 | $264.96, covers 48 months |
-| VPS Business, free panel | $234.72 | $234.72 | $352.08 | $469.44, covers 48 months |
+| VPS Basic, free panel | $132.49 | $132.49 | $198.73 | $264.97, covers 48 months |
+| VPS Business, free panel | $234.69 | $234.69 | $352.05 | $469.41, covers 48 months |
 | Hostinger KVM 1, Linux without paid extras | $155.76 | $287.76 | $299.64 | $443.52, covers 48 months |
 
 Our arithmetic from the pricing sources above: **36-month allocated cost = 24 x introductory rate + 12 x renewal rate**. Cash needed for two full billing periods is **24 x introductory rate + 24 x renewal rate**. All figures are before applicable tax and assume today's renewal quote remains unchanged. The fourth column is an accounting comparison, not an available 36-month order or a promise of a prorated refund.

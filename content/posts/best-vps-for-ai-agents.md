@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for AI Agents (2026): RAM, Docker and Monthly Cost"
 date: 2026-10-30
-lastmod: 2026-12-16
+lastmod: 2026-12-18
 slug: "best-vps-for-ai-agents"
 summary: "Pick a VPS for an API-based agent by its full Docker stack and renewal bill: Hostinger KVM 2 for 4 GB+ workloads, or UltaHost Professional for managed support."
 description: "Compare VPS RAM, Docker fit and 12, 24 and 36-month costs for AI agents, including prepaid terms and renewal rates for Hostinger and UltaHost."
@@ -52,7 +52,7 @@ Formula: initial monthly rate x up to 24 months, then renewal monthly rate x mon
 
 ## Which one should you pick?
 
-{{< picks title="Which one should you pick?" checked="Nov 27, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
 {{% pick rank="1" label="Best for a Docker agent stack" name="Hostinger KVM 2" price="$8.99/mo for 24 months" renew="$14.99/mo" note="The 24-month term is paid upfront" %}}Choose it for an API-based agent with n8n Assistant sandbox, a database and other containers: its listed 2 vCPU and 8 GB RAM exceed n8n's published 2-vCPU, 4-GB baseline. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
 {{% pick label="Choose a lean single bot" name="Hostinger KVM 1" price="$6.49/mo for 24 months" renew="$11.99/mo" note="Budget for $155.76 upfront" %}}Pick it when the agent calls a remote model API, runs alone and its own software requirements fit 1 vCPU and 4 GB RAM. It does not meet the cited full n8n Assistant Compose baseline. **[Start with Hostinger KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
 {{% pick label="Choose a managed 4-GB server" name="UltaHost VPS Professional" price="$15.87/mo for 24 months" renew="$15.87/mo" note="Confirm the support scope for your stack" %}}Choose it if 3 CPU cores and 4 GB RAM fit your agent and you value the provider's advertised server management; get the exact Docker, database and recovery tasks confirmed before purchase. **[Start with UltaHost VPS](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}

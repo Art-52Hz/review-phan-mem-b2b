@@ -1,7 +1,7 @@
 ---
 title: "TradingView Webhook Alerts to a VPS Bot (2026): Plan Needed, Setup and Monthly Cost"
 date: 2026-10-29
-lastmod: 2026-11-29
+lastmod: 2026-12-18
 slug: "tradingview-webhook-alerts-bot-vps-2026"
 summary: "How to receive TradingView webhook alerts on your own VPS: the plan you need, TradingView's port, timeout and 2FA rules, a minimal receiver, and what the setup costs per month."
 draft: false
@@ -16,7 +16,7 @@ cover:
   relative: false
 ---
 
-**For a self-hosted TradingView webhook receiver, start with Essential, enable 2FA, and use an always-on Linux VPS with HTTPS on port 443.** The current TradingView offer prices Essential at $126 for 13 months; Hostinger KVM 1 adds a $155.76 upfront 24-month commitment, so the first checkout is $281.76 before tax. A webhook sends a message to your endpoint; your own code or a separate execution service decides what to do with it.
+**For a self-hosted TradingView webhook receiver, start with Essential, enable 2FA, and use an always-on Linux VPS with HTTPS on port 443.** TradingView Essential costs $155.40 for 12 months on annual billing; Hostinger KVM 1 adds a $155.76 upfront 24-month commitment, so the first checkout is $311.16 before tax. A webhook sends a message to your endpoint; your own code or a separate execution service decides what to do with it.
 
 **[Choose a TradingView subscription](https://www.tradingview.com/?aff_id=1173587)** · **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
 
@@ -24,8 +24,8 @@ cover:
 
 ## Which one should you pick?
 
-{{< picks title="Which one should you pick?" checked="Nov 29, 2026" >}}
-{{% pick label="Choose Essential if" name="TradingView Essential" price="$126 for 13 months" renew="$155.40 per year at the current annual price" note="The extra month applies to website purchases" %}}You need webhook alerts and fit within 20 price alerts and 20 technical alerts. [Choose a TradingView subscription](https://www.tradingview.com/?aff_id=1173587).{{% /pick %}}
+{{< picks title="Which one should you pick?" checked="Dec 18, 2026" >}}
+{{% pick label="Choose Essential if" name="TradingView Essential" price="$155.40 for 12 months" renew="Confirm at checkout; modeled at $155.40 a year" note="Annual billing at $12.95/mo; tax may apply" %}}You need webhook alerts and fit within 20 price alerts and 20 technical alerts. [Choose a TradingView subscription](https://www.tradingview.com/?aff_id=1173587).{{% /pick %}}
 {{% pick label="Choose a small Linux VPS if" name="Hostinger KVM 1" price="$155.76 for 24 months" renew="$11.99/mo for a 24-month term" note="Billed upfront; Linux needs no Windows license" %}}You want to receive alerts on your own server and can maintain a Linux service. [Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO).{{% /pick %}}
 {{% pick label="Choose a hosted webhook service if" name="A managed receiver" price="Check provider quote" renew="Check provider quote" note="No VPS administration" %}}You do not want to patch a server or manage process restarts. Compare the provider's per-alert limits, retry policy, broker support and total subscription cost before connecting a live account.{{% /pick %}}
 {{% pick label="Keep alerts on TradingView if" name="App, email or push alerts" price="$0 on Basic" renew="$0" note="No VPS or webhook receiver" %}}You only need a notification to review manually; a server is unnecessary for that workflow.{{% /pick %}}
@@ -39,17 +39,17 @@ The official [TradingView plan page](https://www.tradingview.com/pricing/?aff_id
 
 ## Real cost for 12, 24 and 36 months
 
-This model uses today's US public prices, before tax, and assumes the listed renewal rates stay unchanged. The [TradingView sale offer](https://www.tradingview.com/black-friday/?aff_id=1173587), checked Nov 29, is $126 for 13 months for Essential when bought on the website. The official [plan pricing](https://www.tradingview.com/pricing/?aff_id=1173587), checked Nov 29, shows Essential at $12.95 per month billed annually, or $155.40 for 12 months at the current annual price. TradingView says discounts apply to the first 12 months only and annual subscriptions renew at a regular rate; this estimate uses the current annual displayed rate for each renewal. Hostinger's [KVM 1 plan card](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked Nov 29, says $155.76 today for 24 months, then $11.99 per month for another 24-month term.
+This model uses today's US public prices, before tax, and assumes the listed renewal rates stay unchanged. The official [plan pricing](https://www.tradingview.com/pricing/?aff_id=1173587), checked December 18, 2026, shows Essential at $12.95 per month billed annually, or $155.40 for 12 months at the current annual price. TradingView says discounts apply to the first 12 months only and annual subscriptions renew at a regular rate; this estimate uses the current annual displayed rate for each renewal. Hostinger's [KVM 1 plan card](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 18, 2026, says $155.76 today for 24 months, then $11.99 per month for another 24-month term.
 
 | Horizon | TradingView paid invoices | VPS paid invoices | Total cash paid by that point | What it covers |
 |---|---:|---:|---:|---|
-| 12 months | $126.00 | $155.76 | **$281.76** | TV provides 13 months; VPS is prepaid for 24 months |
-| 24 months | $281.40 | $155.76 | **$437.16** | $126 sale + one $155.40 annual renewal; original VPS term still active |
-| 36 months | $436.80 | $443.52 | **$880.32** | Two $155.40 TV renewals; VPS renews for another 24 months at month 25 |
+| 12 months | $155.40 | $155.76 | **$311.16** | VPS is prepaid for 24 months |
+| 24 months | $310.80 | $155.76 | **$466.56** | Two $155.40 annual bills; original VPS term still active |
+| 36 months | $466.20 | $443.52 | **$909.72** | Three $155.40 annual bills; VPS renews for another 24 months at month 25 |
 
-The 36-month cash figure includes a full 24-month VPS renewal invoice paid at month 25, so it prepays months 37-48. Of that VPS invoice, $143.88 is the 12-month share through month 36; the other half covers months 37-48. The equivalent cost attributable to the first 36 months is therefore $736.44, while **$880.32 is the actual cash paid by month 36**. This distinction matters because a one-year webhook project still requires the VPS 24-month commitment at the quoted price.
+The 36-month cash figure includes a full 24-month VPS renewal invoice paid at month 25, so it prepays months 37-48. Of that VPS invoice, $143.88 is the 12-month share through month 36; the other half covers months 37-48. The equivalent cost attributable to the first 36 months is therefore $765.84, while **$909.72 is the actual cash paid by month 36**. This distinction matters because a one-year webhook project still requires the VPS 24-month commitment at the quoted price.
 
-Linux is the chosen operating system, so there is no Windows license in this estimate. A domain is optional if you already have one; TLS certificates can be issued by Caddy at no charge. The TradingView sale price is for website checkout, and tax can be added depending on location. The sale and regular prices can change; confirm both renewal amounts and the payment period shown at checkout. For other server sizes, see the [VPS cost calculator](/tools/vps-cost-calculator/).
+Linux is the chosen operating system, so there is no Windows license in this estimate. A domain is optional if you already have one; TLS certificates can be issued by Caddy at no charge. Tax can be added depending on location, and prices can change; confirm both renewal amounts and the payment period shown at checkout. For other server sizes, see the [VPS cost calculator](/tools/vps-cost-calculator/).
 
 ## Setup a receiver without holding up the alert
 
@@ -127,7 +127,7 @@ TradingView says webhook delivery may occasionally fail and exposes a Webhook st
 ## Sources checked Nov 29, 2026
 
 - [TradingView webhook configuration and delivery limits](https://www.tradingview.com/support/solutions/43000529348-how-to-configure-webhook-alerts/?aff_id=1173587), official support.
-- [TradingView plan pricing and alert limits](https://www.tradingview.com/pricing/?aff_id=1173587) and [current subscription offer](https://www.tradingview.com/black-friday/?aff_id=1173587), official pages.
+- [TradingView plan pricing and alert limits](https://www.tradingview.com/pricing/?aff_id=1173587), official page (prices rechecked December 18, 2026).
 - [TradingView renewal pricing policy](https://www.tradingview.com/support/solutions/43000473377-i-got-charged-without-receiving-a-second-year-discount/?aff_id=1173587), official support.
 - [Hostinger VPS pricing and billing terms](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), official plan page.
 - User questions: [Essential and webhook access](https://www.reddit.com/r/TradingView/comments/1rz4bab/essential_plan_and_webhook/) and [automated trading via webhook](https://www.reddit.com/r/TradingView/comments/1vb13xk/automated_trading_through_webhook_or_other_ways/), Reddit. Used as examples of real user questions, not as product or pricing evidence.

@@ -1,10 +1,10 @@
 ---
-title: "Black Friday 2026 Deals for Freelancers: VPS, AI Voice and SEO Tools"
+title: "Current Deals and Prices for Freelancers: VPS, AI Voice and SEO Tools"
 date: 2026-11-23
-lastmod: 2026-12-16
+lastmod: 2026-12-18
 url: "/deals/"
 description: "Sale status, real prices and renewal rates for Hostinger, UltaHost, ElevenLabs, TradingView, Murf, Mangools and Systeme.io, with the date we checked."
-summary: "Current Black Friday 2026 status for the VPS, AI voice, trading and SEO tools we cover, with the price you pay now and what it renews at."
+summary: "Current sale status for the VPS, AI voice, trading and SEO tools we cover, with the price you pay now and what it renews at."
 ShowToc: false
 ShowReadingTime: false
 ShowShareButtons: true
@@ -18,13 +18,13 @@ Every deal below comes from the provider's own pricing page, with the date we la
 ## VPS hosting
 
 {{< deals >}}
-{{% deal name="Hostinger VPS" status="live" offer="KVM 1 $6.49/mo · KVM 2 $8.99/mo (24-month term)" checked="Dec 16, 2026" guide="/posts/hostinger-black-friday-vps-2026/" %}}
+{{% deal name="Hostinger VPS" status="waiting" offer="KVM 1 $6.49/mo · KVM 2 $8.99/mo (24-month term)" checked="Dec 18, 2026" guide="/posts/hostinger-black-friday-vps-2026/" %}}
 KVM 1 is $155.76 upfront for 24 months and renews at $11.99/mo. KVM 2 (2 vCPU, 8 GB RAM) is $215.76 upfront and renews at $14.99/mo.
 
-**[See Hostinger VPS deal](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[See Hostinger VPS prices](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
 {{% /deal %}}
-{{% deal name="UltaHost VPS" status="ended" offer="Sale ended Dec 5 · VPS Basic now $75.99/yr or $165.29 for 3 years ($4.59/mo)" checked="Dec 11, 2026" guide="/posts/ultahost-black-friday-2026/" %}}
-The Black Friday 3-year price was $132.19 for Basic; today it is $33.10 more. The 1-year plan ($75.99) is the cheapest way in without a long lock-in. Managed VPS; check the refund rules for long terms before you pay.
+{{% deal name="UltaHost VPS" status="ended" offer="Sale ended Dec 5 · VPS Basic now $5.52/mo on 2 years ($132.49), from $4.59/mo on 3 years" checked="Dec 18, 2026" guide="/posts/ultahost-black-friday-2026/" %}}
+The Black Friday 3-year price was $132.19 for Basic. Today the 2-year plan is $132.49 and renews at the same $5.52/mo. Managed VPS; check the refund rules for long terms before you pay.
 
 **[See current UltaHost VPS prices](https://ultahost.com/#art52hz)**
 {{% /deal %}}
@@ -48,17 +48,17 @@ No sale banner on the official Studio pricing page. Creator is $228 billed yearl
 ## Trading and SEO tools
 
 {{< deals >}}
-{{% deal name="TradingView" status="ended" offer="Black Friday sale over · check the current price" checked="Nov 23, 2026" guide="/posts/tradingview-black-friday-2026/" %}}
-The sale countdown was set to end around November 28. For reference, the 13-month sale prices were Essential $126, Plus $251, Premium $252 and Ultimate $576.
+{{% deal name="TradingView" status="ended" offer="Black Friday sale over · Essential now $12.95/mo billed annually" checked="Dec 18, 2026" guide="/posts/tradingview-plans-explained-2026/" %}}
+Annual billing today works out to $155.40 for Essential, $359.40 for Plus, $719.40 for Premium and $2,399.40 for Ultimate. The Black Friday prices for 13 months were $126, $251, $252 and $576.
 
 **[See TradingView plans](https://www.tradingview.com/?aff_id=1173587)**
 {{% /deal %}}
-{{% deal name="Mangools (KWFinder)" status="waiting" offer="No sale shown · Basic $226.20/yr (~35% off monthly)" checked="Nov 23, 2026" guide="/posts/mangools-black-friday-2026/" %}}
-No Black Friday banner on the pricing page. Annual billing already saves about 35%: Basic $226.20 a year, Premium $316.20 a year.
+{{% deal name="Mangools (KWFinder)" status="waiting" offer="No sale shown · Basic $452.40/yr for US visitors" checked="Nov 26, 2026" guide="/posts/mangools-pricing-explained/" %}}
+No Black Friday banner on the pricing page. US annual prices: Basic $452.40, Premium $632.40. Mangools shows lower prices in some countries (Basic was $226.20 a year from Vietnam on December 18, 2026), so check the page from where you are.
 
 **[See Mangools plans](https://mangools.com/kwfinder#a5d5c1d50feebf852f6d6f462)**
 {{% /deal %}}
-{{% deal name="Systeme.io" status="waiting" offer="No sale shown · Free plan · Startup $17/mo" checked="Nov 23, 2026" guide="/posts/systeme-io-black-friday-2026/" %}}
+{{% deal name="Systeme.io" status="waiting" offer="No sale shown · Free plan · Startup $17/mo" checked="Dec 17, 2026" guide="/posts/systeme-io-pricing-explained/" %}}
 The free plan covers 3 funnels and 2,000 contacts. Startup ($17/mo) raises that to 10 funnels and 5,000 contacts.
 
 **[See Systeme.io plans](https://systeme.io/?sa=sa0240953427819ac8307d665a325f6afb57632d70)**

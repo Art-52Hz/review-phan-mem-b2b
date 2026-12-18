@@ -22,8 +22,10 @@ cover:
 ## They count different things
 
 - **Zapier counts tasks.** Each action that finishes is one task. Triggers are free, and so are built-in tools such as Filter, Formatter, Paths and Delay.
-- **Make counts credits.** Outside AI modules, one module run is one credit, and the trigger counts too.
+- **Make counts credits.** Outside AI modules, one module run is one credit. The trigger counts too, but only when it returns new data ([Make's credit rules](https://help.make.com/how-features-use-credits), checked December 18, 2026).
 - **n8n Cloud counts executions.** One run of a workflow is one execution, whether it has five steps or fifty.
+
+Our [Make pricing guide](/posts/make-pricing-credits-explained/) counts the credits for four typical workflows.
 
 So adding steps makes Zapier and Make more expensive and changes nothing on n8n.
 
@@ -33,7 +35,7 @@ These are assumptions. Replace them with your own client's numbers.
 
 - Each client's automations run 300 times a month, about 10 a day.
 - Each run has five steps: one trigger and four app actions, with no AI steps.
-- Triggers are instant (webhooks), so Make does not spend credits on empty checks.
+- Triggers are instant (webhooks), so each run starts with one event. Make does not charge for a trigger check that finds nothing new.
 
 Per client, that is 1,200 Zapier tasks, 1,500 Make credits or 300 n8n executions a month.
 

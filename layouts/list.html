@@ -27,6 +27,10 @@
 {{- $pages = where $pages "Params.robotsnoindex" "ne" true }}
 {{- end }}
 
+{{- /* 18/12/2026: expired Black Friday posts (noindex) stay reachable but leave every list. */}}
+{{- $expired := where (where site.RegularPages "Params.robotsnoindex" true) "Title" "like" "Black Friday 2026" }}
+{{- $pages = complement $expired $pages }}
+
 {{- $paginator := .Paginate $pages }}
 
 {{- if and .IsHome site.Params.homeInfoParams (eq $paginator.PageNumber 1) }}

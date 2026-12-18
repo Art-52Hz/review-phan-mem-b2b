@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Voice Cloning (2026): Which Plan You Need, Limits and Consent Rules"
 date: 2026-11-09T09:00:00+07:00
-lastmod: 2026-12-17
+lastmod: 2026-12-18
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-voice-cloning-explained"
@@ -21,7 +21,7 @@ For your own short narration, choose Starter and Instant Voice Cloning; choose C
 
 [See ElevenLabs plans for voice cloning](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
-Prices below are USD before taxes. Based on official pricing and voice documentation checked Nov 27, 2026.
+Prices below are USD before taxes. Based on official pricing checked Dec 18, 2026 and voice documentation checked Nov 27, 2026.
 
 ## Which cloning plan do you need?
 
@@ -31,7 +31,7 @@ Prices below are USD before taxes. Based on official pricing and voice documenta
 | Starter | $6 monthly after any first-month offer; 30,000 shared credits monthly | Instant Voice Cloning | No Professional Voice Clone slot |
 | Creator | $22 monthly after any first-month offer; 121,000 shared credits monthly | Instant and Professional Voice Cloning | One Professional Voice Clone slot |
 
-The plan and credit figures come from the [official pricing page](https://elevenlabs.io/pricing), checked Nov 27, 2026. A clone does not have a separate mandatory license charge: paid plans list a commercial license, and Creator includes Professional Voice Cloning. No required voice-cloning add-on is listed. Taxes and optional extra usage are not included.
+The plan and credit figures come from the [official pricing page](https://elevenlabs.io/pricing), checked Dec 18, 2026. A clone does not have a separate mandatory license charge: paid plans list a commercial license, and Creator includes Professional Voice Cloning. No required voice-cloning add-on is listed. Taxes and optional extra usage are not included.
 
 Starter is enough for Instant cloning. Creator adds Professional cloning, not a requirement for every personal voice clone. A Creator account includes one Professional Voice Clone slot; buying more credits does not add a second slot. Sources: [official plan comparison](https://elevenlabs.io/pricing) and [Professional Voice Clone slot limits](https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/how-many-professional-voice-clones-pv-cs-can-i-have), checked Nov 27, 2026.
 
@@ -48,7 +48,7 @@ The pricing page currently shows a first-month offer of $1 for Starter and $11 f
 
 **Calculation:** monthly totals use the first-month offer plus the regular monthly rate for each remaining month. Annual totals use the annual amount charged at the start of each year, including the listed Creator renewal price. Starter annual is $60 per year on the current pricing page. No mandatory add-on or separate commercial license fee is listed for either paid plan. Confirm the amount and renewal date at checkout. Source: [official monthly and annual prices](https://elevenlabs.io/pricing), checked Dec 17, 2026.
 
-If you need Professional cloning, the current annual offer costs $165 less for the first 12 months than twelve regular monthly payments at $22, but commits you to an annual term. The second year is $220, so the low introductory total does not continue at renewal.
+If you need Professional cloning, Creator on annual billing ($220) costs $33 less over the first 12 months than paying monthly ($11 + 11 x $22 = $253), but it commits you to an annual term. The second year is also $220 at today's price.
 
 [Compare plans for your cloning needs](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
