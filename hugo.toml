@@ -26,7 +26,7 @@ enableRobotsTXT = true
   [params.chuQuan]
     ten = "Phạm Quang Tùng"
     email = "contact@aiprofreelancer.com"
-    diaChi = "Thôn Mai Thượng , Hương Mai , Việt Yên,Bắc Giang"
+    diaChi = "Thôn Mai Thượng, Hương Mai, Việt Yên, Bắc Ninh"
     maSoThue = "8374175987-888"
 
   [params.label]

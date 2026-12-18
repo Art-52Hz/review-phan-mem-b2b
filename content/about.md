@@ -2,7 +2,7 @@
 title: "About AI Pro Freelancer"
 description: "AI Pro Freelancer is an independent review site run by Vincent Pham. We compare VPS hosting, AI voice, SEO and trading tools by what they really cost freelancers."
 date: 2026-05-27
-lastmod: 2026-11-23
+lastmod: 2026-12-18
 author: "Vincent Pham"
 cover:
   image: "/images/vincent-pham-avatar.webp"
@@ -16,6 +16,14 @@ AI Pro Freelancer helps freelancers and small teams choose software without over
 I'm **Vincent Pham** (Phạm Quang Tùng), the founder and editor, based in Vietnam. I started AI Pro Freelancer in 2026 because hosting and SaaS pricing pages are built to show the lowest monthly figure, while the real cost sits in the term length, the renewal rate and the add-ons. Every guide on this site starts from that problem.
 
 You can reach me directly at [contact@aiprofreelancer.com](mailto:contact@aiprofreelancer.com) or on [LinkedIn](https://www.linkedin.com/in/tung-pham-82309a1a6).
+
+## Business details
+
+- **Operator:** Phạm Quang Tùng (Vincent Pham), registered for tax in Vietnam as an individual business. The tax code is shown in the site footer.
+- **Trading name:** AI Pro Freelancer, aiprofreelancer.com
+- **Address:** Mai Thuong village, Huong Mai, Viet Yen, Bac Ninh, Vietnam
+- **Email:** [contact@aiprofreelancer.com](mailto:contact@aiprofreelancer.com)
+- **Profiles:** [LinkedIn](https://www.linkedin.com/in/tung-pham-82309a1a6), [X @aipro_freelance](https://x.com/aipro_freelance), [n8n Watchdog on GitHub](https://github.com/Art-52Hz/n8n-watchdog)
 
 ## What we cover
 
