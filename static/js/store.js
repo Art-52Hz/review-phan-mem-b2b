@@ -56,7 +56,7 @@
       }).render(slot);
     } catch (e) {
       clearTimeout(stuck);
-      slot.innerHTML = "<p class=\"buy-loading\">Checkout is temporarily unavailable. Email contact@aiprofreelancer.com and we'll send a PayPal invoice.</p>";
+      slot.innerHTML = "<p class=\"buy-loading\">The PayPal button didn't load. Reload the page, or turn off your ad blocker for this page. Still stuck? Email contact@aiprofreelancer.com and we'll send a PayPal invoice for the pack.</p>";
     }
     var form = box.querySelector(".buy-recover form");
     form.addEventListener("submit", async function (ev) {
