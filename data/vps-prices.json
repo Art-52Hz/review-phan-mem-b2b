@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked": "2026-10-29",
+  "checked": "2026-12-19",
   "plans": [
     {
       "id": "hostinger-kvm-1-linux",
@@ -14,7 +14,7 @@
       "renewal_monthly_usd": 11.99,
       "setup_usd": 0,
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "checked": "2026-10-29"
+      "checked": "2026-12-19"
     },
     {
       "id": "hostinger-kvm-2-linux",
@@ -24,11 +24,11 @@
       "ram_gb": 8,
       "currency": "USD",
       "term_months": 24,
-      "monthly_usd": 8.79,
+      "monthly_usd": 8.99,
       "renewal_monthly_usd": 14.99,
       "setup_usd": 0,
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "checked": "2026-10-29"
+      "checked": "2026-12-19"
     },
     {
       "id": "hostinger-kvm-4-linux",
@@ -42,7 +42,7 @@
       "renewal_monthly_usd": 28.99,
       "setup_usd": 0,
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "checked": "2026-10-29"
+      "checked": "2026-12-19"
     },
     {
       "id": "hostinger-kvm-8-linux",
@@ -56,7 +56,7 @@
       "renewal_monthly_usd": 49.99,
       "setup_usd": 0,
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "checked": "2026-10-29"
+      "checked": "2026-12-19"
     },
     {
       "id": "ultahost-vps-basic-linux",
@@ -70,7 +70,7 @@
       "renewal_monthly_usd": 5.52,
       "setup_usd": 0,
       "source_url": "https://ultahost.com/vps-hosting",
-      "checked": "2026-10-29"
+      "checked": "2026-12-19"
     },
     {
       "id": "ultahost-vps-business-linux",
@@ -84,7 +84,7 @@
       "renewal_monthly_usd": 9.78,
       "setup_usd": 0,
       "source_url": "https://ultahost.com/vps-hosting",
-      "checked": "2026-10-29"
+      "checked": "2026-12-19"
     },
     {
       "id": "ultahost-vps-professional-linux",
@@ -98,7 +98,7 @@
       "renewal_monthly_usd": 15.87,
       "setup_usd": 0,
       "source_url": "https://ultahost.com/vps-hosting",
-      "checked": "2026-10-29"
+      "checked": "2026-12-19"
     },
     {
       "id": "ultahost-vps-enterprise-linux",
@@ -112,7 +112,7 @@
       "renewal_monthly_usd": 20.69,
       "setup_usd": 0,
       "source_url": "https://ultahost.com/vps-hosting",
-      "checked": "2026-10-29"
+      "checked": "2026-12-19"
     },
     {
       "id": "contabo-cloud-vps-4-linux",
@@ -122,11 +122,11 @@
       "ram_gb": 8,
       "currency": "USD",
       "term_months": 24,
-      "monthly_usd": 5.28,
+      "monthly_usd": 6.93,
       "renewal_monthly_usd": null,
       "setup_usd": null,
       "source_url": "https://contabo.com/en/vps",
-      "checked": "2026-10-29"
+      "checked": "2026-12-19"
     },
     {
       "id": "contabo-cloud-vps-4-windows",

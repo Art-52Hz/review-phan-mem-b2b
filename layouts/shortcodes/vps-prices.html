@@ -14,8 +14,9 @@
 {{ else }}
 {{ $linux := where $data.plans "os" "Linux" }}
 {{ $host := index (sort (where $linux "provider" "Hostinger") "monthly_usd") 0 }}
+{{ $ulta := index (sort (where $linux "provider" "UltaHost") "monthly_usd") 0 }}
 {{ $contabo := index (sort (where $linux "provider" "Contabo") "monthly_usd") 0 }}
-<p>Among the three entry Linux offers captured on {{ $data.checked }}, Contabo starts at ${{ printf "%.2f" $contabo.monthly_usd }}/month for {{ $contabo.ram_gb }} GB; Hostinger {{ $host.name }} starts at ${{ printf "%.2f" $host.monthly_usd }}/month for {{ $host.ram_gb }} GB. Hostinger's entry renewal is {{ printf "%.1f" (mul (sub (div $host.renewal_monthly_usd $host.monthly_usd) 1) 100) }}% above its introductory rate.</p>
+<p>Among the three entry Linux offers checked on {{ $data.checked }}, UltaHost {{ $ulta.name }} has the lowest first-term price at ${{ printf "%.2f" $ulta.monthly_usd }}/month for {{ $ulta.ram_gb }} GB. Contabo {{ $contabo.name }} is ${{ printf "%.2f" $contabo.monthly_usd }}/month for {{ $contabo.ram_gb }} GB, the most RAM per dollar; Hostinger {{ $host.name }} starts at ${{ printf "%.2f" $host.monthly_usd }}/month for {{ $host.ram_gb }} GB. Hostinger's entry renewal is {{ printf "%.1f" (mul (sub (div $host.renewal_monthly_usd $host.monthly_usd) 1) 100) }}% above its introductory rate.</p>
 <p>These are observations of advertised plans, not performance measurements or a market-wide average.</p>
 <div class="vps-table-wrap"><table><caption>Lowest advertised Linux offer captured per provider &middot; 24-month term &middot; USD</caption><thead><tr><th>Provider / plan</th><th>First / month</th><th>Renewal / month</th><th>RAM</th><th>GB / USD per month</th><th>Checked / source</th></tr></thead><tbody>
 {{ range $provider := slice "Hostinger" "UltaHost" "Contabo" }}
@@ -24,7 +25,7 @@
 <tr><td>{{ .provider }} {{ .name }}</td><td>${{ printf "%.2f" .monthly_usd }}</td><td>{{ if .renewal_monthly_usd }}${{ printf "%.2f" .renewal_monthly_usd }}{{ else }}Not displayed{{ end }}</td><td>{{ .ram_gb }} GB</td><td>{{ printf "%.2f" (div (float .ram_gb) .monthly_usd) }}</td><td><a href="{{ .source_url }}">Pricing source</a> &middot; {{ .checked }}</td></tr>
 {{ end }}{{ end }}</tbody></table></div>
 {{ end }}
-<p class="vps-note">Base hosting only. Taxes, region surcharges, optional licenses and add-ons excluded. Contabo setup fee and renewal: not displayed in captured pricing; its 24-month base subtotal is an estimate, not a checkout total. Only verified billing terms are calculated.</p>
+<p class="vps-note">Base hosting only. Taxes, region surcharges, optional licenses and add-ons excluded. Contabo renewal: not displayed in captured pricing. Contabo charges a one-time setup fee on monthly Cloud VPS 4 contracts. Contabo rows dated 2026-10-29 have not been re-checked since, and its entry price has gone up, so confirm them on the source page; its 24-month base subtotal is an estimate, not a checkout total. Only verified billing terms are calculated.</p>
 </section>
 {{ if eq (.Get 0) "calculator" }}
 <script id="vps-data" type="application/json">{{ $data | jsonify | safeJS }}</script>
