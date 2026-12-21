@@ -1,12 +1,12 @@
 ---
 title: "ElevenLabs Credit Calculator: Script to Cost (2026)"
 date: 2026-12-17
-lastmod: 2026-12-19
+lastmod: 2026-12-21
 description: "Paste a script to see how many ElevenLabs credits it uses, what retakes add and which plan costs least for your monthly volume. Free, no signup."
 keywords: ["elevenlabs credit calculator", "elevenlabs cost calculator", "elevenlabs credits per character", "ai voiceover cost calculator"]
 ---
 
-Paste a script and say how many like it you make each month. The calculator counts the credits, adds room for retakes and finds the plan with the lowest monthly bill, top-ups included. Your script is counted in your browser and is never sent to us.
+Paste a script and say how many like it you make each month. Pick your model too: Flash v2.5 used half the credits of Eleven v4 in our test. The calculator counts the credits, adds room for retakes and finds the plan with the lowest monthly bill, top-ups included. Your script is counted in your browser and is never sent to us.
 
 {{< voice-credits >}}
 
@@ -27,6 +27,8 @@ Prices exclude tax. Yearly billing works out to two months free.
 
 ## What common jobs use
 
+At 1 credit per character (v4, v3, Multilingual v2). On Flash v2.5, halve the credits and double the jobs.
+
 | Job | Characters | With 25% retakes | Starter | Creator | Pro |
 |---|---:|---:|---:|---:|---:|
 | 8-minute YouTube voiceover | ~8,000 | ~10,000 | 3 a month | 12 a month | 60 a month |
@@ -39,9 +41,20 @@ Only know the word count? Multiply it by about 5.7. Our 34-word test script was 
 
 ## How the credits are counted
 
-On the website, every character you turn into speech uses 1 credit, and spaces and punctuation count as characters ([ElevenLabs help center](https://elevenlabs.io/docs/help-center/account/general/have-characters-changed), checked December 19, 2026). We checked this on a Free account on December 8, 2026: a 193-character script took exactly 193 credits and gave 13 seconds of audio.
+The help center says every character you turn into speech on the website uses 1 credit, spaces and punctuation included ([ElevenLabs help center](https://elevenlabs.io/docs/help-center/account/general/have-characters-changed), checked December 21, 2026). We tested that on December 21, 2026 with one 1,011-character script on a Free account:
 
-The calculator uses ElevenLabs' own estimate of about 1,000 credits per minute. Our test voice ran slightly slower, at about 891 characters a minute, so your real length will depend on the voice and the pauses. The API is billed differently: $0.08 per 1,000 characters for Eleven v4, v3 and Multilingual v2, and $0.04 for Flash and Turbo ([API pricing](https://elevenlabs.io/pricing/api), checked December 19, 2026). This calculator follows the website. Music, dubbing and sound effects have their own rates and are not covered here.
+| Model | Credits charged | Credits per character |
+|---|---:|---:|
+| Eleven v4 | 1,011 | 1.0 |
+| Eleven v3 | 1,011 | 1.0 |
+| Eleven Multilingual v2 | 1,011 | 1.0 |
+| **Eleven Flash v2.5** | **506** | **0.5** |
+
+Flash was charged 506 credits in two separate runs. The help center page does not mention this, so ElevenLabs may change it: run one short script and compare your balance before you plan a big job on Flash.
+
+![ElevenLabs editor after the Flash v2.5 run: 1,011 characters, 1:17 of audio](/images/elevenlabs-flash-credit-test-2026-12-21.webp)
+
+The calculator uses ElevenLabs' own estimate of about 1,000 credits per minute. In our tests the real pace was 740 to 891 characters a minute, so you may get more audio than the calculator shows. The voice matters: on v4 the same script ran 1:10 with one voice and 1:22 with another ([full test](/posts/elevenlabs-pricing-plans-explained/#model-test-same-script-four-models-december-21-2026)). The API is billed differently: $0.08 per 1,000 characters for Eleven v4, v3 and Multilingual v2, and $0.04 for Flash and Turbo ([API pricing](https://elevenlabs.io/pricing/api), checked December 19, 2026). This calculator follows the website. Music, dubbing and sound effects have their own rates and are not covered here.
 
 One catch: some shared voices in the Voice Library have a custom rate that multiplies the credits each character uses. Check the voice's rate before you trust these numbers.
 

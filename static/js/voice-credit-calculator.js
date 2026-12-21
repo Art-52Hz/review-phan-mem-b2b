@@ -22,7 +22,7 @@
     var status = el("status"), out = el("results");
     var chars = num("chars"), jobs = num("jobs"), commercial = el("use").value === "yes";
     if (!chars || !jobs) { status.textContent = "Enter a script or a character count, and at least one script a month."; out.innerHTML = ""; return; }
-    var perJob = chars * (1 + num("retake") / 100), credits = Math.ceil(perJob * jobs);
+    var perJob = chars * num("model") * (1 + num("retake") / 100), credits = Math.ceil(perJob * jobs);
     var rows = PLANS.filter(function (p) { return !(commercial && p.name === "Free"); })
       .map(function (p) { return { p: p, c: cost(p, credits) }; })
       .filter(function (r) { return r.c !== null; });
@@ -45,7 +45,7 @@
       if (n) el("chars").value = n;
       calc();
     });
-    ["chars", "jobs", "retake", "use"].forEach(function (id) { el(id).addEventListener("input", calc); });
+    ["chars", "jobs", "retake", "model", "use"].forEach(function (id) { el(id).addEventListener("input", calc); });
     calc();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();

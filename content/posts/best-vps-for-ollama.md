@@ -1,11 +1,11 @@
 ---
 title: "Best VPS for Ollama (2026): RAM, CPU-Only Speed and Real Monthly Cost"
 date: 2026-11-18
-lastmod: 2026-12-18
+lastmod: 2026-12-21
 slug: "best-vps-for-ollama"
 summary: "Choose a CPU-only VPS for small Ollama models, compare Hostinger and UltaHost prices, and learn when a GPU server is the better buy."
 draft: false
-description: "Compare Hostinger and UltaHost VPS plans for Ollama, with RAM, model storage, upfront costs, renewals and honest CPU-only limits."
+description: "We ran a 4B model on a 4-core CPU with no GPU: 5 to 6 tokens a second and 3.6 GB of RAM. See which VPS plan fits Ollama and what it costs."
 keywords: ["best vps for ollama", "ollama vps hosting", "self hosted llm vps", "cpu only llm server"]
 categories: ["VPS Hosting", "Hosting Guide"]
 tags: ["vps", "hostinger", "ollama", "llm", "ai"]
@@ -16,7 +16,7 @@ cover:
   relative: false
 ---
 
-For a low-volume CPU-only Ollama trial, choose Hostinger KVM 2: 8 GB RAM and $215.76 paid upfront for 24 months. Move to KVM 4 only if a 7B quantized model or other services need more memory; its four vCPUs still do not make it a GPU server. If interactive response time or multiple users matter, price a GPU host or inference API before committing to a CPU VPS.
+For a low-volume CPU-only Ollama trial, choose Hostinger KVM 2: 8 GB RAM and $215.76 paid upfront for 24 months. Move to KVM 4 only if a 7B quantized model or other services need more memory; its four vCPUs still do not make it a GPU server. In our own CPU-only test, a 4B model wrote about 5 to 6 tokens a second on four cores and about 4 on two ([numbers below](#our-cpu-only-test-december-21-2026)). If interactive response time or multiple users matter, price a GPU host or inference API before committing to a CPU VPS.
 
 {{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
 {{% pick label="Best for a first small-model trial" name="Hostinger KVM 2" price="$8.99/mo equivalent; $215.76 upfront for 24 months" renew="$14.99/mo for the next 24-month term" note="CPU-only; start with one small model and low concurrency" %}}Its 8 GB RAM and 100 GB NVMe give a compact model more room than a 4 GB plan. **[Start with Hostinger KVM 2](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**{{% /pick %}}
@@ -31,7 +31,7 @@ For a low-volume CPU-only Ollama trial, choose Hostinger KVM 2: 8 GB RAM and $21
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [affiliate disclosure](/affiliate-disclosure/).
 
-Prices and plan specifications below come from official provider pages checked November 27, 2026. Ollama sizing is based on published model files and memory settings, not a performance test.
+Prices and plan specifications below come from official provider pages checked November 27, 2026. Ollama sizing uses published model files plus our own test on a small home server. We have not run Ollama on these VPS plans.
 
 ## RAM is the first filter, CPU speed is the second
 
@@ -62,6 +62,24 @@ Sources: [Hostinger VPS pricing, resources and renewal terms](https://www.hostin
 
 The safest sizing sequence is model first, then RAM, then latency. Ollama lists Llama 3.2 3B at 2.0 GB; leave room for context, Linux and supporting services. Its FAQ says memory use increases with parallel requests and context length, so begin with concurrency set to one. For a broader RAM-by-workload comparison, see [how much RAM a VPS needs](/posts/how-to-choose-vps-ram/). If Open WebUI and other containers share the server, use the [Docker VPS comparison](/posts/best-vps-for-docker/) to account for their extra memory. Official sizing references: [Llama 3.2 model sizes](https://ollama.com/library/llama3.2/tags) and [Ollama context and concurrency FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), checked November 27, 2026.
 
+## Our CPU-only test (December 21, 2026)
+
+We ran Ollama 0.40.25 with `qwen3.5:4b` (4.2B parameters, Q4_K_M, 3.3 GB download) on a mini PC with an Intel N100: 4 cores, 16 GB RAM, no GPU used. The task was a 150-word invoice reminder email.
+
+| Setting | Writing speed | Wait for the first word, model not loaded |
+|---|---:|---:|
+| 4 threads | 5.4 to 6.4 tokens/s | 7 to 8 s |
+| 2 threads | 4.2 to 4.4 tokens/s | about 9 s |
+
+- **Memory:** the model process held 3.6 GB at the default 4,096-token context. On an 8 GB server that leaves room for Linux and one small app, not much more.
+- **A full email took 28 to 34 seconds** once the model was loaded. Fine for a scheduled job, slow for chat.
+- **Long prompts hurt most.** With about 1,100 tokens of notes in front of the same task, the first word took 54 seconds. If you plan to feed documents to a model on a CPU, test that part first.
+- **Twice the threads was not twice the speed.** Going from 2 to 4 added roughly 25 to 50%.
+
+*Limits: one model, short runs, a model file the system had read before (the very first load took about 10 seconds), and a home machine with other programs open (about 30% CPU load at the end of the test). A VPS core is a different CPU and may be shared, so use this as a rough guide, not a prediction for a plan.*
+
+To repeat it on your own server, run `ollama run qwen3.5:4b --verbose` and read the "eval rate" line.
+
 ## CPU-only speed: what the plan page cannot tell you
 
 The providers list virtual CPU counts, but neither page publishes Ollama tokens per second for these plans. Shared-host CPU scheduling, model architecture, quantization, context size and prompt length all affect generation. A 16 GB plan can hold more memory-intensive models than an 8 GB plan, but extra RAM does not remove the CPU inference limit.
@@ -84,7 +102,7 @@ It depends on the exact model, quantization, context and other services. A model
 
 ### Why is Ollama slow on a CPU-only VPS?
 
-Model generation uses CPU compute when no supported GPU is available, and VPS vCPU counts do not establish sustained performance. In an r/ollama discussion, one user reported a two-minute generation on a CPU VPS; treat it as an example, not a prediction for your server. Benchmark your own prompt before serving users.
+Without a supported GPU, the CPU does all the work. Our 4-core test wrote 5 to 6 tokens a second with a 4B model, and a long prompt added almost a minute before the first word. Benchmark your own prompt before serving users.
 
 ### How do I reduce Ollama memory use on a small server?
 
