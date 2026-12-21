@@ -83,4 +83,4 @@ This often matters more than the table.
 
 All three can stop without you noticing, for example when a login expires. Turn on error alerts before you hand anything over. On n8n, our free [error alert workflows](/tools/n8n-watchdog/) send an email when a run fails or a workflow goes silent.
 
-To test your own volume, use the [n8n Cloud vs self-hosted calculator](/tools/n8n-cloud-vs-self-hosted-cost/). For ready-made client workflows, see [n8n for freelancers](/posts/n8n-freelancer-client-workflows/).
+To test your own volume, use the [n8n Cloud vs self-hosted calculator](/tools/n8n-cloud-vs-self-hosted-cost/), which also shows [which n8n runs count toward the quota](/tools/n8n-cloud-vs-self-hosted-cost/#what-counts). For ready-made client workflows, see [n8n for freelancers](/posts/n8n-freelancer-client-workflows/).

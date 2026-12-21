@@ -1,7 +1,7 @@
 ---
-title: "Best VPS for Self-Hosted n8n (2026): RAM per Workflow, Queue Mode and Monthly Cost"
+title: "Best VPS for n8n (2026): RAM Test and Real Cost"
 date: 2026-10-30
-lastmod: 2026-12-18
+lastmod: 2026-12-21
 slug: "best-vps-for-n8n"
 summary: "Choose a VPS for n8n by memory, upfront payment, renewal and maintenance responsibility, with Hostinger and UltaHost compared."
 draft: false
@@ -16,22 +16,20 @@ cover:
   relative: false
 ---
 
-**For most self-hosters, Hostinger KVM 2 is the practical starting pick: it lists 2 vCPU and 8 GB RAM for $8.99/month equivalent, billed as $215.76 for 24 months. Choose KVM 1 for one light workflow, or KVM 4 when you will run a database and queue workers together.** There is no reliable RAM-per-workflow number: payload size, Code nodes and overlapping executions matter more than workflow count.
+**For most self-hosters, Hostinger KVM 2 is the practical starting pick: it lists 2 vCPU and 8 GB RAM for $8.99/month equivalent, billed as $215.76 for 24 months. Choose KVM 1 for one light workflow, or KVM 4 when you will run a database and queue workers together.** In [our test](#ram-test), n8n used about 390 MB at rest and peaked at 929 MB with 50 runs at once, so KVM 1's 4 GB is enough to start with light work. Payload size, Code nodes and overlapping runs matter more than how many workflows you have.
 
 **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
 
 *Affiliate disclosure: purchase links may earn us a commission at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Based on official provider prices and n8n documentation checked November 30, 2026. This is a sizing and cost comparison, not a performance test.
+Prices checked December 21, 2026 on the Hostinger, UltaHost and n8n pricing pages; n8n docs checked November 30, 2026. The RAM figures come from [our own test](#ram-test).
 
-{{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 21, 2026" >}}
 {{% pick rank="1" label="Best for daily production workflows" name="Hostinger KVM 2" price="$8.99/mo equivalent; $215.76 for 24 months" renew="$14.99/mo; $359.76 per 24 months" note="24-month term is paid upfront" %}}Choose this for a self-managed n8n instance with a local database and occasional overlapping jobs. It lists 2 vCPU and 8 GB RAM, while the smaller KVM 1 has one vCPU. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
 {{% pick label="Choose a lean first server" name="Hostinger KVM 1" price="$6.49/mo equivalent; $155.76 for 24 months" renew="$11.99/mo; $287.76 per 24 months" note="24-month term is paid upfront" %}}Pick this for one low-volume workflow that mostly calls external APIs and has little execution overlap. It lists 4 GB RAM but only one vCPU, so leave room for Linux and Docker. **[Start with Hostinger KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
 {{% pick label="Choose more room for a local queue stack" name="Hostinger KVM 4" price="$12.99/mo equivalent; $311.76 for 24 months" renew="$28.99/mo; $695.76 per 24 months" note="24-month term is paid upfront" %}}Choose it when monitoring shows that n8n, PostgreSQL, Redis and worker containers need more room on one VPS. Queue mode separates work into workers, but one machine still shares its CPU, RAM and failure risk. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
-{{% pick label="Choose managed-server support" name="UltaHost VPS Professional" price="$15.87/mo equivalent; $380.89 for 24 months" renew="$15.87/mo; $380.88 per 24 months" note="The provider lists a 2-year term and managed server" %}}Choose this only if you value a managed-server offer and confirm that its support covers your Docker and n8n tasks. It lists 3 CPU cores and 4 GB RAM. **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
+{{% pick label="Choose managed-server support" name="UltaHost VPS Professional" price="$15.87/mo equivalent; $380.89 for 24 months" renew="$15.87/mo for 2 years" note="The provider lists a 2-year term and managed server" %}}Choose this only if you value a managed-server offer and confirm that its support covers your Docker and n8n tasks. It lists 3 CPU cores and 4 GB RAM. **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
 {{< /picks >}}
-
-*Hostinger KVM prices rechecked December 16, 2026.*
 
 ## Size memory by workload, not workflow count
 
@@ -46,13 +44,32 @@ n8n does not publish a fixed RAM allowance per workflow. Its [memory troubleshoo
 
 Treat those as shortlists, not minimums for every instance. Start with one representative workload, check host and container memory during the largest payload and overlapping runs, then adjust concurrency or batch size before paying for a larger VPS. For a broader Docker resource checklist, see [Best Cheap VPS for Docker](/posts/best-vps-for-docker/); for app-by-app memory sizing, see [How Much VPS RAM Do You Need?](/posts/how-to-choose-vps-ram/).
 
+## Our RAM test: n8n on a 4 GB limit (December 21, 2026) {#ram-test}
+
+We ran n8n 3.6.4 in Docker with its default SQLite database, capped at 4 GB of memory and 2 CPUs. The test workflow took a webhook call, built 4,000 records in a Code node and sent back about 1 MB of JSON. We called it many times at once, did each step twice, and recorded the highest memory use.
+
+| What ran | n8n memory | Result |
+|---|---:|---|
+| 1 minute after start | 735 MB | Still settling |
+| 5 minutes after start, idle | 387 MB | |
+| 10 runs at once | 489-576 MB peak | 10 of 10 finished, about 1 second |
+| 25 runs at once | 661-722 MB peak | 25 of 25 finished, about 2 seconds |
+| 50 runs at once | 852-929 MB peak | 50 of 50 finished, about 3 seconds |
+| 20 seconds after the last run | 394 MB | Back to idle level |
+
+What we took from it:
+
+- **4 GB is enough to start.** Even with 50 runs at once, n8n stayed under 1 GB. Linux, a reverse proxy and any database you add need their own share.
+- **Don't judge it in the first minute.** n8n used almost twice as much memory right after starting as it did five minutes later.
+- **Restarts are short.** After a container restart, webhooks answered again in 21 seconds. Calls that arrive during that gap fail unless the sender tries again.
+
+*Limits: a mini PC with an Intel N100 processor, not a rented VPS; one small workflow; no PostgreSQL, file handling or AI steps. Large files and AI agents can use far more. A VPS will have a different CPU speed.*
+
 ## Queue mode changes the stack
 
 Queue mode uses Redis to pass jobs from the main n8n process to workers. n8n's [queue-mode guide](https://docs.n8n.io/hosting/scaling/queue-mode/), checked November 30, 2026, says SQLite is not recommended in queue mode and documents Redis plus PostgreSQL. These can run as containers on the same VPS, so Redis and PostgreSQL have no separate software license charge in this cost model; they still consume the VPS memory, CPU and disk. A separate managed database or Redis service would add a provider charge and is not included.
 
-Queue mode is available in Community Edition, while n8n lists Business features such as queue-mode scaling separately. The [official pricing page](https://n8n.io/pricing/), checked November 30, 2026, lists the self-hosted Business plan at EUR 667/month billed annually, with 40,000 workflow executions. Do not add this plan just to install Redis and a worker; price it if you specifically need Business features. A [Community Edition queue-mode discussion](https://community.n8n.io/t/are-workers-available-in-community-edition/128169) confirms the distinction between setting up queue mode and the licensed workers monitoring screen.
-
-If the same server will also run business apps next to n8n, size them separately: see the [Odoo ERP VPS guide](/posts/best-vps-for-odoo-erp/) for an ERP with PostgreSQL, or the [Nextcloud VPS guide](/posts/best-vps-for-nextcloud/) for file sync, where storage, not RAM, usually sets the plan.
+Queue mode works in Community Edition. n8n's [pricing page](https://n8n.io/pricing/) also lists "Queue mode for scaling" under the self-hosted Business plan, which is $800/month billed annually for US visitors (€667 on the euro page), checked December 21, 2026. You don't need Business just to run Redis and a worker; a [Community Edition queue-mode discussion](https://community.n8n.io/t/are-workers-available-in-community-edition/128169) explains the difference.
 
 ## The real bill through 12, 24 and 36 months
 
@@ -63,50 +80,23 @@ The totals below show cash invoices, not a monthly average multiplied by elapsed
 | Hostinger KVM 1, 1 vCPU / 4 GB | $155.76 ($6.49 x 24) | $287.76 ($11.99 x 24) | $155.76 | $155.76 | $443.52 |
 | Hostinger KVM 2, 2 vCPU / 8 GB | $215.76 ($8.99 x 24) | $359.76 ($14.99 x 24) | $215.76 | $215.76 | $575.52 |
 | Hostinger KVM 4, 4 vCPU / 16 GB | $311.76 ($12.99 x 24) | $695.76 ($28.99 x 24) | $311.76 | $311.76 | $1,007.52 |
-| UltaHost Professional, 3 cores / 4 GB | $380.88 ($15.87 x 24) | $380.88 ($15.87 x 24) | $380.88 | $380.88 | $761.76 |
+| UltaHost Professional, 3 cores / 4 GB | $380.89 | $380.88 ($15.87 x 24) | $380.89 | $380.89 | $761.77 |
 
-The price inputs come from [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026. UltaHost's pricing selector lists a 2-year term and shows the same monthly rate at renewal. Taxes and any checkout-only changes are excluded; confirm the final invoice before paying.
+The price inputs come from [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 21, 2026. UltaHost lists the same $15.87 monthly rate at renewal; the renewal total is our multiplication. Taxes are excluded.
 
 For a qualifying personal or organizational deployment, n8n Community Edition costs $0. The n8n [license guidance](https://support.n8n.io/article/can-i-use-your-license-for-my-use-case), checked November 30, 2026, also allows client work when you build and edit workflows on your own instance and clients only receive outputs. If clients can build or configure workflows, n8n says a commercial license is required; its Enterprise pricing is quote-based, so that use case cannot be added to these totals from a public price. The cost table assumes Community Edition and Redis/PostgreSQL running on the VPS. Separate backups, a custom domain, paid API/model usage, taxes and managed add-on services are optional or workload-specific and are excluded.
-
-If you need n8n's self-hosted Business features, the current public price is EUR 667/month on annual billing, or EUR 8,004 per 12 months. That adds EUR 16,008 over 24 months or EUR 24,012 over 36 months, before tax. Keep this license cost separate from the USD VPS invoices above. A commercial license for a customer-facing product may need a sales quote, so confirm the required tier with n8n rather than treating Business as a universal license price.
 
 **[Compare Hostinger VPS plans for n8n](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
 
 Once n8n is running, the first useful thing for most freelancers is client admin: enquiries, quotes and invoice reminders. We built and tested three ready-to-import workflows for that, explained step by step in [n8n for freelancers: leads, quotes and invoice reminders](/posts/n8n-freelancer-client-workflows/).
 
-## n8n vs Make vs Zapier: what one client workflow costs
+## Self-hosting, n8n Cloud or Make?
 
-The three tools count usage differently, so the same workflow can cost very different amounts. Checked December 9, 2026, on each vendor's pricing and help pages (Make prices checked December 17):
-
-- **Zapier** bills tasks. A task is a successfully completed action; triggers, polling, filters and failed actions are not counted.
-- **Make** bills credits. Its operations help page counts one run of each module, and one check by a trigger module, so a trigger that polls every 5 minutes makes about 8,640 checks in a 30-day month even when nothing new arrives. An instant (webhook) trigger avoids that.
-- **n8n Cloud** bills workflow executions: one run of the whole workflow is one execution, however many steps it has.
-- **Self-hosted n8n Community Edition** has no per-run fee. You pay for the VPS.
-
-Take one typical client workflow: a lead form triggers it, then four steps run (enrich the lead, add it to the CRM, post to Slack, send a welcome email). At 500 leads a month:
-
-| Platform | What 500 leads use | Fits in | Price checked Dec 9, 2026 |
-|---|---|---|---|
-| Zapier | 2,000 tasks (4 actions x 500) | More than Professional's 750 tasks | Professional is $19.99/mo billed annually for 750 tasks; 2,000 tasks needs a higher task tier |
-| Make | About 2,500 credits (5 modules x 500), plus about 8,640 checks if the trigger polls every 5 minutes | Core (10,000 credits) with a webhook trigger; polling every 5 minutes goes over it | US visitors see Core at $12/mo billed annually or $16 month to month for 10,000 credits (checked Dec 17). From Vietnam it showed $9 and $10.59 |
-| n8n Cloud | 500 executions | Starter (2,500 executions) | EUR 20/mo billed annually |
-| n8n self-hosted | No per-run count | Any VPS with enough RAM | Hostinger n8n VM 1: $4.99/mo for 24 months, renews at $9.99/mo |
-
-Now repeat it for five clients. Zapier and Make usage rises with every lead and every client, so you move up their tiers. On Make, five clients at 500 leads each need about 12,500 credits, which is past Core's 10,000. On n8n Cloud, five clients at 500 leads each use exactly the 2,500 executions in Starter. A self-hosted VPS bill stays the same until the server itself runs short of RAM or CPU.
-
-Which one to choose:
-
-- **Zapier** when the client will edit the automation themselves and volume is low.
-- **Make** when you want visual scenarios and no server, and you use instant triggers to save credits. For one client at this volume, Core is enough. New accounts opened through our link get one month of Core with 10,000 credits free, according to Make's affiliate dashboard on December 17, 2026. **[Try Make Core free for a month](https://www.make.com/en/register?pc=aiprofreelancer "affiliate")**
-- **n8n Cloud** when you want per-run billing without maintaining a server.
-- **Self-hosted n8n** when you run many workflows for several clients, or client data should stay on a server you control. Read the client-work license note above first.
-
-Prices change often. Check the [Zapier](https://zapier.com/pricing), [Make](https://www.make.com/en/pricing) and [n8n](https://n8n.io/pricing/) pricing pages before you quote a client. For the bill at 1, 5 and 10 clients, see [Make vs n8n vs Zapier](/posts/make-vs-n8n-vs-zapier-freelancers/). To compare your own volume, use the [n8n Cloud vs self-hosted cost calculator](/tools/n8n-cloud-vs-self-hosted-cost/).
+Self-hosted Community Edition has no per-run fee: you pay for the VPS and your own time. To see which is cheaper at your volume, use the [n8n Cloud vs self-hosted cost calculator](/tools/n8n-cloud-vs-self-hosted-cost/), or read [Make vs n8n vs Zapier](/posts/make-vs-n8n-vs-zapier-freelancers/) for the bill at 1, 5 and 10 clients. If you'd rather not run a server at all, **[try Make Core](https://www.make.com/en/register?pc=aiprofreelancer "affiliate")**.
 
 ## How to set up n8n on a Hostinger VPS in 15 minutes
 
-Hostinger also sells VM plans with n8n preinstalled on its [n8n hosting page](https://www.hostinger.com/vps/n8n-hosting?REFERRALCODE=ACFTUNGSAAEO "affiliate"). They cost less upfront than the KVM plans above, and the price stayed the same after the Cyber Week sale: $119.76 for 24 months on n8n VM 1, checked December 18, 2026. They also come with less RAM and disk at each tier: VM 2 has 6 GB, KVM 2 has 8 GB. Every price below is for a 24-month term paid upfront:
+Hostinger also sells VM plans with n8n preinstalled on its [n8n hosting page](https://www.hostinger.com/vps/n8n-hosting?REFERRALCODE=ACFTUNGSAAEO "affiliate"). They cost less upfront than the KVM plans above, starting at $119.76 for 24 months on n8n VM 1, checked December 21, 2026. They also come with less RAM and disk at each tier: VM 2 has 6 GB, KVM 2 has 8 GB. Every price below is for a 24-month term paid upfront:
 
 | Plan | vCPU / RAM / NVMe | Intro price | First invoice (24 months) | Renewal |
 |---|---|---:|---:|---:|
@@ -115,7 +105,7 @@ Hostinger also sells VM plans with n8n preinstalled on its [n8n hosting page](ht
 | VM 3 | 3 / 8 GB / 120 GB | $9.99/mo | $239.76 | $15.99/mo |
 | VM 4 | 4 / 10 GB / 160 GB | $11.99/mo | $287.76 | $18.99/mo |
 
-VM 1 suits one freelancer running fewer than about 20 light workflows. Pick VM 2 for several clients or AI-agent workflows, and VM 3 or larger for queue mode with workers.
+VM 1 has the same 4 GB as our test above, but one vCPU instead of two, so expect bursts to take longer. Pick VM 2 for several clients or AI-agent workflows, and VM 3 or larger for queue mode with workers.
 
 1. **Choose the n8n template.** At checkout, pick the n8n template, or the "n8n with queue mode" template if you need workers.
 2. **Create the owner account.** Open the n8n address shown in hPanel and set up the owner login straight away. Until you do, anyone who finds the URL can claim the instance.
@@ -163,9 +153,5 @@ Yes, when you operate the workflows and clients receive only their outputs. If c
 ### Is self-hosted n8n free?
 
 The Community Edition software costs $0 for qualifying use, with no per-execution fee. You still pay for the VPS, plus any domain, backups and paid APIs your workflows call.
-
-### Does Make charge for a trigger that finds no new data?
-
-Make's operations help page counts each trigger check as one operation, whether or not new data comes back. A trigger that polls every 5 minutes runs about 8,640 times a month, so use an instant webhook trigger where the app offers one.
 
 Not sure self-hosting beats n8n Cloud for your volume? Run the [n8n Cloud vs self-hosted cost calculator](/tools/n8n-cloud-vs-self-hosted-cost/). For a plan-only comparison, read [Hostinger KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/). Keep the decision tied to your largest payload, concurrency, renewal invoice and who will maintain backups.

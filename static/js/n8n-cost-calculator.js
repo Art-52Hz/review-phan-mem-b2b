@@ -1,5 +1,5 @@
 (function () {
-  // n8n.io/pricing checked 2026-12-03; hostinger.com/vps-hosting checked 2026-12-16.
+  // n8n.io/pricing and hostinger.com/vps-hosting checked 2026-12-21. n8n shows the same numbers in USD (US) and EUR (elsewhere).
   var CLOUD = [
     { name: "Starter", execs: 2500, annual: 20, monthly: 24 },
     { name: "Pro", execs: 10000, annual: 50, monthly: 60 }
@@ -21,7 +21,7 @@
 
   function render() {
     var execs = num("n8n-exec"), bill = $("n8n-bill").value, months = parseInt($("n8n-months").value, 10);
-    var fx = num("n8n-fx") || 1, hours = num("n8n-hours"), rate = num("n8n-rate");
+    var hours = num("n8n-hours"), rate = num("n8n-rate");
     var v = VPS[$("n8n-vps").value];
 
     // Self-hosted: intro price for the first 24 months, renewal after that. Each 24-month term is paid upfront.
@@ -45,11 +45,11 @@
         "n8n lists Business (40,000 executions) as self-hosted only and Enterprise as contact sales. Self-hosting is the priced option here.");
       status = "Above 10,000 executions a month, no listed n8n Cloud plan fits; self-hosting costs " + usd(selfTotal) + " over " + months + " months.";
     } else {
-      var eur = bill === "annual" ? plan.annual : plan.monthly;
-      var cloudTotal = eur * fx * months;
+      var price = bill === "annual" ? plan.annual : plan.monthly;
+      var cloudTotal = price * months;
       html += card("n8n Cloud " + plan.name, [
         ["Plan limit", plan.execs.toLocaleString("en-US") + " executions/mo"],
-        ["Price", "EUR " + eur + "/mo (" + usd(eur * fx) + ")"],
+        ["Price", "$" + price + "/mo"],
         ["Total over " + months + " months", usd(cloudTotal)],
         ["Your upkeep", "Handled by n8n"]
       ], bill === "annual" ? "Annual billing is paid per year in advance." : "Monthly billing, cancel any month.");
@@ -62,7 +62,7 @@
     $("n8n-status").textContent = status;
   }
 
-  ["n8n-exec", "n8n-bill", "n8n-months", "n8n-vps", "n8n-hours", "n8n-rate", "n8n-fx"].forEach(function (id) {
+  ["n8n-exec", "n8n-bill", "n8n-months", "n8n-vps", "n8n-hours", "n8n-rate"].forEach(function (id) {
     $(id).addEventListener("input", render);
     $(id).addEventListener("change", render);
   });
