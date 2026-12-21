@@ -19,10 +19,10 @@ If you need to install Windows software, control restarts and keep a bot running
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases. [Read our disclosure](/affiliate-disclosure/).
 
 {{< picks title="Which one should you pick?" checked="November 28, 2026" >}}
-{{% pick label="Choose this if" name="UltaHost Basic Windows VPS" price="$16.10/mo; $386.29 per 24 months" renew="$16.10/mo for 2 years" note="The page lists 2 CPU cores, 2 GB RAM and 50 GB NVMe; confirm the checkout total and Windows licensing" %}}
+{{% pick label="Choose this if" name="UltaHost Basic Windows VPS" price="$16.10/mo; $386.29 per 24 months" renew="$16.10/mo for 2 years" note="The page lists 2 CPU cores, 2 GB RAM and 50 GB NVMe; bring your own Windows license" %}}
 You need your own Windows environment for a light app or bot and want admin control. [See UltaHost Windows VPS](https://ultahost.com/#art52hz "affiliate")
 {{% /pick %}}
-{{% pick label="Choose this if" name="UltaHost Business Windows VPS" price="$24.14/mo; $579.39 per 24 months" renew="$24.14/mo for 2 years" note="The page lists 4 GB RAM; confirm the checkout total and Windows licensing" %}}
+{{% pick label="Choose this if" name="UltaHost Business Windows VPS" price="$24.14/mo; $579.39 per 24 months" renew="$24.14/mo for 2 years" note="The page lists 4 GB RAM; bring your own Windows license" %}}
 Your workload needs more memory but still fits 2 CPU cores. [Compare UltaHost Windows VPS](https://ultahost.com/#art52hz "affiliate")
 {{% /pick %}}
 {{< /picks >}}
@@ -42,8 +42,8 @@ The total below multiplies each currently displayed recurring rate by the time h
 | Option | 12 months at listed rate | 24 months at listed rate | 36 months at listed rate | License and required add-ons shown |
 |---|---:|---:|---:|---|
 | Shared RDP session | Not published | Not published | Not published | Seller-specific; ask for Windows licensing, session and add-on charges |
-| UltaHost Basic Windows VPS | $193.20 | $386.29 | $579.49 | No separate license or mandatory add-on price is itemized on the plan card; confirm the invoice |
-| UltaHost Business Windows VPS | $289.68 | $579.39 | $869.07 | No separate license or mandatory add-on price is itemized on the plan card; confirm the invoice |
+| UltaHost Basic Windows VPS | $193.20 | $386.29 | $579.49 | Your own Windows license is extra; UltaHost does not sell one |
+| UltaHost Business Windows VPS | $289.68 | $579.39 | $869.07 | Your own Windows license is extra; UltaHost does not sell one |
 | MetaTrader Virtual Hosting | $120 at $10/mo | $240 at today's $10/mo equivalent | $360 at today's $10/mo equivalent | 12-month plan is $10/mo; no general Windows desktop or paid add-on is listed |
 
 UltaHost's [Windows VPS pricing and specifications](https://ultahost.com/windows-hosting#art52hz), checked December 18, 2026, list Basic at $16.10/month, 2 CPU cores, 2 GB RAM and 50 GB NVMe, and Business at $24.14/month, 2 CPU cores, 4 GB RAM and 80 GB NVMe; both say they renew at the same monthly rate for two years. Its page advertises a 30-day money-back guarantee. It does not itemize a separate Windows license charge in these plan cards, so check the order summary for the OS and any tax or optional backup before paying.
@@ -54,7 +54,7 @@ Do not treat the base Windows license and multi-user RDS licensing as the same t
 
 ## Which one should you pick?
 
-- **You need admin rights, custom software or control of Windows restarts:** Buy a Windows VPS. UltaHost Basic is the lower listed tier; choose Business only if the additional RAM is useful. Confirm license coverage, the actual upfront charge and backups in the order.
+- **You need admin rights, custom software or control of Windows restarts:** Buy a Windows VPS. UltaHost Basic is the lower listed tier; choose Business only if the additional RAM is useful. Price your own Windows license (UltaHost does not include one, checked December 21, 2026), the actual upfront charge and backups in the order.
 - **You need a ready-made desktop and no system changes:** Shared RDP may cost less, but buy only after the seller confirms your apps, unattended use, session timeout, install rights and recovery method. If any answer is missing, choose your own VPS instead.
 - **You run one MT4 or MT5 account with a compatible EA and no DLL dependency:** MetaTrader Virtual Hosting is the narrower fit. It provides a managed trading terminal rather than a remotely accessible Windows desktop.
 - **Your EA needs DLLs, a Windows utility or more than one account environment:** Use a Windows VPS. MetaTrader's rules disallow DLL calls and limit each rented terminal to one trading account.

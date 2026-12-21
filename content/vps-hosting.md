@@ -55,7 +55,7 @@ Already know the provider? These guides compare individual plans, discounts and 
 | [Self-Host Email on a VPS](/posts/self-host-email-server-vps/) | Port 25 access, reverse DNS, sender authentication and the real monthly cost |
 | [Best Cheap VPS for a Discord or Telegram Bot](/posts/best-vps-for-discord-bot/) | Bot RAM needs, Upfront cost, renewals and a 24/7 setup checklist |
 | [Best Cheap VPS for Node.js Apps](/posts/best-vps-for-nodejs-apps/) | App and database specs, setup, upfront costs and renewals |
-| [UltaHost Windows VPS](/posts/ultahost-windows-vps/) | Windows plan sizes, included licensing, full cost and RDP setup |
+| [UltaHost Windows VPS](/posts/ultahost-windows-vps/) | Windows plan sizes, bring-your-own license, full cost and RDP setup |
 | [Best Cheap VPS for Docker](/posts/best-vps-for-docker/) | RAM, storage, prepaid costs and the right tier for your container stack |
 | [Hostinger Black Friday VPS 2026 (Ended)](/posts/hostinger-black-friday-vps-2026/) | Sale ended Dec 14: sale prices vs what KVM plans cost now, with renewal totals |
 | [UltaHost Black Friday 2026](/posts/ultahost-black-friday-2026/) | Sale ended Dec 5: today's 1/2/3-year VPS totals vs the sale price, renewals and plan picks |

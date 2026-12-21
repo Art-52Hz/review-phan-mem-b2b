@@ -14,15 +14,15 @@ cover:
   relative: false
 ---
 
-For a small Windows-only workload, UltaHost Basic is the lowest priced Windows plan in this comparison: $16.10 per month on a 24-month term, or $386.40 for the term, with Windows Server Standard included. Choose Business at $24.14 per month only when your application needs its 4 GB RAM. If your software runs on Linux, Hostinger is an alternative, but it does not offer Windows VPS.
+For a small Windows-only workload, UltaHost Basic is the lowest priced Windows plan in this comparison: $16.10 per month, billed as $386.29 for 24 months. **The Windows license is not included:** UltaHost now tells customers to bring their own, so add that cost before you compare. Choose Business at $24.14 per month only when your application needs its 4 GB RAM. If your software runs on Linux, Hostinger is an alternative, but it does not offer Windows VPS.
 
-{{< picks title="Which one should you pick?" checked="Nov 26, 2026" >}}
-{{% pick label="Best for one light Windows application" name="UltaHost Basic Windows VPS" price="$16.10/mo - $386.40 for 24 months" renew="$16.10/mo for 2 years" note="Windows Server Standard is included; verify the final checkout total" %}}
-Choose Basic if the application's vendor requirements fit 2 CPU cores and 2 GB RAM. The term total is the displayed rate multiplied by 24 months, before tax.
+{{< picks title="Which one should you pick?" checked="Dec 21, 2026" >}}
+{{% pick label="Best for one light Windows application" name="UltaHost Basic Windows VPS" price="$16.10/mo - $386.29 for 24 months" renew="$16.10/mo for 2 years" note="Bring your own Windows license; it is not included" %}}
+Choose Basic if the application's vendor requirements fit 2 CPU cores and 2 GB RAM. The total is before tax and before your Windows license.
 
 [See UltaHost Windows VPS plans](https://ultahost.com/#art52hz)
 {{% /pick %}}
-{{% pick label="Best for an application needing more memory" name="UltaHost Business Windows VPS" price="$24.14/mo - $579.36 for 24 months" renew="$24.14/mo for 2 years" note="The Windows VPS page says the OS license cost is covered by UltaHost" %}}
+{{% pick label="Best for an application needing more memory" name="UltaHost Business Windows VPS" price="$24.14/mo - $579.39 for 24 months" renew="$24.14/mo for 2 years" note="Bring your own Windows license; it is not included" %}}
 Choose Business when the software specification or concurrent processes need 4 GB RAM; it still has 2 CPU cores.
 
 [See UltaHost Windows VPS plans](https://ultahost.com/#art52hz)
@@ -36,25 +36,25 @@ Choose Hostinger only if your application runs on Linux. Its current entry VPS i
 
 **Affiliate disclosure:** We may earn a commission on qualifying purchases through affiliate links. [Read our disclosure](/affiliate-disclosure/).
 
-Prices, renewal terms, license details and product availability were checked on November 26, 2026. Totals below are arithmetic from official published prices, before tax; no hands-on performance results are claimed.
+UltaHost and Hostinger prices, renewal terms and UltaHost's license answer were checked on December 21, 2026. An earlier version of this page said UltaHost includes the Windows license; its FAQ no longer says that. Totals are before tax; no hands-on performance results are claimed.
 
 ## Windows VPS plans compared by full term cost
 
 | Plan | RAM and vCPU | Published rate and term | Initial 24-month bill | Renewal bill for next 24 months | Windows license |
 |---|---:|---|---:|---:|---|
-| UltaHost Basic Windows VPS | 2 GB, 2 cores | $16.10/mo, renews for 2 years | $386.40 | $386.40 | Windows Server Standard included per provider FAQ |
-| UltaHost Business Windows VPS | 4 GB, 2 cores | $24.14/mo, renews for 2 years | $579.36 | $579.36 | Windows Server Standard included per provider FAQ |
+| UltaHost Basic Windows VPS | 2 GB, 2 cores | $16.10/mo, renews for 2 years | $386.29 | $386.40 | Not included; bring your own |
+| UltaHost Business Windows VPS | 4 GB, 2 cores | $24.14/mo, renews for 2 years | $579.39 | $579.36 | Not included; bring your own |
 | Hostinger KVM 1 | 4 GB, 1 core | $6.49/mo for 24 months; renews at $11.99/mo for 24 months | $155.76 | $287.76 | Not offered; VPS templates are Linux-based |
 
-The UltaHost Windows page lists Basic at $16.10/mo and Business at $24.14/mo, each with renewal at the same monthly rate for two years. The page's comparison table separately displays $20.29/mo and $29.39/mo for these plans. Because the table and named plan cards conflict, this calculation uses the named plan card and renewal text; check the final order invoice before paying. The page says UltaHost covers the cost of the Windows Server license. It does not list a separate required license add-on for those Windows plans. Tax, optional backups and application licenses are excluded because the page does not give a required price for them.
+The UltaHost Windows page lists Basic at $16.10/mo and Business at $24.14/mo, each with renewal at the same monthly rate for two years. The crossed-out $20.29 and $29.39 are the month-to-month rates. The first bill is the total shown on the plan card; the renewal bill is the listed renewal rate x 24. Tax, your Windows license, optional backups and application licenses are excluded.
 
-Sources: [UltaHost Windows VPS plan cards, specifications and license FAQ](https://ultahost.com/windows-vps#art52hz), checked November 26, 2026; [Hostinger VPS prices, renewal and resources](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 26, 2026; [Hostinger supported server capabilities](https://www.hostinger.com/support/which-server-capabilities-are-supported-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 26, 2026.
+Sources: [UltaHost Windows VPS plan cards, specifications and license FAQ](https://ultahost.com/windows-vps#art52hz), checked December 21, 2026; [Hostinger VPS prices, renewal and resources](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 21, 2026; [Hostinger supported server capabilities](https://www.hostinger.com/support/which-server-capabilities-are-supported-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 26, 2026.
 
 ### What the term total means
 
-The monthly equivalent is not a monthly payment. UltaHost's Basic rate gives $16.10 x 24 = $386.40 due for a 24-month term. At month 24, a same-rate renewal costs another $386.40 for the next two years. Cash paid by month 12 and month 24 is $386.40; cash paid by month 36 is $772.80 if you renew at month 24. The second bill buys another 24 months, so this is invoice cash paid by the checkpoint, not a prorated 36-month service cost.
+The monthly equivalent is not a monthly payment. UltaHost Basic is $386.29 due at the start of a 24-month term. At month 24, renewal at $16.10 a month costs another $386.40 for the next two years. Cash paid by month 12 and month 24 is $386.29; by month 36 it is $772.69 if you renew. The second bill buys another 24 months, so this is invoice cash paid by the checkpoint, not a prorated 36-month service cost.
 
-Business calculates to $24.14 x 24 = $579.36 initially and another $579.36 at renewal. Hostinger KVM 1 calculates to $6.49 x 24 = $155.76 initially, then $11.99 x 24 = $287.76 for renewal. Hostinger is a Linux cost comparison only, not a Windows substitute where Windows is required.
+Business is $579.39 initially and $24.14 x 24 = $579.36 at renewal. Hostinger KVM 1 calculates to $6.49 x 24 = $155.76 initially, then $11.99 x 24 = $287.76 for renewal. Hostinger is a Linux cost comparison only, not a Windows substitute where Windows is required.
 
 ## Which one should you pick?
 
@@ -71,9 +71,9 @@ For a concrete setup walkthrough, see our [UltaHost Windows VPS plans and RDP se
 
 ## Windows license and remote-user access are separate costs
 
-UltaHost says its Windows VPS includes Windows Server Standard and that it pays the operating-system license cost. That does not answer every application, database or multi-user access licensing question. Microsoft says each user or device connecting to a Remote Desktop Services session host needs an RDS client access license. Ask the provider to confirm in writing how your user count and access pattern are licensed before deploying a shared desktop.
+UltaHost does not sell Windows licenses: you supply your own and activate Windows with it. Remote Desktop works for up to 2 users at the same time (the standard admin sessions), and it does not sell Remote Desktop Services licenses for more. Before you order, ask UltaHost which Windows edition is installed and whether your license can be used on a hosted server. Microsoft says each user or device connecting to a Remote Desktop Services session host needs an RDS client access license. For a shared desktop with 3 or more people, pick a provider that can license it.
 
-Sources: [UltaHost Windows VPS FAQ](https://ultahost.com/windows-vps#art52hz), checked November 26, 2026; [Microsoft RDS CAL licensing documentation](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-client-access-license), checked November 26, 2026.
+Sources: [UltaHost Windows VPS FAQ](https://ultahost.com/windows-vps#art52hz), checked December 21, 2026; [Microsoft RDS CAL licensing documentation](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-client-access-license), checked November 26, 2026.
 
 ## Windows VPS buying questions
 
@@ -81,7 +81,7 @@ These questions reflect recurring user concerns in VPS forums and the product's 
 
 ### Is a Windows license included in a Windows VPS price?
 
-It depends on the provider and plan. UltaHost says Windows Server Standard is included in its Windows VPS. Confirm the selected plan and invoice; a generic VPS price may exclude the Windows license.
+It depends on the provider. At UltaHost it is not: the FAQ on its Windows VPS page says you bring your own license and activate Windows with it (checked December 21, 2026). Check this line on any quote before you compare monthly prices.
 
 ### Is 2 GB RAM enough for a Windows VPS?
 
@@ -89,7 +89,7 @@ Only for a workload whose vendor requirements fit that allocation. A recent [VPS
 
 ### What will UltaHost Basic cost over two years?
 
-The current Basic card says $16.10 per month and renewal at that rate for two years. That equals $386.40 per 24-month term before tax and optional services. The published comparison table shows another price, so verify the final checkout amount.
+The current Basic card says $16.10 per month and renewal at that rate for two years. The first 24-month bill is $386.29 before tax, plus the cost of your own Windows license.
 
 ### Is UltaHost's Windows VPS billed monthly?
 
@@ -105,6 +105,6 @@ No. Hostinger says it offers Linux-based VPS templates and does not provide Wind
 
 ## Before paying
 
-Save the order details showing the Windows edition, selected RAM and CPU, billing term, renewal price and included license. Add any required application, backup or remote-user costs before comparing providers. If you need more selection criteria, use the [VPS hosting hub](/vps-hosting/) and the [Windows VPS licensing and setup guide](/posts/ultahost-windows-vps/).
+Save the order details showing the Windows edition, selected RAM and CPU, billing term, and renewal price. Add your Windows license and any required application, backup or remote-user costs before comparing providers. If you need more selection criteria, use the [VPS hosting hub](/vps-hosting/) and the [Windows VPS licensing and setup guide](/posts/ultahost-windows-vps/).
 
 [See UltaHost Windows VPS plans](https://ultahost.com/#art52hz)

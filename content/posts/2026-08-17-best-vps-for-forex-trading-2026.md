@@ -17,10 +17,10 @@ cover:
   relative: false
 ---
 
-For a Windows terminal, choose **UltaHost Basic Windows VPS** if the checkout shows the $16.10 monthly equivalent and $386.40 24-month invoice. For a Linux setup you can administer, choose **Hostinger KVM 1** at $155.76 upfront; it renews at $287.76 for another 24 months. Neither provider publishes a measured route to your broker, so confirm the broker endpoint and test your exact terminal and EA before a long commitment.
+For a Windows terminal, choose **UltaHost Basic Windows VPS** at $16.10 a month, billed as $386.29 for 24 months, and budget for your own Windows license, because UltaHost does not include one. For a Linux setup you can administer, choose **Hostinger KVM 1** at $155.76 upfront; it renews at $287.76 for another 24 months. Neither provider publishes a measured route to your broker, so confirm the broker endpoint and test your exact terminal and EA before a long commitment.
 
 {{< picks checked="Nov 23, 2026" >}}
-{{% pick rank="1" label="Best for a Windows MT4/MT5 terminal" name="UltaHost Basic Windows VPS" price="$16.10/mo · $386.40 for 24 months" renew="same rate, 24 months" note="Confirm the Windows license and the exact checkout total before paying" %}}
+{{% pick rank="1" label="Best for a Windows MT4/MT5 terminal" name="UltaHost Basic Windows VPS" price="$16.10/mo · $386.29 for 24 months" renew="same rate, 24 months" note="Bring your own Windows license; it is not included" %}}
 2 CPU cores, 2 GB DDR5 RAM, 50 GB NVMe, managed Windows server.
 
 **[See UltaHost Windows VPS](https://ultahost.com/#art52hz)**
@@ -53,14 +53,14 @@ Prices, specifications and policy details were checked November 23, 2026. Totals
 
 | Plan | Initial invoice | Renewal invoice | Advertised resources | Operating system and included costs |
 | --- | --- | --- | --- | --- |
-| UltaHost Basic Windows VPS | $386.40 for 24 months at $16.10/mo | $386.40 for the next 24 months | 2 CPU cores, 2 GB DDR5 RAM, 50 GB NVMe | Windows Server license included; managed Windows VPS |
-| UltaHost Business Windows VPS | $579.36 for 24 months at $24.14/mo | $579.36 for the next 24 months | 2 CPU cores, 4 GB DDR5 RAM, 80 GB NVMe | Windows Server license included; extra RAM, same core count |
+| UltaHost Basic Windows VPS | $386.29 for 24 months at $16.10/mo | $386.40 for the next 24 months | 2 CPU cores, 2 GB DDR5 RAM, 50 GB NVMe | Windows license not included, bring your own |
+| UltaHost Business Windows VPS | $579.39 for 24 months at $24.14/mo | $579.36 for the next 24 months | 2 CPU cores, 4 GB DDR5 RAM, 80 GB NVMe | Windows license not included; extra RAM, same core count |
 | Hostinger KVM 1 | $155.76 prepaid for 24 months, or $6.49/mo equivalent | $287.76 prepaid for the next 24 months at $11.99/mo | 1 vCPU, 4 GB RAM, 50 GB NVMe | Linux templates; no Windows license or paid add-on included |
 | ForexVPS Core | $307.20 billed yearly ($25.60/mo, winter sale 35% off) | Its winter sale says "up to 35% off for life", with no end date shown; list price $40/mo | 2 CPU cores, 4 GB RAM, 100 GB | Windows Server 2025/2022/2019; managed, 22 locations, rated 1-2 platforms |
 | ForexVPS Edge | $460.80 billed yearly ($38.40/mo) | list price $60/mo | 4 CPU cores, 6 GB RAM, 150 GB | Same; rated 2-3 platforms |
 | Hostinger KVM 2 | $215.76 prepaid for 24 months, or $8.99/mo equivalent | $359.76 prepaid for the next 24 months at $14.99/mo | 2 vCPU, 8 GB RAM, 100 GB NVMe | Linux templates; no Windows license or paid add-on included |
 
-UltaHost's Windows VPS page has a mismatch: the Basic and Business plan cards show $16.10 and $24.14 per month with the same rates at renewal, while its comparison table shows $20.29 and $29.39. Its FAQ says the Windows Server license cost is borne by UltaHost. I use the named plan card prices below, but confirm the selected term, license and amount on the order page before payment. The stated 30-day refund policy has conditions and excludes software licenses, so it is not a substitute for checking the invoice.
+UltaHost's Basic and Business Windows plans are $16.10 and $24.14 per month on a 24-month term, with the same rates at renewal. Its FAQ says it does not sell Windows licenses: you bring your own and activate Windows with it (UltaHost checked December 21, 2026; an earlier version of this page said the license was included). The stated 30-day refund policy has conditions and excludes software licenses, so it is not a substitute for checking the invoice.
 
 Hostinger's VPS plans use Linux templates. MetaQuotes publishes an MT5 installation route using Wine, but that is not a guarantee for every broker build, plug-in or EA. A separate Windows environment would change the cost comparison.
 
@@ -68,12 +68,12 @@ Official sources: [UltaHost Windows VPS plan cards, resources and license FAQ](h
 
 ## What you actually pay over 12, 24 or 36 months
 
-Both providers display the offers below on a 24-month billing term. Therefore, the 12-month column is the cash required at purchase even though it buys 24 months of service. The 36-month column includes the renewal invoice charged at month 24; that invoice buys the next full 24 months, including time beyond month 36. These are invoice cash totals, not prorated service cost. Windows licensing is included in UltaHost's Windows VPS offer; no separate paid license or add-on is listed for Hostinger's Linux plans. Tax and optional add-ons are excluded.
+Both providers display the offers below on a 24-month billing term. Therefore, the 12-month column is the cash required at purchase even though it buys 24 months of service. The 36-month column includes the renewal invoice charged at month 24; that invoice buys the next full 24 months, including time beyond month 36. These are invoice cash totals, not prorated service cost. Your own Windows license is an extra cost on UltaHost's Windows plans and is not in these totals; Hostinger's Linux plans don't need one. Tax and optional add-ons are excluded.
 
 | Plan | Cash required by month 12 | Cash paid by month 24 | Cash paid including renewal at month 24 | Bills included |
 | --- | ---: | ---: | ---: | --- |
-| UltaHost Basic Windows | $386.40 | $386.40 | $772.80 | $386.40 initial + $386.40 renewal; Windows license included |
-| UltaHost Business Windows | $579.36 | $579.36 | $1,158.72 | $579.36 initial + $579.36 renewal; Windows license included |
+| UltaHost Basic Windows | $386.29 | $386.29 | $772.69 | $386.29 initial + $386.40 renewal; Windows license extra |
+| UltaHost Business Windows | $579.39 | $579.39 | $1,158.75 | $579.39 initial + $579.36 renewal; Windows license extra |
 | Hostinger KVM 1 | $155.76 | $155.76 | $443.52 | $155.76 initial + $287.76 renewal; Linux template |
 | Hostinger KVM 2 | $215.76 | $215.76 | $575.52 | $215.76 initial + $359.76 renewal; Linux template |
 
@@ -81,7 +81,7 @@ A strict 12-month commitment is not shown for these offers. Ask for a monthly ch
 
 ## Which one should you pick?
 
-- **Your broker or EA requires Windows:** choose UltaHost Basic if the order confirms Windows Server licensing and a $386.40 24-month invoice. Choose Business only if your active demo workload needs 4 GB RAM; both plans list 2 CPU cores.
+- **Your broker or EA requires Windows:** choose UltaHost Basic ($386.29 for 24 months) if you already have, or have priced, a Windows license you can use on it. Choose Business only if your active demo workload needs 4 GB RAM; both plans list 2 CPU cores.
 - **You want a managed trading VPS and do not want to set up Windows yourself:** choose ForexVPS Core at $307.20 billed yearly (winter sale price, checked December 18, 2026). It costs more than UltaHost Basic but doubles the RAM to 4 GB and lets you place the server next to your broker; use the 14-day money-back window to test your EA.
 - **You can administer Linux and want the lowest listed first bill:** choose Hostinger KVM 1 at $155.76 upfront, then verify the exact MT4/MT5 build, Wine dependencies and EA before moving beyond a demo account.
 - **You run several Linux terminals or memory-heavy charts:** choose Hostinger KVM 2 at $215.76 upfront after measuring all intended instances; its listed renewal invoice is $359.76.

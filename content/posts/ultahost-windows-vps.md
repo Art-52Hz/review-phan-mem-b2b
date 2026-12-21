@@ -14,15 +14,15 @@ cover:
   relative: false
 ---
 
-For one modest Windows application, shortlist UltaHost Basic; choose Business when 4 GB RAM better fits the software requirements. Windows Server Standard is included, but that does not establish multi-user RDS or application licensing. The live page currently shows Basic at $16.10/mo on its selected 24 month term, renewing at the same rate, or $386.40 for 24 months before checkout taxes or extras.
+For one modest Windows application, shortlist UltaHost Basic; choose Business when 4 GB RAM better fits the software requirements. **You need your own Windows license:** UltaHost's FAQ says it does not sell them. Basic is $16.10/mo, billed as $386.29 for 24 months before tax, and renews at the same rate.
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases. [Read our disclosure](/affiliate-disclosure/).
 
-{{< picks title="Which one should you pick?" checked="Nov 24, 2026" >}}
-{{% pick label="Choose Basic if" name="UltaHost Basic Windows VPS" price="$16.10/mo - $386.40 for 24 months" renew="$16.10/mo for 2 years" note="Check the 30-day refund terms and exact invoice before paying" %}}
+{{< picks title="Which one should you pick?" checked="Dec 21, 2026" >}}
+{{% pick label="Choose Basic if" name="UltaHost Basic Windows VPS" price="$16.10/mo - $386.29 for 24 months" renew="$16.10/mo for 2 years" note="Bring your own Windows license; it is not included" %}}
 Pick Basic for one Windows-only utility or a small trading terminal when the software vendor's requirements fit 2 cores, 2 GB RAM and 50 GB NVMe. [See UltaHost plans](https://ultahost.com/#art52hz "affiliate") before choosing a term.
 {{% /pick %}}
-{{% pick label="Choose Business if" name="UltaHost Business Windows VPS" price="$24.14/mo - $579.36 for 24 months" renew="$24.14/mo for 2 years" note="Check the 30-day refund terms and exact invoice before paying" %}}
+{{% pick label="Choose Business if" name="UltaHost Business Windows VPS" price="$24.14/mo - $579.39 for 24 months" renew="$24.14/mo for 2 years" note="Bring your own Windows license; it is not included" %}}
 Choose Business if the application vendor recommends more than 2 GB RAM or you will run a second service alongside the desktop. [Compare UltaHost plans](https://ultahost.com/#art52hz "affiliate") against the documented workload.
 {{% /pick %}}
 {{% pick label="Choose another setup if" name="Linux VPS or separately licensed multi-user RDS" price="Quote required" note="Get written confirmation of software and access licensing" %}}
@@ -40,7 +40,7 @@ The live page has a billing selector for monthly, yearly, two years and three ye
 | Business | $24.14 | 2 cores / 4 GB / 80 GB | More memory for an application and background service |
 | Professional | $33.93 | 3 cores / 6 GB / 150 GB | Workload needing more CPU and storage |
 
-Source: [UltaHost Windows VPS plan specifications and displayed prices](https://ultahost.com/windows-vps#art52hz), checked November 24, 2026. The page headline separately says it starts at $16.10/mo, matching Basic's selected two-year rate.
+Source: [UltaHost Windows VPS plan specifications and displayed prices](https://ultahost.com/windows-vps#art52hz), checked December 21, 2026.
 
 ## What the full cost looks like
 
@@ -49,16 +49,18 @@ The official page exposes its selected two-year plan card and states the rate it
 | Basic Windows VPS term | Rate shown by official page | Server charge for term | Renewal and extras |
 |---|---:|---:|---|
 | 12 months | Not displayed in retrieved listing | Not verified | Renewal amount not displayed |
-| 24 months | $16.10/mo | $386.40 | Renews at $16.10/mo for 2 years; taxes and extras not specified |
+| 24 months | $16.10/mo | $386.29 | Renews at $16.10/mo for 2 years; tax and your Windows license are extra |
 | 36 months | Not displayed in retrieved listing | Not verified | Renewal amount not displayed |
 
-Windows Server is included in the plan according to UltaHost. RDS access for additional users and paid desktop applications are not established as included. For a true total, ask sales for the selected term's amount due today, the same-term renewal, Windows edition, remote-user licensing, taxes, and each required add-on. The [UltaHost pricing and refund guide](/posts/ultahost-coupon-and-pricing/) explains what to reconcile on the quote.
+The Windows license is not part of the plan. Neither are RDS licenses for additional users or paid desktop applications. For a true total, ask sales for the selected term's amount due today, the same-term renewal, Windows edition, remote-user licensing, taxes, and each required add-on. The [UltaHost pricing and refund guide](/posts/ultahost-coupon-and-pricing/) explains what to reconcile on the quote.
 
 ## Windows license and RDP users
 
-UltaHost says each Windows VPS includes a purchased Windows Server Standard edition and that it bears the operating-system purchase cost. That answers the OS line item, not every license in a remote desktop setup. Source: [UltaHost Windows VPS licensing FAQ](https://ultahost.com/windows-vps#art52hz), checked November 24, 2026.
+UltaHost does not sell Windows licenses. You bring your own and activate Windows with it. Remote Desktop works for up to 2 users at the same time (the two standard admin sessions), and UltaHost does not sell RDS licenses for more. Source: [UltaHost Windows VPS licensing FAQ](https://ultahost.com/windows-vps#art52hz), checked December 21, 2026. An earlier version of this page said the license was included; the FAQ no longer says that.
 
-Microsoft describes RDS Client Access Licenses for users or devices connecting to an RDS Session Host. Do not infer from a working administrator session that a team desktop deployment is covered. Give UltaHost your user count and access model, then request the hosted licensing answer in writing. Source: [Microsoft RDS client access licensing](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-client-access-license), checked November 24, 2026. A recent [Reddit question about Windows VPS RDP CALs](https://www.reddit.com/r/VPS/comments/1xb6aei/need_vps_rdp_cal/) illustrates the same practical distinction between included OS licensing and multi-user access, checked November 24, 2026.
+Before you order, ask which Windows edition is installed and whether your license can be used on a hosted server.
+
+Microsoft describes RDS Client Access Licenses for users or devices connecting to an RDS Session Host. Do not infer from a working administrator session that a team desktop deployment is covered. If you need 3 or more people connected at once, choose a provider that can license it. Source: [Microsoft RDS client access licensing](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-client-access-license), checked November 24, 2026. A recent [Reddit question about Windows VPS RDP CALs](https://www.reddit.com/r/VPS/comments/1xb6aei/need_vps_rdp_cal/) shows how often this question comes up, checked November 24, 2026.
 
 Check separately whether your desktop application allows commercial hosting or remote use. Record its license terms with the server order so the next administrator knows what was approved.
 
@@ -76,15 +78,15 @@ Microsoft's [Remote Desktop access instructions](https://learn.microsoft.com/en-
 
 ### Does UltaHost include a Windows license with its Windows VPS?
 
-UltaHost says Windows Server Standard is included. Confirm the exact edition on the order; this does not confirm RDS CALs or desktop application rights.
+No. UltaHost's Windows VPS FAQ now says it does not sell Windows licences: you bring your own and activate Windows with it (checked December 21, 2026).
 
 ### How much does UltaHost Basic Windows VPS cost for one, two or three years?
 
-The currently displayed card shows $16.10/mo for two years, or $386.40 for the 24 month service term, and says it renews at the same rate for two years. The retrieved listing does not show the 12 or 36 month invoice totals. Request those term quotes at checkout.
+The currently displayed card shows $16.10/mo for two years, billed as $386.29, and says it renews at the same rate for two years. The retrieved listing does not show the 12 or 36 month invoice totals. Request those term quotes at checkout.
 
 ### Can two or more people use the same Windows VPS over RDP?
 
-Do not assume so from administrator access. Ask UltaHost to confirm the hosted licensing and configuration for your number of users and simultaneous sessions.
+Two can, using the two standard admin sessions. UltaHost says it does not sell Remote Desktop Services licenses for more users (checked December 21, 2026).
 
 ### Is Windows VPS Basic enough for MT5 or another trading terminal?
 
@@ -104,6 +106,6 @@ UltaHost's policy revised November 14, 2026 says a new VPS may be eligible withi
 - [Best Windows VPS hosting](/posts/best-windows-vps-hosting-2026/) covers provider choice, access and licensing questions.
 - [UltaHost pricing and refund rules](/posts/ultahost-coupon-and-pricing/) helps reconcile the quote and commitment.
 
-For a focused Windows-only task, shortlist Basic if its documented resources fit. Step up to Business when the software needs more memory. Before paying, get the 12, 24 or 36 month amount and renewal in writing, and settle who is licensed to connect.
+For a focused Windows-only task, shortlist Basic if its documented resources fit. Step up to Business when the software needs more memory. Before paying, get the 12, 24 or 36 month amount and renewal in writing, and price your Windows license.
 
 [See UltaHost Windows VPS plans](https://ultahost.com/#art52hz "affiliate")
