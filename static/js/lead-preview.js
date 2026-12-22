@@ -23,6 +23,8 @@
       `<p>The client gets this reply within a minute:</p><blockquote>${esc(reply)}</blockquote>` +
       `<p>You get an alert: <code>[${tier.toUpperCase()} lead] ... - USD ${budget || '?'}</code>. A brief of 40+ words scores higher; try adding detail.</p>`;
   }
-  ['lp-budget', 'lp-days', 'lp-min', 'lp-hot', 'lp-brief'].forEach(id => $(id).addEventListener('input', run));
+  let used = false;
+  function track() { if (used) return; used = true; if (typeof window.gtag === 'function') window.gtag('event', 'lead_preview_use', { article_path: location.pathname }); }
+  ['lp-budget', 'lp-days', 'lp-min', 'lp-hot', 'lp-brief'].forEach(id => $(id).addEventListener('input', () => { track(); run(); }));
   run();
 })();
