@@ -1,7 +1,7 @@
 ---
 title: "Free n8n Error Alerts, Heartbeat and Daily Report Workflows"
 date: 2026-12-15
-lastmod: 2026-12-16
+lastmod: 2026-12-22
 url: "/tools/n8n-watchdog/"
 draft: false
 description: "Three free n8n workflows: an email when a run fails, a warning when a workflow goes silent or gets switched off, and a daily report. No signup."
@@ -56,6 +56,10 @@ If n8n or the server itself is down, nothing inside n8n can warn you. The missin
 ## Check for retiring OpenAI models
 
 OpenAI shuts down `gpt-4o`, `gpt-4.1`, `tts-1` and `whisper-1` between January 6 and February 26, 2027. Watchdog tells you when a run fails, but it does not look for model names. Our free [OpenAI model scanner for n8n](/posts/n8n-openai-model-shutdown/) does.
+
+## Expiring keys, duplicates and broken AI JSON
+
+Watchdog tells you something broke. Our free [n8n Safe Runs](/tools/n8n-safe-runs/) pack prevents three common causes: it warns before API keys expire, stops duplicate records when a run is retried, and repairs or catches broken JSON from AI nodes.
 
 ## Use n8n for client work?
 
