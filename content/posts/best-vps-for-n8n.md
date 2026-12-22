@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for n8n (2026): RAM Test and Real Cost"
 date: 2026-10-30
-lastmod: 2026-12-21
+lastmod: 2026-12-22
 slug: "best-vps-for-n8n"
 summary: "Choose a VPS for n8n by memory, upfront payment, renewal and maintenance responsibility, with Hostinger and UltaHost compared."
 draft: false
@@ -22,9 +22,9 @@ cover:
 
 *Affiliate disclosure: purchase links may earn us a commission at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Prices checked December 21, 2026 on the Hostinger, UltaHost and n8n pricing pages; n8n docs checked November 30, 2026. The RAM figures come from [our own test](#ram-test).
+Prices checked December 22, 2026 on the Hostinger, UltaHost and n8n pricing pages; n8n docs checked November 30, 2026. The RAM figures come from [our own test](#ram-test).
 
-{{< picks title="Which one should you pick?" checked="Dec 21, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 22, 2026" >}}
 {{% pick rank="1" label="Best for daily production workflows" name="Hostinger KVM 2" price="$8.99/mo equivalent; $215.76 for 24 months" renew="$14.99/mo; $359.76 per 24 months" note="24-month term is paid upfront" %}}Choose this for a self-managed n8n instance with a local database and occasional overlapping jobs. It lists 2 vCPU and 8 GB RAM, while the smaller KVM 1 has one vCPU. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
 {{% pick label="Choose a lean first server" name="Hostinger KVM 1" price="$6.49/mo equivalent; $155.76 for 24 months" renew="$11.99/mo; $287.76 per 24 months" note="24-month term is paid upfront" %}}Pick this for one low-volume workflow that mostly calls external APIs and has little execution overlap. It lists 4 GB RAM but only one vCPU, so leave room for Linux and Docker. **[Start with Hostinger KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
 {{% pick label="Choose more room for a local queue stack" name="Hostinger KVM 4" price="$12.99/mo equivalent; $311.76 for 24 months" renew="$28.99/mo; $695.76 per 24 months" note="24-month term is paid upfront" %}}Choose it when monitoring shows that n8n, PostgreSQL, Redis and worker containers need more room on one VPS. Queue mode separates work into workers, but one machine still shares its CPU, RAM and failure risk. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
@@ -82,7 +82,7 @@ The totals below show cash invoices, not a monthly average multiplied by elapsed
 | Hostinger KVM 4, 4 vCPU / 16 GB | $311.76 ($12.99 x 24) | $695.76 ($28.99 x 24) | $311.76 | $311.76 | $1,007.52 |
 | UltaHost Professional, 3 cores / 4 GB | $380.89 | $380.88 ($15.87 x 24) | $380.89 | $380.89 | $761.77 |
 
-The price inputs come from [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 21, 2026. UltaHost lists the same $15.87 monthly rate at renewal; the renewal total is our multiplication. Taxes are excluded.
+The price inputs come from [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 22, 2026. UltaHost lists the same $15.87 monthly rate at renewal; the renewal total is our multiplication. Taxes are excluded.
 
 For a qualifying personal or organizational deployment, n8n Community Edition costs $0. The n8n [license guidance](https://support.n8n.io/article/can-i-use-your-license-for-my-use-case), checked November 30, 2026, also allows client work when you build and edit workflows on your own instance and clients only receive outputs. If clients can build or configure workflows, n8n says a commercial license is required; its Enterprise pricing is quote-based, so that use case cannot be added to these totals from a public price. The cost table assumes Community Edition and Redis/PostgreSQL running on the VPS. Separate backups, a custom domain, paid API/model usage, taxes and managed add-on services are optional or workload-specific and are excluded.
 
@@ -96,7 +96,7 @@ Self-hosted Community Edition has no per-run fee: you pay for the VPS and your o
 
 ## How to set up n8n on a Hostinger VPS in 15 minutes
 
-Hostinger also sells VM plans with n8n preinstalled on its [n8n hosting page](https://www.hostinger.com/vps/n8n-hosting?REFERRALCODE=ACFTUNGSAAEO "affiliate"). They cost less upfront than the KVM plans above, starting at $119.76 for 24 months on n8n VM 1, checked December 21, 2026. They also come with less RAM and disk at each tier: VM 2 has 6 GB, KVM 2 has 8 GB. Every price below is for a 24-month term paid upfront:
+Hostinger also sells VM plans with n8n preinstalled on its [n8n hosting page](https://www.hostinger.com/vps/n8n-hosting?REFERRALCODE=ACFTUNGSAAEO "affiliate"). They cost less upfront than the KVM plans above, starting at $119.76 for 24 months on n8n VM 1, checked December 22, 2026. They also come with less RAM and disk at each tier: VM 2 has 6 GB, KVM 2 has 8 GB. Every price below is for a 24-month term paid upfront:
 
 | Plan | vCPU / RAM / NVMe | Intro price | First invoice (24 months) | Renewal |
 |---|---|---:|---:|---:|

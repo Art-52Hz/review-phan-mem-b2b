@@ -13,7 +13,8 @@
     plans.forEach(p => {
       const card = document.createElement("article"); card.className = "vps-card";
       const heading = document.createElement("h3"); heading.textContent = `${p.provider} | ${p.name}`; card.append(heading);
-      const rows = [ ["Base upfront subtotal", money(p.monthly_usd * term)], ["Effective monthly", money(p.monthly_usd)], ["Renewal / month", p.renewal_monthly_usd === null ? "Not displayed" : money(p.renewal_monthly_usd)], ["Renewal term subtotal", p.renewal_monthly_usd === null ? "Not displayed" : money(p.renewal_monthly_usd * term)], ["Memory / term", `${p.ram_gb} GB / ${term} months`], ["Setup fee", p.setup_usd === null ? "Not displayed; excluded" : money(p.setup_usd)] ];
+      const rows = [ ["Base upfront subtotal", money(p.upfront_usd ?? p.monthly_usd * term)], ["Effective monthly", money(p.monthly_usd)], ["Renewal / month", p.renewal_monthly_usd === null ? "Not displayed" : money(p.renewal_monthly_usd)], ["Renewal term subtotal", p.renewal_monthly_usd === null ? "Not displayed" : money(p.renewal_monthly_usd * term)], ["Memory / term", `${p.ram_gb} GB / ${term} months`], ["Setup fee", p.setup_usd === null ? "Not displayed; excluded" : money(p.setup_usd)] ];
+      if (p.license_note) rows.push(["Windows license", p.license_note]);
       const list = document.createElement("dl"); rows.forEach(([label,value]) => {const dt=document.createElement("dt"), dd=document.createElement("dd");dt.textContent=label;dd.textContent=value;list.append(dt,dd);});card.append(list);
       const source = document.createElement("a"); source.href=p.source_url;source.textContent=`Pricing source | checked ${p.checked}`;card.append(source);root.append(card);
     });

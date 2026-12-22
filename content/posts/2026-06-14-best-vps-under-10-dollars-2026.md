@@ -54,7 +54,7 @@ This comparison uses one 24-month introductory term followed by one 24-month ren
 
 The difference is $178.55 over four years. That buys three additional GB of listed RAM on Hostinger, but this arithmetic does not predict application performance. UltaHost's official [2026 pricing update](https://ultahost.com/blog/hosting-prices-ultahost-pricing-update/ "source"), checked November 26, says its announced rate changes took effect August 1 and customers should confirm the exact current renewal in their account. Treat the table as the current public offer snapshot, not a locked quote.
 
-Neither Linux plan requires a paid control panel to run Linux applications. Hostinger says its basic OS templates are available without a panel fee and lists control panel licenses as purchasable extras in its [license guide](https://www.hostinger.com/support/7034536-how-to-purchase-a-control-panel-license-for-vps-at-hostinger/ "source"), checked November 26. UltaHost lists Hestia and CyberPanel as free panels on the offer page. Paid cPanel or Plesk is optional and not included in these totals; add its quoted license only if your setup requires it. Taxes and operator time are also excluded.
+Neither Linux plan requires a paid control panel to run Linux applications. Hostinger says its basic OS templates are available without a panel fee and lists control panel licenses as purchasable extras in its [license guide](https://www.hostinger.com/support/7034536-how-to-purchase-a-control-panel-license-for-vps-at-hostinger/ "source"), checked November 26. UltaHost lists Hestia and CyberPanel among its one-click panels. Paid cPanel or Plesk is optional and not included in these totals; add its quoted license only if your setup requires it. Taxes and operator time are also excluded.
 
 ## Which one should you pick?
 
@@ -93,7 +93,7 @@ A single small container may fit, but the OS and every running service also use 
 
 ### Do I need to pay for cPanel?
 
-Not for a basic Linux VPS setup. Hostinger makes panel licenses optional, and UltaHost lists free Hestia and CyberPanel options. If you specifically need cPanel or Plesk, check its current license price and include it in your total.
+Not for a basic Linux VPS setup. Hostinger makes panel licenses optional, and UltaHost lists Hestia and CyberPanel among its one-click panels. If you specifically need cPanel or Plesk, check its current license price and include it in your total.
 
 ### What specs do people ask for at a $10 VPS budget?
 

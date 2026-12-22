@@ -15,6 +15,6 @@ Hostinger explicitly lists renewal for the same term. UltaHost explicitly lists 
 
 The snapshot covers these advertised product families, not every VPS seller or configuration. We opened official pages in a real browser on the checked date. No account purchase or performance test was performed. We intend to review the dataset monthly; the checked date records the actual latest verification, and there is no automatic freshness claim.
 
-For reuse, cite "AI Pro Freelancer VPS Price Index, checked December 19, 2026" and link to this page. Download the [underlying JSON snapshot](/data/vps-prices.json) to inspect every captured offer, including additional RAM tiers and Contabo Windows pricing.
+For reuse, cite "AI Pro Freelancer VPS Price Index, checked December 22, 2026" and link to this page. Download the [underlying JSON snapshot](/data/vps-prices.json) to inspect every captured offer, including additional RAM tiers and the UltaHost and Contabo Windows prices.
 
 Use the [VPS cost calculator](/tools/vps-cost-calculator/) to filter by operating system, RAM and term. Browse our [VPS hosting hub](/vps-hosting/) for purchase guides.

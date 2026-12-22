@@ -1,7 +1,7 @@
 ---
 title: "UltaHost vs Hostinger VPS (2026): Real Cost After Renewal"
 date: 2026-06-03
-lastmod: 2026-12-16
+lastmod: 2026-12-22
 slug: "ultahost-vs-hostinger-vps-2026"
 aliases: ["/posts/best-vps-for-freelancers-2026/"]
 draft: false
@@ -66,7 +66,7 @@ Hostinger's first term is a discount, and KVM 1 costs almost twice as much per m
 
 Two costs are easy to miss at UltaHost. Some server locations add a monthly fee, shown next to each location when you order. The "from $4.59" headline is for a 3-year term, and the plan cards don't show that total until you switch the term.
 
-If you came here for the November sale, UltaHost's [Black Friday offer](https://ultahost.com/blog/black-friday-hosting-deals-2026-2/#art52hz) had VPS Basic at $112.59 for 24 months. The old numbers are in [UltaHost prices now vs the Black Friday sale](/posts/ultahost-black-friday-2026/). To test your own term and plan, use the [VPS cost calculator](/tools/vps-cost-calculator/).
+To test your own term and plan, use the [VPS cost calculator](/tools/vps-cost-calculator/).
 
 ## Who fixes it at 2 a.m.?
 
@@ -96,21 +96,7 @@ Sources: [Hostinger refund policy](https://www.hostinger.com/legal/refund-policy
 
 ## Backups
 
-Hostinger includes weekly backups, and you can restore one from the dashboard. Its [backup instructions](https://www.hostinger.com/support/1583232-how-to-back-up-or-restore-a-vps-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO) show how. UltaHost's VPS page advertises automated daily backups. Ask whether they are included in your plan and how long each copy is kept.
-
-## Questions buyers ask
-
-### Is UltaHost cheaper than Hostinger?
-
-Only on the smallest plans. UltaHost Basic is $132.49 for two years with 1 GB RAM, and Hostinger KVM 1 is $155.76 for 24 months with 4 GB. For 4 GB at UltaHost you pay $380.89.
-
-### Does Hostinger VPS cost more when it renews?
-
-Yes. KVM 1 goes from $6.49 to $11.99 a month, and KVM 2 from $8.99 to $14.99. Both prices are on the plan cards, and [buyers on Reddit](https://www.reddit.com/r/VPS/comments/1xafq5v/hostinger_renewal_has_nearly_tripled_anyone_moved/) still get caught by it.
-
-### Can I get my money back on a two-year plan?
-
-Within 30 days, usually. UltaHost keeps the days you used, charged at the monthly rate. Hostinger accepts VPS refunds in the same window but doesn't say how the amount is worked out.
+Hostinger includes weekly backups, and you can restore one from the dashboard. Its [backup instructions](https://www.hostinger.com/support/1583232-how-to-back-up-or-restore-a-vps-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO) show how. UltaHost's VPS page, checked December 22, 2026, lists free weekly backups and instant manual snapshots. Ask how many weekly copies are kept and whether a restore costs extra.
 
 ## Read next
 

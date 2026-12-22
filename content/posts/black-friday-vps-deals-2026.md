@@ -81,7 +81,7 @@ These are the cash totals for buying one 24-month term and then renewing once fo
 | UltaHost VPS Basic | $112.56 | $132.48 | **$245.04** | $0 |
 | UltaHost VPS Business | $199.44 | $234.72 | **$434.16** | $0 |
 
-The published plans do not require a paid control panel to order. Hostinger lists free OS templates; cPanel, Plesk, DirectAdmin, LiteSpeed and Webuzo licenses are optional purchases, and its [license guide](https://www.hostinger.com/support/7034536-how-to-purchase-a-control-panel-license-for-vps-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 19, does not publish their prices. UltaHost lists Hestia and CyberPanel as free panel options; a paid panel is optional and not included in this estimate. Add a license only if your chosen software requires it, and get its current checkout price before comparing totals. The table excludes optional licenses, taxes, domain registration and separately selected backups.
+The published plans do not require a paid control panel to order. Hostinger lists free OS templates; cPanel, Plesk, DirectAdmin, LiteSpeed and Webuzo licenses are optional purchases, and its [license guide](https://www.hostinger.com/support/7034536-how-to-purchase-a-control-panel-license-for-vps-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 19, does not publish their prices. UltaHost lists Hestia and CyberPanel among its one-click panels; a paid panel is optional and not included in this estimate. Add a license only if your chosen software requires it, and get its current checkout price before comparing totals. The table excludes optional licenses, taxes, domain registration and separately selected backups.
 
 ## Which one should you pick?
 
@@ -115,7 +115,7 @@ For one small service, start with UltaHost Basic if 1 GB RAM is enough. For a da
 
 ### Are cPanel or other control panel licenses included?
 
-No paid license is included in these totals. Hostinger says cPanel and other control panel licenses can be purchased separately, but the public guide does not show their price. UltaHost lists Hestia and CyberPanel as free panel options and separately lists paid panels.
+No paid license is included in these totals. Hostinger says cPanel and other control panel licenses can be purchased separately, but the public guide does not show their price. UltaHost lists Hestia, CyberPanel, cPanel and Plesk without marking which cost extra.
 
 ### Can the checkout total differ from this table?
 

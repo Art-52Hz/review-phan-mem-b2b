@@ -18,7 +18,7 @@ cover:
 
 {{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
 {{% pick label="Best for a small site you administer" name="Hostinger KVM 1" price="$155.76 / 24 months" renew="$11.99/mo for 24 months" note="Self-managed; 4 GB RAM and weekly backups included" %}}You can maintain the server and want four times the memory listed on UltaHost Basic. **[Start with Hostinger VPS](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
-{{% pick label="Best for provider server help" name="UltaHost VPS Basic" price="$132.49 / 24 months" renew="$5.52/mo for 24 months" note="Use a free panel; cPanel costs extra" %}}Your site is light, you want a managed-server offer, and 1 GB RAM is enough for your planned stack. **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
+{{% pick label="Best for provider server help" name="UltaHost VPS Basic" price="$132.49 / 24 months" renew="$5.52/mo for 24 months" note="No paid panel included; cPanel plans cost more" %}}Your site is light, you want a managed-server offer, and 1 GB RAM is enough for your planned stack. **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
 {{% pick label="Best for a growing store" name="Hostinger KVM 2" price="$215.76 / 24 months" renew="$14.99/mo for 24 months" note="2 vCPU, 8 GB RAM, 100 GB NVMe" %}}Your staging or store workload needs more headroom and you have an administrator for the server. **[View Hostinger KVM options](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
 {{% pick label="Best when you do not manage Linux" name="Managed WordPress hosting" price="Check provider quote" renew="Check provider quote" note="Avoid taking on server patching and recovery" %}}You want to spend your time in WordPress, not maintain the operating system. Read [managed WordPress vs VPS hosting](/posts/managed-wordpress-vps-hosting-2026/) before choosing a provider.{{% /pick %}}
 {{< /picks >}}
@@ -50,10 +50,10 @@ The first 24-month total is the provider's displayed introductory total. The 36-
 |---|---:|---:|---:|---|
 | Hostinger KVM 1 | $155.76 | $143.88 | $299.64 | $0 required for WordPress; server is self-managed |
 | Hostinger KVM 2 | $215.76 | $179.88 | $395.64 | $0 required for WordPress; server is self-managed |
-| UltaHost VPS Basic | $132.49 | $66.24 | $198.73 | $0 with a free panel; cPanel is optional |
-| UltaHost VPS Business | $234.69 | $117.36 | $352.05 | $0 with a free panel; cPanel is optional |
+| UltaHost VPS Basic | $132.49 | $66.24 | $198.73 | $0 without a paid panel |
+| UltaHost VPS Business | $234.69 | $117.36 | $352.05 | $0 without a paid panel |
 
-UltaHost lists Hestia and CyberPanel as free panel choices. Its [cPanel VPS page](https://ultahost.com/cpanel-vps-hosting#art52hz), checked Nov 27, 2026, says cPanel licenses are optional and start at $19.99/mo. If you specifically need cPanel, add at least $479.76 for 24 months or $719.64 for 36 months at that starting rate. The pricing page does not identify a required paid license for a basic WordPress install, so these totals use a free panel. WordPress itself does not require a paid license.
+UltaHost lists Hestia and CyberPanel among its one-click panels. If you specifically need cPanel, its [cPanel VPS page](https://ultahost.com/cpanel-vps-hosting#art52hz), checked December 22, 2026, sells separate plans that include a cPanel Solo license for one cPanel account. They start at $24.78/mo with 2 GB RAM, billed as $594.69 for 24 months and renewing at $24.78/mo. The license part is not refundable. The pricing page does not identify a required paid license for a basic WordPress install, so these totals assume no paid panel. WordPress itself does not require a paid license.
 
 CyberPanel itself is free, open-source software built on OpenLiteSpeed, so you can install it on any compatible Ubuntu or AlmaLinux VPS. If you would rather not install it yourself, [CyberPanel Cloud](https://cyberpanel.net/?ref=fvxangrsa9tp) sells servers with the panel ready, listed from $14.99/mo on AMD EPYC with NVMe, hourly billing and 5 locations (checked December 1, 2026). That is more than the cheapest unmanaged plans above, so it fits when the time saved on setup is worth the difference.
 
@@ -62,7 +62,7 @@ For a quick decision: Hostinger KVM 1 costs $100.91 more than UltaHost Basic thr
 ## Which one should you pick?
 
 - **One small brochure site and you know Linux:** shortlist Hostinger KVM 1. Its 4 GB RAM gives more room for the web server, database and plugins than the 1 GB Basic plan. Budget $155.76 upfront, then the published $11.99 monthly renewal rate.
-- **A light site and you want server help:** shortlist UltaHost VPS Basic, but confirm the support tasks you need and make sure 1 GB RAM fits your panel, database and plugins. The modeled first 36 months cost $198.73 before tax with a free panel.
+- **A light site and you want server help:** shortlist UltaHost VPS Basic, but confirm the support tasks you need and make sure 1 GB RAM fits your panel, database and plugins. The modeled first 36 months cost $198.73 before tax with no paid panel.
 - **WooCommerce with staging or background jobs:** shortlist Hostinger KVM 2 if you can administer it. It lists 8 GB RAM and costs $215.76 upfront for 24 months; run a staging copy through uncached cart, checkout and scheduled jobs before switching DNS.
 - **Several client sites:** compare UltaHost Business with KVM 2, but include admin time and backups for each installation. Choose based on the support scope and isolation you need, not a per-site capacity estimate.
 - **No one can patch, monitor or restore the server:** choose managed WordPress hosting. A VPS control panel does not maintain themes, plugins or your application recovery plan for you.
@@ -71,7 +71,7 @@ For the broader provider comparison, see [UltaHost vs Hostinger VPS](/posts/ulta
 
 ## What to confirm before ordering
 
-Ask who patches the operating system, configures the firewall, monitors disk and memory, and restores the database and uploads after a failed update. UltaHost describes its VPS as managed, but its page distinguishes free panels from paid panels; get the exact support and license scope for your selected configuration in writing. Hostinger describes VPS as a self-managed product in its [managed hosting explanation](https://www.hostinger.com/support/8311982-what-is-managed-hosting-in-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked Nov 27, 2026.
+Ask who patches the operating system, configures the firewall, monitors disk and memory, and restores the database and uploads after a failed update. UltaHost describes its VPS as managed, but its page does not mark which panels cost extra; get the exact support and license scope for your selected configuration in writing. Hostinger describes VPS as a self-managed product in its [managed hosting explanation](https://www.hostinger.com/support/8311982-what-is-managed-hosting-in-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked Nov 27, 2026.
 
 The [official WordPress requirements](https://wordpress.org/about/requirements/), checked Nov 27, 2026, recommend PHP 8.3 or newer, MariaDB 10.11 or newer or MySQL 8.0 or newer, and HTTPS. Confirm the image or panel you select can provide a compatible stack. Keep an independent backup of files and database, test restoration on staging, and leave the old host available until the migrated site passes your checks.
 
@@ -97,7 +97,7 @@ It installs software; it does not assign someone to own every OS patch, plugin u
 
 ### Do I need to pay for cPanel to run WordPress?
 
-No. UltaHost lists Hestia and CyberPanel as free panel options and cPanel as optional from $19.99/mo. You can also administer a compatible Linux stack without cPanel if you are comfortable with server management.
+No. UltaHost lists Hestia and CyberPanel among its one-click panels, and cPanel is only needed if you prefer it; its cPanel plans start at $24.78/mo for 24 months. You can also administer a compatible Linux stack without cPanel if you are comfortable with server management.
 
 ### What should I back up before moving a WordPress site to a VPS?
 

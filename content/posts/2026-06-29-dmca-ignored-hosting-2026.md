@@ -37,7 +37,7 @@ For your shortlist, write one acceptance condition: "I need to know whether a co
 
 ## Total real cost: usage budget versus cash paid
 
-The UltaHost **VPS Basic** card shows **$5.52/month, billed $132.49 every 2 years**, renewing at **$5.52/month for another 2 years**. The lower first-term price we saw in early December has ended. It lists 1 CPU core, 1 GB RAM and 30 GB NVMe. Hestia/CyberPanel are free panel options. Source: [UltaHost VPS pricing and panel options](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026.
+The UltaHost **VPS Basic** card shows **$5.52/month, billed $132.49 every 2 years**, renewing at **$5.52/month for another 2 years**. The lower first-term price we saw in early December has ended. It lists 1 CPU core, 1 GB RAM and 30 GB NVMe. Hestia and CyberPanel are listed as one-click panels. Source: [UltaHost VPS pricing and panel options](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026.
 
 For comparison, Hostinger KVM 1 displays **$124.56 upfront for 24 months** ($5.19/month, shown with our referral code applied), then **$11.99/month for the same term**. It includes 4 GB RAM and 50 GB NVMe, so these are different configurations, not a performance-equivalent price contest. Source: [Hostinger VPS pricing and renewal terms](https://www.hostinger.com/pricing/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 17, 2026.
 

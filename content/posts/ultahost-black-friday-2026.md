@@ -98,7 +98,7 @@ For these totals, use the free Hestia or CyberPanel option where offered: requir
 
 The [official cancellation and refund policy](https://ultahost.com/refund#art52hz), revised November 14, 2026, gives a 30-day window for a new VPS service. It says the window applies to promotional plans too. For two- and three-year VPS plans, the refund is the amount paid minus days used, valued at the same plan's monthly price. The policy page has older FAQ text later on that conflicts with this revised section, so save the terms shown with your exact order and ask UltaHost to confirm eligibility in writing if refundability affects your decision.
 
-The campaign page does not publish a separate Black Friday coupon. Do not assume an affiliate link adds a coupon or stacks with the sale; judge the final order total shown to you. The UltaHost VPS pricing page also shows that Hestia and CyberPanel are free panel options, while cPanel and Plesk are paid panel choices.
+The campaign page does not publish a separate Black Friday coupon. Do not assume an affiliate link adds a coupon or stacks with the sale; judge the final order total shown to you. The UltaHost VPS pricing page lists Hestia, CyberPanel, cPanel and Plesk without marking which cost extra.
 
 For a second view on why buyers ask about refund conditions, see this [Reddit discussion about an UltaHost VPS refund request](https://www.reddit.com/r/webhosting/comments/1hwqdtb/is_ultahost_safe/). It is one buyer's account, not proof of how another order will be handled. The current written policy and your checkout terms should decide your budget.
 

@@ -39,7 +39,7 @@ The official VPS page displays Basic at $5.52 per month, billed for 24 months, a
 
 | Cost period | VPS charge | Included panel | Required add-ons in this setup | Total before tax |
 |---|---:|---:|---:|---:|
-| First 24 months | 24 x $5.52 = $132.48 | Hestia or CyberPanel: $0 | None assumed; use a free listed panel | $132.48 |
+| First 24 months | 24 x $5.52 = $132.48 | Hestia or CyberPanel: no panel fee shown on the plan page | None assumed; use a free listed panel | $132.48 |
 | Next 24 months at today's displayed renewal rate | 24 x $5.52 = $132.48 | $0 | None assumed | $132.48 |
 | 48-month scenario | $264.96 | $0 | $0 | $264.96 |
 

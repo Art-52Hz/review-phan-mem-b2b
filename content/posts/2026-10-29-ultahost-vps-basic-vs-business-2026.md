@@ -62,9 +62,9 @@ For a 36-month project, buying the displayed 24-month term means paying for two 
 | VPS Basic with free Hestia or CyberPanel | $132.49 | $132.49 | $198.73 | $264.97 |
 | VPS Business with free Hestia or CyberPanel | $234.69 | $234.69 | $352.05 | $469.41 |
 
-The first invoice is the total UltaHost prints: $132.49 (Basic) and $234.69 (Business). Renewal is 24 x $5.52 and 24 x $9.78. The month-36 allocated figure is the first 24-month invoice plus 12 months at the displayed renewal rate. Cash needed is two full 24-month invoices. Hestia and CyberPanel are the free panel choices listed on UltaHost's page; Plesk and cPanel are separately offered paid panels, so their unknown license costs are not silently counted as zero. Taxes, a new domain, paid panels, Windows and optional add-ons are outside this Linux setup.
+The first invoice is the total UltaHost prints: $132.49 (Basic) and $234.69 (Business). Renewal is 24 x $5.52 and 24 x $9.78. The month-36 allocated figure is the first 24-month invoice plus 12 months at the displayed renewal rate. Cash needed is two full 24-month invoices. UltaHost's VPS page lists Hestia, CyberPanel, cPanel and Plesk without marking which cost extra (checked December 22, 2026), so these totals assume no paid panel license. Taxes, a new domain, paid panels, Windows and optional add-ons are outside this Linux setup.
 
-Source: [UltaHost VPS pricing and included free panel choices](https://ultahost.com/vps-hosting#art52hz), checked November 30, 2026. Verify selected currency, tax and required add-ons in the final cart.
+Source: [UltaHost VPS pricing and panel choices](https://ultahost.com/vps-hosting#art52hz), checked November 30, 2026. Verify selected currency, tax and required add-ons in the final cart.
 
 ## Is 1 GB enough for your workload?
 

@@ -33,8 +33,8 @@ For a typical client website, choose UltaHost VPS Business if you want managed-s
 | Modeled total for 48 months | $469.41 | $443.52 |
 | Memory and storage | 2 CPU cores, 2 GB RAM, 50 GB NVMe | 1 vCPU, 4 GB RAM, 50 GB NVMe |
 | Transfer and network | Unlimited bandwidth on the plan card; port speed not displayed | 4 TB per month; 1 Gbps network speed published |
-| Management and panel | Managed server; Hestia and CyberPanel listed as free panel options | VPS with root access; plan on administering the server |
-| Required paid license or add-on in this estimate | $0 for the listed Linux server and free panel option | $0 for the listed Linux server without an optional paid control panel |
+| Management and panel | Managed server; Hestia and CyberPanel listed as one-click panels | VPS with root access; plan on administering the server |
+| Required paid license or add-on in this estimate | $0 for the listed Linux server with no paid panel | $0 for the listed Linux server without an optional paid control panel |
 
 The 48-month math multiplies each advertised monthly rate by its 24-month term, then adds the first term and one renewal term. It assumes the listed renewal rates remain available. Tax, optional paid cPanel or Plesk licenses, extra storage, and other optional upgrades are not included; the public plan cards do not give an order-specific tax total or optional license price. [UltaHost VPS pricing and plan details](https://ultahost.com/fast-quick-vps#art52hz), [Hostinger VPS pricing and plan details](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), and [Hostinger VPS parameters](https://www.hostinger.com/support/6976044-parameters-and-limits-of-hosting-plans-in-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked Nov 30, 2026.
 

@@ -27,3 +27,10 @@ class VPSPricesTests(unittest.TestCase):
         self.assertAlmostEqual(entry["monthly_usd"]*entry["term_months"],155.76)
         self.assertAlmostEqual(entry["renewal_monthly_usd"]*24,287.76)
         self.assertTrue(all(p["renewal_monthly_usd"] is None for p in plans if p["provider"]=="Contabo"))
+    def test_windows_offers_state_license(self):
+        plans=json.loads((ROOT / "data/vps-prices.json").read_text())["plans"]
+        ulta=[p for p in plans if p["provider"]=="UltaHost" and p["os"]=="Windows"]
+        self.assertEqual(len(ulta),4)
+        for p in ulta:
+            self.assertIn("license",p["license_note"])
+            self.assertAlmostEqual(p["upfront_usd"],p["monthly_usd"]*24,delta=0.2)

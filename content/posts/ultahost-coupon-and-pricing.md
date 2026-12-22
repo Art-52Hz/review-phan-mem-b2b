@@ -42,7 +42,7 @@ The shared page's banner says $4.13 while its Starter card says $3.44. The VPS p
 
 This calculation deliberately follows the published 24-month offer through its first renewal. It does not invent annual or three-year checkout rates from a sale badge.
 
-For the UltaHost VPS rows, the configuration is Linux with the listed free Hestia or CyberPanel option: **panel license $0; required paid add-ons shown for that configuration $0**. Shared Starter uses the standard package without optional purchases. These are hosting-only budgets using an existing domain. Paid panels, Windows, extra storage and separately purchased domains are outside this configuration; their unverified charges are not silently treated as zero.
+For the UltaHost VPS rows, the configuration is Linux with no paid panel: **panel license $0; required paid add-ons shown for that configuration $0**. Shared Starter uses the standard package without optional purchases. These are hosting-only budgets using an existing domain. Paid panels, Windows, extra storage and separately purchased domains are outside this configuration; their unverified charges are not silently treated as zero.
 
 | Configuration | First 24 months: rate x 24 | Next 24-month renewal: rate x 24 | Cost allocated to 36 months of use | Cash paid to continue through month 36, buying the same term again |
 |---|---|---|---|---|

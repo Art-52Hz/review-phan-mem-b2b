@@ -40,9 +40,9 @@ Then name who will patch the operating system, review access, monitor failures a
 |---|---|---|---|
 | Hostinger Premium shared | $1.99/month for 48 months; $95.52 upfront | $10.99/month for the same 48-month term | 3 websites, 20 GB SSD, weekly backups; domain and 2 mailboxes included for year one |
 | UltaHost Shared Starter | $3.44/month for 24 months; $82.59 upfront | $3.44/month for the next 24-month term | 1 domain, about 10,000 monthly visits, 30 GB NVMe, backups, SSL |
-| UltaHost VPS Basic | $5.52/month for 24 months; $132.49 upfront | $5.52/month for the next 24-month term | Managed server, 1 CPU core, 1 GB RAM, 30 GB NVMe, dedicated IPv4; Hestia and CyberPanel listed as free options |
+| UltaHost VPS Basic | $5.52/month for 24 months; $132.49 upfront | $5.52/month for the next 24-month term | Managed server, 1 CPU core, 1 GB RAM, 30 GB NVMe, dedicated IPv4; Hestia and CyberPanel listed as one-click panels |
 
-Hostinger states that its term price is paid upfront and labels renewal for the same term. UltaHost displays its shared and VPS renewal rate for a two-year term. Amounts below are cash paid by each anniversary, not a prorated monthly expense. A 24-month invoice covers months 1-24; the renewal invoice is counted at month 24. No paid control-panel license is included in the UltaHost VPS model because the provider lists Hestia and CyberPanel as free options. Taxes, a new domain, optional paid panel, extra backup storage, and labor are not included; confirm checkout currency and extras before ordering.
+Hostinger states that its term price is paid upfront and labels renewal for the same term. UltaHost displays its shared and VPS renewal rate for a two-year term. Amounts below are cash paid by each anniversary, not a prorated monthly expense. A 24-month invoice covers months 1-24; the renewal invoice is counted at month 24. No paid control-panel license is included in the UltaHost VPS model because you can run the server without a paid panel. Taxes, a new domain, optional paid panel, extra backup storage, and labor are not included; confirm checkout currency and extras before ordering.
 
 ## Real cash cost through 36 months
 
@@ -105,5 +105,5 @@ No. Traffic alone does not identify the bottleneck. Check resource reports and t
 - [Hostinger hosting plans and renewal prices](https://www.hostinger.com/pricing?REFERRALCODE=ACFTUNGSAAEO), checked November 30, 2026.
 - [Hostinger terms on renewal fees](https://www.hostinger.com/legal/universal-terms-of-service-agreement), checked November 30, 2026.
 - [UltaHost Shared Starter pricing and included features](https://ultahost.com/shared-hosting#art52hz), checked November 30, 2026.
-- [UltaHost VPS Basic pricing, resources and free panel options](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026.
+- [UltaHost VPS Basic pricing, resources and panel options](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026.
 - [UltaHost refund policy](https://ultahost.com/refund#art52hz), checked November 30, 2026. The policy lists plan and term exclusions; verify your exact order before relying on a refund.
