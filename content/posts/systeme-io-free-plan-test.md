@@ -1,7 +1,7 @@
 ---
 title: "Systeme.io Free Plan Test (2026): One Opt-in Funnel, Real Limits"
 date: 2026-12-09
-lastmod: 2026-12-09
+lastmod: 2026-12-22
 slug: "systeme-io-free-plan-test"
 draft: false
 description: "We built a 2-step opt-in funnel on Systeme.io Free and logged every cap it used: contacts, tags, funnels, automations and the $10,000 sales limit."
@@ -52,6 +52,8 @@ After the test, *Settings → My plan* listed every cap with live usage. These a
 | Sales revenue | $0 / $10,000 | Unlimited |
 
 ![Systeme.io My plan page on the Free plan: Free $0, Startup $17, Webinar $47, Unlimited $97 per month, with live usage of contacts, tags, automation rules and funnels](/images/systeme-free-plan-limits-2026-12-09.webp)
+
+**Rechecked December 22, 2026.** We signed back in to the same Free account and read *My plan* again. Every limit above was unchanged, and so were the prices: Free $0, Startup $17, Webinar $47 and Unlimited $97 a month, with yearly billing shown as "2 months free". The page now also lists CRM extras that the Free plan caps at one each: 1 helpdesk tag, 1 helpdesk mailbox, 1 calendar event and 1 pipeline, plus 1 link-in-bio page with 3 products.
 
 The official [pricing and plan comparison](https://systeme.io/pricing?sa=sa0240953427819ac8307d665a325f6afb57632d70), checked December 9, 2026, matches the account: $0, $17, $47 and $97 per month, unlimited email sends and 0% transaction fees on every plan, and a Free plan that never expires and needs no card. Free sales stop at $10,000 lifetime revenue; the full rules are in our [Systeme.io pricing guide](/posts/systeme-io-pricing-explained/).
 
