@@ -1,7 +1,7 @@
 ---
 title: "n8n Workflows for Freelancers: Enquiries, Quotes, Late Invoices"
 date: 2026-12-07
-lastmod: 2026-12-19
+lastmod: 2026-12-22
 url: "/store/"
 draft: false
 description: "Three tested n8n workflows that answer new enquiries, send quotes from a form and chase late invoices. $19 one-time, instant download."
@@ -19,6 +19,8 @@ A new enquiry, a quote to send, an invoice that is late. The **Freelancer Client
 - **Late invoice:** reminders go out 3 days before the due date, on the day, and 7 and 14 days late. Paid invoices are skipped.
 
 Import three workflows, edit one settings block in each and switch them on. Setup takes about 15 minutes.
+
+{{< video src="/video/client-pack-demo.mp4" poster="/images/store/client-pack-demo-poster.webp" title="Freelancer Client Pack for n8n: 46-second walkthrough" width="1080" height="1920" max="340px" >}}A 46-second walkthrough of the three workflows, using the same screenshots as below. AI voice.{{< /video >}}
 
 {{< buy product="n8n-freelancer-pack" price="19" >}}
 

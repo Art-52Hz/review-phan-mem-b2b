@@ -56,3 +56,7 @@ The gap closes once you price your time. One hour a month at $25 adds $600 over 
 - **Your upkeep.** Updates, backups, SSL and the occasional broken container are yours on a VPS. Set the hours field to what you actually expect, not zero.
 
 For other providers and terms, use the [VPS cost calculator](/tools/vps-cost-calculator/).
+
+## Once n8n is running
+
+Whichever bill you pick, three jobs are worth automating early if you freelance: replying to new enquiries, sending quotes and chasing late invoices. Our [Freelancer Client Pack for n8n](/store/) ($19 once) has all three ready to import, tested on self-hosted n8n 2.50.11 and 3.6.4. The invoice workflow runs once a day and the other two run only when a form is sent, so the pack adds about 30 executions a month plus one per enquiry or quote. Want to catch failed or silent runs first? The [n8n Watchdog](/tools/n8n-watchdog/) is free.
