@@ -1,5 +1,5 @@
 (function () {
-  // elevenlabs.io/pricing, checked 2026-12-17. extra = USD per extra minute (about 1,000 credits).
+  // elevenlabs.io/pricing, checked 2026-12-23 (extra rates 2026-12-19). extra = USD per extra minute (about 1,000 credits).
   var PLANS = [
     { name: "Free", price: 0, credits: 10000, extra: null },
     { name: "Starter", price: 6, credits: 30000, extra: 0.20 },

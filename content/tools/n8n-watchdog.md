@@ -1,7 +1,7 @@
 ---
 title: "Free n8n Error Alerts, Heartbeat and Daily Report Workflows"
 date: 2026-12-15
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 url: "/tools/n8n-watchdog/"
 draft: false
 description: "Three free n8n workflows: an email when a run fails, a warning when a workflow goes silent or gets switched off, and a daily report. No signup."
@@ -12,7 +12,7 @@ ShowReadingTime: false
 
 An n8n workflow can stop in two ways. It can fail, which leaves an error you can catch. Or it can simply not run: someone switched it off, or a webhook stopped being called. The second kind leaves no error at all, so you hear about it from the client.
 
-This free pack covers both, with three workflows you import into your own n8n.
+This free pack covers both, with three workflows you import into your own n8n. Tested on self-hosted n8n 2.50.11 on December 15, 2026.
 
 **[Download n8n Watchdog (zip, free, no signup)](/downloads/n8n-watchdog.zip)**
 
@@ -38,7 +38,7 @@ SILENT TOO LONG
 Each problem is reported once, then again when it recovers.
 ```
 
-We tested the pack on self-hosted n8n 2.50.11 on December 15, 2026. We broke a workflow on purpose, left another one idle, and checked the emails that arrived in a test mailbox. We have not tested it on n8n 3.x yet.
+In that test we broke a workflow on purpose, left another one idle, and checked the emails that arrived in a test mailbox. We have not tested it on n8n 3.x yet.
 
 ## Set it up
 
@@ -53,16 +53,24 @@ The README in the zip has the full steps and a two-minute test.
 
 If n8n or the server itself is down, nothing inside n8n can warn you. The missing morning report is your sign, and a free external uptime check on your n8n URL closes that gap. The heartbeat also reads saved runs, so a workflow set not to save successful runs will look silent.
 
-## Check for retiring OpenAI models
+## Why a workflow stops with no error
 
-OpenAI shuts down `gpt-4o`, `gpt-4.1`, `tts-1` and `whisper-1` between January 6 and February 26, 2027. Watchdog tells you when a run fails, but it does not look for model names. Our free [OpenAI model scanner for n8n](/posts/n8n-openai-model-shutdown/) does.
+n8n's error workflow only fires when a run starts and then fails. These are the common ways a workflow goes quiet without a run at all, and what catches each one.
 
-## Expiring keys, duplicates and broken AI JSON
+| What happened | Error alert | Heartbeat |
+|---|---|---|
+| Someone switched the workflow off, renamed it or deleted it | No, there is no run | Yes, reported as not published |
+| The trigger stopped receiving events, for example a form or app no longer calls the webhook | No, there is no run | Yes, once the workflow is silent longer than its limit |
+| n8n or the server was stopped when a schedule was due | No | Yes, after n8n is back, if the gap is longer than the limit. If n8n stays down, the missing morning report is the sign |
+| The run finished "successfully" but did nothing, for example a filter let 0 items through | No, the run succeeded | No, the run counts as a run. The daily report shows it as ok |
+| A credential expired or an API rejected the key | Yes, the node fails with an error | No, a failed run still counts as a run. The daily report counts it as failed |
 
-Watchdog tells you something broke. Our free [n8n Safe Runs](/tools/n8n-safe-runs/) pack prevents three common causes: it warns before API keys expire, stops duplicate records when a run is retried, and repairs or catches broken JSON from AI nodes.
+The two "no run" rows are the ones we reproduced in our test: the heartbeat email above came from a workflow we unpublished (`wd-gone`) and one we left idle (`wd-quiet`). To get a warning before a key expires instead of after, use the key check in [n8n Safe Runs](/tools/n8n-safe-runs/).
 
-## Use n8n for client work?
+## Related free tools
 
-Our [Freelancer Client Pack for n8n](/store/) handles the admin side: an enquiry form that scores leads, HTML quotes, and invoice reminders that go out on schedule. It costs $19 once, with a refund within 14 days if we can't get it working on your n8n.
+- [n8n Safe Runs](/tools/n8n-safe-runs/): warns before API keys expire, stops duplicate records when a run is retried, and repairs or catches broken JSON from AI nodes.
+- [OpenAI model scanner for n8n](/posts/n8n-openai-model-shutdown/): finds workflows that still call `gpt-4o`, `gpt-4.1`, `tts-1` or `whisper-1`, which OpenAI shuts down between January 6 and February 26, 2027.
+- Use n8n for client work? The [Freelancer Client Pack for n8n](/store/) ($19 once) scores enquiries, sends HTML quotes and chases unpaid invoices on schedule.
 
 Still choosing where to run n8n? Compare [n8n Cloud and self-hosting costs](/tools/n8n-cloud-vs-self-hosted-cost/).

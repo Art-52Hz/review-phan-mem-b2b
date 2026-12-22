@@ -26,8 +26,6 @@ Import three workflows, edit one settings block in each and switch them on. Setu
 
 Version 1.1 was tested end to end on self-hosted n8n 2.50.11 (December 15, 2026) and 3.6.4 (December 16, the Docker-only 3.x line), with real form submissions and a test mailbox.
 
-**New in version 1.1:** if a mail server refuses one client's address, the invoice workflow still records the reminders it sent to everyone else, so nobody gets the same reminder twice. Bought version 1.0? Use "Already paid? Get your link again" above to download 1.1.
-
 ### What you get
 
 {{< store-cards >}}
@@ -83,7 +81,7 @@ These are the pack's own texts with sample details filled in. You can edit every
 ### What you need
 
 - n8n, self-hosted or n8n Cloud. Workflow 3 uses n8n Data tables, which both tested versions (2.50.11 and 3.6.4) have.
-- An SMTP email account (Gmail with an app password, Zoho, Fastmail or your domain mail).
+- An SMTP email account: your domain mail, Zoho, Fastmail, or Gmail. Gmail needs an app password, which Google only offers when 2-Step Verification is on, and which may be missing on work or school accounts ([Google's help page](https://support.google.com/mail/answer/185833)). Not sure? Email us your provider before you buy.
 - About 15 minutes for setup. Step-by-step instructions are in the README inside the zip.
 
 If you don't run n8n yet, our [VPS guide for self-hosted n8n](/posts/best-vps-for-n8n/) compares plans and monthly cost. A 2 GB server is enough for these three workflows.
@@ -92,7 +90,9 @@ If you don't run n8n yet, our [VPS guide for self-hosted n8n](/posts/best-vps-fo
 
 **What happens after I pay?** Your download link appears on this page right after payment. It works up to 20 times for 60 days. Lost it? Use "Already paid? Get your link again" with your PayPal order ID and email. After 60 days, email us and we'll send a new one.
 
-**Is this a subscription?** No. You pay once and keep the files, including v1 fixes.
+**Is this a subscription? Do I get updates?** No subscription. You pay once and keep the files. Version 1.0 buyers got 1.1 at no cost through "Already paid? Get your link again". What 1.1 fixed: if a mail server refuses one client's address, the invoice workflow still records the reminders it sent to everyone else, so nobody gets the same reminder twice.
+
+**Do I need to know how to code?** No. Setup means changing a few values (your name, email, booking link, budget levels, reminder days) in a block marked EDIT THESE at the top of each Code node. You don't write any code.
 
 **Can I change the emails and scoring?** Yes. Your name, booking link, budget levels, payment note and reminder days sit in one CONFIG block at the top of each Code node. The email text is in the same nodes.
 
@@ -108,7 +108,7 @@ If you don't run n8n yet, our [VPS guide for self-hosted n8n](/posts/best-vps-fo
 
 **License:** one freelancer or one small business, on your own n8n instances. Please don't resell or share the files.
 
-**Who made this?** AI Pro Freelancer. We write buying guides on the tools freelancers pay for, and this is the first thing we sell ourselves.
+**Who made this?** Vincent Phạm (Phạm Quang Tùng), who runs AI Pro Freelancer from Bắc Ninh, Vietnam. The site writes buying guides on the tools freelancers pay for, and this pack is the first thing we sell ourselves. Questions before you buy go straight to me at contact@aiprofreelancer.com.
 
 Want to try our workflows first? [n8n Watchdog](/tools/n8n-watchdog/) and [n8n Safe Runs](/tools/n8n-safe-runs/) are free: error alerts, a heartbeat check, key expiry warnings, no duplicates on retry and an AI JSON check.
 
