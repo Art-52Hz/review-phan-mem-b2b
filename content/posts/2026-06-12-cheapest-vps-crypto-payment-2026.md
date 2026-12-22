@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Cheapest VPS with Crypto Payment (2026): Real Monthly Cost, Renewal and Accepted Coins"
 date: 2026-06-12
 slug: "cheapest-vps-crypto-payment-2026"

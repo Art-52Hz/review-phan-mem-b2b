@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Mangools Pricing (2026): Entry vs Basic vs Premium, Lookups and Annual Cost"
 date: 2026-11-12T09:00:00+07:00
 lastmod: 2026-11-26

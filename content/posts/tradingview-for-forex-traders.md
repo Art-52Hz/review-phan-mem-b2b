@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "TradingView for Forex Traders (2026): Which Plan, Alerts and MT4/MT5 Fit"
 date: 2026-10-29
 lastmod: 2026-12-18

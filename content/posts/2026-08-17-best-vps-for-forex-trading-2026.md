@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Best Forex VPS 2026: MT4/MT5 Specs and Prices"
 date: 2026-08-17
 lastmod: 2026-12-18

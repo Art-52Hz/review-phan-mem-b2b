@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Best VPS for Plex (2026): Transcoding Limits, Storage and Bandwidth Cost"
 date: 2026-11-12
 lastmod: 2026-11-28

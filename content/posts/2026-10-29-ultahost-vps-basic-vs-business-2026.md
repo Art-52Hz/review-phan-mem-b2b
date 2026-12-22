@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "UltaHost VPS Basic vs Business (2026): Is 1 GB RAM Enough? Workloads and Renewal Cost"
 date: 2026-10-29
 lastmod: 2026-12-18

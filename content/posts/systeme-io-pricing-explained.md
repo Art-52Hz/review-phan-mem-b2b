@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Systeme.io Pricing (2026): Free Plan Limits, Paid Tiers and When to Upgrade"
 date: 2026-11-07
 lastmod: 2026-11-30

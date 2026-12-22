@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "KWFinder Review (2026): Mangools Pricing, Limits and Cheaper Alternatives"
 date: 2026-10-09T22:30:00+07:00
 lastmod: 2026-11-26

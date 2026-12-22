@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "UltaHost vs Contabo (2026): Price, Renewal, Support and Which VPS to Pick"
 date: 2026-06-03
 lastmod: 2026-12-17

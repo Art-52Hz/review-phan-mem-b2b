@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Best VPS for Nextcloud (2026): Storage, RAM and Real Monthly Cost"
 date: 2026-11-15
 lastmod: 2026-12-18

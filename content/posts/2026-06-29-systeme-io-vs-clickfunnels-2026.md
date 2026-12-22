@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Systeme.io vs ClickFunnels (2026): Price, Limits and Which to Choose"
 date: 2026-06-29
 lastmod: 2026-11-27

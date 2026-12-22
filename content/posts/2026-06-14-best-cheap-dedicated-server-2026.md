@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Cheap Dedicated Server vs VPS (2026): When the Upgrade Pays Off and What It Costs"
 date: 2026-06-14
 lastmod: 2026-11-30

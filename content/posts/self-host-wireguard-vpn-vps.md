@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Self-Host WireGuard on a VPS (2026): Cheapest Specs, Bandwidth and Monthly Cost"
 date: 2026-11-09
 lastmod: 2026-12-18
