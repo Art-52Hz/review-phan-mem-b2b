@@ -1,14 +1,14 @@
 ---
 title: "ElevenLabs for YouTube Voiceover (2026): Credits per Video and Monetization Rights"
 date: 2026-11-12T09:00:00+07:00
-lastmod: 2026-12-18
+lastmod: 2026-12-22
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-for-youtube-voiceover"
 categories: ["AI Tools", "Reviews"]
 tags: ["elevenlabs", "youtube", "voiceover", "pricing", "2026"]
 toc: true
-description: "Budget ElevenLabs for YouTube by script credits, annual renewal cost and commercial rights. See which plan fits your video schedule and monetization workflow."
+description: "We voiced a 4,433-character YouTube script on Eleven v4: 4,433 credits for 5:54 of audio, about 750 credits per minute. Plans, renewals and monetization rights."
 cover:
   image: "/images/thumbs/elevenlabs-for-youtube-voiceover.webp"
   alt: "ElevenLabs for YouTube Voiceovers: aiprofreelancer.com guide cover"
@@ -25,9 +25,31 @@ Based on official plan, billing and policy pages checked Nov 27, 2026.
 
 Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/elevenlabs-credit-calculator/) to see the credits and the cheapest plan for your volume.
 
+## Our test: one 6-minute YouTube script (December 22, 2026)
+
+We wrote a typical tutorial narration (826 words, 4,433 characters including spaces) and generated it once on Eleven v4 with the Max voice at default settings, on our own account.
+
+![ElevenLabs Text to Speech after generating a 4,433-character script on Eleven v4: two versions, 10,227 credits remaining and a 5:54 audio track](/images/elevenlabs-youtube-script-test-2026-12-22.webp)
+
+| What we measured | Result |
+|---|---:|
+| Credits charged | 4,433 (balance went from 14,660 to 10,227) |
+| Audio length | 5 min 54 s |
+| Pace | about 750 characters or 140 words per minute |
+| Credits per finished minute | about 750 |
+| Versions returned | 2, charged once |
+| Time until playback started | about 3 seconds (the audio streams while it generates) |
+
+What this means for a channel budget:
+
+- **Plan on roughly 750 credits per minute of narration** on v4, v3 or Multilingual v2. A 10-minute video is about 7,500 credits before any retakes. Pace changes with the voice: in our [four-model test](/posts/elevenlabs-pricing-plans-explained/) the same text ran from about 740 to 890 characters a minute.
+- **Starter's 30,000 credits is about 40 minutes of finished narration** at this pace, or four 10-minute videos with almost nothing left for fixes.
+- **Flash v2.5 halves the bill.** On December 21 it charged 506 credits for a 1,011-character script that cost 1,011 on v4, so this script would be about 2,200 credits on Flash. We did not run this script on Flash, so test a paragraph in your voice before switching a whole channel.
+- **Each generation gives you two takes for the price of one.** Pick the better one before you pay for a full regeneration.
+
 ## Credits per video: budget from the script
 
-The ElevenLabs website charges one credit per text character for Text to Speech across its listed models. A 5,000-character script therefore costs 5,000 credits for one generation. This example reserves another 2,000 credits for revised passages; it is a planning allowance, not a measured average. The website currently offers two free regenerations within two hours only when the text, voice and model stay the same. Sources: [official credit rates and regeneration rules](https://elevenlabs.io/pricing), checked Nov 27, 2026; [billing and credit rollover documentation](https://elevenlabs.io/docs/overview/administration/billing), checked Nov 27, 2026.
+On v4, v3 and Multilingual v2 ElevenLabs charges one credit per text character, which matched our test exactly; Flash v2.5 charged half that. A 5,000-character script therefore costs 5,000 credits for one generation on v4. This example reserves another 2,000 credits for revised passages; it is a planning allowance, not a measured average. The website currently offers two free regenerations within two hours only when the text, voice and model stay the same. Sources: [official credit rates and regeneration rules](https://elevenlabs.io/pricing), checked Nov 27, 2026; [billing and credit rollover documentation](https://elevenlabs.io/docs/overview/administration/billing), checked Nov 27, 2026.
 
 | Monthly video schedule | Budget per video | Monthly credits | Smallest listed monthly plan that covers it |
 |---|---:|---:|---|
@@ -83,7 +105,7 @@ Retries raise the real cost, which is why complaints about credits running out u
 
 ### How many YouTube videos can 30,000 credits make?
 
-At one credit per character on the website, it covers six 5,000-character first generations. Reserving 2,000 credits per video for revisions reduces this example budget to four videos, with 2,000 credits left. Your script length and other product use change the count. Source: [ElevenLabs credit pricing](https://elevenlabs.io/pricing), checked Nov 27, 2026.
+In our test a 5:54 narration used 4,433 credits, so 30,000 credits is about 40 minutes of v4 narration before retakes. At one credit per character, it covers six 5,000-character first generations. Reserving 2,000 credits per video for revisions reduces this example budget to four videos, with 2,000 credits left. Your script length and other product use change the count. Source: [ElevenLabs credit pricing](https://elevenlabs.io/pricing), checked Nov 27, 2026.
 
 ### Can I monetize a video made with the Free plan?
 
