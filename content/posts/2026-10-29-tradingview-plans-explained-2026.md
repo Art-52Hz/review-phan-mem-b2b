@@ -1,7 +1,7 @@
 ---
 title: "TradingView Free vs Essential vs Plus 2026: What Each Plan Adds"
 date: 2026-10-29
-lastmod: 2026-12-19
+lastmod: 2026-12-22
 slug: "tradingview-plans-explained-2026"
 summary: "What each TradingView plan costs per month and per year, which limits change between tiers, and the cheapest plan that covers webhook alerts, multi-condition alerts and backtesting."
 draft: false
@@ -63,6 +63,14 @@ Going from Basic (free) to Essential at $12.95 per month billed annually changes
 | Real-time data subscriptions you can add | none listed | up to 2 |
 | Saved chart layouts | 1 | 5 |
 | Drawings per chart | 30 | unlimited |
+
+### We hit the Basic indicator limit on December 22, 2026
+
+We signed in to a free Basic account and added indicators to an AAPL daily chart. Bollinger Bands and Stochastic went on without a prompt. The default Volume pane was already there and did not count toward the limit. When we tried a third indicator (Average True Range, then RSI, then MACD), each one was refused with the same message: "You've applied 2 indicators — the maximum available on your plan." The same window offers Essential with 5 indicators per chart.
+
+![TradingView Basic plan limit popup on December 22, 2026: two indicators applied, Bollinger Bands and Stochastic, with Essential offering five per chart](/images/tradingview-basic-indicator-limit-2026-12-22.webp)
+
+So the 2-indicator cap in the table above is the real limit, and a typical setup such as moving averages plus RSI plus MACD already needs Essential.
 
 Upgrade only if one of those limits interrupts you every week. If you rarely hit three alerts and one chart, Basic is enough. Paid month by month, Essential is $14.95, or $179.40 over a year, against $155.40 billed yearly.
 
