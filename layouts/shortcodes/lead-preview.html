@@ -1,0 +1,15 @@
+<link rel="stylesheet" href="/css/vps-cost.css">
+<section class="vps-tool" id="try-lead-scoring" aria-label="Try the lead scoring from workflow 1">
+<p class="vps-eyebrow">TRY WORKFLOW 1 HERE &middot; SAME SCORING RULES AS THE PACK</p>
+<div class="vps-controls">
+<label>Their budget (USD)<input id="lp-budget" type="number" min="0" step="100" value="1200"></label>
+<label>Days until their deadline<input id="lp-days" type="number" min="0" step="1" value="21"></label>
+<label>Your minimum budget<input id="lp-min" type="number" min="0" step="100" value="500"></label>
+<label>Budget for a hot lead<input id="lp-hot" type="number" min="0" step="100" value="2000"></label>
+<label style="grid-column:1/-1">Their project brief<textarea id="lp-brief" rows="3">We need a five-page website for our bakery with an online order form.</textarea></label>
+</div>
+<div id="lp-result" class="vps-results" role="status" aria-live="polite"></div>
+<noscript>Enable JavaScript to try the scoring.</noscript>
+<p class="vps-note">Runs in your browser; nothing is sent anywhere. In the pack, the enquiry comes from a form on your site and the reply is emailed from your own address.</p>
+</section>
+<script src="/js/lead-preview.js" defer></script>

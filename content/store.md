@@ -38,6 +38,12 @@ Version 1.1 was tested end to end on self-hosted n8n 2.50.11 (December 15, 2026)
 
 ![The client intake form from workflow 1, filled in with a sample enquiry](/images/store/n8n-client-intake-form.webp)
 
+### Try the lead scoring before you buy
+
+Change the numbers or the brief and see how workflow 1 would score the enquiry and what your client would get back.
+
+{{< lead-preview >}}
+
 ![A quote email sent by workflow 2: line items, subtotal, total and a 50% deposit](/images/store/n8n-quote-email.webp)
 
 ### What your clients will read
@@ -104,7 +110,7 @@ If you don't run n8n yet, our [VPS guide for self-hosted n8n](/posts/best-vps-fo
 
 **Who made this?** AI Pro Freelancer. We write buying guides on the tools freelancers pay for, and this is the first thing we sell ourselves.
 
-Want to try our workflows first? [n8n Watchdog](/tools/n8n-watchdog/) is free: error alerts, a heartbeat check and a daily report.
+Want to try our workflows first? [n8n Watchdog](/tools/n8n-watchdog/) and [n8n Safe Runs](/tools/n8n-safe-runs/) are free: error alerts, a heartbeat check, key expiry warnings, no duplicates on retry and an AI JSON check.
 
 **Ready?** [Get the pack for $19](#checkout). One payment, and a full refund within 14 days if we can't get it working on your n8n.
 
