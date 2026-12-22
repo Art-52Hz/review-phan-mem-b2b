@@ -30,7 +30,10 @@
     {{- .Summary | default (printf "%s - %s" .Title  site.Title) }}{{- else }}
     {{- with site.Params.description }}{{ . }}{{- end }}{{- end }}{{- end -}}">
 <meta name="author" content="{{ (partial "author.html" . ) }}">
-<link rel="canonical" href="{{ if .Params.canonicalURL -}} {{ trim .Params.canonicalURL " " }} {{- else -}} {{ .Permalink }} {{- end }}">
+{{- /* 22/12/2026: trang 2, 3... cua danh sach tu tro canonical ve chinh no (truoc day tro ve trang 1, Google bo qua bai o trang sau). */}}
+{{- $canon := .Permalink }}
+{{- if and .IsNode (in (slice "home" "section" "term") .Kind) }}{{ $canon = (.Paginate (partial "list_pages.html" .)).URL | absURL }}{{ end }}
+<link rel="canonical" href="{{ if .Params.canonicalURL -}} {{ trim .Params.canonicalURL " " }} {{- else -}} {{ $canon }} {{- end }}">
 {{- if site.Params.analytics.google.SiteVerificationTag }}
 <meta name="google-site-verification" content="{{ site.Params.analytics.google.SiteVerificationTag }}">
 {{- end }}

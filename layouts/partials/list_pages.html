@@ -1,0 +1,12 @@
+{{- $pages := union .RegularPages .Sections }}
+{{- if .IsHome }}
+{{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections }}
+{{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true" }}
+{{- $pages = where $pages "Params.robotsnoindex" "ne" true }}
+{{- end }}
+
+{{- /* 18/12/2026: expired Black Friday posts (noindex) stay reachable but leave every list. */}}
+{{- $expired := where (where site.RegularPages "Params.robotsnoindex" true) "Title" "like" "Black Friday 2026" }}
+{{- $pages = complement $expired $pages }}
+
+{{- return $pages }}
