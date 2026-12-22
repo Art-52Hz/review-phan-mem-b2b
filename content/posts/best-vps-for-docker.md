@@ -1,10 +1,10 @@
 ---
 title: "Best Cheap VPS for Docker (2026): RAM, Storage and Monthly Cost"
 date: 2026-11-05
-lastmod: 2026-12-18
+lastmod: 2026-12-22
 slug: "best-vps-for-docker"
 summary: "Choose Hostinger KVM 1 for a lean Docker app or KVM 2 for an app and database. Compare prepaid costs, renewals and UltaHost's managed alternative."
-description: "Find a cheap VPS for Docker: compare Hostinger and UltaHost RAM, NVMe storage, upfront bills and renewals, then choose a plan for your container stack."
+description: "Seven containers (n8n, WordPress, MariaDB, Postgres, Redis, Caddy, Uptime Kuma) used 840 MB at rest in our test. Pick a Docker VPS by RAM, storage and cost."
 keywords: ["best vps for docker", "cheap docker vps", "docker vps ram", "hostinger docker hosting"]
 categories: ["VPS Hosting", "Hosting Guide"]
 tags: ["vps", "hostinger", "docker", "hosting"]
@@ -50,6 +50,24 @@ This is the server bill, not an estimate for your full application stack. Hostin
 - **A memory-heavy database, search index, local model or image build:** do not choose from this price table alone. Check the application's official requirements and actual peak memory and disk use first; compare a larger tier only after that. **Winner for a workload above these plans' capacity: none of the three until the needed size is measured.**
 
 ## RAM and storage: budget for the stack, not container count
+
+We ran a typical small stack on our test machine and read each container's memory at rest:
+
+| Container (image) | RAM at rest |
+|---|---:|
+| n8n 3.6.4 (`n8nio/n8n`, on PostgreSQL) | 526 MB |
+| Uptime Kuma 2 | 106 MB |
+| MariaDB 11 | 92 MB |
+| PostgreSQL 17 (Alpine) | 71 MB |
+| WordPress (PHP 8.3, Apache) | 34 MB |
+| Caddy 2 (Alpine) | 11 MB |
+| Redis 7 (Alpine) | 4 MB |
+| **Total of the seven** | **about 840 MB** |
+
+Small infrastructure containers barely count: Redis, Caddy and an idle WordPress together used under 50 MB. The application decides your plan. Here n8n took more than everything else combined, so a 2 GB server holds this stack at rest but has little room left for a busy run. For n8n plus a database and a couple of tools, start at 4 GB.
+
+*How we measured: one run on December 22, 2026, Docker 29 on Ubuntu 24.04 (WSL) on our Intel N100 test machine, default settings, `docker stats` 90 seconds after start. n8n had no workflows yet and WordPress was not installed, so these are floor numbers. Real traffic, imports and n8n runs add to them.*
+
 
 A container does not make its application lighter. A database import, image build or scheduled job can overlap with live traffic and use resources the idle service does not. The [Docker resource constraints guide](https://docs.docker.com/engine/containers/resource_constraints/), checked November 26, 2026, explains that containers have no resource limits by default and that host memory pressure can result in the kernel terminating processes. Set limits from each service's needs, and leave room for Linux and maintenance tasks.
 

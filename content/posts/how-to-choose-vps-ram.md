@@ -1,10 +1,10 @@
 ---
 title: "How Much VPS RAM Do You Need (2026): Sizing by App with Real Plan Prices"
 date: 2026-11-05
-lastmod: 2026-12-17
+lastmod: 2026-12-22
 slug: "how-to-choose-vps-ram"
 summary: "Choose VPS RAM around your app, database and overlapping jobs. Compare Hostinger plans with UltaHost and check memory before upgrading."
-description: "Choose VPS RAM for WordPress, Docker, n8n and databases. Compare Hostinger prices, renewal costs and practical checks before buying more memory."
+description: "We ran n8n, WordPress, two databases and three more containers: 840 MB at rest, n8n alone 526 MB. See how much VPS RAM you need and what it costs."
 keywords: ["how much ram does a vps need", "vps ram sizing", "4gb vs 8gb vps", "hostinger vps ram"]
 categories: ["VPS Hosting", "Hosting Guide"]
 tags: ["vps", "hostinger", "ram", "hosting"]
@@ -22,7 +22,30 @@ For one small Linux app, shortlist 4 GB; for an app plus database and overlappin
 
 Affiliate disclosure: Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [disclosure](/affiliate-disclosure/).
 
-Prices and listed resources below were checked on November 27, 2026. Recommendations are starting points, not measured performance claims.
+Prices and listed resources below were checked on November 27, 2026. The memory numbers in the next section are our own measurements; the plan picks are starting points, not performance guarantees.
+
+## What common apps really use: our measurement
+
+We started seven common self-hosted services side by side and read their memory at rest.
+
+| Container (image) | RAM at rest |
+|---|---:|
+| n8n 3.6.4 (`n8nio/n8n`, on PostgreSQL) | 526 MB |
+| Uptime Kuma 2 | 106 MB |
+| MariaDB 11 | 92 MB |
+| PostgreSQL 17 (Alpine) | 71 MB |
+| WordPress (PHP 8.3, Apache) | 34 MB |
+| Caddy 2 (Alpine) | 11 MB |
+| Redis 7 (Alpine) | 4 MB |
+| **Total of the seven** | **about 840 MB** |
+
+The host used about 680 MB more with all seven running, a bit less than the sum, because containers share some memory. What this means for sizing:
+
+- **n8n is the heavy one.** At 526 MB before any workflow runs, it uses more than the other six together. On a 1 GB plan it leaves almost nothing for the system and a database.
+- **A 2 GB plan holds n8n, a database and a small site at rest**, with little room for a big workflow run or a traffic spike.
+- **A 4 GB plan is the comfortable start** for n8n plus a database plus one or two small apps. Move to 8 GB when imports or several workflows run at the same time.
+
+*How we measured: one run on December 22, 2026, Docker 29 on Ubuntu 24.04 (WSL) on our Intel N100 test machine, default settings, `docker stats` 90 seconds after start. n8n had no workflows yet and WordPress was not installed, so these are floor numbers. Real traffic, imports and n8n runs add to them.*
 
 ## Current Linux plan costs, including renewal
 
@@ -77,7 +100,7 @@ Not by default. Consider 8 GB when a database, multiple active sites or overlapp
 
 ### Is 2 vCPU and 4 GB RAM enough to start n8n?
 
-It is a practical starting size for light workflows, but large data, Code nodes and simultaneous runs can use more memory. If client workflows must run concurrently, shortlist 8 GB and monitor real executions.
+In our test n8n 3.6.4 used 526 MB at rest and PostgreSQL 71 MB, so 4 GB leaves about 3 GB for workflow runs and other apps. It is a practical starting size for light workflows, but large data, Code nodes and simultaneous runs can use more memory. If client workflows must run concurrently, shortlist 8 GB and monitor real executions.
 
 ### Why can n8n fail on a 2 GB VPS with only a few workflows?
 
