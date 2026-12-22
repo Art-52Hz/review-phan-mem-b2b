@@ -1,7 +1,7 @@
 ---
 title: "n8n and the OpenAI Model Shutdown: Find gpt-4o and whisper-1"
 date: 2026-12-16
-lastmod: 2026-12-16
+lastmod: 2026-12-22
 slug: "n8n-openai-model-shutdown"
 draft: false
 summary: "OpenAI retires gpt-4o, gpt-4.1, tts-1 and whisper-1 between January 6 and February 26, 2027. Here is a free n8n workflow that finds them, including two cases a text search misses."
@@ -55,6 +55,10 @@ D expression old  OpenAI Chat Model  model set by expression: check a recent run
 F transcribe      Transcribe         whisper-1 is built into this action
 G speech default  Speech             no model saved: the node default is tts-1
 ```
+
+We ran the exact file from the download link again on December 22, 2026, on a fresh n8n 3.6.4 with the same eight workflows. It returned the same six rows:
+
+![The scanner's Find retiring models step in the n8n 3.6.4 editor: 9 workflows in, 6 flagged rows out with workflow, node, model found and a note](/images/n8n-openai-scanner-output-2026-12-22.webp)
 
 The first line was a `gpt-4o-mini` node. The scanner matches by family, so `gpt-4o` also covers the mini, transcribe and TTS versions.
 
