@@ -11,7 +11,7 @@ cover:
   image: "/images/thumbs/elevenlabs-ai-review-2026.webp"
   alt: "ElevenLabs Review: aiprofreelancer.com guide cover"
   relative: false
-lastmod: 2026-12-18
+lastmod: 2026-12-22
 description: "Evaluate ElevenLabs for freelance voiceover work using a sample script, commercial-use requirements, revision budget and current plan details."
 ---
 ElevenLabs Free gives you 10,000 monthly credits for non-commercial evaluation; Starter at $6/month is the lowest public paid plan with a commercial license. For ongoing use, choose Creator only if you need Professional Voice Cloning or its 121,000-credit allowance: it is $11 for the first month, then $22/month, or $220/year. [Compare ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
@@ -67,6 +67,20 @@ Generation requests consume credits; downloads do not. The pricing FAQ says two 
 Free is a useful product evaluation tier, not a low-cost commercial license. Paid-plan output rights still depend on the applicable terms, the rights to the input material and product-specific restrictions. Verify those before client delivery, especially for a cloned or identifiable voice.
 
 If your decision depends on a competitor's editing workflow, compare the same script and delivery requirements in our [ElevenLabs vs Murf guide](/posts/elevenlabs-vs-murf-ai-2026/). For credit budgeting and plan feature detail, see the [ElevenLabs pricing guide](/posts/elevenlabs-pricing-plans-explained/).
+
+## What fixing a hard name costs in credits (December 22, 2026)
+
+Hard names are where most retakes come from, so we measured what each fix costs. We wrote one sentence with five names that text-to-speech often gets wrong (Siobhan, Xochitl, Saoirse, Dziedzic and Worcester) and generated it three ways on Eleven v4:
+
+| How the names were written | Example | Credits charged |
+|---|---|---|
+| Plain spelling | Siobhan, Saoirse Dziedzic | 136 |
+| Phonetic respelling | Shiv-awn, Seer-sha Jed-zitch | 139 |
+| Inline IPA between slashes | /ʃɪˈvɔːn/, /ˈsɪərʃə/ /ˈdʒɛdzɪtʃ/ | 147 |
+
+Each version cost exactly its character count. The IPA symbols and the slashes are counted like letters, so inline IPA is the most expensive way to write a name. The difference is small for one sentence (11 credits). In a script that repeats a guest's name 30 times, it adds up.
+
+This test measured cost only. We have not yet compared by ear which version pronounced each name correctly. The cheap way to check is still the same: generate only the sentence with the name, listen, and fix that sentence before you render the whole script.
 
 ## FAQ
 
