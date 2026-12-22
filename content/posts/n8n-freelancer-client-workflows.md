@@ -1,7 +1,7 @@
 ---
 title: "n8n for Freelancers: Leads, Quotes and Invoice Reminders"
 date: 2026-12-07
-lastmod: 2026-12-09
+lastmod: 2026-12-22
 slug: "n8n-freelancer-client-workflows"
 draft: false
 summary: "Three n8n workflows that handle a freelancer's client admin: score new enquiries, send HTML quotes from a form, and chase late invoices on a schedule. How each one works, with real output."
@@ -81,6 +81,18 @@ Late payment is where most freelancers lose time. This workflow runs every morni
 | 14 days late | Firmer, asks for a date |
 
 It writes the last reminder sent back to the row, so each stage goes out once even if n8n restarts, and it skips any row you mark `paid`. If n8n was offline for a few days, it sends only the latest stage that is due instead of a burst of old ones. In our test, a second run on the same day sent nothing.
+
+## Retested on December 22, 2026: 27 of 27 checks passed
+
+We imported the exact zip a buyer downloads into a fresh n8n 3.6.4 container, changed only the settings a buyer changes (email addresses, the SMTP credential and the schedule time), and sent real form entries and invoice rows through it. All 27 checks passed:
+
+| Workflow | What we checked | Result |
+|---|---|---:|
+| Client intake | A hot, a warm and a cold enquiry each got the right reply, and you got an alert for each; a client who mistyped their email still reached you | 10/10 |
+| Quote generator | Totals, tax and deposit were correct; text typed by the client was cleaned before it went into the email; a failed send was reported as failed, not as sent | 5/5 |
+| Invoice reminders | Each of the four stages went out once and only once; paid, not-yet-due and already-reminded rows were skipped; the reminder was written back to the row; a bad address was not marked as reminded and the run showed as an error | 12/12 |
+
+The last check matters most in practice: when an email bounces at the SMTP step, the run turns red in your execution list instead of quietly marking the invoice as chased.
 
 ## Build it yourself or use the pack
 
