@@ -1,9 +1,9 @@
 ---
-title: "ElevenLabs Credit Calculator: Script to Cost (2026)"
+title: "ElevenLabs Credit Calculator + Pronunciation Check (2026)"
 date: 2026-12-17
-lastmod: 2026-12-21
-description: "Paste a script to see how many ElevenLabs credits it uses, what retakes add and which plan costs least for your monthly volume. Free, no signup."
-keywords: ["elevenlabs credit calculator", "elevenlabs cost calculator", "elevenlabs credits per character", "ai voiceover cost calculator"]
+lastmod: 2026-12-22
+description: "Paste a script to see its ElevenLabs credits, the cheapest plan, and which names, numbers and abbreviations are likely to be misread before you render. Free, no signup."
+keywords: ["elevenlabs credit calculator", "elevenlabs pronunciation", "text to speech mispronounced names", "elevenlabs cost calculator", "elevenlabs credits per character", "ai voiceover cost calculator"]
 ---
 
 Paste a script and say how many like it you make each month. Pick your model too: Flash v2.5 used half the credits of Eleven v4 in our test. The calculator counts the credits, adds room for retakes and finds the plan with the lowest monthly bill, top-ups included. Your script is counted in your browser and is never sent to us.
@@ -13,6 +13,12 @@ Paste a script and say how many like it you make each month. Pick your model too
 **Affiliate disclosure:** We may earn a commission from qualifying purchases through the ElevenLabs links below. [Read our disclosure](/affiliate-disclosure/).
 
 **[See the plans on ElevenLabs](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**. Until December 29, 2026, Starter's first month is $1 and then $6 a month. Creator's first month is $11, then $22. The calculator uses the regular prices.
+
+## The pronunciation check
+
+When you paste a script, the tool also lists the words that most often cause a retake: names and foreign words (Siobhan, Nguyen, Worcester), abbreviations (NASA, SQL), numbers and prices ($1.5k, 3/4), product names that mix letters and digits (GPT-4o, n8n), symbols and web addresses. It runs in your browser and does not generate audio, so it flags likely problems rather than proving them.
+
+Fix the flagged words before the full render. In [our credit test](/posts/elevenlabs-ai-review-2026/), respelling five hard names added 3 credits and inline IPA added 11. A full retake of a 4,433-character script costs another 4,433 credits.
 
 ## The plans it compares
 
