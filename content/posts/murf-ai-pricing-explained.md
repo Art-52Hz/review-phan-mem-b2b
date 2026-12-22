@@ -1,7 +1,7 @@
 ---
 title: "Murf AI Pricing 2026: Creator vs Business and Free Test"
 date: 2026-11-12T09:00:00+07:00
-lastmod: 2026-12-17
+lastmod: 2026-12-22
 draft: false
 author: "Vincent Pham"
 slug: "murf-ai-pricing-explained"
@@ -82,6 +82,18 @@ We opened a Free Murf Studio account and ran the exact 193-character script we u
 ![Murf export dialog on the Free plan with formats listed and a notice to upgrade to download](/images/murf-free-export-locked-2026-12-08.webp)
 
 At that rate, Free's 10 minutes cover roughly 40 previews of a short script like this one. It is enough to compare voices against ElevenLabs before paying; it is not enough to deliver anything, because there is no download. If you need a file for a client this month, that is the real difference: ElevenLabs Starter gives you downloadable, commercially licensed audio for [$1 for the first month until December 29](https://try.elevenlabs.io/01vzwhie5ubt "affiliate"), while on Murf the first downloadable plan is [Creator](https://get.murf.ai/hebxeow3cn2z), at $29 for one month or $228 billed annually.
+
+### Follow-up test: one minute of a YouTube script (December 22, 2026)
+
+We went back to the same Free account with the first 157 words (816 characters) of the 6-minute YouTube script from our [ElevenLabs voiceover test](/posts/elevenlabs-for-youtube-voiceover/), voice Ruby (F), Conversational style, Gen 2.
+
+- **Output:** 48.5 seconds of audio. The meter went from 9:46 to **8:57**, so Murf took 49 seconds, matching the audio length again.
+- **Replaying the finished block cost nothing:** after playing it a second time and reloading, the meter still read 8:57.
+- **Editing re-charges the whole block:** we added two words ("Ask first.") at the end and played it again. The block re-rendered to 50.9 seconds and the meter dropped to **8:06**, another 51 seconds for a two-word change.
+
+![Murf Studio on the Free plan after our December 22 test: one 157-word block rendered to 48.5 seconds, 8:57 of 10 minutes left](/images/murf-free-youtube-script-test-2026-12-22.webp)
+
+The lesson for the Free plan: keep blocks short. One long paragraph means every small fix costs the full length of that paragraph again. In this test, about 50 seconds of finished audio used 1 minute 40 seconds of the 10 free minutes.
 
 ## Commercial rights and cancellation
 

@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs vs Murf AI (2026): Pricing, Free Plans and Which to Choose"
 date: 2026-06-12
-lastmod: 2026-12-17
+lastmod: 2026-12-22
 slug: "elevenlabs-vs-murf-ai-2026"
 aliases: ["/posts/best-ai-voice-generator-2026/"]
 draft: false
@@ -79,6 +79,23 @@ The table uses listed yearly invoices when available and assumes the public rene
 **How to read it:** Murf Creator is $19 per month only as an annual price equivalent; the invoice is $228. The official Murf comparison lists Creator's 24 hours per year and commercial rights. Business is $66 per month equivalent, billed $792 annually, with 96 hours and the Business License. For ElevenLabs, Starter's $60 annual invoice saves $12 versus paying $6 for each of 12 months. Creator is $220 a year on annual billing, and the official page shows the same $220 at renewal.
 
 If you need only one short delivery, start with a free preview and do not count it as an exportable deliverable. For recurring work, compare the actual invoice against booked projects and the revisions your agreement allows. Our [freelance project cost worksheet](/posts/freelance-tool-project-cost/) helps assign a subscription to client work; the [voiceover scorecard](/posts/voiceover-evaluation-scorecard/) records script, pronunciation, export and revision checks.
+
+## Same YouTube script on both (December 22, 2026)
+
+We ran one script on both tools on the same day. It is a 6-minute YouTube voiceover of 826 words.
+
+| | ElevenLabs | Murf (Free) |
+|---|---|---|
+| Text we ran | All 826 words (4,433 characters) | First 157 words (816 characters) |
+| Voice | Max, Eleven v4 | Ruby (F), Conversational, Gen 2 |
+| Audio produced | 5:54 | 48.5 seconds |
+| What the meter took | 4,433 credits, one per character | 49 seconds of the 10 free minutes |
+| Changing the text and regenerating | Charged again for the new text | Whole block charged again (51 seconds for a two-word change) |
+| Download on the free plan | Yes, non-commercial use with attribution | No, export is locked |
+
+Murf's Ruby read faster than ElevenLabs' Max (about 194 against 140 words per minute), so the same script makes shorter audio on Murf. At that pace the full script would be roughly 4 minutes and 15 seconds, which is our estimate and not a run. It would use over 40% of Murf's free month on one pass. On ElevenLabs the 4,433 credits it used equal 44% of the 10,000 credits on the Free plan. Details: [ElevenLabs test](/posts/elevenlabs-for-youtube-voiceover/) and [Murf test](/posts/murf-ai-pricing-explained/).
+
+![Murf Studio on the Free plan after our December 22 test: one 157-word block rendered to 48.5 seconds, 8:57 of 10 minutes left](/images/murf-free-youtube-script-test-2026-12-22.webp)
 
 ## Pick by the job you need to deliver
 
