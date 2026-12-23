@@ -3,7 +3,7 @@ title: "Free n8n Workflow Checker: Find Silent Failures and Duplicates"
 date: 2026-12-23
 lastmod: 2026-12-23
 description: "Paste an n8n workflow and see what will break quietly: no error workflow, no retry, duplicates on retry, AI JSON read without a check, keys typed into nodes. Runs in your browser."
-keywords: ["n8n workflow checker", "n8n workflow audit", "n8n error workflow", "n8n duplicate executions", "n8n best practices"]
+keywords: ["n8n workflow checker", "n8n workflow tester", "n8n workflow audit", "n8n error workflow not triggering", "n8n unrecognized node type", "n8n execute command not found", "n8n duplicate executions", "n8n parse json from ai", "n8n best practices"]
 ---
 
 Paste a workflow and the checker lists the things that tend to break quietly once it runs on its own: failures nobody hears about, retries that create a second row or send a second email, AI replies read as JSON without a check, and API keys typed straight into a node. Each result says why it matters and how to fix it.
@@ -60,6 +60,22 @@ We also ran it on our own free workflows and on our paid pack. It flagged real g
 Both free packs were tested on self-hosted n8n 2.50.11 before we published them.
 
 If you would rather have a person go through one workflow, the [n8n workflow audit](/n8n-workflow-fix/) is $29 for a written list of fixes, or $59 with the corrected workflow tested on n8n 2.50.11.
+
+## Common n8n errors and what they usually mean
+
+**"Unrecognized node type: n8n-nodes-base.executeCommand" (or Execute Command missing from the node list).** n8n now excludes Execute Command and Local File Trigger by default: the `NODES_EXCLUDE` setting lists both unless you change it. A workflow that uses either one cannot be published. We hit exactly this error on n8n 2.50.11. The documented way back is `NODES_EXCLUDE="[]"` in your environment, then a full restart (on Docker, recreate the container, and give every queue-mode worker the same setting and image). In Docker the command runs inside the n8n container, so the program you call has to exist there. Often the better fix is to replace the step: a Code node for text and data work, HTTP Request for anything with an API. The checker flags both nodes as "Node turned off in n8n 2.x".
+
+**Error workflow not triggering.** The usual causes, roughly in order:
+1. You ran the workflow by hand. Manual test runs do not start the error workflow; only real runs from the trigger do.
+2. The failing step is set to continue (On Error > Continue), so n8n records the run as a success. The checker reports this as "Steps ignore their own errors" or "Error branch goes nowhere".
+3. The error workflow is not selected in this workflow's Settings, or it has no Error Trigger node. The checker reports "No error workflow set".
+4. Nothing ran at all: the trigger stopped firing or the workflow was switched off. No run means no error. The checker reports "Stops without an error"; the heartbeat in [n8n Watchdog](/tools/n8n-watchdog/) catches it.
+
+**Workflow not executing or not triggering.** Check that the workflow is active (published); "Workflow is not active and cannot be executed" means it is not. Webhooks have two URLs: the test URL only answers while you click "listen" in the editor, and the production URL only answers while the workflow is active. A Schedule Trigger uses the timezone in the workflow's Settings, which may not be yours.
+
+**Parsing JSON from an AI node fails.** Models wrap JSON in code fences, add a trailing comma or drop a field, and `JSON.parse` throws. The checker flags `JSON.parse` fed by an AI node without a `try`. The JSON check in [n8n Safe Runs](/tools/n8n-safe-runs/) strips fences, repairs the common mistakes and sends anything it cannot read to a "needs review" branch.
+
+**Duplicate rows or a second email after a retry.** Retrying a failed run repeats every step before the failure. The checker flags write and send steps with no guard. Save a run key only after the writes succeed (Safe Runs does this), or use Remove Duplicates set to previous executions.
 
 ## Limits
 

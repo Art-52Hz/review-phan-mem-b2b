@@ -1,17 +1,19 @@
 ---
-title: "n8n Workflow Audit and Fix: Fixed Price, 48 Hours"
+title: "Fix My n8n Workflow: Fixed-Price Audit and Fix in 48 Hours"
 date: 2026-12-23
 lastmod: 2026-12-23
 url: "/n8n-workflow-fix/"
 draft: false
 description: "Send one n8n workflow. Get a written list of where it will break and how to fix it ($29), or the fixed workflow back, tested on a real n8n instance ($59). Reply within 48 hours."
 summary: "A fixed-price review of one n8n workflow: silent failures, duplicates on retry, missing retries, open webhooks, AI JSON and keys in nodes."
-keywords: ["n8n workflow audit", "fix n8n workflow", "n8n workflow review", "n8n help", "n8n consultant"]
+keywords: ["fix n8n workflow", "n8n workflow fixer", "n8n workflow audit", "n8n workflow review", "hire n8n expert", "n8n workflow not executing", "n8n error workflow not triggering", "n8n help"]
 ShowToc: false
 ShowReadingTime: false
 ShowShareButtons: false
 hidemeta: true
 ---
+
+**In short:** you email one n8n workflow file. For **$29** you get a written list of what will break and the exact fix; for **$59** you also get the fixed workflow back, tested. Within 48 hours, and you pay only after we confirm we can help.
 
 Your workflow runs, mostly. Then a run fails at night and nobody hears about it, a retry sends the client a second email, or an AI step returns broken JSON. This is a fixed-price review of one workflow, by the person who built the free [n8n Workflow Checker](/tools/n8n-workflow-checker/), [n8n Watchdog](/tools/n8n-watchdog/) and [n8n Safe Runs](/tools/n8n-safe-runs/).
 
@@ -44,7 +46,20 @@ Your workflow runs, mostly. Then a run fails at night and nobody hears about it,
 3. We reply within one business day to confirm we can help, with a PayPal payment link. You pay only after that reply.
 4. You get the report (and the fixed JSON) within 48 hours of payment.
 
-**Before you send it:** n8n exports do not contain your saved credentials, only their names. But keys typed directly into a node, and pinned test data, are included. Remove them first, or tell us and we will point them out without using them.
+**How to get the file:** open the workflow in n8n, click the three-dot menu at the top right and choose **Download**. That saves a `.json` file you can attach to the email.
+
+> **Before you send it, remove anything private.** n8n exports do not contain your saved credentials, only their names. But anything typed straight into a node is included: API keys, tokens, passwords, webhook secrets, and email addresses or customer data in pinned test data. Delete those values (or replace them with `XXX`) before you attach the file. Never send us your n8n login or account passwords; we will not ask for them. If you are unsure, send it anyway and say so: we will point out what to remove and will not use it.
+
+## Typical problems people send
+
+- The workflow is active but **not executing**, or the trigger stopped firing.
+- The **error workflow is not triggering**, so failures go unnoticed.
+- **"Unrecognized node type"** after updating n8n (often Execute Command).
+- **Duplicate rows or emails** after a retry or a repeated webhook.
+- An AI step returns JSON that the next step **cannot parse**.
+- One step gives the wrong result and you cannot see why.
+
+If you were going to hire an n8n expert by the hour for one of these, this is the fixed-price version.
 
 ## What this is not
 
