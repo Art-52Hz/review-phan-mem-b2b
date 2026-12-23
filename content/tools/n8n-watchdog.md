@@ -30,7 +30,7 @@ This is the heartbeat email from our test:
 
 ```text
 NOT PUBLISHED
-- wd-gone: not published (switched off, renamed or deleted)
+- wd-gone: no published workflow has this ID or name (switched off, deleted, or renamed if you listed it by name; list it by ID so a rename does not matter)
 
 SILENT TOO LONG
 - wd-quiet: no saved run, published or edited 0 h ago (limit 0.005 h)
@@ -38,7 +38,9 @@ SILENT TOO LONG
 Each problem is reported once, then again when it recovers.
 ```
 
-In that test we broke a workflow on purpose, left another one idle, and checked the emails that arrived in a test mailbox. We have not tested it on n8n 3.x yet.
+In that test we broke a workflow on purpose, left another one idle, and checked the emails that arrived in a test mailbox. `wd-gone` was listed by name on purpose, to show the warning you get.
+
+List the workflows you watch by ID (the end of the workflow's URL), not by name. A reader pointed out that a name-keyed list loses a workflow after a rename. Since December 23, 2026 the heartbeat keys limits by ID, keeps the name only for the email, and reports an ID that is no longer published under its last known name. We tested a rename and an unpublish on n8n 2.50.11. We have not tested it on n8n 3.x yet.
 
 ## Set it up
 
