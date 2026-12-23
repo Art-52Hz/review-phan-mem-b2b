@@ -57,6 +57,8 @@ We also ran it on our own free workflows and on our paid pack. It flagged real g
 
 Both free packs were tested on self-hosted n8n 2.50.11 before we published them.
 
+If you would rather have a person go through one workflow, the [n8n workflow audit](/n8n-workflow-fix/) is $29 for a written list of fixes, or $59 with the corrected workflow tested on n8n 2.50.11.
+
 ## Limits
 
 - It reads the JSON, not the running workflow. It cannot see what a Code node does at run time, what an API returns, or whether a credential is still valid.

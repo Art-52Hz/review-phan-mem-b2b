@@ -1,0 +1,57 @@
+---
+title: "n8n Workflow Audit and Fix: Fixed Price, 48 Hours"
+date: 2026-12-23
+lastmod: 2026-12-23
+url: "/n8n-workflow-fix/"
+draft: false
+description: "Send one n8n workflow. Get a written list of where it will break and how to fix it ($29), or the fixed workflow back, tested on a real n8n instance ($59). Reply within 48 hours."
+summary: "A fixed-price review of one n8n workflow: silent failures, duplicates on retry, missing retries, open webhooks, AI JSON and keys in nodes."
+keywords: ["n8n workflow audit", "fix n8n workflow", "n8n workflow review", "n8n help", "n8n consultant"]
+ShowToc: false
+ShowReadingTime: false
+ShowShareButtons: false
+hidemeta: true
+---
+
+Your workflow runs, mostly. Then a run fails at night and nobody hears about it, a retry sends the client a second email, or an AI step returns broken JSON. This is a fixed-price review of one workflow, by the person who built the free [n8n Workflow Checker](/tools/n8n-workflow-checker/), [n8n Watchdog](/tools/n8n-watchdog/) and [n8n Safe Runs](/tools/n8n-safe-runs/).
+
+## Two options
+
+| | Audit | Audit + fix |
+|---|---|---|
+| Price | **$29** | **$59** |
+| You send | One workflow export (JSON) and a sentence on what it should do | The same |
+| You get | A written report: each problem, why it matters, and the exact change (node, setting, value) | The report, plus the corrected workflow JSON and a list of every change |
+| Testing | Read and checked against the workflow's own logic | Imported and run on our own self-hosted n8n 2.50.11, with outside services replaced by test data where we have no account |
+| Time | Within 48 hours of payment | Within 48 hours of payment |
+| Size | Up to 60 nodes | Up to 60 nodes, one round of changes after you test |
+
+## What we look at
+
+- **Failures nobody hears about:** no error workflow, error branches that go nowhere, steps set to continue on error, a trigger that can stop without producing an error.
+- **Duplicates:** steps that add, create or send and would repeat on a retry or a repeated webhook.
+- **Outside calls:** missing retries and timeouts on HTTP and AI steps.
+- **AI output:** JSON read from a model without a check or repair step.
+- **Exposure:** keys typed into nodes, open webhooks, real customer data left in pinned test data.
+- **Your actual question:** if a step gives the wrong result, we trace it and say why.
+
+## How it works
+
+1. Run your workflow through the free [checker](/tools/n8n-workflow-checker/) first. If its fixes are enough, you don't need us.
+2. Email the workflow export to [contact@aiprofreelancer.com](mailto:contact@aiprofreelancer.com?subject=n8n%20workflow%20audit) with the subject "n8n workflow audit" or "n8n workflow fix", plus one or two sentences on what it should do and what goes wrong.
+3. We reply within one business day to confirm we can help, with a PayPal payment link. You pay only after that reply.
+4. You get the report (and the fixed JSON) within 48 hours of payment.
+
+**Before you send it:** n8n exports do not contain your saved credentials, only their names. But keys typed directly into a node, and pinned test data, are included. Remove them first, or tell us and we will point them out without using them.
+
+## What this is not
+
+- We do not log in to your n8n, your server or your accounts, and we do not need passwords.
+- We cannot test against your live services. The fixed workflow is tested with test data; you run the final check with your own credentials.
+- It is a reliability review, not a security audit or a guarantee that a third-party API will behave.
+
+If we cannot find the problem you described, or cannot deliver in 48 hours, you get a full refund.
+
+## Who does the work
+
+Vincent Pham, who runs AI Pro Freelancer. The checks above are the same ones the free checker runs; the rest is a person reading the workflow, with AI assistance for the write-up, and every fix is run on a real n8n instance before it goes back to you.
