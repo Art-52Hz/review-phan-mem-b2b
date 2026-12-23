@@ -38,14 +38,14 @@ We ran the checker on 362 workflows from the [awesome-n8n-templates](https://git
 | No error workflow set | 265 |
 | Can stop without an error | 213 |
 | HTTP requests with no timeout | 181 |
-| Can create duplicates on retry | 108 |
+| Can create duplicates on retry | 105 |
 | Open webhook | 70 |
 | Pinned test data left in the export | 27 |
 | AI output read as JSON without a check | 7 |
 
 Two caveats. Shared templates usually lose the error-workflow setting on export, so that number says more about how templates are shared than about how people run them. And templates are starting points: a missing retry matters once the workflow runs unattended for a client, not while you are trying it out.
 
-We also ran it on our own free workflows and on our paid pack. It flagged real gaps there too, such as the error-workflow setting that does not survive export and a client-intake form that would send its reply twice if the same form arrived twice.
+We also ran it on our own free workflows and on our paid pack. It flagged real gaps there too, such as the error-workflow setting that does not survive export, and intake and quote forms that would email the client twice if the same form arrived twice. The next version of the pack ignores an identical submission for 10 minutes; we tested that on n8n 2.50.11 by sending each form twice.
 
 ## How to fix the most common results
 
@@ -58,7 +58,7 @@ Both free packs were tested on self-hosted n8n 2.50.11 before we published them.
 ## Limits
 
 - It reads the JSON, not the running workflow. It cannot see what a Code node does at run time, what an API returns, or whether a credential is still valid.
-- Duplicate detection looks for the usual guards (the Remove Duplicates node set to previous executions, or a run key kept in workflow static data). A guard built another way, such as a database lookup before insert, will still be flagged, so read that result against your own setup.
+- Duplicate detection looks for the usual guards (the Remove Duplicates node set to previous executions, or a run key kept in workflow static data). A later step that marks the item as handled (an update or upsert) also counts. A guard built another way, such as a database lookup before insert, will still be flagged, so read that result against your own setup.
 - Results are a checklist, not a security audit.
 
 If you build n8n workflows for clients, the [Freelancer Client Pack for n8n](/store/) ($19) has ready workflows for lead intake, quotes and invoice reminders. Run them through this checker too: it is how we found the gaps we are fixing in the next version. Questions or a check you would like added: [contact@aiprofreelancer.com](mailto:contact@aiprofreelancer.com).

@@ -103,6 +103,16 @@
         return c && c.some(function (outs) { return (outs || []).some(function (e) { return e && e.node === n.name; }); });
       });
     }
+    function downstream(name, depth) {
+      var seen = {}, out = [], q = [[name, 0]];
+      while (q.length) {
+        var cur = q.shift();
+        (next[cur[0]] || []).forEach(function (p) {
+          if (!seen[p] && cur[1] < depth) { seen[p] = 1; out.push(p); q.push([p, cur[1] + 1]); }
+        });
+      }
+      return out;
+    }
     function upstream(name, depth) {
       var seen = {}, out = [], q = [[name, 0]];
       while (q.length) {
@@ -188,7 +198,9 @@
       var what = op ? CREATE_OPS[op] : SENDS_BY_DEFAULT[t];
       if (!op && t === 'gmail' && p.resource && p.resource !== 'message') what = null;
       if (!op && t === 'slack' && p.resource && p.resource !== 'message') what = null;
-      if (what) writers.push({ node: n.name, what: what });
+      // a later step that records the item as handled (update/upsert in a table) is a guard too
+      var marks = downstream(n.name, 3).some(function (d) { var dp = (byName[d] && byName[d].parameters) || {}; return SAFE_WRITE_OPS[dp.operation]; });
+      if (what && !marks) writers.push({ node: n.name, what: what });
     });
     if (writers.length && automatic.length && !dedupe) {
       var aT = automatic.map(function (n) { return short(n.type); });
