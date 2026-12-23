@@ -26,6 +26,8 @@ Your workflow runs, mostly. Then a run fails at night and nobody hears about it,
 | Time | Within 48 hours of payment | Within 48 hours of payment |
 | Size | Up to 60 nodes | Up to 60 nodes, one round of changes after you test |
 
+**See a full [sample report](/n8n-workflow-fix/sample-report/)** (a public lead-capture template: 7 problems found, all fixed, 5 test cases passed).
+
 ## What we look at
 
 - **Failures nobody hears about:** no error workflow, error branches that go nowhere, steps set to continue on error, a trigger that can stop without producing an error.
@@ -47,11 +49,13 @@ Your workflow runs, mostly. Then a run fails at night and nobody hears about it,
 ## What this is not
 
 - We do not log in to your n8n, your server or your accounts, and we do not need passwords.
-- We cannot test against your live services. The fixed workflow is tested with test data; you run the final check with your own credentials.
+- We cannot test against your live services. Google Sheets, Gmail, Telegram, OpenAI and similar steps are replaced by a test server that answers like them (including failures, to test retries). The rest of the workflow runs for real. You run the final check with your own credentials.
+- Steps that need your own machine or account, such as a shell script that logs in to your mailbox, are read and explained but not run.
+- If a node your workflow uses no longer exists in current n8n (for example Execute Command, which n8n 2.x turns off by default), we tell you and list the options. Rebuilding that step a different way is quoted separately.
 - It is a reliability review, not a security audit or a guarantee that a third-party API will behave.
 
 If we cannot find the problem you described, or cannot deliver in 48 hours, you get a full refund.
 
 ## Who does the work
 
-Vincent Pham, who runs AI Pro Freelancer. The checks above are the same ones the free checker runs; the rest is a person reading the workflow, with AI assistance for the write-up, and every fix is run on a real n8n instance before it goes back to you.
+Vincent Pham, who runs AI Pro Freelancer and built the free checker, Watchdog and Safe Runs. The review is done with AI assistance (Claude): it reads the whole workflow, not only the checker's rules, and every fix is imported and run on a real n8n instance before it goes back to you. Vincent is responsible for what is delivered.
