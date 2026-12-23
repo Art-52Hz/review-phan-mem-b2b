@@ -210,7 +210,7 @@
       var w0 = writers[0];
       var schedOnly = aT.every(function (t) { return /schedule|cron|interval/i.test(t); });
       add(schedOnly ? 'low' : 'medium', 'duplicate-on-retry', 'A retry or a repeated event can create duplicates',
-        '"' + w0.node + '" ' + w0.what + (writers.length > 1 ? ', and ' + (writers.length - 1) + ' more step(s) also write or send' : '') +
+        '"' + w0.node + '" ' + w0.what + (writers.length > 2 ? ', and ' + (writers.length - 1) + ' more steps also write or send' : writers.length === 2 ? ', and 1 more step also writes or sends' : '') +
         '. If a run fails after that step and you retry it' + againText + ', it happens twice. Nothing in this workflow remembers what it already handled.',
         'Before the first write, build a key from the fields that identify one real request (order ID, email + date) and stop if it was seen. Save the key only after the writes succeed, so a failed run can still be retried. Upsert or "append or update" operations avoid it for that step.',
         writers.map(function (x) { return x.node; }), { href: SAFE_RUNS, text: 'Free no-duplicates workflow (n8n Safe Runs #2)' });
