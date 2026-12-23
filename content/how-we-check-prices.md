@@ -1,7 +1,7 @@
 ---
 title: "How We Check Prices and Pick Tools"
 date: 2026-11-23
-lastmod: 2026-11-23
+lastmod: 2026-12-23
 url: "/how-we-check-prices/"
 description: "How AI Pro Freelancer checks prices, renewal rates and plan limits for the VPS, AI voice and SEO tools we review, and what we do not claim to have tested."
 ShowToc: false
@@ -22,7 +22,8 @@ AI Pro Freelancer compares software for freelancers on one question: **what will
 
 ## What we don't claim
 
-- **Benchmarks come from published test runs.** Where an article shows CPU, disk or network numbers, they come from published independent benchmarks of that exact plan, with the test date and a link to the data. We don't claim speed or uptime results as our own, and we tell you how to check performance yourself during a refund window.
+- **Server speed comes from published test runs.** Where an article shows VPS CPU, disk or network numbers, they come from published independent benchmarks of that exact plan, with the test date and a link to the data. We don't claim VPS speed or uptime results as our own, and we tell you how to check performance yourself during a refund window.
+- **Software tests are our own, and labelled.** Some pages include a section marked "Our test": for example n8n run in Docker on our own computer with a memory cap, or speech generated on our own ElevenLabs account. Each one gives the date, the software version and what we did, and we only report what we measured.
 - **We don't invent coupon codes or "verified" counters.** If a deal needs no code, we link to the offer. If there is no sale, our [deals page](/deals/) says "Not live yet".
 - **Rankings aren't paid.** Providers can't buy a position. Some links earn us a commission (see our [affiliate disclosure](/affiliate-disclosure/)), and we include plans with no affiliate link when they fit better.
 
@@ -30,4 +31,8 @@ AI Pro Freelancer compares software for freelancers on one question: **what will
 
 Prices change often, especially around Black Friday. We recheck money pages when a provider changes its pricing page and at least once a month during sales. If you see a price that no longer matches, [tell us](/contact/) and we'll recheck it.
 
-Written by Vincent Phạm, editor of AI Pro Freelancer.
+## How the site makes money
+
+Two ways: affiliate commissions when you buy through some links (see the [affiliate disclosure](/affiliate-disclosure/)), and our own [Freelancer Client Pack for n8n](/store/), $19 once. The n8n workflows on our [tools pages](/tools/n8n-watchdog/) are free.
+
+Written by Vincent Pham, editor of AI Pro Freelancer.

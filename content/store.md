@@ -108,7 +108,7 @@ If you don't run n8n yet, our [VPS guide for self-hosted n8n](/posts/best-vps-fo
 
 **License:** one freelancer or one small business, on your own n8n instances. Please don't resell or share the files.
 
-**Who made this?** Vincent Phạm (Phạm Quang Tùng), who runs AI Pro Freelancer from Bắc Ninh, Vietnam. The site writes buying guides on the tools freelancers pay for, and this pack is the first thing we sell ourselves. Questions before you buy go straight to me at contact@aiprofreelancer.com.
+**Who made this?** Vincent Pham (Phạm Quang Tùng), who runs AI Pro Freelancer from Bắc Ninh, Vietnam. The site writes buying guides on the tools freelancers pay for, and this pack is the first thing we sell ourselves. Questions before you buy go straight to me at contact@aiprofreelancer.com.
 
 Want to try our workflows first? [n8n Watchdog](/tools/n8n-watchdog/) and [n8n Safe Runs](/tools/n8n-safe-runs/) are free: error alerts, a heartbeat check, key expiry warnings, no duplicates on retry and an AI JSON check.
 

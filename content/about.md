@@ -2,7 +2,7 @@
 title: "About AI Pro Freelancer"
 description: "AI Pro Freelancer is an independent review site run by Vincent Pham. We compare VPS hosting, AI voice, SEO and trading tools by what they really cost freelancers."
 date: 2026-05-27
-lastmod: 2026-12-18
+lastmod: 2026-12-23
 author: "Vincent Pham"
 cover:
   image: "/images/vincent-pham-avatar.webp"
@@ -27,6 +27,7 @@ You can reach me directly at [contact@aiprofreelancer.com](mailto:contact@aiprof
 
 ## What we cover
 
+- **n8n for freelancers:** free workflows such as [n8n Watchdog](/tools/n8n-watchdog/) and [n8n Safe Runs](/tools/n8n-safe-runs/), cost calculators, and our paid [Client Pack](/store/).
 - **VPS and hosting:** Hostinger, UltaHost, Contabo and others, including Windows VPS for MT4/MT5 and servers for n8n, Ollama or game hosting.
 - **AI voice:** ElevenLabs, Murf and similar tools, compared by credits, commercial rights and real cost per project.
 - **SEO and marketing tools:** Mangools, Semrush, SE Ranking and Systeme.io.
@@ -36,13 +37,13 @@ Current offers are collected on our [deals page](/deals/).
 
 ## How we work
 
-Prices and plan limits come from each provider's official pricing pages, and every article shows the date we last checked them. We show the full first payment and the renewal price, not just the headline monthly rate. Where we cite performance numbers, they come from published benchmarks of that exact plan, with the data linked. The full method is on [How we check prices](/how-we-check-prices/).
+Prices and plan limits come from each provider's official pricing pages, and every article shows the date we last checked them. We show the full first payment and the renewal price, not just the headline monthly rate. VPS speed numbers come from published benchmarks of that exact plan, with the data linked. Sections marked "Our test" are our own runs, for example n8n in Docker on our own computer or speech on our own ElevenLabs account, with the date and version shown. The full method is on [How we check prices](/how-we-check-prices/).
 
 We use AI tools to help with research and drafting. Every price, limit and recommendation is checked against the provider's own pages before it is published, and we correct errors as soon as we find them.
 
 ## How the site is funded
 
-Some links on this site are affiliate links: if you buy through them, we may earn a commission at no extra cost to you. Providers cannot pay for a position or a verdict, and we recommend plans without an affiliate link when they fit better. Details are in our [affiliate disclosure](/affiliate-disclosure/).
+The site earns money in two ways. Some links are affiliate links: if you buy through them, we may earn a commission at no extra cost to you. We also sell one product of our own, the [Freelancer Client Pack for n8n](/store/) ($19 once); the n8n workflows on our tools pages are free. Providers cannot pay for a position or a verdict, and we recommend plans without an affiliate link when they fit better. Details are in our [affiliate disclosure](/affiliate-disclosure/).
 
 ## Corrections
 
