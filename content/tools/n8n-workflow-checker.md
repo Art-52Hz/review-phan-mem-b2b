@@ -10,6 +10,8 @@ Paste a workflow and the checker lists the things that tend to break quietly onc
 
 {{< workflow-check >}}
 
+The same checks run offline or in CI from the [GitHub repository](https://github.com/Art-52Hz/n8n-workflow-checker) (`node cli.js workflow.json`, MIT licence).
+
 ## What it checks
 
 | Check | Why it matters | How it is detected |
