@@ -42,7 +42,6 @@ We ran the checker on 362 workflows from the [awesome-n8n-templates](https://git
 | Open webhook | 70 |
 | Pinned test data left in the export | 27 |
 | AI output read as JSON without a check | 7 |
-| A real-looking API key typed into a node | 1 |
 
 Two caveats. Shared templates usually lose the error-workflow setting on export, so that number says more about how templates are shared than about how people run them. And templates are starting points: a missing retry matters once the workflow runs unattended for a client, not while you are trying it out.
 
