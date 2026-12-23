@@ -1,0 +1,31 @@
+<link rel="stylesheet" href="/css/vps-cost.css">
+<style>
+#wfc-input{display:block;width:100%;box-sizing:border-box;min-height:180px;margin-top:.5rem;padding:.6rem;font:13px/1.45 ui-monospace,Consolas,monospace;border:1px solid #718a81;border-radius:3px;background:#fff;color:#172f2b}
+.wfc-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.wfc-row button,.wfc-file{background:#123e38;color:#fff;border:0;border-radius:3px;padding:12px 16px;font:bold 15px Georgia,serif;cursor:pointer;min-height:44px}
+.wfc-row button.wfc-alt{background:#fff;color:#123e38;border:1px solid #123e38}
+.wfc-file input{display:none}
+.wfc-sum{font-size:16px;margin:12px 0}
+.wfc-card{border:1px solid #b5c4b9;border-left:6px solid #8a9a92;background:#fffdf7;padding:14px 16px;margin:12px 0}
+.wfc-card h3{margin:0 0 8px;font-size:19px!important}.wfc-card p{margin:6px 0;font-size:15px;line-height:1.6;overflow-wrap:anywhere}
+.wfc-sev{font:700 12px/1.4 monospace;letter-spacing:.08em;text-transform:uppercase}
+.wfc-high{border-left-color:#a4321f}.wfc-high .wfc-sev{color:#a4321f}
+.wfc-medium{border-left-color:#b7791f}.wfc-medium .wfc-sev{color:#8a5a12}
+.wfc-low{border-left-color:#4f6f8f}.wfc-low .wfc-sev{color:#3d5a77}
+.wfc-info .wfc-sev{color:#4b5d56}
+#wfc-result:focus{outline:none}
+</style>
+<section class="vps-tool" aria-label="n8n workflow checker">
+<p class="vps-eyebrow">n8n WORKFLOW CHECKER &middot; RUNS IN YOUR BROWSER &middot; NOTHING IS UPLOADED</p>
+<label for="wfc-input"><strong>Paste your workflow JSON</strong> (in n8n: open the workflow, press Ctrl+A then Ctrl+C on the canvas, or use &hellip; &gt; Download)</label>
+<textarea id="wfc-input" spellcheck="false" autocomplete="off" placeholder='{"name": "My workflow", "nodes": [ ... ], "connections": { ... }}'></textarea>
+<div class="wfc-row">
+<button type="button" id="wfc-run">Check workflow</button>
+<label class="wfc-file">Open a .json file<input type="file" id="wfc-file" accept=".json,application/json"></label>
+<button type="button" class="wfc-alt" id="wfc-sample">Try an example</button>
+</div>
+<div id="wfc-result" role="status" aria-live="polite" tabindex="-1"></div>
+<noscript>Enable JavaScript to run the checker. It runs only in your browser.</noscript>
+<p class="vps-note">The check runs in this page with JavaScript. Your workflow is not sent to us or anyone else, and we only count that a check ran (not what was in it). It reads the structure of the JSON, so it cannot see how a node behaves at run time or what your credentials contain. Treat the results as a checklist, not a guarantee.</p>
+</section>
+<script src="/js/n8n-workflow-checker.js" defer></script>

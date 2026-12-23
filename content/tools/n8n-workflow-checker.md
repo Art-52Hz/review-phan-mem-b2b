@@ -1,0 +1,65 @@
+---
+title: "Free n8n Workflow Checker: Find Silent Failures and Duplicates"
+date: 2026-12-23
+lastmod: 2026-12-23
+description: "Paste an n8n workflow and see what will break quietly: no error workflow, no retry, duplicates on retry, AI JSON read without a check, keys typed into nodes. Runs in your browser."
+keywords: ["n8n workflow checker", "n8n workflow audit", "n8n error workflow", "n8n duplicate executions", "n8n best practices"]
+---
+
+Paste a workflow and the checker lists the things that tend to break quietly once it runs on its own: failures nobody hears about, retries that create a second row or send a second email, AI replies read as JSON without a check, and API keys typed straight into a node. Each result says why it matters and how to fix it.
+
+{{< workflow-check >}}
+
+## What it checks
+
+| Check | Why it matters | How it is detected |
+|---|---|---|
+| Key or token typed into a node | Node parameters are stored and exported as plain text; credentials are encrypted | Known key formats (OpenAI, Anthropic, Google, GitHub, Slack, Stripe, AWS, Telegram, Bearer tokens) and literal values in Authorization or API-key headers. Placeholders like `$OPENAI_API_KEY` or `YOUR_KEY` are ignored |
+| No error workflow set | A failed automatic run tells nobody | `settings.errorWorkflow` is empty and the workflow starts on its own |
+| Stops without an error | A workflow that is switched off, or whose trigger stops firing, produces no run, so no error | It has a schedule, webhook or app trigger |
+| Duplicates on retry | Retrying a failed run, or receiving the same webhook twice, repeats every write before the failure | A step that adds, creates or sends, with no Remove Duplicates (previous executions) step and no saved run key |
+| AI output read as JSON without a check | Models sometimes return code fences, trailing commas or missing fields | `JSON.parse` in a Code node (outside `try`) or in an expression, fed by an AI node |
+| Error branch goes nowhere | "Continue (using error output)" with nothing connected hides the failure | `onError` set to the error output, and output 2 is empty |
+| Steps ignore their own errors | The next step gets an error item and the run shows as a success | `onError` set to continue with the regular output |
+| No retry on outside calls | One 429 or 502 fails the run | HTTP Request and AI nodes without Retry On Fail |
+| No HTTP timeout | A hung server holds up the run | HTTP Request without a timeout option |
+| Open webhook | Anyone with the URL can start it | Webhook authentication set to None |
+| Keys that can expire | n8n does not warn before an API key or token expires | Lists the credential types the workflow uses |
+| Pinned test data | Real customer data can ship inside a shared JSON | A `pinData` block in the export |
+| Leftover steps | Disabled or unconnected nodes confuse the next person | Disabled nodes, and nodes with no connections |
+
+## What we found in 362 public templates
+
+We ran the checker on 362 workflows from the [awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) collection on GitHub (our copy, December 23, 2026). Only 9 came out with nothing to fix. The common results:
+
+| Result | Templates |
+|---|---:|
+| Outside calls with no retry | 301 |
+| No error workflow set | 265 |
+| Can stop without an error | 213 |
+| HTTP requests with no timeout | 181 |
+| Can create duplicates on retry | 108 |
+| Open webhook | 70 |
+| Pinned test data left in the export | 27 |
+| AI output read as JSON without a check | 7 |
+| A real-looking API key typed into a node | 1 |
+
+Two caveats. Shared templates usually lose the error-workflow setting on export, so that number says more about how templates are shared than about how people run them. And templates are starting points: a missing retry matters once the workflow runs unattended for a client, not while you are trying it out.
+
+We also ran it on our own free workflows and on our paid pack. It flagged real gaps there too, such as the error-workflow setting that does not survive export and a client-intake form that would send its reply twice if the same form arrived twice.
+
+## How to fix the most common results
+
+- **No error workflow, or a workflow that stops without an error:** [n8n Watchdog](/tools/n8n-watchdog/) is free. It has an error-alert workflow you select in each workflow's settings, plus an hourly heartbeat for workflows that should have run but didn't.
+- **Duplicates on retry, AI JSON, keys that expire:** [n8n Safe Runs](/tools/n8n-safe-runs/) is free. It has three workflows: a run key that is saved only after your writes succeed, a JSON check that repairs or rejects AI replies, and a reminder before an API key expires.
+- **No retry or timeout:** open the node, then Settings > Retry On Fail (3 tries, 2-5 seconds apart). For HTTP Request also set Options > Timeout.
+
+Both free packs were tested on self-hosted n8n 2.50.11 before we published them.
+
+## Limits
+
+- It reads the JSON, not the running workflow. It cannot see what a Code node does at run time, what an API returns, or whether a credential is still valid.
+- Duplicate detection looks for the usual guards (the Remove Duplicates node set to previous executions, or a run key kept in workflow static data). A guard built another way, such as a database lookup before insert, will still be flagged, so read that result against your own setup.
+- Results are a checklist, not a security audit.
+
+If you build n8n workflows for clients, the [Freelancer Client Pack for n8n](/store/) ($19) has ready workflows for lead intake, quotes and invoice reminders. Run them through this checker too: it is how we found the gaps we are fixing in the next version. Questions or a check you would like added: [contact@aiprofreelancer.com](mailto:contact@aiprofreelancer.com).

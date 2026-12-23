@@ -65,7 +65,7 @@ n8n does not show credential expiry dates, so you type them once. Two identical 
 
 ## More free n8n workflows
 
-[n8n Watchdog](/tools/n8n-watchdog/) emails you when a run fails, when a workflow goes silent, and sends a daily report. The two packs work well together.
+[n8n Watchdog](/tools/n8n-watchdog/) emails you when a run fails, when a workflow goes silent, and sends a daily report. The two packs work well together. To see which of your workflows need them, paste one into the free [n8n workflow checker](/tools/n8n-workflow-checker/).
 
 ## Use n8n for client work?
 
