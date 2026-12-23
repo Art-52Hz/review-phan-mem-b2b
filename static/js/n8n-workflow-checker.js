@@ -238,12 +238,29 @@
         aiHits, { href: SAFE_RUNS, text: 'Free AI JSON check workflow (n8n Safe Runs #3)' });
     }
 
+    // A later step (up to 3 hops) that reads the error field means the error is handled on purpose.
+    function errorChecked(name) {
+      return downstream(name, 3).some(function (d) {
+        var hit = false;
+        walk((byName[d] || {}).parameters || {}, [], function (str) { if (/(\$json|\.json|payload|item|base)\??\.error\b|\$json\[['"]error['"]\]/.test(str)) hit = true; });
+        return hit;
+      });
+    }
+
+    // 0. Nodes that current n8n turns off by default (n8n 2.0+): the workflow cannot be published.
+    var offIn2 = work.filter(function (n) { return n.type === 'n8n-nodes-base.executeCommand' || n.type === 'n8n-nodes-base.localFileTrigger'; }).map(function (n) { return n.name; });
+    if (offIn2.length) {
+      add('high', 'node-off-in-v2', 'Uses a node that n8n 2.x turns off by default',
+        list(offIn2) + (offIn2.length > 1 ? ' use' : ' uses') + ' Execute Command or Local File Trigger. Since n8n 2.0 these are disabled by default, and n8n refuses to publish the workflow ("Unrecognized node type"). We confirmed this on n8n 2.50.11.',
+        'Either allow the node on your server (NODES_EXCLUDE environment variable; the official Docker image also has no python3), or replace the step with a built-in node, for example Email Read (IMAP) or Read/Write Files from Disk.', offIn2);
+    }
+
     // 6. Error output turned on but not connected / errors swallowed
     var deadErr = [], swallowed = [];
     work.forEach(function (n) {
       var mode = n.onError || (n.continueOnFail ? 'continueRegularOutput' : '');
       if (mode === 'continueErrorOutput' && !errOut[n.name]) deadErr.push(n.name);
-      if (mode === 'continueRegularOutput') swallowed.push(n.name);
+      if (mode === 'continueRegularOutput' && !errorChecked(n.name)) swallowed.push(n.name);
     });
     if (deadErr.length) {
       add('medium', 'error-branch-unconnected', 'An error branch goes nowhere',

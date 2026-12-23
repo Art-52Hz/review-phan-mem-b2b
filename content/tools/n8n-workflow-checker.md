@@ -22,7 +22,8 @@ The same checks run offline or in CI from the [GitHub repository](https://github
 | Duplicates on retry | Retrying a failed run, or receiving the same webhook twice, repeats every write before the failure | A step that adds, creates or sends, with no Remove Duplicates (previous executions) step and no saved run key |
 | AI output read as JSON without a check | Models sometimes return code fences, trailing commas or missing fields | `JSON.parse` in a Code node (outside `try`) or in an expression, fed by an AI node |
 | Error branch goes nowhere | "Continue (using error output)" with nothing connected hides the failure | `onError` set to the error output, and output 2 is empty |
-| Steps ignore their own errors | The next step gets an error item and the run shows as a success | `onError` set to continue with the regular output |
+| Steps ignore their own errors | The next step gets an error item and the run shows as a success | `onError` set to continue with the regular output, and no later step reads the `error` field |
+| Node turned off in n8n 2.x | n8n refuses to publish the workflow ("Unrecognized node type") | Execute Command or Local File Trigger, disabled by default since n8n 2.0 (we confirmed it on 2.50.11) |
 | No retry on outside calls | One 429 or 502 fails the run | HTTP Request and AI nodes without Retry On Fail |
 | No HTTP timeout | A hung server holds up the run | HTTP Request without a timeout option |
 | Open webhook | Anyone with the URL can start it | Webhook authentication set to None |
@@ -43,6 +44,7 @@ We ran the checker on 362 workflows from the [awesome-n8n-templates](https://git
 | Can create duplicates on retry | 105 |
 | Open webhook | 70 |
 | Pinned test data left in the export | 27 |
+| Uses a node n8n 2.x turns off (Execute Command) | 6 |
 | AI output read as JSON without a check | 7 |
 
 Two caveats. Shared templates usually lose the error-workflow setting on export, so that number says more about how templates are shared than about how people run them. And templates are starting points: a missing retry matters once the workflow runs unattended for a client, not while you are trying it out.
