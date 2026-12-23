@@ -25,7 +25,7 @@
 <tr><td>{{ .provider }} {{ .name }}</td><td>${{ printf "%.2f" .monthly_usd }}</td><td>{{ if .renewal_monthly_usd }}${{ printf "%.2f" .renewal_monthly_usd }}{{ else }}Not displayed{{ end }}</td><td>{{ .ram_gb }} GB</td><td>{{ printf "%.2f" (div (float .ram_gb) .monthly_usd) }}</td><td><a href="{{ .source_url }}">Pricing source</a> &middot; {{ .checked }}</td></tr>
 {{ end }}{{ end }}</tbody></table></div>
 {{ end }}
-<p class="vps-note">Base hosting only. Taxes, region surcharges, optional licenses and add-ons excluded. Contabo renewal: not displayed in captured pricing. Contabo charges a one-time setup fee on monthly Cloud VPS 4 contracts. Contabo rows dated 2026-10-29 have not been re-checked since, and its entry price has gone up, so confirm them on the source page; its 24-month base subtotal is an estimate, not a checkout total. Only verified billing terms are calculated.</p>
+<p class="vps-note">Base hosting only. Taxes, region surcharges, optional licenses and add-ons excluded. Contabo renewal: not displayed in captured pricing. Contabo charges a one-time setup fee on monthly Cloud VPS 4 contracts. Contabo Linux prices were re-checked on December 23, 2026 on its US pricing page; its 24-month base subtotal is an estimate, not a checkout total. Only verified billing terms are calculated.</p>
 </section>
 {{ if eq (.Get 0) "calculator" }}
 <script id="vps-data" type="application/json">{{ $data | jsonify | safeJS }}</script>

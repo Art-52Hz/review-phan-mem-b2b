@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Pricing (2026): Plans, Credits and Overage Cost"
 date: 2026-10-30T09:00:00+07:00
-lastmod: 2026-12-21
+lastmod: 2026-12-23
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-pricing-plans-explained"
@@ -21,7 +21,7 @@ ElevenLabs costs **$0 (Free), $6 (Starter), $22 (Creator) or $99 (Pro) a month**
 
 [See ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
-Prices and plan details below come from ElevenLabs' [official pricing page](https://elevenlabs.io/pricing), its [billing documentation](https://elevenlabs.io/docs/overview/administration/billing) and its [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked November 15, 2026; prices, intro offers, annual prices and the overage table re-checked December 16, 2026; refund policy December 11, 2026. Prices are USD and exclude taxes.
+Prices and plan details below come from ElevenLabs' [official pricing page](https://elevenlabs.io/pricing), its [billing documentation](https://elevenlabs.io/docs/overview/administration/billing) and its [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked December 23, 2026; overage table checked December 16, 2026; refund policy December 11, 2026. Prices are USD and exclude taxes.
 
 ## Which ElevenLabs plan should I pick?
 
@@ -75,7 +75,7 @@ From Pro up, a minute costs about the same on every plan, so a bigger plan only 
 
 Totals are 12, 24 and 36 monthly payments at the regular price, before tax and any top-ups. Check the checkout total and renewal date before switching to annual billing.
 
-The headline price is only useful alongside what that pool serves. ElevenLabs says products share a monthly credit balance: using credits for music, speech-to-text, dubbing or sound effects leaves fewer for narration. Its pricing FAQ estimates standard Text to Speech at 1 credit per character, Speech to Text at 330 per minute, Music at 900 per minute and Sound Effects at 200 per generation. Model and product rates vary, so those estimates are not an audio-minute guarantee. Source: [official credit FAQ](https://elevenlabs.io/pricing), checked November 15, 2026.
+The headline price is only useful alongside what that pool serves. ElevenLabs says products share a monthly credit balance: using credits for music, speech-to-text, dubbing or sound effects leaves fewer for narration. Its pricing FAQ estimates standard Text to Speech at 1 credit per character, Speech to Text at 330 per minute, Music at 900 per minute and Sound Effects at 200 per generation. Model and product rates vary, so those estimates are not an audio-minute guarantee. Source: [official credit FAQ](https://elevenlabs.io/pricing), checked December 23, 2026.
 
 ## What one client job costs in credits
 
@@ -176,30 +176,19 @@ The break-even is about 110 minutes a month. Below that, Starter plus top-ups is
 
 ## Credits, rollover and the renewal trap
 
-ElevenLabs says self-serve credits reset each month. Paid-plan credits can roll over, subject to the billing guide's limits and account status; Free credits do not build into a permanent balance. The billing page explains that unused paid credits expire when you cancel or downgrade, so do not subscribe early to stockpile credits for an undefined project. Source: [billing and credit rollover](https://elevenlabs.io/docs/overview/administration/billing), checked November 15, 2026.
+ElevenLabs says self-serve credits reset each month. Paid-plan credits can roll over, subject to the billing guide's limits and account status; Free credits do not build into a permanent balance. The billing page explains that unused paid credits expire when you cancel or downgrade, so do not subscribe early to stockpile credits for an undefined project. Source: [billing and credit rollover](https://elevenlabs.io/docs/overview/administration/billing), checked December 23, 2026.
 
 Creator's first month is shown as $11, then $22 monthly. If that offer applies at your checkout, 12 monthly payments would total $253 before tax ($11 + 11 x $22), rather than $132 or a continuing $11 rate. If you start Starter by December 29 with the $1 offer, 12 monthly payments come to $67 ($1 + 11 x $6) instead of $72; after that date the table's full $6 rate applies. Do not base a multi-year budget on a temporary first invoice.
 
-Free output cannot be used commercially. ElevenLabs says eligible content generated on paid plans may be commercially published subject to the terms, your rights to the source material and product-specific exclusions. Later payment does not retroactively license Free generations. Read the [official publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked November 15, 2026, and regenerate the final commercial take while covered by the appropriate paid plan.
+Free output cannot be used commercially. ElevenLabs says eligible content generated on paid plans may be commercially published subject to the terms, your rights to the source material and product-specific exclusions. Later payment does not retroactively license Free generations. Read the [official publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked December 23, 2026, and regenerate the final commercial take while covered by the appropriate paid plan.
 
 Comparing tools? See our [ElevenLabs vs Murf comparison](/posts/elevenlabs-vs-murf-ai-2026/).
-
-## What real users report
-
-We have not run a long ElevenLabs subscription for this section. It summarizes public reviews, checked November 27, 2026, so you can see the problems other buyers hit before you pick a plan.
-
-- **Overall rating is split.** ElevenLabs shows a 2.8 TrustScore from 1,279 reviews on [ElevenLabs' Trustpilot page](https://www.trustpilot.com/review/elevenlabs.io), checked November 27, 2026. Trustpilot's own summary of 486 recent reviews says most people were "somewhat happy" and praise the voice quality and tools.
-- **Billing is the most common complaint.** Trustpilot marks Payment as the negative topic, with reviewers describing unexpected charges. One October 2026 reviewer said an audiobook project kept "burning through" credits so they had to keep topping up.
-- **Long documents take effort.** Another October 2026 reviewer spent hours getting a 5,000-word document to read well. Budget time for re-generations, not only the credit count.
-- **Support is slow on account problems.** A November 2026 reviewer said an account problem took about a week to fix, then raised their rating. Trustpilot shows ElevenLabs replied to 8% of negative reviews.
-
-**What this means for your plan:** start on Starter for one real script, check how many credits your re-takes use, and only then move to Creator. The credit math above matters more than the headline price.
 
 ## FAQ
 
 ### Do unused credits carry over?
 
-Yes, within a limit. ElevenLabs lets up to two months' worth of unused credits roll over on self-serve paid plans. If you cancel or downgrade, the unused credits are gone, so use them before the billing period ends. Source: [billing documentation](https://elevenlabs.io/docs/overview/administration/billing), checked November 15, 2026.
+Yes, within a limit. ElevenLabs lets up to two months' worth of unused credits roll over on self-serve paid plans. If you cancel or downgrade, the unused credits are gone, so use them before the billing period ends. Source: [billing documentation](https://elevenlabs.io/docs/overview/administration/billing), checked December 23, 2026.
 
 ### When do my credits reset?
 
@@ -207,7 +196,7 @@ Credits reset on your own monthly cycle, not on the 1st of the calendar month. E
 
 ### How many credits does one minute of speech use?
 
-There is no single fixed minute conversion for every model and route. On the website, budget 1 credit per character, then add retries and rewrites. That is the rate in the [ElevenLabs help center](https://elevenlabs.io/docs/help-center/account/general/have-characters-changed) (checked December 21, 2026) and what we were charged on v4, v3 and Multilingual v2. Flash v2.5 charged us 506 credits for 1,011 characters in two separate runs. Some shared Voice Library voices cost more. In our December 8 Free-plan test on Eleven v4, 193 characters cost 193 credits and produced about 13 seconds of audio, roughly 15 characters per second. Source: [official credit FAQ](https://elevenlabs.io/pricing), checked November 15, 2026.
+There is no single fixed minute conversion for every model and route. On the website, budget 1 credit per character, then add retries and rewrites. That is the rate in the [ElevenLabs help center](https://elevenlabs.io/docs/help-center/account/general/have-characters-changed) (checked December 21, 2026) and what we were charged on v4, v3 and Multilingual v2. Flash v2.5 charged us 506 credits for 1,011 characters in two separate runs. Some shared Voice Library voices cost more. In our December 8 Free-plan test on Eleven v4, 193 characters cost 193 credits and produced about 13 seconds of audio, roughly 15 characters per second. Source: [official credit FAQ](https://elevenlabs.io/pricing), checked December 23, 2026.
 
 ### Does regenerating cost credits?
 
@@ -215,7 +204,7 @@ Usually yes: each click on Generate takes credits. On the website, Text to Speec
 
 ### Can I use Free output in a monetized video or client project?
 
-No. The publishing policy excludes commercial use of Free output. A later subscription does not license the earlier generation, so create the final deliverable while an eligible paid plan is active and follow the product terms. Source: [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked November 15, 2026.
+No. The publishing policy excludes commercial use of Free output. A later subscription does not license the earlier generation, so create the final deliverable while an eligible paid plan is active and follow the product terms. Source: [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked December 23, 2026.
 
 ### What does ElevenLabs charge if I go over my credits?
 

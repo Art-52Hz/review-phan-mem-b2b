@@ -1,7 +1,7 @@
 ---
 title: "Best Cheap VPS for Docker (2026): RAM, Storage and Monthly Cost"
 date: 2026-11-05
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 slug: "best-vps-for-docker"
 summary: "Choose Hostinger KVM 1 for a lean Docker app or KVM 2 for an app and database. Compare prepaid costs, renewals and UltaHost's managed alternative."
 description: "Seven containers (n8n, WordPress, MariaDB, Postgres, Redis, Caddy, Uptime Kuma) used 840 MB at rest in our test. Pick a Docker VPS by RAM, storage and cost."
@@ -18,13 +18,13 @@ cover:
 
 **For a small Docker app, start with Hostinger KVM 1: 4 GB RAM and 50 GB NVMe for $155.76 upfront, then $287.76 for its next 24 months at today's listed renewal. Choose KVM 2 for 8 GB if you are running an app, database and worker together; choose UltaHost Professional if you want a managed 4 GB option and accept the higher bill.**
 
-{{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 23, 2026" >}}
 {{% pick rank="1" label="Best for a lean app" name="Hostinger KVM 1" price="$6.49/mo, $155.76 upfront for 24 months" renew="$11.99/mo, $287.76 for the next 24 months" note="Docker template and weekly backups are included" %}} Choose this for a small API or a few light containers that you can administer. **[See Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**. {{% /pick %}}
 {{% pick label="Best for app plus database" name="Hostinger KVM 2" price="$8.99/mo, $215.76 upfront for 24 months" renew="$14.99/mo, $359.76 for the next 24 months" note="Docker template and weekly backups are included" %}} Choose this when a database, worker or deployment job shares the host and needs more headroom. **[Compare Hostinger plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**. {{% /pick %}}
 {{% pick label="Best for managed support" name="UltaHost VPS Professional" price="$15.87/mo, $380.89 upfront for 24 months" renew="$15.87/mo, $380.88 for the next 24 months" note="Weekly backups are listed as free" %}} Choose this when you want a managed 4 GB server; confirm in writing whether support covers your specific Docker and database tasks. **[See UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**. {{% /pick %}}
 {{< /picks >}}
 
-Based on provider pricing and documentation checked November 26, 2026. Totals are before tax, optional products and any checkout-specific adjustments.
+Based on provider pricing and documentation checked December 23, 2026. Totals are before tax, optional products and any checkout-specific adjustments.
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [disclosure](/affiliate-disclosure/).
 
@@ -36,11 +36,11 @@ The table adds the first 24-month prepayment to the next 24 months at the renewa
 |---|---|---:|---:|---:|---|
 | Hostinger KVM 1 | 4 GB / 50 GB / 1 | $155.76 | $287.76 | **$443.52** | $0; Docker template included |
 | Hostinger KVM 2 | 8 GB / 100 GB / 2 | $215.76 | $359.76 | **$575.52** | $0; Docker template included |
-| UltaHost VPS Professional | 4 GB / 75 GB / 3 | $380.89 | $380.88 | **$761.77** | $0 listed for Docker; free panel option available |
+| UltaHost VPS Professional | 4 GB / 75 GB / 3 | $380.89 | $380.88 | **$761.77** | $0 listed for Docker; no paid panel needed |
 
-Hostinger's current plan cards list 24-month terms, say plans are paid upfront and show renewal rates of $11.99/month for KVM 1 and $14.99/month for KVM 2. I calculated each term as the displayed monthly equivalent x 24. UltaHost's selected two-year cards show $15.87/month for Professional and the same renewal rate. Arithmetic: $6.49 x 24 = $155.76; $11.99 x 24 = $287.76; $8.99 x 24 = $215.76; $14.99 x 24 = $359.76; $15.87 x 24 = $380.88. Prices and specifications: [Hostinger VPS plan cards](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), [Hostinger Docker VPS details](https://www.hostinger.com/docker-hosting?REFERRALCODE=ACFTUNGSAAEO), and [UltaHost VPS plan cards](https://ultahost.com/vps-hosting#art52hz), checked November 26, 2026.
+Hostinger's current plan cards list 24-month terms, say plans are paid upfront and show renewal rates of $11.99/month for KVM 1 and $14.99/month for KVM 2. I calculated each term as the displayed monthly equivalent x 24. UltaHost's selected two-year cards show $15.87/month for Professional and the same renewal rate. Arithmetic: $6.49 x 24 = $155.76; $11.99 x 24 = $287.76; $8.99 x 24 = $215.76; $14.99 x 24 = $359.76; $15.87 x 24 = $380.88. Prices and specifications: [Hostinger VPS plan cards](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), [Hostinger Docker VPS details](https://www.hostinger.com/docker-hosting?REFERRALCODE=ACFTUNGSAAEO), and [UltaHost VPS plan cards](https://ultahost.com/vps-hosting#art52hz), checked December 23, 2026.
 
-This is the server bill, not an estimate for your full application stack. Hostinger says Docker VPS includes its Docker template, manager and weekly backups; UltaHost lists free weekly backups and Hestia and CyberPanel among its one-click panels. No paid Docker license is listed as required. A commercial control panel, licensed application image, extra storage or separate backup target may cost more; none is necessary just to run Docker Engine and Compose. Confirm optional items in checkout. Sources: [Hostinger Docker VPS features](https://www.hostinger.com/docker-hosting?REFERRALCODE=ACFTUNGSAAEO) and [UltaHost VPS features and plan options](https://ultahost.com/vps-hosting#art52hz), checked November 26, 2026.
+This is the server bill, not an estimate for your full application stack. Hostinger says Docker VPS includes its Docker template, manager and weekly backups; UltaHost lists free weekly backups and Hestia and CyberPanel among its one-click panels. No paid Docker license is listed as required. A commercial control panel, licensed application image, extra storage or separate backup target may cost more; none is necessary just to run Docker Engine and Compose. Confirm optional items in checkout. Sources: [Hostinger Docker VPS features](https://www.hostinger.com/docker-hosting?REFERRALCODE=ACFTUNGSAAEO) and [UltaHost VPS features and plan options](https://ultahost.com/vps-hosting#art52hz), checked December 23, 2026.
 
 ## Which one should you pick?
 
@@ -69,17 +69,15 @@ Small infrastructure containers barely count: Redis, Caddy and an idle WordPress
 *How we measured: one run on December 22, 2026, Docker 29 on Ubuntu 24.04 (WSL) on our Intel N100 test machine, default settings, `docker stats` 90 seconds after start. n8n had no workflows yet and WordPress was not installed, so these are floor numbers. Real traffic, imports and n8n runs add to them.*
 
 
-A container does not make its application lighter. A database import, image build or scheduled job can overlap with live traffic and use resources the idle service does not. The [Docker resource constraints guide](https://docs.docker.com/engine/containers/resource_constraints/), checked November 26, 2026, explains that containers have no resource limits by default and that host memory pressure can result in the kernel terminating processes. Set limits from each service's needs, and leave room for Linux and maintenance tasks.
+A container does not make its application lighter. A database import, image build or scheduled job can overlap with live traffic and use resources the idle service does not. The [Docker resource constraints guide](https://docs.docker.com/engine/containers/resource_constraints/), checked December 23, 2026, explains that containers have no resource limits by default and that host memory pressure can result in the kernel terminating processes. Set limits from each service's needs, and leave room for Linux and maintenance tasks.
 
 Use 4 GB as a shortlist for one modest service, not a promise that any stack will fit. For a database plus application or worker, 8 GB gives more room to operate, but still check the application's requirements. Record current and peak memory, CPU, disk use and image growth before buying or resizing. For a narrower sizing walkthrough, see [how much RAM your VPS needs](/posts/how-to-choose-vps-ram/); to compare the two Hostinger tiers, see [KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/).
 
-Budget storage for images, writable layers, database volumes, logs and backups. Persistent Docker volumes can outlive a container, but a volume on the same server is not an independent backup. Docker explains the [volume lifecycle](https://docs.docker.com/engine/storage/volumes/), checked November 26, 2026. Keep a separate recovery copy and test restoring it. For a provider-level comparison that includes operating responsibilities, see [UltaHost vs Hostinger VPS](/posts/ultahost-vs-hostinger-vps-2026/).
+Budget storage for images, writable layers, database volumes, logs and backups. Persistent Docker volumes can outlive a container, but a volume on the same server is not an independent backup. Docker explains the [volume lifecycle](https://docs.docker.com/engine/storage/volumes/), checked December 23, 2026. Keep a separate recovery copy and test restoring it. For a provider-level comparison that includes operating responsibilities, see [UltaHost vs Hostinger VPS](/posts/ultahost-vs-hostinger-vps-2026/).
 
 Two common Docker stacks have their own sizing pages: the [Nextcloud VPS guide](/posts/best-vps-for-nextcloud/) (storage-heavy) and the [Odoo ERP VPS guide](/posts/best-vps-for-odoo-erp/), which also covers a managed option if nobody on your team will patch the server.
 
 ## Questions Docker VPS buyers ask
-
-These questions reflect discussions such as a [Node.js and Redis VPS sizing question](https://www.reddit.com/r/SideProject/comments/1rfigmc/small_vps_suggestion_for_docker_nodejs_redis_34k/), a [self-hosted stack shared on a 4 GB VPS](https://www.reddit.com/r/selfhosted/comments/1scb596/i_dockerized_my_entire_self-hosted_stack_and/), and a [production e-commerce VPS setup discussion](https://www.reddit.com/r/selfhosted/comments/1r12u4b/production_ecom_selfhosted_vps_setup_review/), checked November 26, 2026.
 
 ### Can I run Docker on a 1 GB VPS?
 

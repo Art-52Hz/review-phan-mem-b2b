@@ -14,7 +14,9 @@ An n8n workflow can stop in two ways. It can fail, which leaves an error you can
 
 This free pack covers both, with three workflows you import into your own n8n. Tested on self-hosted n8n 2.50.11 on December 15, 2026.
 
-**[Download n8n Watchdog (zip, free, no signup)](/downloads/n8n-watchdog.zip)**
+**On n8n Cloud?** We have not tested it there. The heartbeat and the daily report need the n8n API, which is [not available on the free trial](https://docs.n8n.io/connect/n8n-api). An hourly heartbeat is also about 720 runs a month out of the [2,500 executions on Starter](https://n8n.io/pricing/), so a check every few hours is easier on that quota. Both checked December 23, 2026.
+
+**[Download n8n Watchdog (zip, free, no signup: 3 workflows + README)](/downloads/n8n-watchdog.zip)**
 
 Prefer GitHub? The same files are at [github.com/Art-52Hz/n8n-watchdog](https://github.com/Art-52Hz/n8n-watchdog), where you can also report a bug.
 
@@ -38,13 +40,13 @@ SILENT TOO LONG
 Each problem is reported once, then again when it recovers.
 ```
 
-In that test we broke a workflow on purpose, left another one idle, and checked the emails that arrived in a test mailbox. `wd-gone` was listed by name on purpose, to show the warning you get.
+In that test we broke a workflow on purpose, left another one idle with a tiny limit (0.005 h) so the warning fired at once, and checked the emails that arrived in a test mailbox. In real use, set something like 24 for a daily workflow. `wd-gone` was listed by name on purpose, to show the warning you get.
 
 List the workflows you watch by ID (the end of the workflow's URL), not by name. A reader pointed out that a name-keyed list loses a workflow after a rename. Since December 23, 2026 the heartbeat keys limits by ID, keeps the name only for the email, and reports an ID that is no longer published under its last known name. We tested a rename and an unpublish on n8n 2.50.11. We have not tested it on n8n 3.x yet.
 
 ## Set it up
 
-1. Create an SMTP credential in n8n. For the heartbeat and the report, also create an n8n API key and an n8n API credential.
+1. Create an SMTP credential in n8n. For the heartbeat and the report, also create an n8n API key under **Instance settings > n8n API** (called **Settings > n8n API** on some versions), then an n8n API credential that uses it.
 2. Import the three JSON files and pick your credentials in the email and n8n nodes.
 3. Edit the CONFIG block at the top of each Code node: your email address, and the workflows to watch with a limit in hours.
 4. Publish all three. Then open the settings of each workflow you care about and choose **Watchdog 1 - Error alert** as its error workflow.
@@ -61,7 +63,7 @@ n8n's error workflow only fires when a run starts and then fails. These are the 
 
 | What happened | Error alert | Heartbeat |
 |---|---|---|
-| Someone switched the workflow off, renamed it or deleted it | No, there is no run | Yes, reported as not published |
+| Someone switched the workflow off or deleted it (or renamed it, if you listed it by name) | No, there is no run | Yes, reported as not published |
 | The trigger stopped receiving events, for example a form or app no longer calls the webhook | No, there is no run | Yes, once the workflow is silent longer than its limit |
 | n8n or the server was stopped when a schedule was due | No | Yes, after n8n is back, if the gap is longer than the limit. If n8n stays down, the missing morning report is the sign |
 | The run finished "successfully" but did nothing, for example a filter let 0 items through | No, the run succeeded | No, the run counts as a run. The daily report shows it as ok |

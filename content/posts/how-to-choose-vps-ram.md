@@ -1,7 +1,7 @@
 ---
 title: "How Much VPS RAM Do You Need (2026): Sizing by App with Real Plan Prices"
 date: 2026-11-05
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 slug: "how-to-choose-vps-ram"
 summary: "Choose VPS RAM around your app, database and overlapping jobs. Compare Hostinger plans with UltaHost and check memory before upgrading."
 description: "We ran n8n, WordPress, two databases and three more containers: 840 MB at rest, n8n alone 526 MB. See how much VPS RAM you need and what it costs."
@@ -22,7 +22,7 @@ For one small Linux app, shortlist 4 GB; for an app plus database and overlappin
 
 Affiliate disclosure: Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [disclosure](/affiliate-disclosure/).
 
-Prices and listed resources below were checked on November 27, 2026. The memory numbers in the next section are our own measurements; the plan picks are starting points, not performance guarantees.
+Prices and listed resources below were checked on December 23, 2026. The memory numbers in the next section are our own measurements; the plan picks are starting points, not performance guarantees.
 
 ## What common apps really use: our measurement
 
@@ -60,7 +60,7 @@ Both providers display monthly-equivalent rates on 24-month terms paid upfront. 
 | Hostinger KVM 2 | 8 GB / 2 vCPU | $215.76 ($8.99 x 24) | $359.76 ($14.99 x 24) | $215.76 | $215.76 | $575.52 |
 | Hostinger KVM 4 | 16 GB / 4 vCPU | $311.76 ($12.99 x 24) | $695.76 ($28.99 x 24) | $311.76 | $311.76 | $1,007.52 |
 
-Sources: [Hostinger VPS plan prices, resources and billing terms](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 27, 2026; [UltaHost VPS plan prices, resources and billing terms](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026. The 36-month cash total includes the full 24-month renewal invoice even though 12 months of that renewed term remain unused at month 36. Taxes and checkout changes are excluded.
+Sources: [Hostinger VPS plan prices, resources and billing terms](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 23, 2026; [UltaHost VPS plan prices, resources and billing terms](https://ultahost.com/vps-hosting#art52hz), checked December 23, 2026. The 36-month cash total includes the full 24-month renewal invoice even though 12 months of that renewed term remain unused at month 36. Taxes and checkout changes are excluded.
 
 These Linux plan cards show no mandatory paid software license or required add-on. Hostinger lists weekly backups in its plans; UltaHost lists a managed server. Paid control panels such as cPanel or Plesk may be optional selections, and their price is not included here. The table assumes no optional panel, domain, offsite backup or third-party software purchase.
 
@@ -80,7 +80,7 @@ Record three values on the intended server: idle host memory with the full stack
 
 Write down what was running beside each peak. If a nightly import can be moved outside business hours, scheduling it may avoid buying a larger tier. If client requests, database work and automation must overlap, size for that overlap. Do not sum unrelated historic peaks that cannot happen together.
 
-For containers, include the database and workers as separate running services. Docker says containers have no resource constraints by default; host memory pressure can lead the kernel to kill processes. Set realistic limits and leave room for the host. Its [resource constraints guide](https://docs.docker.com/engine/containers/resource_constraints/), checked November 27, 2026, notes that swap is slower than RAM and is a buffer rather than equivalent capacity.
+For containers, include the database and workers as separate running services. Docker says containers have no resource constraints by default; host memory pressure can lead the kernel to kill processes. Set realistic limits and leave room for the host. Its [resource constraints guide](https://docs.docker.com/engine/containers/resource_constraints/), checked December 23, 2026, notes that swap is slower than RAM and is a buffer rather than equivalent capacity.
 
 n8n's [memory troubleshooting documentation](https://docs.n8n.io/hosting/scaling/memory-errors/), checked November 27, 2026, identifies JSON and binary data size, Code nodes, manual runs and overlapping workflows as factors that increase memory use. Smaller batches and fewer simultaneous executions may solve the pressure without a plan upgrade.
 
