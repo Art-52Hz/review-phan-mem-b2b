@@ -1,10 +1,10 @@
 ---
-title: "Fix My n8n Workflow: Fixed-Price Audit and Fix in 48 Hours"
+title: "Fix My n8n Workflow: $29 Audit or $59 Tested Fix (48h)"
 date: 2026-12-23
 lastmod: 2026-12-24
 url: "/n8n-workflow-fix/"
 draft: false
-description: "Send one n8n workflow. Get a written list of where it will break and how to fix it ($29), or the fixed workflow back, tested on a real n8n instance ($59). Reply within 48 hours."
+description: "Broken n8n workflow? Email the JSON: $29 for a written fix list, $59 for the fixed workflow, tested. Pay after we confirm. Delivered within 48 hours."
 summary: "A fixed-price review of one n8n workflow: silent failures, duplicates on retry, missing retries, open webhooks, AI JSON and keys in nodes."
 keywords: ["fix n8n workflow", "n8n workflow fixer", "n8n workflow audit", "n8n workflow review", "hire n8n expert", "n8n workflow not executing", "n8n error workflow not triggering", "n8n help"]
 ShowToc: false
@@ -47,7 +47,7 @@ Your workflow runs, mostly. Then a run fails at night and nobody hears about it,
 3. We reply within one business day to confirm we can help, with a PayPal payment link. You pay only after that reply.
 4. You get the report (and the fixed JSON) within 48 hours of payment.
 
-**How to get the file:** open the workflow in n8n, click the three-dot menu at the top right and choose **Download**. That saves a `.json` file you can attach to the email.
+**How to get the file:** open the workflow in n8n, click the three-dot menu at the top right and choose **Export JSON** (called **Download** in some versions). That saves a `.json` file you can attach to the email.
 
 > **Before you send it, remove anything private.** n8n exports do not contain your saved credentials, only their names. But anything typed straight into a node is included: API keys, tokens, passwords, webhook secrets, and email addresses or customer data in pinned test data. Delete those values (or replace them with `XXX`) before you attach the file. Never send us your n8n login or account passwords; we will not ask for them. If you are unsure, send it anyway and say so: we will point out what to remove and will not use it.
 

@@ -59,7 +59,7 @@ We also ran it on our own free workflows and on our paid pack. It flagged real g
 
 Both free packs were tested on self-hosted n8n 2.50.11 before we published them.
 
-If you would rather have a person go through one workflow, the [n8n workflow audit](/n8n-workflow-fix/) is $29 for a written list of fixes, or $59 with the corrected workflow tested on n8n 2.50.11.
+If you would rather have a person go through one workflow, the [n8n workflow audit](/n8n-workflow-fix/) is $29 for a written list of fixes, or $59 with the corrected workflow tested on n8n 2.50.11. You get it within 48 hours of payment, and you pay only after we confirm we can help.
 
 ## Common n8n errors and what they usually mean
 

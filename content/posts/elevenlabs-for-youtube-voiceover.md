@@ -69,9 +69,9 @@ The table uses annual billing because ElevenLabs lists two months free on annual
 | Creator annual, $220 each year | $220 | $440 | $660 |
 | Pro annual, $990 each year | $990 | $1,980 | $2,970 |
 
-These are total cash costs across the stated term, not monthly averages. Monthly prices are $6 Starter, $22 Creator and $99 Pro. Until December 29, 2026 Starter's first month is $1. Creator's first month is $11, with no end date shown. After that the regular monthly price applies. Annual credits reset monthly rather than arriving as a full-year pool. Sources: [official annual and monthly prices, offer end date and credit rules](https://elevenlabs.io/pricing), checked December 10, 2026; [official annual credit allocation](https://elevenlabs.io/docs/overview/administration/billing), checked Nov 27, 2026.
+These are total cash costs across the stated term, not monthly averages. Monthly prices are $6 Starter, $22 Creator and $99 Pro. Until January 12, 2027 Starter's first month is $1. Creator's first month is $11, with no end date shown. After that the regular monthly price applies. Annual credits reset monthly rather than arriving as a full-year pool. Sources: [official annual and monthly prices, offer end date and credit rules](https://elevenlabs.io/pricing), checked December 10, 2026; [official annual credit allocation](https://elevenlabs.io/docs/overview/administration/billing), checked Nov 27, 2026.
 
-If you are still validating your voice and upload cadence, monthly billing has a smaller initial commitment. A $1 Starter first month (until December 29) is the cheapest way to time one real script before you commit to a year.
+If you are still validating your voice and upload cadence, monthly billing has a smaller initial commitment. A $1 Starter first month (until January 12) is the cheapest way to time one real script before you commit to a year.
 
 [Compare ElevenLabs plans for your channel](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
@@ -99,7 +99,7 @@ It depends on video length more than on the plan name. In our own Free-plan test
 | Creator ($22) | 121,000 | 13 | about $1.70 |
 | Pro ($99) | 600,000 | 66 | about $1.50 |
 
-Retries raise the real cost, which is why complaints about credits running out usually come from channels that regenerate whole scripts. Fix wording in short passages instead of re-rendering the full narration. Until December 29, Starter's first month is [$1 on the official pricing page](https://try.elevenlabs.io/01vzwhie5ubt "affiliate"), the cheapest way to check this math on your own script with a commercial license. Measured test details and screenshots are in our [ElevenLabs pricing guide](/posts/elevenlabs-pricing-plans-explained/); plan credits checked December 7, 2026.
+Retries raise the real cost, which is why complaints about credits running out usually come from channels that regenerate whole scripts. Fix wording in short passages instead of re-rendering the full narration. Until January 12, Starter's first month is [$1 on the official pricing page](https://try.elevenlabs.io/01vzwhie5ubt "affiliate"), the cheapest way to check this math on your own script with a commercial license. Measured test details and screenshots are in our [ElevenLabs pricing guide](/posts/elevenlabs-pricing-plans-explained/); plan credits checked December 7, 2026.
 
 ## FAQ
 

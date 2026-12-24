@@ -37,7 +37,7 @@ Starter is enough for Instant cloning. Creator adds Professional cloning, not a 
 
 ## What will the subscription really cost?
 
-The pricing page currently shows a first-month offer of $1 for Starter and $11 for Creator, with the regular monthly renewal prices of $6 and $22. Creator annual billing is $220 per year. The Starter offer ends December 29, 2026. The totals below assume the displayed first-payment offer applies to a new eligible subscription; they exclude tax and optional purchases.
+The pricing page currently shows a first-month offer of $1 for Starter and $11 for Creator, with the regular monthly renewal prices of $6 and $22. Creator annual billing is $220 per year. The Starter offer ends January 12, 2027. The totals below assume the displayed first-payment offer applies to a new eligible subscription; they exclude tax and optional purchases.
 
 | Cloning route | 12 months | 24 months | 36 months | License and required add-ons |
 |---|---:|---:|---:|---|

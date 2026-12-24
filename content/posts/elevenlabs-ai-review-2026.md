@@ -30,10 +30,10 @@ Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/ele
 | Starter | $6 | 30,000 | Commercial license and Instant Voice Cloning |
 | Creator | $22 | 121,000 | Professional Voice Cloning and additional credits |
 | Pro | $99 | 600,000 | 192 kbps audio and 44.1 kHz PCM output via API |
-| Scale | $299 | 1,800,000 | 3 Full seats |
-| Business | $990 | 6,000,000 | 10 Full seats |
+| Scale | $299 | 1,800,000 | 3 Professional Voice Clones |
+| Business | $990 | 6,000,000 | 10 Professional Voice Clones |
 
-The figures are from ElevenLabs' [official pricing page](https://elevenlabs.io/pricing), checked December 17, 2026. The Black Friday annual sale has ended; Creator annual is back at $220. Its [billing documentation](https://elevenlabs.io/docs/overview/administration/billing), checked November 26, says paid generated content has commercial rights while Free use is non-commercial with attribution, subject to the applicable terms. The [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked November 26, is the relevant source for output restrictions. There is no separate license add-on listed for these plans.
+The figures are from ElevenLabs' [official pricing page](https://elevenlabs.io/pricing), checked December 24, 2026. Every plan from Free to Business includes 11 Full seats, so a small team can choose by credits. The Black Friday annual sale has ended; Creator annual is back at $220. Its [billing documentation](https://elevenlabs.io/docs/overview/administration/billing), checked November 26, says paid generated content has commercial rights while Free use is non-commercial with attribution, subject to the applicable terms. The [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked November 26, is the relevant source for output restrictions. There is no separate license add-on listed for these plans.
 
 Credits are shared across products, and text-to-speech usage depends on model and route. ElevenLabs estimates 1 credit per character for standard text-to-speech; its [pricing FAQ](https://elevenlabs.io/pricing), checked November 26, notes different products and models may consume credits differently. A credit allowance therefore does not promise a fixed number of finished audio minutes.
 

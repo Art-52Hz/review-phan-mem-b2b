@@ -33,8 +33,8 @@ The Black Friday 3-year price was $132.19 for Basic. Today the 2-year plan is $1
 ## AI voice
 
 {{< deals >}}
-{{% deal name="ElevenLabs" status="live" offer="Starter $1 for the first month, until Dec 29" checked="Dec 16, 2026" guide="/posts/elevenlabs-pricing-plans-explained/" %}}
-The Black Friday annual sale ended Dec 1. The pricing page now shows Starter at $1 for month one until December 29, then $6 per month (30,000 credits, commercial license, Instant Voice Cloning). Creator shows $11 for month one, then $22. Twelve Starter months come to $67 instead of $72.
+{{% deal name="ElevenLabs" status="live" offer="Starter $1 for the first month, until Jan 12" checked="Dec 24, 2026" guide="/posts/elevenlabs-pricing-plans-explained/" %}}
+The Black Friday annual sale ended Dec 1. The pricing page now shows Starter at $1 for month one until January 12, then $6 per month (30,000 credits, commercial license, Instant Voice Cloning). Creator shows $11 for month one, then $22. Twelve Starter months come to $67 instead of $72.
 
 **[Get ElevenLabs Starter for $1](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
 {{% /deal %}}
@@ -48,7 +48,7 @@ No sale banner on the official Studio pricing page. Creator is $228 billed yearl
 ## Trading and SEO tools
 
 {{< deals >}}
-{{% deal name="TradingView" status="ended" offer="Black Friday sale over · Essential now $12.95/mo billed annually" checked="Dec 18, 2026" guide="/posts/tradingview-plans-explained-2026/" %}}
+{{% deal name="TradingView" status="ended" offer="Black Friday sale over · Essential now $12.95/mo billed annually" checked="Dec 24, 2026" guide="/posts/tradingview-plans-explained-2026/" %}}
 Annual billing today works out to $155.40 for Essential, $359.40 for Plus, $719.40 for Premium and $2,399.40 for Ultimate. The Black Friday prices for 13 months were $126, $251, $252 and $576.
 
 **[See TradingView plans](https://www.tradingview.com/?aff_id=1173587)**

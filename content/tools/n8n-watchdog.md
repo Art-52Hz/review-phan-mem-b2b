@@ -106,7 +106,7 @@ The two "no run" rows are the ones we reproduced in our test: the heartbeat emai
 - [n8n workflow checker](/tools/n8n-workflow-checker/): paste a workflow to see which ones still have no error workflow set, no retry, or can create duplicates.
 - [n8n Safe Runs](/tools/n8n-safe-runs/): warns before API keys expire, stops duplicate records when a run is retried, and repairs or catches broken JSON from AI nodes.
 - [OpenAI model scanner for n8n](/posts/n8n-openai-model-shutdown/): finds workflows that still call `gpt-4o`, `gpt-4.1`, `tts-1` or `whisper-1`, which OpenAI shuts down between January 6 and February 26, 2027.
-- Alerts keep pointing at the same workflow and you can't see why? Send it for a fixed-price [n8n workflow audit](/n8n-workflow-fix/): $29 for the written fixes, $59 for the fixed workflow back, tested.
+- Alerts keep pointing at the same workflow and you can't see why? Send it for a fixed-price [n8n workflow audit](/n8n-workflow-fix/): $29 for the written fixes, $59 for the fixed workflow back, tested, within 48 hours of payment.
 - Use n8n for client work? The [Freelancer Client Pack for n8n](/store/) ($19 once) scores enquiries, sends HTML quotes and chases unpaid invoices on schedule.
 
 Still choosing where to run n8n? Compare [n8n Cloud and self-hosting costs](/tools/n8n-cloud-vs-self-hosted-cost/).

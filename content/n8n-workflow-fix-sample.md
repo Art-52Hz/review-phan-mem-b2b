@@ -1,7 +1,7 @@
 ---
 title: "Sample n8n Workflow Audit: Website Leads to Google Sheets"
 date: 2026-12-23
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 url: "/n8n-workflow-fix/sample-report/"
 draft: false
 description: "A sample of the $29/$59 n8n workflow audit, run on a public lead-capture template: 7 problems, the fixes, and 5 test cases on n8n 2.50.11."
@@ -22,7 +22,7 @@ Reviewed December 23, 2026 on self-hosted n8n 2.50.11.
 ## Problems, most serious first
 
 ### 1. Your Gmail can be made to send email to any address (high)
-**Where:** Nuovo lead dal sito (Webhook) → Email di cortesia al cliente (Gmail).
+**Where:** Nuovo lead dal sito (Webhook) → Email di cortesia al cliente (Gmail). Node names are in Italian, as in the original template.
 **Why it matters:** the webhook has no authentication, and the email goes to whatever address was posted, without any check. A bot that finds the URL can send hundreds of "thank you" emails from your account to strangers. Google may then limit or suspend the account, and every bot submission also adds a row to your sheet.
 **Fix:**
 - Add a Code step after the Set node that rejects addresses that are not valid emails.
@@ -43,7 +43,7 @@ Reviewed December 23, 2026 on self-hosted n8n 2.50.11.
 ### 4. A double click on the form creates two rows and two emails (medium)
 **Where:** the whole chain. There is no duplicate check.
 **Why it matters:** a double click or a browser retry runs the workflow twice.
-**Fix:** use the same 10-minute check as in item 1. Store the key (email + message) in workflow static data, and store it only after the row is saved. That way a failed save does not block the visitor from sending again.
+**Fix:** use the same 10-minute check as in item 1. Store the key (email + message) in workflow static data, and store it only after the row is saved. That way a failed save does not block the visitor from sending again. n8n saves static data only when the run succeeds and only on the published workflow, not in test runs ([n8n docs](https://docs.n8n.io/code/cookbook/builtin/get-workflow-static-data/)).
 
 ### 5. One timeout from Google loses the lead (medium)
 **Where:** Salva nel Registro Lead, Avvisami su Telegram, Email di cortesia al cliente.
@@ -51,7 +51,7 @@ Reviewed December 23, 2026 on self-hosted n8n 2.50.11.
 
 ### 6. Nobody hears about a failed run (medium)
 **Where:** Workflow settings > Error Workflow is empty.
-**Fix:** create an error workflow and select it here. The free n8n Watchdog includes one: https://aiprofreelancer.com/tools/n8n-watchdog/
+**Fix:** create an error workflow and select it here. The free [n8n Watchdog](/tools/n8n-watchdog/) includes one. Publish it too: on n8n 2.x an unpublished error workflow never runs.
 
 ### 7. Small things
 - `$now.format('dd/MM/yyyy HH:mm')` uses the server's time zone. Set the workflow's time zone in Settings if your server runs on UTC.
@@ -73,6 +73,6 @@ Google Sheets, Telegram and Gmail were replaced by a local test server. The retr
 - Your Gmail and Telegram credentials, and your bot's chat ID.
 - Whether your form can add the hidden `website` field (one line of HTML).
 
-**A client gets:** this report, plus (on the $59 option) the corrected workflow JSON. For this public sample we publish only the report; the original template is in the collection linked above.
+**A client gets:** this report within 48 hours of payment, plus (on the $59 option) the corrected workflow JSON. For this public sample we publish only the report; the original template is in the collection linked above.
 
 [Back to the n8n workflow audit](/n8n-workflow-fix/)

@@ -69,6 +69,6 @@ n8n does not show credential expiry dates, so you type them once. Two identical 
 
 ## Use n8n for client work?
 
-Want someone to check one workflow for you? The [n8n workflow audit](/n8n-workflow-fix/) is $29 for a written list of fixes, or $59 with the corrected workflow tested on n8n 2.50.11.
+Want someone to check one workflow for you? The [n8n workflow audit](/n8n-workflow-fix/) is $29 for a written list of fixes, or $59 with the corrected workflow tested on n8n 2.50.11, within 48 hours of payment.
 
 Our [Freelancer Client Pack for n8n](/store/) covers the admin side: an enquiry form that scores leads, HTML quotes, and invoice reminders that go out on schedule. It costs $19 once, with a refund within 14 days if we can't get it working on your n8n.

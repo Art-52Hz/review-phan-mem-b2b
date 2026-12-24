@@ -12,7 +12,7 @@ Paste a script and say how many like it you make each month. Pick your model too
 
 **Affiliate disclosure:** We may earn a commission from qualifying purchases through the ElevenLabs links below. [Read our disclosure](/affiliate-disclosure/).
 
-**[See the plans on ElevenLabs](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**. Until December 29, 2026, Starter's first month is $1 and then $6 a month. Creator's first month is $11, then $22. The calculator uses the regular prices.
+**[See the plans on ElevenLabs](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**. Until January 12, 2027, Starter's first month is $1 and then $6 a month. Creator's first month is $11, then $22. The calculator uses the regular prices.
 
 ## The pronunciation check
 
