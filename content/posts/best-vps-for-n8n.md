@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for n8n (2026): RAM Test and Real Cost"
 date: 2026-10-30
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 slug: "best-vps-for-n8n"
 summary: "Choose a VPS for n8n by memory, upfront payment, renewal and maintenance responsibility, with Hostinger and UltaHost compared."
 draft: false
@@ -119,6 +119,22 @@ Common mistakes:
 - Running AI-agent workflows on 4 GB with no swap.
 - Testing with the test webhook URL and forgetting to activate the workflow, so the production URL never fires.
 - Sharing one set of credentials across several clients.
+
+### Five settings to check in the first week {#first-week-settings}
+
+Most "my workflow stopped" questions on a fresh VPS come from defaults, not from the server size. These are the five we check first, with the default values from n8n's documentation (read December 24, 2026):
+
+| Setting | Default | What goes wrong if you leave it |
+|---|---|---|
+| `GENERIC_TIMEZONE` | `America/New_York` | Schedule nodes fire at the wrong local hour. Set it to your own zone, for example `Asia/Ho_Chi_Minh` or `Europe/London`. |
+| `N8N_WEBHOOK_URL` (older name `WEBHOOK_URL`, deprecated from n8n 2.35.0) | none, built from host, protocol and port | Behind a reverse proxy the editor shows an internal address on port 5678, so the URL you paste into Stripe or a form tool never reaches n8n. Set it to `https://n8n.yourdomain.com/`. |
+| `EXECUTIONS_DATA_PRUNE`, `EXECUTIONS_DATA_MAX_AGE`, `EXECUTIONS_DATA_PRUNE_MAX_COUNT` | `true`, 336 hours (14 days), 10,000 runs | Pruning is on by default. If an old guide told you to turn it off, the database keeps growing until the disk fills. If you need longer history for debugging, raise the age instead. |
+| `NODES_EXCLUDE` | Execute Command and Local File Trigger are excluded | Imported workflows that use Execute Command fail with an unrecognized node error. Our test n8n 2.50.11 rejected it the same way. Replace the step with a Code or HTTP Request node, or set `NODES_EXCLUDE="[]"` only if you accept shell access from workflows. |
+| `N8N_ENCRYPTION_KEY` | random key created on first launch, saved in `~/.n8n` | Lose it and n8n cannot decrypt your saved credentials, so every login has to be re-created. Copy it into your `.env` backup. In queue mode every worker needs the same key. |
+
+Sources: n8n docs for [timezone](https://docs.n8n.io/hosting/configuration/environment-variables/timezone-localization/), [webhook URL behind a proxy](https://docs.n8n.io/hosting/configuration/configuration-examples/webhook-url/), [execution data](https://docs.n8n.io/hosting/scaling/execution-data/), [nodes](https://docs.n8n.io/hosting/configuration/environment-variables/nodes/) and the [encryption key](https://docs.n8n.io/hosting/configuration/configuration-examples/encryption-key/).
+
+Before you import workflows from a template site or an old server, paste the JSON into the free [n8n Workflow Checker](/tools/n8n-workflow-checker/). It runs in your browser and flags nodes that n8n 2.x turns off, a missing error workflow and API keys typed into node fields. If a workflow still breaks after moving servers, the [fixed-price audit and fix](/n8n-workflow-fix/) is $29 for a written audit of one workflow, or $59 with the fixed JSON.
 
 **[See Hostinger n8n VPS plans](https://www.hostinger.com/vps/n8n-hosting?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
 
