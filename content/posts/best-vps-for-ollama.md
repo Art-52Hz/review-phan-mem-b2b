@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for Ollama (2026): RAM, CPU-Only Speed and Real Monthly Cost"
 date: 2026-11-18
-lastmod: 2026-12-21
+lastmod: 2026-12-24
 slug: "best-vps-for-ollama"
 summary: "Choose a CPU-only VPS for small Ollama models, compare Hostinger and UltaHost prices, and learn when a GPU server is the better buy."
 draft: false
@@ -18,20 +18,16 @@ cover:
 
 For a low-volume CPU-only Ollama trial, choose Hostinger KVM 2: 8 GB RAM and $215.76 paid upfront for 24 months. Move to KVM 4 only if a 7B quantized model or other services need more memory; its four vCPUs still do not make it a GPU server. In our own CPU-only test, a 4B model wrote about 5 to 6 tokens a second on four cores and about 4 on two ([numbers below](#our-cpu-only-test-december-21-2026)). If interactive response time or multiple users matter, price a GPU host or inference API before committing to a CPU VPS.
 
-{{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 24, 2026" >}}
 {{% pick label="Best for a first small-model trial" name="Hostinger KVM 2" price="$8.99/mo equivalent; $215.76 upfront for 24 months" renew="$14.99/mo for the next 24-month term" note="CPU-only; start with one small model and low concurrency" %}}Its 8 GB RAM and 100 GB NVMe give a compact model more room than a 4 GB plan. **[Start with Hostinger KVM 2](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**{{% /pick %}}
 {{% pick label="Best for a 7B memory experiment" name="Hostinger KVM 4" price="$12.99/mo equivalent; $311.76 upfront for 24 months" renew="$28.99/mo for the next 24-month term" note="16 GB RAM improves capacity, not CPU inference speed" %}}Choose it when the model, context and operating system need more headroom. **[Start with Hostinger KVM 4](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**{{% /pick %}}
 {{% pick label="Choose managed support over RAM" name="UltaHost VPS Professional" price="$15.87/mo; $380.89 upfront for 24 months" renew="$15.87/mo for the next 24-month term" note="4 GB RAM; too little for a comfortable 7B trial alongside Linux" %}}Pick this only when its managed-server offer matters more than memory per dollar and your model is small. **[Start with UltaHost VPS](https://ultahost.com/#art52hz)**{{% /pick %}}
 {{% pick label="Best for interactive answers or several users" name="A GPU host or inference API" price="Get a workload-specific quote" renew="Check the provider's billing terms" note="Require an explicit compatible GPU or compare usage-based API billing" %}}Do not buy a CPU-only plan for a speed target it cannot promise. Read [Ollama's GPU support requirements](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx) before choosing a GPU host.{{% /pick %}}
 {{< /picks >}}
 
-*UltaHost prices rechecked December 17, 2026.*
-
-*Hostinger KVM prices rechecked December 16, 2026.*
-
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [affiliate disclosure](/affiliate-disclosure/).
 
-Prices and plan specifications below come from official provider pages checked November 27, 2026. Ollama sizing uses published model files plus our own test on a small home server. We have not run Ollama on these VPS plans.
+Prices checked December 24, 2026 on the Hostinger and UltaHost pages. Ollama sizing uses Ollama's own docs plus our test on a small home server. We have not run Ollama on these VPS plans.
 
 ## RAM is the first filter, CPU speed is the second
 
@@ -51,7 +47,7 @@ Hostinger says its plans are paid upfront and that the monthly equivalent is the
 
 Hostinger KVM 2 is the lowest-cost plan here with 8 GB RAM; KVM 4 costs $96 more upfront for twice the RAM and twice the listed vCPU count. UltaHost Professional's current two-year offer is $15.87/mo equivalent, with renewal at the same $15.87/mo; the 36-month figure applies that renewal rate to months 25-36. The page lists Hestia and CyberPanel as one-click panels; a paid cPanel is not necessary for Ollama. Treat optional panels as add-ons only if you choose one. Compare the final order screen before paying.
 
-Sources: [Hostinger VPS pricing, resources and renewal terms](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 17, 2026; [UltaHost VPS pricing, resources, two-year offer and renewal terms](https://ultahost.com/fast-quick-vps#art52hz), checked December 17, 2026; [UltaHost panel choices](https://ultahost.com/fast-quick-vps#art52hz), checked December 17, 2026.
+Sources: [Hostinger VPS pricing, resources and renewal terms](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 24, 2026; [UltaHost VPS pricing, resources, two-year offer and renewal terms](https://ultahost.com/fast-quick-vps#art52hz), checked December 24, 2026; [UltaHost panel choices](https://ultahost.com/fast-quick-vps#art52hz), checked December 24, 2026.
 
 ## Which plan fits each Ollama workload?
 
@@ -60,7 +56,7 @@ Sources: [Hostinger VPS pricing, resources and renewal terms](https://www.hostin
 - **Using a model for internal, scheduled jobs:** choose KVM 2 if small models are acceptable and jobs can wait. A CPU-only server can suit batch work better than interactive chat.
 - **Serving a team or needing quick responses:** choose a GPU instance with the GPU and VRAM listed on the order page, or compare an inference API. Do not infer GPU availability from a VPS label.
 
-The safest sizing sequence is model first, then RAM, then latency. Ollama lists Llama 3.2 3B at 2.0 GB; leave room for context, Linux and supporting services. Its FAQ says memory use increases with parallel requests and context length, so begin with concurrency set to one. For a broader RAM-by-workload comparison, see [how much RAM a VPS needs](/posts/how-to-choose-vps-ram/). If Open WebUI and other containers share the server, use the [Docker VPS comparison](/posts/best-vps-for-docker/) to account for their extra memory. Official sizing references: [Llama 3.2 model sizes](https://ollama.com/library/llama3.2/tags) and [Ollama context and concurrency FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), checked November 27, 2026.
+The safest sizing sequence is model first, then RAM, then latency. Ollama lists Llama 3.2 3B at 2.0 GB; leave room for context, Linux and supporting services. Its FAQ says memory use increases with parallel requests and context length, so begin with concurrency set to one. For a broader RAM-by-workload comparison, see [how much RAM a VPS needs](/posts/how-to-choose-vps-ram/). If Open WebUI and other containers share the server, use the [Docker VPS comparison](/posts/best-vps-for-docker/) to account for their extra memory. Official sizing references: [Llama 3.2 model sizes](https://ollama.com/library/llama3.2/tags) and [Ollama context and concurrency FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), checked December 24, 2026.
 
 ## Our CPU-only test (December 21, 2026)
 

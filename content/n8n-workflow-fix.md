@@ -14,7 +14,7 @@ hidemeta: true
 author: "Tung Pham"
 ---
 
-**In short:** you email one n8n workflow file. For **$29** you get a written list of what will break and the exact fix; for **$59** you also get the fixed workflow back, tested. Within 48 hours, and you pay only after we confirm we can help. **[Email your workflow to contact@aiprofreelancer.com](mailto:contact@aiprofreelancer.com?subject=n8n%20workflow%20audit)** (read [how to send it safely](#how-it-works) first).
+**In short:** you email one n8n workflow file. For **$29** you get a written list of what will break and the exact fix; for **$59** you also get the fixed workflow back, tested. Within 48 hours, and you pay only after we confirm we can help. **[Email your workflow to contact@aiprofreelancer.com](mailto:contact@aiprofreelancer.com?subject=n8n%20workflow%20audit)** (read [how to send it safely](#how-it-works) first). Want the $59 fix? [Use this link](mailto:contact@aiprofreelancer.com?subject=n8n%20workflow%20fix) so the subject says so.
 
 Your workflow runs, mostly. Then a run fails at night and nobody hears about it, a retry sends the client a second email, or an AI step returns broken JSON. This is a fixed-price review of one workflow, by the person who built the free [n8n Workflow Checker](/tools/n8n-workflow-checker/), [n8n Watchdog](/tools/n8n-watchdog/) and [n8n Safe Runs](/tools/n8n-safe-runs/).
 
