@@ -136,6 +136,8 @@ Sources: n8n docs for [timezone](https://docs.n8n.io/hosting/configuration/envir
 
 Before you import workflows from a template site or an old server, paste the JSON into the free [n8n Workflow Checker](/tools/n8n-workflow-checker/). It runs in your browser and flags nodes that n8n 2.x turns off, a missing error workflow and API keys typed into node fields. If a workflow still breaks after moving servers, the [fixed-price audit and fix](/n8n-workflow-fix/) is $29 for a written audit of one workflow, or $59 with the fixed JSON.
 
+On your own server nobody tells you when a workflow fails at night. The free [n8n Watchdog](/tools/n8n-watchdog/) emails you when a run fails, when a workflow goes silent or gets switched off, and sends a daily report. On n8n 2.x, publish its error-alert workflow: in our test an unpublished one sent nothing.
+
 **[See Hostinger n8n VPS plans](https://www.hostinger.com/vps/n8n-hosting?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
 
 Once the server is up, import ready-made client workflows instead of building from scratch. The [Freelancer Client Pack for n8n](/store/) ($19 one-time) covers lead scoring, quotes and invoice reminders.
