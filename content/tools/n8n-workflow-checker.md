@@ -1,7 +1,7 @@
 ---
 title: "Free n8n Workflow Checker: Find Silent Failures and Duplicates"
 date: 2026-12-23
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 description: "Paste an n8n workflow and see what will break quietly: no error workflow, no retry, duplicates on retry, AI JSON read without a check, keys typed into nodes. Runs in your browser."
 keywords: ["n8n workflow checker", "n8n workflow tester", "n8n workflow audit", "n8n error workflow not triggering", "n8n unrecognized node type", "n8n execute command not found", "n8n duplicate executions", "n8n parse json from ai", "n8n best practices"]
 ---
@@ -69,7 +69,8 @@ If you would rather have a person go through one workflow, the [n8n workflow aud
 1. You ran the workflow by hand. Manual test runs do not start the error workflow; only real runs from the trigger do.
 2. The failing step is set to continue (On Error > Continue), so n8n records the run as a success. The checker reports this as "Steps ignore their own errors" or "Error branch goes nowhere".
 3. The error workflow is not selected in this workflow's Settings, or it has no Error Trigger node. The checker reports "No error workflow set".
-4. Nothing ran at all: the trigger stopped firing or the workflow was switched off. No run means no error. The checker reports "Stops without an error"; the heartbeat in [n8n Watchdog](/tools/n8n-watchdog/) catches it.
+4. The error workflow itself is not published. On n8n 2.x an unpublished error workflow never runs, even though it is selected and has an Error Trigger. We tested this on n8n 2.50.11 on December 24, 2026: a planted failure from a real webhook run started the error workflow only after we published it. Several forum users report the same on 2.x, while the Error Trigger docs say publishing is not needed. The checker cannot see this, because it only reads the workflow you paste.
+5. Nothing ran at all: the trigger stopped firing or the workflow was switched off. No run means no error. The checker reports "Stops without an error"; the heartbeat in [n8n Watchdog](/tools/n8n-watchdog/) catches it.
 
 **Workflow not executing or not triggering.** Check that the workflow is active (published); "Workflow is not active and cannot be executed" means it is not. Webhooks have two URLs: the test URL only answers while you click "listen" in the editor, and the production URL only answers while the workflow is active. A Schedule Trigger uses the timezone in the workflow's Settings, which may not be yours.
 
