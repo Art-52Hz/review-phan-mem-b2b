@@ -1,10 +1,10 @@
 ---
-title: "Free n8n Error Alerts, Heartbeat and Daily Report Workflows"
+title: "Free n8n Error Alert Workflow (Email), Heartbeat and Daily Report"
 date: 2026-12-15
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 url: "/tools/n8n-watchdog/"
 draft: false
-description: "Three free n8n workflows: an email when a run fails, a warning when a workflow goes silent or gets switched off, and a daily report. No signup."
+description: "Free n8n workflows that email you when a run fails, warn when a workflow goes silent or gets switched off, and send a daily report. Plus why an error workflow stays silent."
 summary: "Three free n8n workflows that email you when an automation fails, goes silent or gets switched off, plus a daily report."
 ShowToc: false
 ShowReadingTime: false
@@ -28,6 +28,19 @@ Prefer GitHub? The same files are at [github.com/Art-52Hz/n8n-watchdog](https://
 | Heartbeat | An hourly check for workflows that should have run and did not, or that are no longer published. Each problem is reported once, and again when it recovers. |
 | Daily report | One morning email with ok and failed runs per workflow for the last 24 hours. |
 
+This is the error alert email from our test on December 24, 2026 (a webhook workflow with a step that fails on purpose):
+
+```text
+Subject: [n8n] wdt-Order sync failed at "Charge customer"
+
+Workflow: wdt-Order sync
+Failed step: Charge customer
+Error: Stripe API returned 401: invalid API key [line 1]
+Run: http://localhost:5678/workflow/0cGCiBn9kCCagUQ4/executions/260
+```
+
+We sent the same failure a second time within a minute: no second email, as intended.
+
 This is the heartbeat email from our test:
 
 ```text
@@ -49,9 +62,26 @@ List the workflows you watch by ID (the end of the workflow's URL), not by name.
 1. Create an SMTP credential in n8n. For the heartbeat and the report, also create an n8n API key under **Instance settings > n8n API** (called **Settings > n8n API** on some versions), then an n8n API credential that uses it.
 2. Import the three JSON files and pick your credentials in the email and n8n nodes.
 3. Edit the CONFIG block at the top of each Code node: your email address, and the workflows to watch with a limit in hours.
-4. Publish all three. Then open the settings of each workflow you care about and choose **Watchdog 1 - Error alert** as its error workflow.
+4. Publish all three. On n8n 2.x this matters for the error alert in particular: an unpublished error workflow never runs, even when other workflows point to it. Then open the settings of each workflow you care about and choose **Watchdog 1 - Error alert** as its error workflow.
+5. Test it with a real trigger, not the Execute button: manual runs from the editor never start an error workflow. The quickest test is a small workflow with a Webhook node and a Code node containing `throw new Error('test')`. Publish it and call its production webhook URL.
+
+Not sure which of your workflows still have no error workflow set? Paste a workflow's JSON into the free [n8n workflow checker](/tools/n8n-workflow-checker/): it runs in your browser and flags a missing error workflow, along with missing retries and steps that can send twice.
 
 The README in the zip has the full steps and a two-minute test.
+
+## Error alert not arriving? Check these
+
+We reproduced the first three on self-hosted n8n 2.50.11 on December 24, 2026, with a test mailbox catching the emails:
+
+| Situation | Email sent? |
+|---|---|
+| Error workflow selected but **not published** | No. Publish it and the next failure sends the email |
+| Error workflow published, step fails | Yes, within seconds |
+| The failing step is set to **On Error > Continue** | No. n8n records the run as a success, so there is nothing to report |
+| You clicked **Execute workflow** in the editor | No. Manual runs never start the error workflow ([n8n docs](https://docs.n8n.io/flow-logic/error-handling/)) |
+| The workflow never ran (switched off, trigger stopped firing) | No. There is no failed run. The heartbeat below covers this |
+
+If the email still doesn't arrive, open the error workflow's own executions list. If it ran and the Send Email step failed, the problem is the SMTP credential, not the alert.
 
 ## What it cannot do
 
@@ -76,7 +106,7 @@ The two "no run" rows are the ones we reproduced in our test: the heartbeat emai
 - [n8n workflow checker](/tools/n8n-workflow-checker/): paste a workflow to see which ones still have no error workflow set, no retry, or can create duplicates.
 - [n8n Safe Runs](/tools/n8n-safe-runs/): warns before API keys expire, stops duplicate records when a run is retried, and repairs or catches broken JSON from AI nodes.
 - [OpenAI model scanner for n8n](/posts/n8n-openai-model-shutdown/): finds workflows that still call `gpt-4o`, `gpt-4.1`, `tts-1` or `whisper-1`, which OpenAI shuts down between January 6 and February 26, 2027.
-- Want someone to check one workflow for you? The [n8n workflow audit](/n8n-workflow-fix/) is $29 (written fixes) or $59 (fixed workflow, tested).
+- Alerts keep pointing at the same workflow and you can't see why? Send it for a fixed-price [n8n workflow audit](/n8n-workflow-fix/): $29 for the written fixes, $59 for the fixed workflow back, tested.
 - Use n8n for client work? The [Freelancer Client Pack for n8n](/store/) ($19 once) scores enquiries, sends HTML quotes and chases unpaid invoices on schedule.
 
 Still choosing where to run n8n? Compare [n8n Cloud and self-hosting costs](/tools/n8n-cloud-vs-self-hosted-cost/).
