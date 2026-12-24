@@ -8,6 +8,7 @@ description: "Free n8n workflows that email you when a run fails, warn when a wo
 summary: "Three free n8n workflows that email you when an automation fails, goes silent or gets switched off, plus a daily report."
 ShowToc: false
 ShowReadingTime: false
+author: "Vincent Pham (Phạm Quang Tùng)"
 ---
 
 An n8n workflow can stop in two ways. It can fail, which leaves an error you can catch. Or it can simply not run: someone switched it off, or a webhook stopped being called. The second kind leaves no error at all, so you hear about it from the client.

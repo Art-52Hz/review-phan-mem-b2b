@@ -1,12 +1,12 @@
 ---
 title: "About AI Pro Freelancer"
-description: "AI Pro Freelancer is an independent review site run by Vincent Pham. We compare VPS hosting, AI voice, SEO and trading tools by what they really cost freelancers."
+description: "AI Pro Freelancer is an independent review site run by Vincent Pham (Phạm Quang Tùng). We compare VPS hosting, AI voice, SEO and trading tools by what they really cost freelancers."
 date: 2026-05-27
 lastmod: 2026-12-23
-author: "Vincent Pham"
+author: "Vincent Pham (Phạm Quang Tùng)"
 cover:
   image: "/images/vincent-pham-avatar.webp"
-  alt: "Vincent Pham, founder and editor of AI Pro Freelancer"
+  alt: "Vincent Pham (Phạm Quang Tùng), founder and editor of AI Pro Freelancer"
 ---
 
 AI Pro Freelancer helps freelancers and small teams choose software without overpaying. We compare VPS hosting, AI voice generators, SEO tools and trading platforms on the numbers that decide a purchase: the first invoice, the renewal price, the plan limits and who each plan actually fits.

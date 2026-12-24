@@ -4,6 +4,7 @@ date: 2026-12-23
 lastmod: 2026-12-24
 description: "Paste an n8n workflow and see what will break quietly: no error workflow, no retry, duplicates on retry, AI JSON read without a check, keys typed into nodes. Runs in your browser."
 keywords: ["n8n workflow checker", "n8n workflow tester", "n8n workflow audit", "n8n error workflow not triggering", "n8n unrecognized node type", "n8n execute command not found", "n8n duplicate executions", "n8n parse json from ai", "n8n best practices"]
+author: "Vincent Pham (Phạm Quang Tùng)"
 ---
 
 Paste a workflow and the checker lists the things that tend to break quietly once it runs on its own: failures nobody hears about, retries that create a second row or send a second email, AI replies read as JSON without a check, and API keys typed straight into a node. Each result says why it matters and how to fix it.

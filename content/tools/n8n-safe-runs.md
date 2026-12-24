@@ -8,6 +8,7 @@ description: "Three free n8n workflows: a warning before API keys expire, no dup
 summary: "Three free n8n workflows for expiring keys, duplicate records on retry, and AI nodes that return almost-JSON. Tested on n8n 2.50.11."
 ShowToc: false
 ShowReadingTime: false
+author: "Vincent Pham (Phạm Quang Tùng)"
 ---
 
 Once n8n runs for clients, three problems come up again and again. A token expires and a workflow quietly starts failing. A webhook fires twice, or you retry a failed run, and the client gets two invoices. An AI node returns JSON wrapped in a code fence, and the next node breaks.
