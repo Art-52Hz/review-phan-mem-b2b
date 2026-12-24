@@ -1,7 +1,7 @@
 ---
 title: "Fix My n8n Workflow: Fixed-Price Audit and Fix in 48 Hours"
 date: 2026-12-23
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 url: "/n8n-workflow-fix/"
 draft: false
 description: "Send one n8n workflow. Get a written list of where it will break and how to fix it ($29), or the fixed workflow back, tested on a real n8n instance ($59). Reply within 48 hours."
@@ -11,6 +11,7 @@ ShowToc: false
 ShowReadingTime: false
 ShowShareButtons: false
 hidemeta: true
+author: "Tung Pham"
 ---
 
 **In short:** you email one n8n workflow file. For **$29** you get a written list of what will break and the exact fix; for **$59** you also get the fixed workflow back, tested. Within 48 hours, and you pay only after we confirm we can help. **[Email your workflow to contact@aiprofreelancer.com](mailto:contact@aiprofreelancer.com?subject=n8n%20workflow%20audit)** (read [how to send it safely](#how-it-works) first).
@@ -73,4 +74,4 @@ If we cannot find the problem you described, or cannot deliver in 48 hours, you 
 
 ## Who does the work
 
-Vincent Pham, who runs AI Pro Freelancer and built the free checker, Watchdog and Safe Runs. The review is done with AI assistance (Claude): it reads the whole workflow, not only the checker's rules, and every fix is imported and run on a real n8n instance before it goes back to you. Vincent is responsible for what is delivered.
+Tung Pham, who runs AI Pro Freelancer and built the free checker, Watchdog and Safe Runs. The review is done with AI assistance (Claude): it reads the whole workflow, not only the checker's rules, and every fix is imported and run on a real n8n instance before it goes back to you. Tung is responsible for what is delivered.

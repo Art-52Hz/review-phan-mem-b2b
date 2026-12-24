@@ -9,6 +9,7 @@ ShowToc: false
 ShowReadingTime: false
 ShowShareButtons: false
 hidemeta: true
+author: "Tung Pham"
 ---
 
 **This is a sample, not a client order.** We ran our own audit + fix process on a public template from the [awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) collection on GitHub, to show what you get. Section headings and test results are exactly as a client would receive them.
