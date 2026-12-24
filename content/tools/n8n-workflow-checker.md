@@ -33,12 +33,12 @@ The same checks run offline or in CI from the [GitHub repository](https://github
 
 ## What we found in 362 public templates
 
-We ran the checker on 362 workflows from the [awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) collection on GitHub (our copy, December 23, 2026). Only 9 came out with nothing to fix. The common results:
+We ran the checker on 362 workflows from the [awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) collection on GitHub (our copy, rescanned December 24, 2026 after fixing two false positives). Only 9 came out with nothing to fix. The common results:
 
 | Result | Templates |
 |---|---:|
 | Outside calls with no retry | 301 |
-| No error workflow set | 265 |
+| No error workflow set | 256 |
 | Can stop without an error | 213 |
 | HTTP requests with no timeout | 181 |
 | Can create duplicates on retry | 105 |

@@ -168,10 +168,10 @@
     }
 
     // 2. Error workflow
-    if (!isErrorWorkflow && !subOnly && !manualOnly && triggers.length) {
+    if (!isErrorWorkflow && triggers.some(function (n) { return !/(manualTrigger|executeWorkflowTrigger|errorTrigger)/.test(n.type); })) {
       add('high', 'no-error-workflow', 'No error workflow is set',
         'When a run fails, nobody is told. n8n only alerts you if Workflow settings > Error workflow points to a workflow that starts with an Error Trigger. (Workflows shared as templates usually lose this setting, so set it after you import one.)',
-        'Create one error-alert workflow and select it in this workflow\'s settings. Note that it fires for automatic runs only, not when you click Execute in the editor.',
+        'Create one error-alert workflow, publish it (on n8n 2.x an unpublished error workflow never runs), and select it in this workflow\'s settings. It fires for automatic runs only, not when you click Execute in the editor.',
         [], { href: WATCHDOG, text: 'Free error-alert workflow (n8n Watchdog)' });
     }
 
@@ -196,8 +196,8 @@
       if (/Tool$/.test(t) || n.disabled) return;
       if (op && SAFE_WRITE_OPS[op]) return;
       var what = op ? CREATE_OPS[op] : SENDS_BY_DEFAULT[t];
-      if (!op && t === 'gmail' && p.resource && p.resource !== 'message') what = null;
-      if (!op && t === 'slack' && p.resource && p.resource !== 'message') what = null;
+      // default operation of another resource (Telegram file = download, Gmail label...) sends nothing
+      if (!op && SENDS_BY_DEFAULT[t] && p.resource && p.resource !== 'message') what = null;
       // a later step that records the item as handled (update/upsert in a table) is a guard too
       var marks = downstream(n.name, 3).some(function (d) { var dp = (byName[d] && byName[d].parameters) || {}; return SAFE_WRITE_OPS[dp.operation]; });
       if (what && !marks) writers.push({ node: n.name, what: what });
