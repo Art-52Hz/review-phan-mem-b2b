@@ -1,7 +1,7 @@
 ---
 title: "Murf AI Pricing 2026: Creator vs Business and Free Test"
 date: 2026-11-12T09:00:00+07:00
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 draft: false
 author: "Vincent Pham"
 slug: "murf-ai-pricing-explained"
@@ -16,13 +16,13 @@ cover:
   relative: false
 ---
 
-Murf Studio Creator costs $228 per year and Business costs $792 per year when billed annually. Creator suits an individual freelancer; choose Business when you need its business license or its extra generation capacity and production controls. The 12, 24 and 36 month totals below assume the annual plan renews at the same published price. Refunds are narrow: Murf only refunds a new subscription within 24 hours of purchase and with under 10 minutes of voice generation used, so test on Free first.
-
-**[Try your script on Murf free (no card)](https://get.murf.ai/hebxeow3cn2z)**
+Murf Studio Creator costs $228 per year and Business costs $792 per year when billed annually; month to month they are $29 and $99. Creator suits an individual freelancer; choose Business when you need its business license or its extra generation capacity and production controls. The 12, 24 and 36 month totals below assume the annual plan renews at the same published price. Refunds are narrow: Murf only refunds a new subscription within 24 hours of purchase and with under 10 minutes of voice generation used, so test on Free first.
 
 **Affiliate disclosure:** We may earn a commission from purchases through the Murf and ElevenLabs links on this page, at no extra cost to you.
 
-Plan prices (yearly and monthly), voice time rules, commercial rights and refund terms were checked on Murf's official pages on December 23, 2026. Other lines carry their own date.
+**[Try your script on Murf free (no card)](https://get.murf.ai/hebxeow3cn2z "affiliate")**
+
+Plan prices (yearly and monthly) and included voice time were checked on Murf's pricing page on December 24, 2026; voice time rules, commercial rights and refund terms on December 23, 2026. Other lines carry their own date.
 
 ## Murf Creator vs Business annual cost
 
@@ -77,7 +77,7 @@ We opened a Free Murf Studio account and ran the exact 193-character script we u
 
 ![Murf export dialog on the Free plan with formats listed and a notice to upgrade to download](/images/murf-free-export-locked-2026-12-08.webp)
 
-At that rate, Free's 10 minutes cover roughly 40 previews of a short script like this one. It is enough to compare voices against ElevenLabs before paying; it is not enough to deliver anything, because there is no download. If you need a file for a client this month, that is the real difference: ElevenLabs Starter gives you downloadable, commercially licensed audio for [$1 for the first month until January 12](https://try.elevenlabs.io/01vzwhie5ubt "affiliate"), while on Murf the first downloadable plan is [Creator](https://get.murf.ai/hebxeow3cn2z), at $29 for one month or $228 billed annually.
+At that rate, Free's 10 minutes cover roughly 40 previews of a short script like this one. It is enough to compare voices against ElevenLabs before paying; it is not enough to deliver anything, because there is no download. If you need a file for a client this month, that is the real difference: ElevenLabs Starter gives you downloadable, commercially licensed audio for [$1 for the first month until January 12](https://try.elevenlabs.io/01vzwhie5ubt "affiliate"), while on Murf the first downloadable plan is [Creator](https://get.murf.ai/hebxeow3cn2z "affiliate"), at $29 for one month or $228 billed annually.
 
 ### Follow-up test: one minute of a YouTube script (December 22, 2026)
 
@@ -129,7 +129,7 @@ Yes, 20% off for students, educators and non-profits. Yearly plans get a flat 20
 
 ### Which Murf plan covers a product video voiceover with commercial rights?
 
-Any paid Studio plan. Murf says paid plans include commercial rights for voiceovers in original YouTube or streaming content, so a product demo for your own channel or a client's website works on [Creator](https://get.murf.ai/hebxeow3cn2z) ($228 a year). If the video is published by a registered business, Murf recommends the Business license ($792 a year). A product ad that will air on TV or commercial radio needs Enterprise broadcast rights. Free cannot be used: it has no downloads and no commercial rights. Sources: [Murf commercial rights guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created) and [Murf pricing](https://murf.ai/pricing), checked December 23, 2026.
+Any paid Studio plan. Murf says paid plans include commercial rights for voiceovers in original YouTube or streaming content, so a product demo for your own channel or a client's website works on [Creator](https://get.murf.ai/hebxeow3cn2z "affiliate") ($228 a year). If the video is published by a registered business, Murf recommends the Business license ($792 a year). A product ad that will air on TV or commercial radio needs Enterprise broadcast rights. Free cannot be used: it has no downloads and no commercial rights. Sources: [Murf commercial rights guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created) and [Murf pricing](https://murf.ai/pricing), checked December 23, 2026.
 
 ### Does Murf AI pay creators?
 
@@ -141,4 +141,4 @@ Not for using the voices. Creator and Business are plans you pay for; Murf does 
 - Compare credit-based pricing in our [ElevenLabs pricing guide](/posts/elevenlabs-pricing-plans-explained/).
 - Use the [ElevenLabs vs Murf comparison](/posts/elevenlabs-vs-murf-ai-2026/) when voice workflow matters more than the first invoice.
 
-[Start with Murf and select your plan](https://get.murf.ai/hebxeow3cn2z)
+[Start with Murf and select your plan](https://get.murf.ai/hebxeow3cn2z "affiliate")
