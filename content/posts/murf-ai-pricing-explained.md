@@ -14,6 +14,7 @@ cover:
   image: "/images/thumbs/murf-ai-pricing-explained.webp"
   alt: "Murf AI Pricing Explained: aiprofreelancer.com guide cover"
   relative: false
+  hiddenInSingle: true
 ---
 
 Murf Studio Creator costs $228 per year and Business costs $792 per year when billed annually; month to month they are $29 and $99. Creator suits an individual freelancer; choose Business when you need its business license or its extra generation capacity and production controls. The 12, 24 and 36 month totals below assume the annual plan renews at the same published price. Refunds are narrow: Murf only refunds a new subscription within 24 hours of purchase and with under 10 minutes of voice generation used, so test on Free first.

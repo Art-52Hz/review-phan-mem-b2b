@@ -13,6 +13,7 @@ cover:
   image: "/images/thumbs/elevenlabs-pricing-plans-explained.webp"
   alt: "ElevenLabs Pricing: aiprofreelancer.com guide cover"
   relative: false
+  hiddenInSingle: true
 ---
 
 ElevenLabs costs **$0 (Free), $6 (Starter), $22 (Creator) or $99 (Pro) a month**, checked on elevenlabs.io/pricing on December 24, 2026. Until January 12, Starter's first month is $1. Creator's first month is $11, with no end date shown. If you publish monetized videos or do client work, skip Free: it does not include commercial use. For most solo narration jobs the choice is between Starter (30,000 credits, about 30 minutes of speech) and Creator (121,000 credits, about 121 minutes); the table below matches your monthly minutes to a plan. In our December 21 test, the Flash v2.5 model used **half the credits** of Eleven v4 for the same script, so your choice of model can matter more than your choice of plan ([see the test](#model-test-same-script-four-models-december-21-2026)).
