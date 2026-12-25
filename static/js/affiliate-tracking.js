@@ -40,7 +40,8 @@
       "seranking.com": "seranking", "www.forexvps.net": "forexvps", "www.interserver.net": "interserver", "secure.rosehosting.com": "rosehosting", "cyberpanel.net": "cyberpanel", "tnahosting.net": "tnahosting", "go.cloudwm.com": "kamatera", "www.make.com": "make"
     };
     var article = link.getAttribute("data-article");
-    var content = link.closest(".post-content");
+    // 25/12/2026: nut "See deal" o trang chu nam ngoai .post-content nen truoc day khong duoc dem
+    var content = link.closest(".post-content") || link.closest("main");
     if (!programs[target.hostname] || !article || !/^[a-z0-9][a-z0-9-]{0,254}$/.test(article) || !content) return;
     var bounds = content.getBoundingClientRect();
     var ratio = bounds.height > 0 ? (link.getBoundingClientRect().top - bounds.top) / bounds.height : 0;
