@@ -1,7 +1,7 @@
 ---
 title: "n8n Workflows for Freelancers: Enquiries, Quotes, Late Invoices"
 date: 2026-12-07
-lastmod: 2026-12-22
+lastmod: 2026-12-25
 url: "/store/"
 draft: false
 description: "Three tested n8n workflows that answer new enquiries, send quotes from a form and chase late invoices. $19 one-time, instant download."
@@ -24,7 +24,7 @@ Import three workflows, edit one settings block in each and switch them on. Setu
 
 {{< buy product="n8n-freelancer-pack" price="19" >}}
 
-Version 1.1 was tested end to end on self-hosted n8n 2.50.11 (December 15, 2026) and 3.6.4 (December 16, the Docker-only 3.x line), with real form submissions and a test mailbox.
+**In the zip:** three n8n workflow files (.json) to import, plus a README with the setup steps. Version 1.1 was tested end to end on self-hosted n8n 2.50.11 (December 15, 2026) and 3.6.4 (December 16, the Docker-only 3.x line), with real form submissions and a test mailbox.
 
 ### What you get
 
@@ -82,9 +82,9 @@ These are the pack's own texts with sample details filled in. You can edit every
 
 - n8n, self-hosted or n8n Cloud. Workflow 3 uses n8n Data tables, which both tested versions (2.50.11 and 3.6.4) have.
 - An SMTP email account: your domain mail, Zoho, Fastmail, or Gmail. Gmail needs an app password, which Google only offers when 2-Step Verification is on, and which may be missing on work or school accounts ([Google's help page](https://support.google.com/mail/answer/185833)). Not sure? Email us your provider before you buy.
-- About 15 minutes for setup. Step-by-step instructions are in the README inside the zip.
+- Step-by-step setup instructions are in the README inside the zip.
 
-If you don't run n8n yet, our [VPS guide for self-hosted n8n](/posts/best-vps-for-n8n/) compares plans and monthly cost. A 2 GB server is enough for these three workflows.
+If you don't run n8n yet, our [VPS guide for self-hosted n8n](/posts/best-vps-for-n8n/) compares plans and monthly cost.
 
 ### Questions
 
@@ -92,9 +92,7 @@ If you don't run n8n yet, our [VPS guide for self-hosted n8n](/posts/best-vps-fo
 
 **Is this a subscription? Do I get updates?** No subscription. You pay once and keep the files. Version 1.0 buyers got 1.1 at no cost through "Already paid? Get your link again". What 1.1 fixed: if a mail server refuses one client's address, the invoice workflow still records the reminders it sent to everyone else, so nobody gets the same reminder twice.
 
-**Do I need to know how to code?** No. Setup means changing a few values (your name, email, booking link, budget levels, reminder days) in a block marked EDIT THESE at the top of each Code node. You don't write any code.
-
-**Can I change the emails and scoring?** Yes. Your name, booking link, budget levels, payment note and reminder days sit in one CONFIG block at the top of each Code node. The email text is in the same nodes.
+**Do I need to know how to code? Can I change the emails?** No code needed. Your name, email, booking link, budget levels, payment note and reminder days sit in one CONFIG block at the top of each Code node, marked EDIT THESE. You change the values and leave the rest. The email text is in the same nodes if you want to reword it.
 
 **Does it pull invoices from PayPal, Stripe or my accounting app?** No. Workflow 3 reads its own invoices table in n8n: you add one row per invoice and set the status to paid when the money arrives. You can connect your invoicing app to that table yourself, but the pack doesn't include that part.
 

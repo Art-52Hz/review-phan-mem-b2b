@@ -1,7 +1,7 @@
 ---
 title: "Current Deals and Prices for Freelancers: VPS, AI Voice and SEO Tools"
 date: 2026-11-23
-lastmod: 2026-12-18
+lastmod: 2026-12-25
 url: "/deals/"
 description: "Sale status, real prices and renewal rates for Hostinger, UltaHost, ElevenLabs, TradingView, Murf, Mangools and Systeme.io, with the date we checked."
 summary: "Current sale status for the VPS, AI voice, trading and SEO tools we cover, with the price you pay now and what it renews at."
@@ -48,8 +48,8 @@ No sale banner on the official Studio pricing page. Creator is $228 billed yearl
 ## Trading and SEO tools
 
 {{< deals >}}
-{{% deal name="TradingView" status="ended" offer="Black Friday sale over · Essential now $12.95/mo billed annually" checked="Dec 24, 2026" guide="/posts/tradingview-plans-explained-2026/" %}}
-Annual billing today works out to $155.40 for Essential, $359.40 for Plus, $719.40 for Premium and $2,399.40 for Ultimate. The Black Friday prices for 13 months were $126, $251, $252 and $576.
+{{% deal name="TradingView" status="live" offer="2-year plans 30% to 70% off, until Jan 1, 2027" checked="Dec 25, 2026" guide="/posts/tradingview-plans-explained-2026/" %}}
+One payment for 2 years: Essential $251.75, Plus $503.16, Premium $676.24, Ultimate $1,727.57. After that it renews at the regular annual price. Premium for 2 years costs less than one year at its usual annual price ($719.40). We saw the offer signed in to a free account, so check the price shown in yours.
 
 **[See TradingView plans](https://www.tradingview.com/?aff_id=1173587)**
 {{% /deal %}}

@@ -1,10 +1,10 @@
 ---
 title: "Fix My n8n Workflow: $29 Audit or $59 Tested Fix (48h)"
 date: 2026-12-23
-lastmod: 2026-12-24
+lastmod: 2026-12-25
 url: "/n8n-workflow-fix/"
 draft: false
-description: "Broken n8n workflow? Email the JSON: $29 for a written fix list, $59 for the fixed workflow, tested. Pay after we confirm. Delivered within 48 hours."
+description: "Broken n8n workflow? Email the JSON: $29 for a written fix list, $59 for the fixed workflow, tested. Pay after we confirm. Delivered within 48 hours of payment."
 summary: "A fixed-price review of one n8n workflow: silent failures, duplicates on retry, missing retries, open webhooks, AI JSON and keys in nodes."
 keywords: ["fix n8n workflow", "n8n workflow fixer", "n8n workflow audit", "n8n workflow review", "hire n8n expert", "n8n workflow not executing", "n8n error workflow not triggering", "n8n help"]
 ShowToc: false
@@ -14,7 +14,7 @@ hidemeta: true
 author: "Tung Pham"
 ---
 
-**In short:** you email one n8n workflow file. For **$29** you get a written list of what will break and the exact fix; for **$59** you also get the fixed workflow back, tested. Within 48 hours, and you pay only after we confirm we can help. **[Email your workflow to contact@aiprofreelancer.com](mailto:contact@aiprofreelancer.com?subject=n8n%20workflow%20audit)** (read [how to send it safely](#how-it-works) first). Want the $59 fix? [Use this link](mailto:contact@aiprofreelancer.com?subject=n8n%20workflow%20fix) so the subject says so.
+**In short:** you email one n8n workflow file. For **$29** you get a written list of what will break and the exact fix; for **$59** you also get the fixed workflow back, tested. We confirm within one business day; you pay only then, and get it within 48 hours of payment. **[Email your workflow to contact@aiprofreelancer.com](mailto:contact@aiprofreelancer.com?subject=n8n%20workflow%20audit)** (read [how to send it safely](#how-it-works) first). Want the $59 fix? [Use this link](mailto:contact@aiprofreelancer.com?subject=n8n%20workflow%20fix) so the subject says so.
 
 Your workflow runs, mostly. Then a run fails at night and nobody hears about it, a retry sends the client a second email, or an AI step returns broken JSON. This is a fixed-price review of one workflow, by the person who built the free [n8n Workflow Checker](/tools/n8n-workflow-checker/), [n8n Watchdog](/tools/n8n-watchdog/) and [n8n Safe Runs](/tools/n8n-safe-runs/).
 
@@ -70,7 +70,7 @@ If you were going to hire an n8n expert by the hour for one of these, this is th
 - If a node your workflow uses no longer exists in current n8n (for example Execute Command, which n8n 2.x turns off by default), we tell you and list the options. Rebuilding that step a different way is quoted separately.
 - It is a reliability review, not a security audit or a guarantee that a third-party API will behave.
 
-If we cannot find the problem you described, or cannot deliver in 48 hours, you get a full refund.
+If we cannot find the problem you described, or cannot deliver within 48 hours of payment, you get a full refund.
 
 ## Who does the work
 

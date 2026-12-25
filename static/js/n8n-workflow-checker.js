@@ -351,6 +351,12 @@
   if (typeof document === 'undefined') return;
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   var LABEL = { high: 'Fix first', medium: 'Fix soon', low: 'Tidy up', info: 'Good to know' };
+  // One line to the paid audit, only when there is at least one problem. The link carries nothing from the pasted workflow.
+  function serviceLine() {
+    return '<p class="wfc-next"><strong>Want these fixed for you?</strong> The <a href="/n8n-workflow-fix/" data-wfc-service="1">n8n workflow audit</a> is $29 for a written list of fixes, or $59 with the fixed workflow, tested. ' +
+      'We confirm within one business day, deliver within 48 hours of payment, and you pay only after we confirm. ' +
+      '<span class="wfc-next-note">Nothing you pasted here has left your browser. You choose what to email us, after removing keys and customer data.</span></p>';
+  }
   function render(res) {
     var c = res.stats.count, h = [];
     h.push('<p class="wfc-sum"><strong>' + esc(res.name) + '</strong>: ' + res.stats.nodes + ' steps. ' +
@@ -363,6 +369,7 @@
       h.push('<div class="wfc-card wfc-' + f.severity + '"><p class="wfc-sev">' + LABEL[f.severity] + '</p><h3>' + esc(f.title) + '</h3><p>' + esc(f.why) + '</p><p><strong>Fix:</strong> ' + esc(f.fix) + '</p>' +
         (f.link ? '<p><a href="' + f.link.href + '" data-wfc-link="' + f.id + '">' + esc(f.link.text) + ' &rarr;</a></p>' : '') + '</div>');
     });
+    if (c.high + c.medium + c.low > 0) h.push(serviceLine());
     return h.join('');
   }
   function track(name, params) { try { if (window.gtag) window.gtag('event', name, params); } catch (e) {} }
@@ -370,24 +377,30 @@
     var ta = document.getElementById('wfc-input'), out = document.getElementById('wfc-result'), btn = document.getElementById('wfc-run'),
       file = document.getElementById('wfc-file'), sample = document.getElementById('wfc-sample');
     if (!ta || !out) return;
-    function run() {
+    var last = null; // counts of the last result, for the service-click event (numbers only)
+    function run(source) {
       var txt = ta.value.trim();
       if (!txt) { out.innerHTML = '<p class="wfc-sum">Paste a workflow first.</p>'; return; }
       try {
         var res = checkWorkflow(txt);
         out.innerHTML = render(res);
+        last = { high: res.stats.count.high, medium: res.stats.count.medium, low: res.stats.count.low, source: source };
         track('workflow_check_run', { high: res.stats.count.high, medium: res.stats.count.medium, low: res.stats.count.low, steps: res.stats.nodes });
       } catch (e) {
+        last = null;
         out.innerHTML = '<p class="wfc-sum">Could not read that: ' + esc(e.message) + '</p>';
       }
       out.focus();
     }
-    btn.addEventListener('click', run);
+    btn.addEventListener('click', function () { run('pasted'); });
     if (file) file.addEventListener('change', function () {
       var f = file.files && file.files[0]; if (!f) return;
-      var r = new FileReader(); r.onload = function () { ta.value = r.result; run(); }; r.readAsText(f);
+      var r = new FileReader(); r.onload = function () { ta.value = r.result; run('pasted'); }; r.readAsText(f);
     });
-    if (sample) sample.addEventListener('click', function () { ta.value = JSON.stringify(SAMPLE, null, 1); run(); });
+    if (sample) sample.addEventListener('click', function () { ta.value = JSON.stringify(SAMPLE, null, 1); run('example'); });
+    out.addEventListener('click', function (e) {
+      if (last && e.target.closest && e.target.closest('a[data-wfc-service]')) track('workflow_check_service_click', { high: last.high, medium: last.medium, low: last.low, source: last.source, transport_type: 'beacon' });
+    });
     out.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[data-wfc-link]'); if (a) track('workflow_check_fix_click', { check: a.getAttribute('data-wfc-link') }); });
   }
   var SAMPLE = {

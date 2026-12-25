@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Pricing (2026): Plans, Credits and Overage Cost"
 date: 2026-10-30T09:00:00+07:00
-lastmod: 2026-12-24
+lastmod: 2026-12-25
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-pricing-plans-explained"
@@ -76,7 +76,7 @@ From Pro up, a minute costs about the same on every plan, so a bigger plan only 
 
 Totals are 12, 24 and 36 monthly payments at the regular price, before tax and any top-ups. Check the checkout total and renewal date before switching to annual billing.
 
-The headline price is only useful alongside what that pool serves. ElevenLabs says products share a monthly credit balance: using credits for music, speech-to-text, dubbing or sound effects leaves fewer for narration. Its pricing FAQ estimates standard Text to Speech at 1 credit per character, Speech to Text at 330 per minute, Music at 900 per minute and Sound Effects at 200 per generation. Model and product rates vary, so those estimates are not an audio-minute guarantee. Source: [official credit FAQ](https://elevenlabs.io/pricing), checked December 23, 2026.
+The headline price is only useful alongside what that pool serves. ElevenLabs says products share a monthly credit balance: using credits for music, speech-to-text, dubbing or sound effects leaves fewer for narration. Its pricing FAQ lists Text to Speech at 1 credit per character, Speech to Text at 330 per minute, Music at about 900 per minute (the exact cost varies by plan), Sound Effects at 200 per generation, Voice Changer and Voice Isolator at 1,000 per minute, and dubbing at 2,000 to 13,500 per minute for each target language. Ten minutes of dubbing into one language uses at least 20,000 of Starter's 30,000 credits. Source: [official credit FAQ](https://elevenlabs.io/pricing), checked December 25, 2026.
 
 ## What one client job costs in credits
 
