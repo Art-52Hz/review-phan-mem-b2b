@@ -46,7 +46,11 @@ def audit(build, catalog):
     records = catalog['records']
     expected = {account_key(r['referral_url']): r['program_id']
                 for r in records if r.get('referral_url')}
-    issued = {account_key(r['referral_url']): r['referral_url'] for r in records if r.get('referral_url')}
+    # 25/12/2026: Kamatera and VPSServer share one Cellxpert URL path (only brand= differs), so keep every issued URL per key.
+    issued = {}
+    for r in records:
+        if r.get('referral_url'):
+            issued.setdefault(account_key(r['referral_url']), []).append(r['referral_url'])
     hosts = {key[1] for key in expected}
     errors = []
     occurrences = {r['program_id']: 0 for r in records}
@@ -91,8 +95,9 @@ def audit(build, catalog):
                 errors.append({'page': location, 'problem': 'account URL mismatch', 'host': key[1]})
                 continue
             record = next(r for r in records if r['program_id'] == expected[key])
-            baseline = parse_qsl(urlsplit(issued[key]).query, keep_blank_values=True)
             actual = parse_qsl(urlsplit(href).query, keep_blank_values=True)
+            candidates = [parse_qsl(urlsplit(u).query, keep_blank_values=True) for u in issued[key]]
+            baseline = next((c for c in candidates if all(pair in actual for pair in c)), candidates[0])
             subid = record.get('subid_parameter', '')
             extras = list(actual)
             for pair in baseline:
