@@ -1,4 +1,6 @@
 ---
+# 26/12/2026 noindex (thin-page cleanup): Contabo link dead (CJ), 5 views/90d. Undo: delete the next line.
+robotsNoIndex: true
 title: "Hostinger vs Contabo VPS (2026): Real Monthly Totals, Support and Which to Pick"
 date: 2026-10-30
 lastmod: 2026-12-17

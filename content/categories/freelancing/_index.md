@@ -1,4 +1,6 @@
 ---
+# 26/12/2026 noindex (thin-page cleanup): listing, 1 view/90d. Undo: delete the next line.
+robotsNoIndex: true
 title: "Freelancing: Client Handoffs and Tool Decisions"
 description: "Practical checklists for freelancers choosing tools, estimating project cost and handing websites or newsletters to clients."
 ---

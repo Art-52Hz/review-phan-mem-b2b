@@ -1,4 +1,6 @@
 ---
+# 26/12/2026 noindex (thin-page cleanup): listing, 2 views/90d. Undo: delete the next line.
+robotsNoIndex: true
 title: "SEO Tools: Choose Research, Tracking and Reporting by the Job"
 description: "Find a practical workflow for keyword research, content evaluation and client SEO reporting. Keep estimated metrics separate from measured traffic and conversions."
 ---

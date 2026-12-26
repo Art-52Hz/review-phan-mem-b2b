@@ -1,4 +1,6 @@
 ---
+# 26/12/2026 noindex (thin-page cleanup): off-niche, 5 views/90d. Undo: delete the next line.
+robotsNoIndex: true
 title: "Anonymous VPS Providers (2026): What ID Checks, Billing and Logs Really Look Like"
 date: 2026-07-18
 lastmod: 2026-11-29

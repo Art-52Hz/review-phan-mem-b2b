@@ -1,4 +1,6 @@
 ---
+# 26/12/2026 noindex (thin-page cleanup): no offer, 2 views/90d. Undo: delete the next line.
+robotsNoIndex: true
 title: "Freelance Hourly Rate Calculator (2026)"
 date: 2026-12-14
 description: "Work out the minimum hourly and day rate you need as a freelancer from your income goal, business costs, tax and billable hours. Free, no signup."

@@ -1,4 +1,6 @@
 ---
+# 26/12/2026 noindex (thin-page cleanup): hub with no offer, 5 views/90d. Undo: delete the next line.
+robotsNoIndex: true
 title: "VPN Buying Guides: Compare Costs, Devices and Work Access"
 slug: vpn
 date: 2026-10-29

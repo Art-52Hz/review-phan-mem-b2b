@@ -1,4 +1,6 @@
 ---
+# 26/12/2026 noindex (thin-page cleanup): off-niche topic, 6 views/90d. Undo: delete the next line.
+robotsNoIndex: true
 title: "DMCA Ignored Hosting (2026): What Providers Actually Promise"
 date: 2026-06-29
 lastmod: 2026-12-17
