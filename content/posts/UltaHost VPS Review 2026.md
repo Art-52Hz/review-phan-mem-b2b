@@ -1,11 +1,11 @@
 ---
 title: "UltaHost VPS Review (2026): Real Cost, Renewal and Support"
 date: 2026-05-27T00:00:00+07:00
-lastmod: 2026-12-18
+lastmod: 2026-12-26
 draft: false
 author: "Vincent Pham"
 slug: "ultahost-vps-review"
-aliases: ["/posts/ultahost-vps-review-full/", "/posts/danh-gia-ultahost-vps-offshore-bao-mat/"]
+aliases: ["/posts/ultahost-vps-review-full/", "/posts/danh-gia-ultahost-vps-offshore-bao-mat/", "/posts/ultahost-coupon-and-pricing/", "/posts/ultahost-black-friday-2026/"]
 description: "Evaluate UltaHost VPS for a freelance website: check total cost, crypto checkout, support scope, backups and a practical deployment acceptance checklist."
 categories: ["Hosting", "Hosting Reviews"]
 tags: ["UltaHost", "VPS", "freelancing"]
@@ -15,25 +15,30 @@ cover:
   relative: false
 ---
 
-UltaHost VPS Basic is a reasonable fit for one light Linux service if you accept 1 GB RAM and can verify exactly what support will manage. The official page shows $5.52 per month on a 24-month term, billed $132.49 every two years, and lists the same $5.52 per month at renewal. The lower Black Friday price has ended. Choose another host or a managed application plan if you need proven application-level support or a short, clearly refundable commitment.
+UltaHost VPS Basic is a reasonable fit for one light Linux service if you accept 1 GB RAM and can verify exactly what support will manage. The official page shows $5.52 per month on a 24-month term, billed $132.49 every two years, and lists the same $5.52 per month at renewal. The 1-year term ($75.99) is the cheapest way in. Black Friday 2026 ended December 5. Choose another host or a managed application plan if you need proven application-level support or a short, clearly refundable commitment.
 
 **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz)**
 
 Affiliate disclosure: We may earn a commission on a qualifying purchase through this marked link, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).
 
-Prices and features below are from the [official UltaHost VPS plan page](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026. Refund terms are from the [official cancellation and refund policy](https://ultahost.com/refund#art52hz), checked November 20, 2026. The plan page exposes the selected two-year price in the indexed view; it lists one-year and three-year choices but does not expose their USD card totals there. I leave those totals out rather than estimate an invoice. Confirm the selected term and final checkout total before paying.
+Prices and features below are from the [official UltaHost VPS plan page](https://ultahost.com/vps-hosting#art52hz), checked on every billing term on December 26, 2026, in USD before tax. Refund terms are from the [official cancellation and refund policy](https://ultahost.com/refund#art52hz), checked November 20, 2026. Confirm the selected term and final checkout total before paying.
 
 ## The price you can verify
 
-| Option | Advertised rate | Upfront payment | Cost through one same-length renewal | What is verified |
-|---|---:|---:|---:|---|
-| VPS Basic, 24 months | $5.52/mo | $132.49 | $264.97 over 48 months | Card says it renews at $5.52/mo for 2 years |
-| 12-month term | Not shown in the official page text available today | Not verified | Not verified | Selectable billing term, exact USD total must be confirmed in checkout |
-| 36-month term | Not shown in the official page text available today | Not verified | Not verified | Selectable billing term, exact USD total must be confirmed in checkout |
+| Plan | Monthly | 1 year, billed upfront | 2 years, billed upfront | 3 years, billed upfront |
+|---|---:|---:|---:|---:|
+| VPS Basic (1 core, 1 GB RAM, 30 GB NVMe) | $6.89 | $75.99 ($6.33/mo) | $132.49 ($5.52/mo) | $165.29 ($4.59/mo) |
+| VPS Business (2 cores, 2 GB RAM, 50 GB NVMe) | $12.29 | $135.29 ($11.27/mo) | $234.69 ($9.78/mo) | $289.39 ($8.04/mo) |
 
-The 48-month figure is a calculation: the $132.49 first bill plus 24 x $5.52. It assumes the renewal card remains applicable to the renewal order; it excludes taxes, currency conversion and any extras. The official page lists Hestia, CyberPanel, cPanel and Plesk as one-click panels but does not mark which cost extra (checked December 22, 2026), so confirm any panel fee at checkout. A control panel is not required to use a Linux VPS, so the base-cost example assumes SSH and no paid panel. The public pages reviewed do not expose current cPanel or Plesk license prices; add the amount shown in checkout if you require one. Do not treat an unpriced optional license as free.
+Each card says it renews at the same monthly rate for the same term, and the page adds that some server locations charge an extra monthly fee shown at order time. VPS Professional (3 cores, 4 GB) is $19.59 monthly or $476.29 for 3 years; VPS Enterprise (4 cores, 6 GB) is $25.89 monthly or $620.59 for 3 years. During Black Friday 2026, which ended December 5, VPS Basic was $132.19 for 3 years and $112.59 for 2 years, so today's 3-year bill is $33.10 higher.
 
-There is also a refund trap to resolve before committing. The policy says the first VPS order may qualify for a refund within 30 days, but its general exclusions also say purchases through a special promotion, promo code or discount link are not refundable. The plan card advertises a 19% saving against the monthly price. Ask UltaHost in writing whether the exact offer you intend to buy qualifies, and do not assume a discounted order is refundable. The same policy excludes yearly, two-year and three-year VPS terms from cancellation refunds.
+**Total cost through one renewal on the 2-year term:** VPS Basic $264.97 over 48 months, VPS Business $469.41. For comparison, Hostinger KVM 1 is $155.76 for the first 24 months and $287.76 for the next 24, or $443.52 over 48 months.
+
+The 48-month figures are calculations: for Basic, the $132.49 first bill plus 24 x $5.52. It assumes the renewal card remains applicable to the renewal order; it excludes taxes, currency conversion and any extras. The official page lists Hestia, CyberPanel, cPanel and Plesk as one-click panels but does not mark which cost extra (checked December 22, 2026), so confirm any panel fee at checkout. A control panel is not required to use a Linux VPS, so the base-cost example assumes SSH and no paid panel. The public pages reviewed do not expose current cPanel or Plesk license prices; add the amount shown in checkout if you require one. Do not treat an unpriced optional license as free.
+
+There is also a refund trap to resolve before committing. The policy says the first VPS order may qualify for a refund within 30 days, but its general exclusions also say purchases through a special promotion, promo code or discount link are not refundable. The plan card advertises a 19% saving against the monthly price. Ask UltaHost in writing whether the exact offer you intend to buy qualifies, and do not assume a discounted order is refundable. The same policy excludes yearly, two-year and three-year VPS terms from cancellation refunds. The standard offer covers only the first package on a billing account under 30 days old, so an older account can fail the check even on a new order. Cryptocurrency and bank-wire payments, paid panels and domains are not refundable, and requests go through the Client Area before the account is closed.
+
+Renewal rates are not a lifetime lock. UltaHost's [pricing-update notice](https://ultahost.com/blog/hosting-prices-ultahost-pricing-update/#art52hz) (checked November 15, 2026) says prices changed on August 1, 2026 and tells existing customers to read their renewal figure in the Client Area. Save the renewal line from your own checkout.
 
 ## Which one should you pick?
 
@@ -48,6 +53,10 @@ There is also a refund trap to resolve before committing. The policy says the fi
 UltaHost's VPS page advertises monthly management, installation, configuration, updates and monitoring. It also describes unmanaged, semi-managed and fully managed options, and says a control panel can be added for a hands-off setup. Those statements do not identify every boundary for your application. Before buying, ask whether support will handle your Linux updates, web-server configuration, WordPress plugin conflicts, database recovery and restore testing. Get the answer against your selected plan in writing.
 
 For a concrete alternative, Hostinger KVM 1 advertises 4 GB RAM and 50 GB NVMe on a 24-month offer, compared with UltaHost Basic's 1 GB and 30 GB. Hostinger's [official VPS pricing page](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 17, 2026, lists $6.49/mo and $11.99/mo renewal for each 24-month period: $155.76 upfront and $287.76 for the next term, or $443.52 through one renewal. Hostinger is self-managed, so the extra memory is useful only if you are prepared to operate the server. Read our [Hostinger VPS review](/posts/hostinger-vps-review-2026/) and [UltaHost vs Hostinger comparison](/posts/ultahost-vs-hostinger-vps-2026/) before choosing between capacity and support.
+
+## What real users report
+
+UltaHost shows a 3.7 TrustScore from 1,962 reviews on [Trustpilot](https://www.trustpilot.com/review/ultahost.com), checked November 27, 2026. Reviewers praise stable servers and fair prices; downtime is the main complaint, support response is described as mixed, and one reviewer found the panel and OS choice at checkout confusing. We have not run a long-term UltaHost server, so set up your own uptime monitor and backups from day one.
 
 ## FAQ
 
@@ -68,6 +77,10 @@ For the current 24-month Basic card, you pay $5.52 per month now and the stated 
 ### Can I get a refund if the VPS does not work out?
 
 The policy's VPS section describes a first-30-day refund for the first package, but its general exclusions say special-promotion or discount-link orders are not refundable. Ask support to confirm eligibility for your exact checkout offer before paying. Do not assume a long-term order can be refunded.
+
+### Is there an UltaHost Black Friday deal now?
+
+No. The Black Friday 2026 sale ended December 5. The cheapest current entry is VPS Basic on the 1-year term at $75.99; the lowest monthly equivalent is $4.59 on the 3-year term ($165.29). No extra coupon is verified here.
 
 ### Is UltaHost reliable enough for a production store?
 

@@ -96,7 +96,7 @@ Source: [UltaHost cancellation and refunds policy](https://ultahost.com/refund#a
 
 - Compare maintenance responsibilities and renewal costs in [UltaHost VPS vs Hostinger](/posts/ultahost-vs-hostinger-vps-2026/).
 - For a Windows workload, see [UltaHost Windows VPS plans, licensing and RDP](/posts/ultahost-windows-vps/).
-- For the provider's broader plan and billing rules, read [UltaHost pricing and refund terms](/posts/ultahost-coupon-and-pricing/).
+- For the provider's broader plan and billing rules, read [UltaHost prices and refund terms](/posts/ultahost-vps-review/).
 
 ## FAQ
 

@@ -23,7 +23,7 @@ KVM 1 is $155.76 upfront for 24 months and renews at $11.99/mo. KVM 2 (2 vCPU, 8
 
 **[See Hostinger VPS prices](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
 {{% /deal %}}
-{{% deal name="UltaHost VPS" status="ended" offer="Sale ended Dec 5 · VPS Basic now $5.52/mo on 2 years ($132.49), from $4.59/mo on 3 years" checked="Dec 18, 2026" guide="/posts/ultahost-black-friday-2026/" %}}
+{{% deal name="UltaHost VPS" status="ended" offer="Sale ended Dec 5 · VPS Basic now $5.52/mo on 2 years ($132.49), from $4.59/mo on 3 years" checked="Dec 18, 2026" guide="/posts/ultahost-vps-review/" %}}
 The Black Friday 3-year price was $132.19 for Basic. Today the 2-year plan is $132.49 and renews at the same $5.52/mo. Managed VPS; check the refund rules for long terms before you pay.
 
 **[See current UltaHost VPS prices](https://ultahost.com/#art52hz)**

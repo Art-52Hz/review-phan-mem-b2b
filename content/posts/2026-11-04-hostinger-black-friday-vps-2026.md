@@ -1,9 +1,9 @@
 ---
 title: "Hostinger Black Friday VPS 2026 (Ended): Prices Now vs the Sale"
 date: 2026-11-04
-lastmod: 2026-12-18
+lastmod: 2026-12-26
 slug: "hostinger-black-friday-vps-2026"
-aliases: ["/posts/hostinger-vps-coupon-discount/"]
+aliases: ["/posts/hostinger-vps-coupon-discount/", "/posts/black-friday-vps-deals-2026/"]
 summary: "Hostinger's Black Friday 2026 VPS cards are over. Today KVM 1 is $6.49/mo and KVM 2 is $8.99/mo on 24 months. Real day-one payment, renewal cost and which plan to pick."
 draft: false
 description: "Hostinger's Black Friday VPS sale has ended. KVM 1 is $6.49/mo ($155.76 for 24 months), KVM 2 $8.99/mo ($215.76). Renewals $11.99 and $14.99."
@@ -53,7 +53,7 @@ Hostinger's Black Friday 2026 VPS sale has ended. Choose KVM 2 for a Linux app p
 
 *Affiliate disclosure: qualifying purchases through our referral links may earn us a commission at no extra cost to you.*
 
-> **Black Friday 2026:** Hostinger's official sale ran through December 14 and has ended. See our [Hostinger vs UltaHost full-cost comparison](/posts/black-friday-vps-deals-2026/) for today's cross-provider totals.
+> **Black Friday 2026:** Hostinger's official sale ran through December 14 and has ended. UltaHost's sale has ended too; today's UltaHost totals are [in the section below](#ultahost-after-black-friday).
 
 ## Total money committed: 24 months plus renewal
 
@@ -84,6 +84,17 @@ There is an important cash-flow trap at month 36: under this same-term renewal m
 Hostinger's [control-panel licensing guide](https://www.hostinger.com/support/7034536-how-to-purchase-a-control-panel-license-for-vps-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 15, 2026, distinguishes free templates from separately purchased licenses. Public license prices were not displayed there. A client requiring cPanel therefore needs a separate quote before this becomes an all-in budget. Never treat an unquoted license as free.
 
 For your own worksheet, add 48 x the quoted monthly license and backup charges to the four-year total, then apply the tax shown on the invoice. Keep your administration time as a separate operating cost. The no-panel setup saves a software subscription only if you can actually maintain it.
+
+## UltaHost after Black Friday
+
+UltaHost's Black Friday 2026 sale ended December 5. The same 24-month plans now cost more than the sale price, while renewal stays at the same monthly rate:
+
+| Plan | Black Friday, Nov 19 | Now, 24 months | Bill for 24 months | 48 months with one renewal |
+|---|---:|---:|---:|---:|
+| UltaHost VPS Basic (1 core, 1 GB) | $4.69/mo | $5.52/mo | $132.49 | $264.97 |
+| UltaHost VPS Business (2 cores, 2 GB) | $8.31/mo | $9.78/mo | $234.69 | $469.41 |
+
+Current UltaHost prices are from the [official VPS page](https://ultahost.com/vps-hosting#art52hz), checked December 26, 2026; sale prices are from the same page on November 19. UltaHost Basic is the lower four-year bill, but Hostinger KVM 1 gives 4 GB RAM against Basic's 1 GB. Prices for every UltaHost term are in our [UltaHost VPS review](/posts/ultahost-vps-review/).
 
 ## Which one should you pick?
 

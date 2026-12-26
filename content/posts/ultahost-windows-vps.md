@@ -53,7 +53,7 @@ The official page exposes its selected two-year plan card and states the rate it
 | 24 months | $16.10/mo | $386.29 | Renews at $16.10/mo for 2 years; tax and your Windows license are extra |
 | 36 months | Not displayed in retrieved listing | Not verified | Renewal amount not displayed |
 
-The Windows license is not part of the plan. Neither are RDS licenses for additional users or paid desktop applications. For a true total, ask sales for the selected term's amount due today, the same-term renewal, Windows edition, remote-user licensing, taxes, and each required add-on. The [UltaHost pricing and refund guide](/posts/ultahost-coupon-and-pricing/) explains what to reconcile on the quote.
+The Windows license is not part of the plan. Neither are RDS licenses for additional users or paid desktop applications. For a true total, ask sales for the selected term's amount due today, the same-term renewal, Windows edition, remote-user licensing, taxes, and each required add-on. The [UltaHost price and refund guide](/posts/ultahost-vps-review/) explains what to reconcile on the quote.
 
 ## Windows license and RDP users
 
@@ -105,7 +105,7 @@ UltaHost's policy revised November 14, 2026 says a new VPS may be eligible withi
 
 - [RDP vs Windows VPS for MT5 and bots](/posts/rdp-vs-windows-vps/) compares a shared remote desktop with owning a Windows server.
 - [Best Windows VPS hosting](/posts/best-windows-vps-hosting-2026/) covers provider choice, access and licensing questions.
-- [UltaHost pricing and refund rules](/posts/ultahost-coupon-and-pricing/) helps reconcile the quote and commitment.
+- [UltaHost prices and refund rules](/posts/ultahost-vps-review/) helps reconcile the quote and commitment.
 
 For a focused Windows-only task, shortlist Basic if its documented resources fit. Step up to Business when the software needs more memory. Before paying, get the 12, 24 or 36 month amount and renewal in writing, and price your Windows license.
 

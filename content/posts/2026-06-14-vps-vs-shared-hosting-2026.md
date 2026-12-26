@@ -54,7 +54,7 @@ Hostinger states that its term price is paid upfront and labels renewal for the 
 
 At month 36, the UltaHost totals include a full 24-month renewal invoice, even though only 12 months of that term have elapsed. The upfront Hostinger invoice covers 48 months, so no second payment is counted within this horizon; its next 48-month renewal at the displayed $10.99 rate would be $527.52, making $623.04 paid across the first 96 months if that price remains at renewal. Rates can change before purchase. Hostinger's renewal information says the account displays its renewal price excluding taxes, while its terms allow renewal at then-current fees. Check the account or checkout for your own order.
 
-For another provider-level view, the [UltaHost pricing comparison](/posts/ultahost-coupon-and-pricing/) explains its two-year shared and VPS invoices, exclusions and refund terms. The [VPS cost calculator](/tools/vps-cost-calculator/) can help compare a different workload and term.
+For another provider-level view, the [UltaHost VPS review](/posts/ultahost-vps-review/) lists its VPS invoices for every billing term, exclusions and refund terms. The [VPS cost calculator](/tools/vps-cost-calculator/) can help compare a different workload and term.
 
 ## Which one should you pick?
 
