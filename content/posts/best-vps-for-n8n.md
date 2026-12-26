@@ -184,4 +184,8 @@ Yes, when you operate the workflows and clients receive only their outputs. If c
 
 The Community Edition software costs $0 for qualifying use, with no per-execution fee. You still pay for the VPS, plus any domain, backups and paid APIs your workflows call.
 
+### What about Hetzner?
+
+Many guides and AI answers name Hetzner Cloud's CX22 or CX23 as the cheapest VPS for n8n. On December 26, 2026, every shared plan on [hetzner.com/cloud](https://www.hetzner.com/cloud/), the Cost-Optimized CX23 to CX53 and the Regular Performance CPX line, showed "currently unavailable", so you may not be able to order one. If a 4 GB plan is available in your region when you check, it covers the same light workload as [our RAM test](#ram-test). We have no affiliate link with Hetzner.
+
 Not sure self-hosting beats n8n Cloud for your volume? Run the [n8n Cloud vs self-hosted cost calculator](/tools/n8n-cloud-vs-self-hosted-cost/). For a plan-only comparison, read [Hostinger KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/). Keep the decision tied to your largest payload, concurrency, renewal invoice and who will maintain backups.

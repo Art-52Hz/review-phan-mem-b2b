@@ -193,6 +193,14 @@ Comparing tools? See our [ElevenLabs vs Murf comparison](/posts/elevenlabs-vs-mu
 
 ## FAQ
 
+### How many minutes of audio do I get on Starter or Creator?
+
+ElevenLabs estimates about 30 minutes a month on Starter (30,000 credits) and about 121 minutes on Creator (121,000 credits), at roughly 1,000 credits per minute on the website. Retakes come out of the same pool, so finished audio is usually less. In [our model test](#model-test-same-script-four-models-december-21-2026), Flash v2.5 used half the credits, which doubles those minutes if its voice is good enough for you.
+
+### Starter or Creator: which should I choose?
+
+Pick Starter ($6 a month, $1 for the first month until January 12) for occasional short clips: it already includes the commercial license and Instant Voice Cloning. Pick Creator ($22 a month, $11 for the first month) if you publish a weekly YouTube video on v4, need more than about 30 minutes a month, or want a Professional Voice Clone of your own voice. Prices checked December 26, 2026.
+
 ### Do unused credits carry over?
 
 Yes, within a limit. ElevenLabs lets up to two months' worth of unused credits roll over on self-serve paid plans. If you cancel or downgrade, the unused credits are gone, so use them before the billing period ends. Source: [billing documentation](https://elevenlabs.io/docs/overview/administration/billing), checked December 23, 2026.
