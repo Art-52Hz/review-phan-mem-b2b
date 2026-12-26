@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for n8n (2026): RAM Test and Real Cost"
 date: 2026-10-30
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 slug: "best-vps-for-n8n"
 summary: "Choose a VPS for n8n by memory, upfront payment, renewal and maintenance responsibility, with Hostinger and UltaHost compared."
 draft: false
@@ -33,6 +33,8 @@ Prices and n8n docs checked December 24, 2026. The RAM figures come from [our ow
 
 ## Size memory by workload, not workflow count
 
+Short answer: in [our test](#ram-test), n8n used 387 MB at rest and peaked at 929 MB with 50 runs at once, under a 4 GB limit. What pushes memory up is the size and overlap of each run, not how many workflows you have.
+
 n8n does not publish a fixed RAM allowance per workflow. Its [memory troubleshooting guide](https://docs.n8n.io/hosting/scaling/memory-errors/), checked December 24, 2026, identifies large JSON or binary payloads, Code nodes, execution data loaded in the editor and simultaneous executions as sources of memory pressure. A small webhook workflow and a file-processing workflow do not use the same amount of memory.
 
 | What you will run | Plan to evaluate | The decision |
@@ -42,7 +44,7 @@ n8n does not publish a fixed RAM allowance per workflow. Its [memory troubleshoo
 | Main process, PostgreSQL, Redis and one or more workers on the same VPS | Hostinger KVM 4, 4 vCPU / 16 GB | Consider when load monitoring justifies the extra allocation; services still share one host |
 | You want server administration help and can accept a higher bill | UltaHost Professional, 3 cores / 4 GB | Ask support to confirm Docker and n8n coverage before ordering |
 
-Treat those as shortlists, not minimums for every instance. Start with one representative workload, check host and container memory during the largest payload and overlapping runs, then adjust concurrency or batch size before paying for a larger VPS. For a broader Docker resource checklist, see [Best Cheap VPS for Docker](/posts/best-vps-for-docker/); for app-by-app memory sizing, see [How Much VPS RAM Do You Need?](/posts/how-to-choose-vps-ram/).
+Treat those as shortlists, not minimums for every instance. Start with one representative workload, check host and container memory during the largest payload and overlapping runs, then adjust concurrency or batch size before paying for a larger VPS. Hostinger's own [n8n requirements guide](https://www.hostinger.com/tutorials/n8n-vps-requirements/) uses memory that stays above 75-80% as the sign to upgrade; our 50-run peak was 929 MB of a 4 GB limit. For a broader Docker resource checklist, see [Best Cheap VPS for Docker](/posts/best-vps-for-docker/); for app-by-app memory sizing, see [How Much VPS RAM Do You Need?](/posts/how-to-choose-vps-ram/).
 
 ## Our RAM test: n8n on a 4 GB limit (December 21, 2026) {#ram-test}
 
@@ -131,7 +133,7 @@ Most "my workflow stopped" questions on a fresh VPS come from defaults, not from
 | `GENERIC_TIMEZONE` | `America/New_York` | Schedule nodes fire at the wrong local hour. Set it to your own zone, for example `Asia/Ho_Chi_Minh` or `Europe/London`. |
 | `N8N_WEBHOOK_URL` (older name `WEBHOOK_URL`, deprecated from n8n 2.35.0) | none, built from host, protocol and port | Behind a reverse proxy the editor shows an internal address on port 5678, so the URL you paste into Stripe or a form tool never reaches n8n. Set it to `https://n8n.yourdomain.com/`. |
 | `EXECUTIONS_DATA_PRUNE`, `EXECUTIONS_DATA_MAX_AGE`, `EXECUTIONS_DATA_PRUNE_MAX_COUNT` | `true`, 336 hours (14 days), 10,000 runs | Pruning is on by default. If an old guide told you to turn it off, the database keeps growing until the disk fills. If you need longer history for debugging, raise the age instead. |
-| `NODES_EXCLUDE` | Execute Command and Local File Trigger are excluded | Imported workflows that use Execute Command fail with an unrecognized node error. Our test n8n 2.50.11 rejected it the same way. Replace the step with a Code or HTTP Request node, or set `NODES_EXCLUDE="[]"` only if you accept shell access from workflows. |
+| `NODES_EXCLUDE` | Execute Command and Local File Trigger are excluded | Imported workflows that use Execute Command fail with an unrecognized node error. A separate npm install of n8n 2.50.11 that we tested rejected it the same way. Replace the step with a Code or HTTP Request node, or set `NODES_EXCLUDE="[]"` only if you accept shell access from workflows. |
 | `N8N_ENCRYPTION_KEY` | random key created on first launch, saved in `~/.n8n` | Lose it and n8n cannot decrypt your saved credentials, so every login has to be re-created. Copy it into your `.env` backup. In queue mode every worker needs the same key. |
 
 Sources: n8n docs for [timezone](https://docs.n8n.io/hosting/configuration/environment-variables/timezone-localization/), [webhook URL behind a proxy](https://docs.n8n.io/hosting/configuration/configuration-examples/webhook-url/), [execution data](https://docs.n8n.io/hosting/scaling/execution-data/), [nodes](https://docs.n8n.io/hosting/configuration/environment-variables/nodes/) and the [encryption key](https://docs.n8n.io/hosting/configuration/configuration-examples/encryption-key/).
@@ -152,19 +154,19 @@ These short answers address recurring public questions about 2 GB VPS failures, 
 
 ### Is 2 GB RAM enough for self-hosted n8n?
 
-It can run a small setup, but leaves less room for Linux, Docker and a database. One community post describes an install killed on a 2 GB server. Start at 4 GB if the workflows matter, then size up from observed peak usage rather than workflow count.
+For n8n alone, usually: our 50-run peak was 929 MB. On a 2 GB server, Linux, Docker and any database share the remaining 1.1 GB or so, which gets tight once you add PostgreSQL or heavy Code nodes. One community post describes an install killed on a 2 GB server. Start at 4 GB if the workflows matter, then size up from observed peak usage rather than workflow count.
 
 ### Does queue mode require a paid n8n plan?
 
 The documented queue setup uses Redis, PostgreSQL and worker processes; the software can run on the same VPS. Community Edition supports queue mode. n8n's Business plan adds separately licensed scaling and collaboration features, so check the feature list before treating Business as a required cost.
 
-### Do Redis and PostgreSQL need separate servers?
+### Do I need PostgreSQL, or is SQLite enough?
 
-No. For a small deployment they can run beside n8n as containers on one VPS, with no separate software license cost. They do use the same host resources. Separate servers make sense only when you need that isolation and have included their service fees in your budget.
+n8n uses SQLite by default ([database docs](https://docs.n8n.io/deploy/host-n8n/configure-n8n/choose-n8ns-database), checked December 26, 2026), and our RAM test ran on SQLite: all 50 concurrent runs finished. Move to PostgreSQL before you turn on queue mode, because n8n does not recommend SQLite there. PostgreSQL and Redis can run beside n8n as containers on the same VPS; they share its memory, CPU and disk.
 
 ### Why can memory run out when I have only a few workflows?
 
-Workflow count misses the size and timing of each execution. Large binary or JSON data, Code nodes, editor history and concurrent runs can raise memory use. Reduce payloads or concurrency and check memory during a busy run before upgrading.
+Workflow count misses the size and timing of each execution. Large binary or JSON data, Code nodes, editor history and concurrent runs can raise memory use. Reduce payloads or concurrency and check memory during a busy run before upgrading. In our test, peak memory went from 489-576 MB at 10 runs to 852-929 MB at 50. If bursts are the problem, `N8N_CONCURRENCY_PRODUCTION_LIMIT` caps production runs; it is disabled by default, and runs over the limit wait in a queue ([n8n docs](https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/control-concurrency), checked December 26, 2026).
 
 ### Can I use Community Edition for client automations?
 
