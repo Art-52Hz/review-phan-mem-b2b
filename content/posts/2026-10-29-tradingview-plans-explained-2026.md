@@ -154,6 +154,6 @@ Yes. Data feeds are separate subscriptions you add at any time from Settings and
 
 ### Can I cancel an annual subscription and get unused months refunded?
 
-Only if you ask within 14 calendar days of paying for an annual plan. After that, cancelling stops the next renewal and the plan stays active until the end of the paid term. Monthly plans are not refunded. Source: [TradingView's refund policy on the pricing page](https://www.tradingview.com/pricing/?aff_id=1173587), checked December 24, 2026.
+Only if you ask within 14 calendar days of paying. TradingView's [Terms of Use](https://www.tradingview.com/policies/), checked December 26, 2026, allow this for annual and monthly plans, once per account. The [pricing page](https://www.tradingview.com/pricing/?aff_id=1173587) FAQ, checked December 24, says monthly plans are not refunded, so ask support before relying on a monthly refund. After 14 days, cancelling only stops the next renewal; the plan stays active until the end of the paid term.
 
 **[Start with the TradingView plan that fits your chart and alert workload](https://www.tradingview.com/?aff_id=1173587)**
