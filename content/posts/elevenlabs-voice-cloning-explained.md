@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Voice Cloning (2026): Which Plan You Need, Limits and Consent Rules"
 date: 2026-11-09T09:00:00+07:00
-lastmod: 2026-12-18
+lastmod: 2026-12-26
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-voice-cloning-explained"
@@ -15,13 +15,13 @@ cover:
   relative: false
 ---
 
-For your own short narration, choose Starter and Instant Voice Cloning; choose Creator only when you need a Professional Voice Clone or its larger credit pool. As of Dec 17, 2026, Creator is $220 per year on annual billing, or $11 for the first month and then $22 on monthly billing.
+For your own short narration, choose Starter and Instant Voice Cloning; choose Creator only when you need a Professional Voice Clone or its larger credit pool. As of Dec 26, 2026, Creator is $220 per year on annual billing, or $11 for the first month and then $22 on monthly billing.
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission from qualifying purchases. [Read our disclosure](/affiliate-disclosure/).
 
 [See ElevenLabs plans for voice cloning](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
-Prices below are USD before taxes. Based on official pricing checked Dec 18, 2026 and voice documentation checked Nov 27, 2026.
+Prices below are USD before taxes. Based on official pricing checked Dec 26, 2026 and voice documentation checked Dec 23-26, 2026.
 
 ## Which cloning plan do you need?
 
@@ -31,9 +31,9 @@ Prices below are USD before taxes. Based on official pricing checked Dec 18, 202
 | Starter | $6 monthly after any first-month offer; 30,000 shared credits monthly | Instant Voice Cloning | No Professional Voice Clone slot |
 | Creator | $22 monthly after any first-month offer; 121,000 shared credits monthly | Instant and Professional Voice Cloning | One Professional Voice Clone slot |
 
-The plan and credit figures come from the [official pricing page](https://elevenlabs.io/pricing), checked Dec 18, 2026. A clone does not have a separate mandatory license charge: paid plans list a commercial license, and Creator includes Professional Voice Cloning. No required voice-cloning add-on is listed. Taxes and optional extra usage are not included.
+The plan and credit figures come from the [official pricing page](https://elevenlabs.io/pricing), checked Dec 26, 2026. A clone does not have a separate mandatory license charge: paid plans list a commercial license, and Creator includes Professional Voice Cloning. No required voice-cloning add-on is listed. Taxes and optional extra usage are not included.
 
-Starter is enough for Instant cloning. Creator adds Professional cloning, not a requirement for every personal voice clone. A Creator account includes one Professional Voice Clone slot; buying more credits does not add a second slot. Sources: [official plan comparison](https://elevenlabs.io/pricing) and [Professional Voice Clone slot limits](https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/how-many-professional-voice-clones-pv-cs-can-i-have), checked Nov 27, 2026.
+Starter is enough for Instant cloning. Creator adds Professional cloning, not a requirement for every personal voice clone. A Creator account includes one Professional Voice Clone slot; for more you move up to Scale or earn extra slots through Voice Library review. Sources: [official plan comparison](https://elevenlabs.io/pricing) and [Professional Voice Clone slot limits](https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/how-many-professional-voice-clones-pv-cs-can-i-have), checked Dec 23, 2026.
 
 ## What will the subscription really cost?
 
@@ -46,7 +46,7 @@ The pricing page currently shows a first-month offer of $1 for Starter and $11 f
 | Creator monthly: $11 first month, then $22 | $253 | $517 | $781 | $0 additional; paid-plan commercial license included |
 | Creator annual: $220 per year | $220 | $440 | $660 | $0 additional; paid-plan commercial license included |
 
-**Calculation:** monthly totals use the first-month offer plus the regular monthly rate for each remaining month. Annual totals use the annual amount charged at the start of each year, including the listed Creator renewal price. Starter annual is $60 per year on the current pricing page. No mandatory add-on or separate commercial license fee is listed for either paid plan. Confirm the amount and renewal date at checkout. Source: [official monthly and annual prices](https://elevenlabs.io/pricing), checked Dec 17, 2026.
+**Calculation:** monthly totals use the first-month offer plus the regular monthly rate for each remaining month. Annual totals use the annual amount charged at the start of each year, including the listed Creator renewal price. No mandatory add-on or separate commercial license fee is listed for either paid plan. Confirm the amount and renewal date at checkout. Source: [official monthly and annual prices](https://elevenlabs.io/pricing), checked Dec 26, 2026.
 
 If you need Professional cloning, Creator on annual billing ($220) costs $33 less over the first 12 months than paying monthly ($11 + 11 x $22 = $253), but it commits you to an annual term. The second year is also $220 at today's price.
 
@@ -54,9 +54,9 @@ If you need Professional cloning, Creator on annual billing ($220) costs $33 les
 
 ## Instant and Professional have different input limits
 
-Instant Voice Cloning uses a short reference recording and is available on Starter. ElevenLabs recommends about 1 to 2 minutes of clean audio and says more than 3 minutes can add little or harm the result. Record one speaker in a consistent tone without room echo, music or background noise. Source: [Instant Voice Cloning recording guidance](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/instant-voice-cloning), checked Nov 27, 2026.
+Instant Voice Cloning uses a short reference recording and is available on Starter. ElevenLabs recommends about 1 to 2 minutes of clean audio and says more than 3 minutes can add little or harm the result. Record one speaker in a consistent tone without room echo, music or background noise. Source: [Instant Voice Cloning recording guidance](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/instant-voice-cloning), checked Dec 26, 2026.
 
-Professional Voice Cloning trains a dedicated model and requires Creator or above. The current upload guidance recommends 30 to 180 minutes of good audio. Creator supplies one PVC slot, and the voice owner must pass verification. Training time varies; ElevenLabs gives a typical fine-tuning estimate of 3 to 6 hours, which is not a delivery guarantee. Sources: [Professional Voice Cloning overview](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning), [file and recording requirements](https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/what-files-do-you-accept-for-voice-cloning), checked Nov 27, 2026.
+Professional Voice Cloning trains a dedicated model and requires Creator or above. The current upload guidance recommends 30 to 180 minutes of good audio. Creator supplies one PVC slot, and the voice owner must pass verification. Training time varies; ElevenLabs gives a typical fine-tuning estimate of 3 to 6 hours, which is not a delivery guarantee. Sources: [Professional Voice Cloning overview](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning), [file and recording requirements](https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/what-files-do-you-accept-for-voice-cloning), checked Dec 25, 2026.
 
 Credits are shared across ElevenLabs products. A monthly credit allowance is not a fixed number of finished minutes: the selected model and text length determine usage, and retries draw from the pool too. If Professional cloning is the only reason to upgrade, Creator is the entry plan with that feature; Pro is not required.
 
@@ -72,37 +72,29 @@ For a YouTube publishing workflow, see our [ElevenLabs voiceover and licensing g
 
 ## Consent, verification and commercial use
 
-Instant Voice Cloning requires you to confirm that you have the right and consent to clone the voice. Professional Voice Cloning is stricter: ElevenLabs says you can create a PVC only of your own voice, even if someone else consents. The speaker can verify their own clone and share it privately with you. Sources: [Instant cloning consent step](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/instant-voice-cloning) and [Professional clone ownership rule](https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/can-i-create-a-professional-voice-clone-of-someone-elses-voice), checked Nov 27, 2026.
+Instant Voice Cloning requires you to confirm that you have the right and consent to clone the voice. Professional Voice Cloning is stricter: ElevenLabs says you can create a PVC only of your own voice, even if someone else consents. The speaker can verify their own clone and share it privately with you. Sources: [Instant cloning consent step](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/instant-voice-cloning) and [Professional clone ownership rule](https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/can-i-create-a-professional-voice-clone-of-someone-elses-voice), checked Dec 26, 2026.
 
-Paid plans include a commercial license for eligible output, provided you hold the necessary rights and follow the service terms. Free-plan output cannot be used commercially, and a later subscription does not license an earlier Free generation. Beta services are excluded from commercial use. Keep the speaker's authorization, permitted project scope and final deliverables together. Source: [official publishing and commercial-use policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked Nov 27, 2026.
+Paid plans include a commercial license for eligible output, provided you hold the necessary rights and follow the service terms. Free-plan output cannot be used commercially, and a later subscription does not license an earlier Free generation. Beta services are excluded from commercial use. Keep the speaker's authorization, permitted project scope and final deliverables together. Source: [official publishing and commercial-use policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked Dec 26, 2026.
 
-If you downgrade below Creator, the Professional clone remains in the account but cannot be used until you return to Creator or above. Output already created under a paid plan may remain commercially usable under the policy, but future changes require access to the clone again. Source: [official downgrade guidance](https://elevenlabs.io/docs/overview/administration/account), checked Nov 27, 2026.
+If you downgrade below Creator, the Professional clone remains in the account but cannot be used until you return to Creator or above. Output created during a paid plan stays commercially usable under the policy, but new takes need the clone unlocked again. Source: [official downgrade guidance](https://elevenlabs.io/docs/overview/administration/account), checked Dec 25, 2026.
 
 ## FAQ
 
 ### Is voice cloning free on ElevenLabs?
 
-No. Free includes 10,000 monthly credits for evaluation but no voice cloning entitlement or commercial license. Starter adds Instant Voice Cloning; Creator adds Professional Voice Cloning. Source: [official pricing page](https://elevenlabs.io/pricing), checked Nov 27, 2026.
+No. Free includes 10,000 monthly credits for evaluation but no voice cloning entitlement or commercial license. Starter adds Instant Voice Cloning; Creator adds Professional Voice Cloning. Source: [official pricing page](https://elevenlabs.io/pricing), checked Dec 26, 2026.
 
 ### Can I create a Professional clone of a client if they sign a consent form?
 
-No. ElevenLabs permits a Professional clone only of your own voice, even with another person's consent. The client must make and verify the PVC in their own account, then share it with you. Source: [official PVC ownership rule](https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/can-i-create-a-professional-voice-clone-of-someone-elses-voice), checked Nov 27, 2026.
-
-### How much audio should I prepare for Instant cloning?
-
-Aim for 1 to 2 minutes of clear, consistent speech. The current guide says more than 3 minutes may add little or reduce quality. Source: [Instant Voice Cloning guide](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/instant-voice-cloning), checked Nov 27, 2026.
-
-### How many Professional clones come with Creator?
-
-One PVC slot. The documented base limit is one each for Creator and Pro; Scale and Business have more. Source: [official PVC slot limits](https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/how-many-professional-voice-clones-pv-cs-can-i-have), checked Nov 27, 2026.
+No. ElevenLabs permits a Professional clone only of your own voice, even with another person's consent. The client must make and verify the PVC in their own account, then share it with you. Source: [official PVC ownership rule](https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/can-i-create-a-professional-voice-clone-of-someone-elses-voice), checked Dec 26, 2026.
 
 ### If I cancel, can I still use my clone?
 
-The clone is not deleted, but it is locked when the account drops below the plan required for that clone. A recent user question on [Reddit about clone access after cancellation](https://www.reddit.com/r/ElevenLabs/comments/1wh27p9/can_i_keep_using_my_cloned_voice_after_the/) reflects this common concern. Download and check all deliverables before your plan changes; source: [official downgrade guidance](https://elevenlabs.io/docs/overview/administration/account), checked Nov 27, 2026.
+The clone is not deleted, but it is locked when the account drops below the plan required for that clone. Download and check all deliverables before your plan changes; source: [official downgrade guidance](https://elevenlabs.io/docs/overview/administration/account), checked Dec 25, 2026.
 
 ### Can I use Free audio commercially after upgrading?
 
-No. The commercial license applies to eligible content generated during a paid subscription. Upgrading later does not make earlier Free output commercial. Source: [official publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked Nov 27, 2026.
+No. The commercial license applies to eligible content generated during a paid subscription. Upgrading later does not make earlier Free output commercial. Source: [official publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked Dec 26, 2026.
 
 Choose Starter for a first Instant clone, and Creator only when a dedicated Professional model or its credit allowance supports recurring work. Price the renewal before subscribing, and make sure the speaker completes the right verification and sharing steps.
 

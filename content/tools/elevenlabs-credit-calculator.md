@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Credit Calculator + Pronunciation Check (2026)"
 date: 2026-12-17
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 description: "Paste a script to see its ElevenLabs credits, the cheapest plan, and which names, numbers and abbreviations are likely to be misread before you render. Free, no signup."
 keywords: ["elevenlabs credit calculator", "elevenlabs pronunciation", "text to speech mispronounced names", "elevenlabs cost calculator", "elevenlabs credits per character", "ai voiceover cost calculator"]
 ---
@@ -47,7 +47,7 @@ Only know the word count? Multiply it by about 5.7. Our 34-word test script was 
 
 ## How the credits are counted
 
-The help center says every character you turn into speech on the website uses 1 credit, spaces and punctuation included ([ElevenLabs help center](https://elevenlabs.io/docs/help-center/account/general/have-characters-changed), checked December 21, 2026). We tested that on December 21, 2026 with one 1,011-character script on a Free account:
+The help center says every character you turn into speech on the website uses 1 credit, spaces and punctuation included ([ElevenLabs help center](https://elevenlabs.io/docs/help-center/account/general/how-is-character-length-calculated), checked December 26, 2026). We tested that on December 21, 2026 with one 1,011-character script on a Free account:
 
 | Model | Credits charged | Credits per character |
 |---|---:|---:|
@@ -60,13 +60,13 @@ Flash was charged 506 credits in two separate runs. The help center page does no
 
 ![ElevenLabs editor after the Flash v2.5 run: 1,011 characters, 1:17 of audio](/images/elevenlabs-flash-credit-test-2026-12-21.webp)
 
-The minutes shown use 750 characters a minute, the pace of our 6-minute script on Eleven v4 (December 22, 2026). Across our tests the pace ran from 740 to 891 characters a minute, so 750 sits near the slow end and you may get a little more audio. ElevenLabs' own rule of thumb is about 1,000 credits a minute; extra-minute prices below follow that rule. The voice matters: on v4 the same script ran 1:10 with one voice and 1:22 with another ([full test](/posts/elevenlabs-pricing-plans-explained/#model-test-same-script-four-models-december-21-2026)). The API is billed differently: $0.08 per 1,000 characters for Eleven v4, v3 and Multilingual v2, and $0.04 for Flash and Turbo ([API pricing](https://elevenlabs.io/pricing/api), checked December 19, 2026). This calculator follows the website. Other products draw on the same credits at their own rates: Speech to Text 330 per minute, Music about 900 per minute, Sound Effects 200 per generation, Voice Changer and Voice Isolator 1,000 per minute, and dubbing 2,000 to 13,500 per minute ([pricing page FAQ](https://elevenlabs.io/pricing), checked December 25, 2026). They are not counted here.
+The minutes shown use 750 characters a minute, the pace of our 6-minute script on Eleven v4 (December 22, 2026). Across our tests the pace ran from 740 to 891 characters a minute, so 750 sits near the slow end and you may get a little more audio. ElevenLabs' own rule of thumb is about 1,000 credits a minute; extra-minute prices below follow that rule. The voice matters: on v4 the same script ran 1:10 with one voice and 1:22 with another ([full test](/posts/elevenlabs-pricing-plans-explained/#model-test-same-script-four-models-december-21-2026)). The API is billed differently: $0.08 per 1,000 characters for Eleven v4, v3 and Multilingual v2, and $0.04 for Flash and Turbo ([API pricing](https://elevenlabs.io/pricing/api), checked December 26, 2026). This calculator follows the website. Other products draw on the same credits at their own rates: Speech to Text 330 per minute, Music about 900 per minute, Sound Effects 200 per generation, Voice Changer and Voice Isolator 1,000 per minute, and dubbing 2,000 to 13,500 per minute ([pricing page FAQ](https://elevenlabs.io/pricing), checked December 25, 2026). They are not counted here.
 
 One catch: some shared voices in the Voice Library have a custom rate that multiplies the credits each character uses. Check the voice's rate before you trust these numbers.
 
 ## Why retakes are in the form
 
-Regenerating a line usually costs credits again, with one exception. On the website you get two free regenerations if the text, voice and model stay the same, the first take is less than two hours old and you haven't refreshed or left the page. The API has none ([ElevenLabs help center](https://elevenlabs.io/docs/help-center/account/general/do-i-use-quota-on-every-generation), checked December 19, 2026). Once you edit the text, every new take is charged.
+Regenerating a line usually costs credits again, with one exception. On the website you get two free regenerations if the text, voice and model stay the same, the first take is less than two hours old and you haven't refreshed or left the page. The API has none, and neither does Eleven v3, where every Generate click is charged ([ElevenLabs help center](https://elevenlabs.io/docs/help-center/account/general/do-i-use-quota-on-every-generation), checked December 25, 2026). Once you edit the text, every new take is charged.
 
 The form starts at 25% extra, which is our planning guess and not an ElevenLabs figure. To get your own number, voice one real script, note the credits used and divide by its character count.
 
@@ -84,4 +84,4 @@ Not sure ElevenLabs is the right tool? Read [ElevenLabs vs Murf](/posts/elevenla
 
 ## How we checked
 
-Plan prices and included credits come from the [ElevenLabs pricing page](https://elevenlabs.io/pricing), checked again December 23, 2026 (no change since December 17). Extra-minute rates were last read there on December 19, 2026. Top-up rules come from the [Pay As You Go docs](https://elevenlabs.io/docs/overview/administration/pay-as-you-go), checked December 19, 2026.
+Plan prices and included credits come from the [ElevenLabs pricing page](https://elevenlabs.io/pricing), checked again December 26, 2026, extra-minute rates included. Top-up rules come from the [Pay As You Go docs](https://elevenlabs.io/docs/overview/administration/pay-as-you-go), checked December 26, 2026.

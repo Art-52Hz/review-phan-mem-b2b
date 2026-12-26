@@ -1,7 +1,7 @@
 ---
 title: "UltaHost vs Hostinger VPS (2026): Real Cost After Renewal"
 date: 2026-06-03
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 slug: "ultahost-vs-hostinger-vps-2026"
 aliases: ["/posts/best-vps-for-freelancers-2026/"]
 draft: false
@@ -64,7 +64,7 @@ This table assumes you buy the 24-month term and renew it once at the listed rat
 
 Hostinger's first term is a discount, and KVM 1 costs almost twice as much per month when it renews. That still leaves it $318.25 cheaper than UltaHost's 4 GB plan over four years.
 
-Two costs are easy to miss at UltaHost. Some server locations add a monthly fee, shown next to each location when you order. The "from $4.59" headline is for a 3-year term, and the plan cards don't show that total until you switch the term.
+Two costs are easy to miss at UltaHost. Some server locations add a monthly fee, shown next to each location when you order. The "from $4.59" price is for a 3-year term ($165.29 upfront for Basic, checked December 26, 2026); the 2-year prices above only show after you switch the term.
 
 To test your own term and plan, use the [VPS cost calculator](/tools/vps-cost-calculator/).
 
@@ -96,7 +96,7 @@ Sources: [Hostinger refund policy](https://www.hostinger.com/legal/refund-policy
 
 ## Backups
 
-Hostinger includes weekly backups, and you can restore one from the dashboard. Its [backup instructions](https://www.hostinger.com/support/1583232-how-to-back-up-or-restore-a-vps-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO) show how. UltaHost's VPS page, checked December 22, 2026, lists free weekly backups and instant manual snapshots. Ask how many weekly copies are kept and whether a restore costs extra.
+Hostinger includes weekly backups, and you can restore one from the dashboard. Its [backup instructions](https://www.hostinger.com/support/1583232-how-to-back-up-or-restore-a-vps-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO) show how. UltaHost's VPS page, checked December 26, 2026, lists free weekly backups, keeps up to 5 restore points and adds manual snapshots. Ask whether a restore costs extra.
 
 ## Read next
 

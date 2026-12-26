@@ -22,7 +22,7 @@ ElevenLabs costs **$0 (Free), $6 (Starter), $22 (Creator) or $99 (Pro) a month**
 
 **[Start Starter: ~~$6~~ $1 for the first month](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")** (offer ends January 12, then $6 a month; checked December 26, 2026).
 
-Prices and plan details below come from ElevenLabs' [official pricing page](https://elevenlabs.io/pricing), its [billing documentation](https://elevenlabs.io/docs/overview/administration/billing) and its [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked December 23, 2026; prices and credits checked December 26, 2026; seats and overage table checked December 24, 2026; refund policy December 11, 2026. Prices are USD and exclude taxes.
+Prices and plan details below come from ElevenLabs' [official pricing page](https://elevenlabs.io/pricing), its [billing documentation](https://elevenlabs.io/docs/overview/administration/billing) and its [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked December 23, 2026; prices and credits checked December 26, 2026; seats and overage table checked December 24, 2026; refund policy December 26, 2026. Prices are USD and exclude taxes.
 
 ## Which ElevenLabs plan should I pick?
 
@@ -38,7 +38,7 @@ Only testing voices: Free (10,000 credits, about 10 minutes, no commercial use).
 
 **[Start Starter for $1 (first month)](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**. Need more than about 110 minutes a month or a Professional Voice Clone? Pick Creator on the same page: $11 the first month, then $22.
 
-*Cancel any time; the plan runs to the end of the billing cycle. Refunds: within 14 days of payment and only if no credits were used in that period ([refund policy](https://elevenlabs.io/docs/help-center/account/cancellation-refunds/what-is-your-refund-policy), checked December 11, 2026).*
+*Cancel any time; the plan runs to the end of the billing cycle. Refunds: within 14 days of payment and only if no credits were used in that period ([refund policy](https://elevenlabs.io/docs/help-center/account/cancellation-refunds/what-is-your-refund-policy), checked December 26, 2026).*
 
 Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/elevenlabs-credit-calculator/) to see the credits and the cheapest plan for your volume.
 
@@ -51,7 +51,7 @@ Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/ele
 | Creator | $22 | $11 first month | 121,000 | Professional Voice Cloning and additional credits |
 | Pro | $99 | None shown | 600,000 | 192 kbps audio and 44.1 kHz PCM via API |
 
-On December 24, 2026 the pricing page shows Starter at $1 for the first month until January 12 (it said December 29 when we checked on December 16), then $6 per month. The page says first-month offers can be used once. Creator shows $11 for month one, then $22. Treat those as checkout-dependent introductory prices, not reliable long-term budgets. The total cost table uses standard recurring prices and excludes tax.
+On December 24, 2026 the pricing page shows Starter at $1 for the first month until January 12, then $6 per month. The page says first-month offers can be used once. Creator shows $11 for month one, then $22. Treat those as checkout-dependent introductory prices, not reliable long-term budgets. The total cost table uses standard recurring prices and excludes tax.
 
 ### What one included minute costs
 
@@ -143,7 +143,7 @@ The same page shows the line that decides most freelance purchases: under **Free
 
 The plan comparison on the [official pricing page](https://elevenlabs.io/pricing), checked December 24, 2026, converts each plan's credits into approximate Text to Speech minutes in the web app and lists a price for extra minutes.
 
-Every self-serve plan, Free and Starter included, can buy Pay As You Go top-ups. The minimum is $5, and your plan's included credits are used first ([Pay As You Go docs](https://elevenlabs.io/docs/overview/administration/pay-as-you-go), checked December 16, 2026). The price per credit differs between the app and the API.
+Every self-serve plan, Free and Starter included, can buy Pay As You Go top-ups. The minimum is $5, and your plan's included credits are used first ([Pay As You Go docs](https://elevenlabs.io/docs/overview/administration/pay-as-you-go), checked December 26, 2026). The price per credit differs between the app and the API.
 
 | Plan | Monthly price | Approx. TTS minutes included (UI) | Approx. extra minute |
 |---|---:|---:|---:|
@@ -207,7 +207,7 @@ Yes, within a limit. ElevenLabs lets up to two months' worth of unused credits r
 
 ### When do my credits reset?
 
-Credits reset on your own monthly cycle, not on the 1st of the calendar month. ElevenLabs says the cycle renews on the same day each month at around the time you signed up, and a paid plan's credits reset once that month's payment goes through. On a Free account the main Subscription page only shows credits used, so the date is easy to miss: open Subscription, click the small **Billing** button next to "You're currently on Free plan", and the popup shows a "Credits reset date" line (we checked this on our own Free account on December 11, 2026). Source: [When do my credits reset?](https://elevenlabs.io/docs/help-center/account/general/when-do-my-credits-reset), checked December 11, 2026. Source for plan resets: [ElevenLabs billing documentation](https://elevenlabs.io/docs/overview/administration/billing), checked November 15, 2026; see also this [user question about Free-plan refresh timing](https://www.reddit.com/r/ElevenLabs/comments/1u91ukd/when_do-credits-refresh-under-free-plan/), posted in 2026.
+Credits reset on your own monthly cycle, not on the 1st of the calendar month. ElevenLabs says the cycle renews on the same day each month at around the time you signed up, and a paid plan's credits reset once that month's payment goes through. On a Free account the main Subscription page only shows credits used, so the date is easy to miss: open Subscription, click the small **Billing** button next to "You're currently on Free plan", and the popup shows a "Credits reset date" line (we checked this on our own Free account on December 11, 2026). Source: [When do my credits reset?](https://elevenlabs.io/docs/help-center/account/general/when-do-my-credits-reset), checked December 26, 2026. Source for plan resets: [ElevenLabs billing documentation](https://elevenlabs.io/docs/overview/administration/billing), checked December 25, 2026; see also this [user question about Free-plan refresh timing](https://www.reddit.com/r/ElevenLabs/comments/1u91ukd/when_do-credits-refresh-under-free-plan/), posted in 2026.
 
 ### How many credits does one minute of speech use?
 
@@ -231,7 +231,7 @@ No. The official pricing card shows $11 for the first month, then $22 per month.
 
 ### Can I get a refund if ElevenLabs doesn't work for me?
 
-Only if you ask within 14 days of the payment and have not used any credits in that billing period ([ElevenLabs refund policy](https://elevenlabs.io/docs/help-center/account/cancellation-refunds/what-is-your-refund-policy), checked December 11, 2026). Test your script on the Free plan before you pay.
+Only if you ask within 14 days of the payment and have not used any credits in that billing period ([ElevenLabs refund policy](https://elevenlabs.io/docs/help-center/account/cancellation-refunds/what-is-your-refund-policy), checked December 26, 2026). Test your script on the Free plan before you pay.
 
 ### What do I pay after the $1 first month?
 
