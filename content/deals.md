@@ -1,7 +1,7 @@
 ---
 title: "Current Deals and Prices for Freelancers: VPS, AI Voice and SEO Tools"
 date: 2026-11-23
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 url: "/deals/"
 description: "Sale status, real prices and renewal rates for Hostinger, UltaHost, ElevenLabs, TradingView, Murf, Mangools and Systeme.io, with the date we checked."
 summary: "Current sale status for the VPS, AI voice, trading and SEO tools we cover, with the price you pay now and what it renews at."
@@ -18,13 +18,13 @@ Every deal below comes from the provider's own pricing page, with the date we la
 ## VPS hosting
 
 {{< deals >}}
-{{% deal name="Hostinger VPS" status="waiting" offer="KVM 1 $6.49/mo · KVM 2 $8.99/mo (24-month term)" checked="Dec 18, 2026" guide="/posts/hostinger-black-friday-vps-2026/" %}}
+{{% deal name="Hostinger VPS" status="waiting" offer="KVM 1 $6.49/mo · KVM 2 $8.99/mo (24-month term)" checked="Dec 26, 2026" guide="/posts/hostinger-black-friday-vps-2026/" %}}
 KVM 1 is $155.76 upfront for 24 months and renews at $11.99/mo. KVM 2 (2 vCPU, 8 GB RAM) is $215.76 upfront and renews at $14.99/mo.
 
 **[See Hostinger VPS prices](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
 {{% /deal %}}
-{{% deal name="UltaHost VPS" status="ended" offer="Sale ended Dec 5 · VPS Basic now $5.52/mo on 2 years ($132.49), from $4.59/mo on 3 years" checked="Dec 18, 2026" guide="/posts/ultahost-vps-review/" %}}
-The Black Friday 3-year price was $132.19 for Basic. Today the 2-year plan is $132.49 and renews at the same $5.52/mo. Managed VPS; check the refund rules for long terms before you pay.
+{{% deal name="UltaHost VPS" status="ended" offer="Sale ended Dec 5 · VPS Basic from $4.59/mo on 3 years ($165.29)" checked="Dec 26, 2026" guide="/posts/ultahost-vps-review/" %}}
+The 3-year term is $165.29 upfront and renews at the same $4.59/mo; the 2-year term is $132.49 ($5.52/mo). Managed VPS; read the refund rules before you prepay 2 or 3 years.
 
 **[See current UltaHost VPS prices](https://ultahost.com/#art52hz)**
 {{% /deal %}}
@@ -33,12 +33,12 @@ The Black Friday 3-year price was $132.19 for Basic. Today the 2-year plan is $1
 ## AI voice
 
 {{< deals >}}
-{{% deal name="ElevenLabs" status="live" offer="Starter $1 for the first month, until Jan 12" checked="Dec 24, 2026" guide="/posts/elevenlabs-pricing-plans-explained/" %}}
-The Black Friday annual sale ended Dec 1. The pricing page now shows Starter at $1 for month one until January 12, then $6 per month (30,000 credits, commercial license, Instant Voice Cloning). Creator shows $11 for month one, then $22. Twelve Starter months come to $67 instead of $72.
+{{% deal name="ElevenLabs" status="live" offer="Starter $1 for the first month, until Jan 12" checked="Dec 26, 2026" guide="/posts/elevenlabs-pricing-plans-explained/" %}}
+Starter is $1 for month one until January 12, then $6 per month (30,000 credits, commercial license, Instant Voice Cloning). Creator is $11 for month one, then $22. Twelve months of Starter billed monthly come to $67; billed yearly it is $60, so pay yearly only if you know you need the full year.
 
 **[Get ElevenLabs Starter for $1](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
 {{% /deal %}}
-{{% deal name="Murf AI" status="waiting" offer="No sale shown · Creator $29 month to month or $19/mo billed yearly" checked="Dec 17, 2026" guide="/posts/murf-ai-pricing-explained/" %}}
+{{% deal name="Murf AI" status="waiting" offer="No sale shown · Creator $29 month to month or $19/mo billed yearly" checked="Dec 26, 2026" guide="/posts/murf-ai-pricing-explained/" %}}
 No sale banner on the official Studio pricing page. Creator is $228 billed yearly (24 hours of voice a year, commercial rights); Business is $792 a year.
 
 **[See Murf plans](https://get.murf.ai/hebxeow3cn2z)**
@@ -49,7 +49,7 @@ No sale banner on the official Studio pricing page. Creator is $228 billed yearl
 
 {{< deals >}}
 {{% deal name="TradingView" status="live" offer="2-year plans 30% to 70% off, until Jan 1, 2027" checked="Dec 25, 2026" guide="/posts/tradingview-plans-explained-2026/" %}}
-One payment for 2 years: Essential $251.75, Plus $503.16, Premium $676.24, Ultimate $1,727.57. After that it renews at the regular annual price. Premium for 2 years costs less than one year at its usual annual price ($719.40). We saw the offer signed in to a free account, so check the price shown in yours.
+One payment for 2 years: Essential $251.75, Plus $503.16, Premium $676.24, Ultimate $1,727.57. After that it renews at the regular annual price. Premium for 2 years costs less than one year at its usual annual price ($719.40). You only see these prices after you sign in to a free TradingView account; signed out, we saw monthly and yearly prices only.
 
 **[See TradingView plans](https://www.tradingview.com/?aff_id=1173587)**
 {{% /deal %}}
@@ -58,7 +58,7 @@ No Black Friday banner on the pricing page. US annual prices: Basic $452.40, Pre
 
 **[See Mangools plans](https://mangools.com/kwfinder#a5d5c1d50feebf852f6d6f462)**
 {{% /deal %}}
-{{% deal name="Systeme.io" status="waiting" offer="No sale shown · Free plan · Startup $17/mo" checked="Dec 17, 2026" guide="/posts/systeme-io-pricing-explained/" %}}
+{{% deal name="Systeme.io" status="waiting" offer="No sale shown · Free plan · Startup $17/mo" checked="Dec 26, 2026" guide="/posts/systeme-io-pricing-explained/" %}}
 The free plan covers 3 funnels and 2,000 contacts. Startup ($17/mo) raises that to 10 funnels and 5,000 contacts.
 
 **[See Systeme.io plans](https://systeme.io/?sa=sa0240953427819ac8307d665a325f6afb57632d70)**

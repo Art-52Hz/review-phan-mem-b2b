@@ -1,7 +1,7 @@
 ---
 title: "TradingView Free vs Essential vs Plus: Price & Real-Time Data"
 date: 2026-10-29
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 slug: "tradingview-plans-explained-2026"
 summary: "What each TradingView plan costs per month and per year, which limits change between tiers, and the cheapest plan that covers webhook alerts, multi-condition alerts and backtesting."
 draft: false
@@ -22,11 +22,11 @@ cover:
 
 *Affiliate disclosure: some links are affiliate links. We may earn a commission if you subscribe through them, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Usual annual prices were checked December 24, 2026 on [TradingView's official pricing page](https://www.tradingview.com/pricing/?aff_id=1173587); plan limits and the 2-year offer were checked December 25. Tax, account-specific offers and separate exchange data can change checkout totals.
+Usual annual prices were checked December 24, 2026 on [TradingView's official pricing page](https://www.tradingview.com/pricing/?aff_id=1173587); plan limits and the 2-year offer were checked December 25; the 2-year prices were still the same on December 26. Tax, account-specific offers and separate exchange data can change checkout totals.
 
 ## 2-year offer until January 1, 2027: up to 70% off
 
-When we opened the [pricing page](https://www.tradingview.com/pricing/?aff_id=1173587) in our free account on December 25, 2026, it offered two billing choices: monthly, or a discounted 2-year plan. The page says the offer is valid until January 1, 2027.
+When we opened the [pricing page](https://www.tradingview.com/pricing/?aff_id=1173587) in our free account on December 25, 2026, it offered two billing choices: monthly, or a discounted 2-year plan. The page says the offer is valid until January 1, 2027. You only see the 2-year price after you sign in to a free TradingView account; signed out, we saw monthly and yearly prices only.
 
 | Plan | 2-year offer, one payment | Works out to | 2 years at the usual annual price |
 |---|---:|---:|---:|
@@ -38,7 +38,7 @@ When we opened the [pricing page](https://www.tradingview.com/pricing/?aff_id=11
 - **Premium is the standout.** Two years cost $676.24, less than one year at the usual annual price ($719.40), and $173.08 more than two years of Plus.
 - **The discount covers the first 2 years only.** After that, the page says the plan renews at the regular annual price. Set a reminder before the renewal date.
 - **Skip it if you are new to TradingView.** Basic is free, and $251.75 upfront is only a saving if you keep using the plan for two years.
-- **Your price may differ.** We saw this signed in and have not confirmed that every visitor gets it. Check the total, tax and refund terms at checkout.
+- **Your price may differ.** We saw this signed in to a free account; signed out, we saw no 2-year option. Check the total, tax and refund terms at checkout.
 
 **[Check the 2-year price in your account](https://www.tradingview.com/?aff_id=1173587)**
 

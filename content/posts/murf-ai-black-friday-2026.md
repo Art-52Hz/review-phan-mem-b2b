@@ -2,10 +2,10 @@
 robotsNoIndex: true
 title: "Murf AI Black Friday 2026: Is There a Discount and Which Plan to Buy"
 date: 2026-11-06
-lastmod: 2026-11-26
+lastmod: 2026-12-26
 slug: "murf-ai-black-friday-2026"
-description: "Murf AI Black Friday 2026 sale status, regular annual prices and Creator vs Business buying advice. Check the discount before committing to a year."
-summary: "No confirmed 2026 Black Friday offer yet. Compare the regular annual baseline, choose a suitable plan and know what to check before paying."
+description: "Murf AI showed no Black Friday 2026 price. Current prices: Creator $29 a month or $228 a year, Business $99 or $792. Which plan to buy."
+summary: "We saw no 2026 Black Friday offer. Compare the regular annual baseline, choose a suitable plan and know what to check before paying."
 draft: false
 keywords: ["murf ai black friday 2026", "murf black friday discount", "murf coupon code", "murf creator vs business"]
 categories: ["AI Tools", "Audio"]
@@ -17,9 +17,9 @@ cover:
   relative: false
 ---
 
-**Murf's Black Friday 2026 sale is not live on the official pricing page checked November 26, 2026.** Creator remains $29 month to month or $228 billed yearly; Business is $99 month to month or $792 yearly. Choose Creator for recurring solo narration, Business only for a confirmed business-license or feature need, and wait if you are still auditioning a voice.
+**Murf showed no Black Friday 2026 price on its official pricing page when we checked on November 26 and again on December 26, 2026.** Creator remains $29 month to month or $228 billed yearly; Business is $99 month to month or $792 yearly. Choose Creator for recurring solo narration, Business only for a confirmed business-license or feature need, and wait if you are still auditioning a voice.
 
-{{< picks title="Which one should you pick?" checked="Nov 26, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 26, 2026" >}}
 {{% pick label="Choose Creator if" name="Murf Creator" price="$228/year or $29/month" renew="$228/year at today's listed annual price" note="Commercial rights included; tax may apply" %}}
 For confirmed solo narration that needs downloads, Creator is the lower-cost paid Studio plan. **[Compare Murf plans](https://get.murf.ai/hebxeow3cn2z)**
 {{% /pick %}}
@@ -29,18 +29,18 @@ Choose it only when a registered business needs the Business License or you need
 {{% pick label="Choose Free if" name="Murf Free" price="$0" renew="$0" note="10 minutes; no downloads or commercial rights" %}}
 Use Free to preview a script and voice, not to deliver a downloadable client project. **[Compare Murf plans](https://get.murf.ai/hebxeow3cn2z)**
 {{% /pick %}}
-{{% pick label="Wait if" name="No subscription yet" price="$0 committed" renew="Recheck when your project is approved" note="No confirmed Black Friday code" %}}
-If the voice, workload or usage rights are still uncertain, do not pay for a year based on an unannounced sale. **[Compare Murf plans](https://get.murf.ai/hebxeow3cn2z)**
+{{% pick label="Wait if" name="No subscription yet" price="$0 committed" renew="Recheck when your project is approved" note="No discount shown on the pricing page" %}}
+If the voice, workload or usage rights are still uncertain, do not pay for a year yet. **[Compare Murf plans](https://get.murf.ai/hebxeow3cn2z)**
 {{% /pick %}}
 {{< /picks >}}
 
 *Affiliate disclosure: We may earn a commission from Murf links in this article, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Based on Murf's official pricing and help pages checked November 26, 2026.
+Based on Murf's official pricing page, checked December 26, 2026.
 
-## Is Murf's Black Friday sale live?
+## Did Murf run a Black Friday 2026 sale?
 
-No 2026 sale, code or campaign dates were displayed on Murf's [official Studio pricing page](https://murf.ai/pricing), checked November 26, 2026. The page lists standard monthly and annual billing. We will update this page when the 2026 sale goes live.
+We saw no 2026 sale, code or campaign dates on Murf's [official Studio pricing page](https://murf.ai/pricing) on November 26 or December 26, 2026. Both times the page listed standard billing only.
 
 The regular annual price is not a Black Friday discount. Compare the same plan and billing term at checkout; do not count a routine annual-billing difference as a holiday offer. We found no official 2025 offer terms to cite, so this guide makes no claim that a past discount will return.
 
@@ -52,7 +52,7 @@ The regular annual price is not a Black Friday discount. Compare the same plan a
 | Business | $99/month | $792/year | $66/month | No sale displayed |
 | Enterprise | Custom quote | Custom quote | Custom | No sale displayed |
 
-Source: [Murf Studio pricing](https://murf.ai/pricing), checked November 26, 2026. Prices are USD before taxes or currency conversion. The annual equivalents are billed upfront at $228 and $792, respectively.
+Source: [Murf Studio pricing](https://murf.ai/pricing), checked December 26, 2026. Prices are USD before taxes or currency conversion. The annual equivalents are billed upfront at $228 and $792, respectively.
 
 ## The total cost over 12, 24 and 36 months
 
@@ -79,13 +79,13 @@ For a fuller rights and workflow review, see the [Murf AI review](/posts/murf-ai
 
 ## FAQ
 
-### When will Murf's Black Friday 2026 sale start or end?
+### Is there still a Murf holiday discount?
 
-Murf has not published campaign dates on the official pricing page checked November 26, 2026. Black Friday falls on November 27, but the calendar date does not confirm when Murf's offer starts or ends. We will update this page when the 2026 sale goes live.
+Not on the official pricing page checked December 26, 2026. It lists Creator at $29 a month or $228 a year, and Business at $99 a month or $792 a year.
 
 ### Is there a verified Murf discount code?
 
-No official 2026 coupon code was displayed on the pricing page checked November 26. Treat a code as valid only if Murf accepts it and the final checkout total changes before payment.
+No official coupon code was displayed on the pricing page checked December 26, 2026. Treat a code as valid only if Murf accepts it and the final checkout total changes before payment.
 
 ### Does the $19 Creator price mean I pay $19 each month?
 
@@ -101,7 +101,7 @@ Murf's [Voice Generation Time guide](https://help.murf.ai/what-is-voice-generati
 
 ### Should I wait for the sale or buy at the regular price?
 
-Wait if your delivery date allows it and you have not approved a voice sample. Buy at the regular price only when the current total, billing term and rights fit booked work; do not budget around an unannounced discount.
+Wait if your delivery date allows it and you have not approved a voice sample. Buy at the regular price only when the current total, billing term and rights fit booked work; do not budget around a discount Murf has not announced.
 
 ## Before paying
 

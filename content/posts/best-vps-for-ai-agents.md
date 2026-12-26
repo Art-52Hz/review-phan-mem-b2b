@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for AI Agents (2026): RAM, Docker and Monthly Cost"
 date: 2026-10-30
-lastmod: 2026-12-18
+lastmod: 2026-12-26
 slug: "best-vps-for-ai-agents"
 summary: "Pick a VPS for an API-based agent by its full Docker stack and renewal bill: Hostinger KVM 2 for 4 GB+ workloads, or UltaHost Professional for managed support."
 description: "Compare VPS RAM, Docker fit and 12, 24 and 36-month costs for AI agents, including prepaid terms and renewal rates for Hostinger and UltaHost."
@@ -22,7 +22,7 @@ cover:
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on a qualifying purchase at no extra cost to you. Read our [affiliate disclosure](/affiliate-disclosure/).
 
-Based on official plan pages checked November 27, 2026. Costs below are arithmetic on the displayed USD rates; your checkout may vary by location, taxes and selected options.
+Based on official plan pages checked December 26, 2026. Costs below are arithmetic on the displayed USD rates; your checkout may vary by location, taxes and selected options.
 
 ## Quick plan fit
 
@@ -33,7 +33,7 @@ Based on official plan pages checked November 27, 2026. Costs below are arithmet
 | UltaHost VPS Basic | $5.52/mo, 24 months; renews at $5.52/mo | $5.52/mo for 24 months | 1 CPU, 1 GB RAM, 30 GB NVMe | Tiny bot only; too little memory for the n8n Assistant requirement |
 | UltaHost VPS Professional | $15.87/mo, 24 months; renews at $15.87/mo | $15.87/mo for 24 months | 3 CPU, 4 GB RAM, 75 GB NVMe | 4-GB baseline when managed-server support is a priority |
 
-Sources: [Hostinger VPS plan prices and specifications](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 27, 2026; [UltaHost VPS plan prices and specifications](https://ultahost.com/vps-hosting#art52hz), checked November 27, 2026; [n8n Docker Compose requirements](https://docs.n8n.io/hosting/installation/server-setups/docker-compose/), checked November 27, 2026. Hostinger says its 24-month total is paid upfront. The UltaHost cards show a 2-year renewal price; this comparison treats the current card rate as the initial 24-month rate and the stated renewal rate as applying after it.
+Sources: [Hostinger VPS plan prices and specifications](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 26, 2026; [UltaHost VPS plan prices and specifications](https://ultahost.com/vps-hosting#art52hz), checked December 26, 2026; [n8n Docker Compose requirements](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose), checked December 26, 2026. Hostinger says its 24-month total is paid upfront. The UltaHost cards show a 2-year renewal price; this comparison treats the current card rate as the initial 24-month rate and the stated renewal rate as applying after it.
 
 ## What the 12, 24 and 36-month bill adds up to
 
@@ -59,13 +59,13 @@ Formula: initial monthly rate x up to 24 months, then renewal monthly rate x mon
 {{% pick label="Choose local model inference" name="A GPU or larger-memory server" price="Depends on model and hardware" renew="Check provider quote" note="These plans are not local-inference recommendations" %}}Do not buy one of these general-purpose plans for local model inference without first matching the model's RAM, accelerator and runtime requirements. Read our [Ollama VPS guide](/posts/best-vps-for-ollama/) before pricing that workload.{{% /pick %}}
 {{< /picks >}}
 
-*Hostinger KVM prices rechecked December 16, 2026.*
+*Hostinger KVM prices rechecked December 26, 2026.*
 
 ## Size the workload, not the word "AI"
 
 An API-based agent sends inference to a model provider, so this VPS runs the agent, tools and stored state. Local inference is a different purchase: RAM alone does not establish that a model will run at a useful speed. Keep model API spend in a separate budget and set provider limits where available.
 
-For n8n's documented Docker Compose Assistant sandbox setup, the official guide specifies 2 vCPU cores and 4 GB RAM. KVM 1 and UltaHost Basic fall short of both or one of those listed resources; KVM 2 meets the published figures with more memory headroom, while UltaHost Professional matches the RAM figure and lists 3 cores. This is a requirements comparison, not a performance test. Confirm your chosen n8n installation variant and its current requirements before buying.
+For n8n's Docker Compose setup, which includes the sandbox runner, the official guide asks for at least 2 vCPUs and 4 GB RAM. KVM 1 and UltaHost Basic fall short of both or one of those listed resources; KVM 2 meets the published figures with more memory headroom, while UltaHost Professional matches the RAM figure and lists 3 cores. This is a requirements comparison, not a performance test. Confirm your chosen n8n installation variant and its current requirements before buying.
 
 If a database, browser worker, vector store or several concurrent runs share the server, list their requirements and peak overlap first. For a broader container-storage checklist, read the [Docker VPS buying guide](/posts/best-vps-for-docker/). Compare the platform tiers in [Hostinger KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/).
 
@@ -93,7 +93,7 @@ That gives three practical sizes:
 
 **[Compare Hostinger KVM plans for an agent stack](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
 
-Sources: [Hermes Agent README](https://github.com/NousResearch/hermes-agent), checked December 5, 2026; [Hostinger VPS plan prices and specifications](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 5, 2026. These are requirement and price comparisons, not performance tests.
+Sources: [Hermes Agent README](https://github.com/NousResearch/hermes-agent), checked December 5, 2026; [Hostinger VPS plan prices and specifications](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 26, 2026. These are requirement and price comparisons, not performance tests.
 
 Keep secrets off the notes vault: API keys belong in the agent's environment file, not in markdown that syncs to GitHub. If the repository holding your notes is public, anything the agent writes there is public too.
 
@@ -111,7 +111,7 @@ It meets n8n's published minimum for the Assistant sandbox Docker Compose setup.
 
 ### Can I run n8n, Postgres and Docker on a 2-vCPU VPS?
 
-The official n8n Compose guide lists 2 vCPU and 4 GB RAM for its Assistant sandbox configuration. Postgres and other containers share those resources, so inventory the exact setup and workload before choosing. A community question about VPS sizing for n8n likewise centers on whether 2 vCPU and 4 GB is enough; the answer depends on what else runs alongside it ([n8n community discussion](https://community.n8n.io/t/n8n-vps-configuration-for-agentai/80900), accessed November 27, 2026).
+The official n8n Compose guide lists at least 2 vCPUs and 4 GB RAM for the full setup, sandbox runner included. Postgres and other containers share those resources, so inventory the exact setup and workload before choosing.
 
 ### Should I use Docker or install the agent directly?
 

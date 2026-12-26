@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "TradingView for Forex Traders (2026): Which Plan, Alerts and MT4/MT5 Fit"
 date: 2026-10-29
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 slug: "tradingview-for-forex-traders"
 summary: "Choose a TradingView plan for forex charts and alerts, compare it with MT4/MT5, and check your broker feed before paying for a second trading platform."
 draft: false
@@ -21,7 +21,7 @@ For forex, start with TradingView Basic if one chart and manual level checks are
 
 **[Compare TradingView plans](https://www.tradingview.com/?aff_id=1173587)**
 
-**Until January 1, 2027:** the pricing page in our account also offers 2-year plans at 30% to 70% off, with Premium at $676.24 for two years (checked December 25, 2026). [See all four prices and the renewal catch](/posts/tradingview-plans-explained-2026/#2-year-offer-until-january-1-2027-up-to-70-off).
+**Until January 1, 2027:** the pricing page in our account also offers 2-year plans at 30% to 70% off, with Premium at $676.24 for two years (checked December 26, 2026). You only see the 2-year price after you sign in to a free TradingView account. [See all four prices and the renewal catch](/posts/tradingview-plans-explained-2026/#2-year-offer-until-january-1-2027-up-to-70-off).
 
 {{< picks title="Which one should you pick?" checked="Dec 18, 2026" >}}
 {{% pick label="Choose Basic if" name="Basic" price="Free" renew="No subscription renewal" note="One chart per tab; up to 3 price alerts and no technical alerts" %}}You are learning chart layouts or marking a few levels and can check them manually. Keep execution in your broker terminal. [Open TradingView](https://www.tradingview.com/?aff_id=1173587){{% /pick %}}
