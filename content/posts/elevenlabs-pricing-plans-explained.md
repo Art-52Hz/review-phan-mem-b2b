@@ -20,7 +20,7 @@ ElevenLabs costs **$0 (Free), $6 (Starter), $22 (Creator) or $99 (Pro) a month**
 
 **Affiliate disclosure:** We may earn a commission from qualifying purchases through the ElevenLabs links below. [Read our disclosure](/affiliate-disclosure/).
 
-[See ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
+**[Start Starter: ~~$6~~ $1 for the first month](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")** (offer ends January 12, then $6 a month; checked December 26, 2026).
 
 Prices and plan details below come from ElevenLabs' [official pricing page](https://elevenlabs.io/pricing), its [billing documentation](https://elevenlabs.io/docs/overview/administration/billing) and its [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked December 23, 2026; prices and credits checked December 26, 2026; seats and overage table checked December 24, 2026; refund policy December 11, 2026. Prices are USD and exclude taxes.
 
@@ -36,7 +36,7 @@ How we counted: our 4,433-character script (826 words) ran 5:54 on Eleven v4 wit
 
 Only testing voices: Free (10,000 credits, about 10 minutes, no commercial use). More than 2 hours a month: Pro ($99, 600,000 credits). More than about 10 hours: Scale ($299, 1.8M credits). Seats are no reason to upgrade: Free to Business all include 11 Full seats.
 
-**[Start Starter for $1 (first month)](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")** · or, if you need more minutes, [try Creator for $11 the first month](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
+**[Start Starter for $1 (first month)](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**. Need more than about 110 minutes a month or a Professional Voice Clone? Pick Creator on the same page: $11 the first month, then $22.
 
 *Cancel any time; the plan runs to the end of the billing cycle. Refunds: within 14 days of payment and only if no credits were used in that period ([refund policy](https://elevenlabs.io/docs/help-center/account/cancellation-refunds/what-is-your-refund-policy), checked December 11, 2026).*
 
@@ -114,6 +114,14 @@ At $6 a month, that is about $0.17 a minute on v4 and $0.08 a minute on Flash v2
 ![The same script on Eleven v4 with the same voice, 1:10 of audio](/images/elevenlabs-v4-credit-test-2026-12-21.webp)
 
 *Limits: one English script, two voices, default settings, a Free account with bonus credits. We measured credits and length, not sound quality.*
+
+### What we did not like
+
+- **The help center and the bill disagree.** It says 1 credit per character on the website; Flash v2.5 charged us half. Good for you, but it means you cannot plan from the docs alone: check your own balance.
+- **Using credits kills the refund.** The 14-day refund only applies if you used no credits in that period, so test on Free before you pay.
+- **Cancel and the rollover is gone.** Unused paid credits expire when you cancel or downgrade.
+- **One pool for everything.** Dubbing, music and sound effects eat the same credits as narration; ten minutes of dubbing uses at least two thirds of Starter.
+- **Free cannot be used commercially, and paying later does not fix it.** Regenerate the final take on a paid plan.
 
 ## Free plan test: what 193 characters actually cost (December 8, 2026)
 

@@ -84,6 +84,14 @@ The totals below show cash invoices, not a monthly average multiplied by elapsed
 | Hostinger KVM 4, 4 vCPU / 16 GB | $311.76 ($12.99 x 24) | $695.76 ($28.99 x 24) | $311.76 | $311.76 | $1,007.52 |
 | UltaHost Professional, 3 cores / 4 GB | $380.89 | $380.88 ($15.87 x 24) | $380.89 | $380.89 | $761.77 |
 
+### What we do not like about these plans
+
+- **The renewal jump is big.** At renewal KVM 1 goes from $6.49 to $11.99 a month (+85%), KVM 2 from $8.99 to $14.99 (+67%) and KVM 4 from $12.99 to $28.99 (+123%). Budget for the renewal price, not the first invoice.
+- **You pay 24 months up front.** The low monthly figure only exists on that term. If you are not sure n8n will stick, the hourly option below costs more per month but less at the start.
+- **KVM 1 has one vCPU.** Our 50-run burst fit in memory, but on one core bursts wait for each other.
+- **Self-managed means you are the admin.** Updates, backups and a failed container at 3 a.m. are yours. UltaHost's managed offer costs more and you still need to confirm it covers Docker and n8n.
+- **Two Hostinger product lines look alike.** The n8n VM plans further down are cheaper but have less RAM than the KVM plan with the same number.
+
 The price inputs come from [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 24, 2026. UltaHost lists the same $15.87 monthly rate at renewal; the renewal total is our multiplication. Taxes are excluded.
 
 **If you would rather not pay 24 months upfront:** Kamatera bills cloud servers by the hour with no long-term contract. Its [pricing calculator](https://www.kamatera.com/pricing/) starts at $4 a month ($0.005 an hour) for 1 vCPU and 1 GB RAM, checked December 25, 2026; disk and extra traffic can change the total. In our test n8n alone peaked at 929 MB with 50 runs at once, so 1 GB leaves no room for Linux and Docker: price a 2 GB or 4 GB configuration in the calculator before you order. [Price a Kamatera server](https://go.cloudwm.com/visit/?bta=37743&brand=kamatera "affiliate") (affiliate link).
