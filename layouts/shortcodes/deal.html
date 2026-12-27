@@ -3,7 +3,7 @@
 <div class="deal-card deal-{{ $status }}">
   <div class="deal-head">
     <span class="deal-name">{{ .Get "name" }}</span>
-    <span class="deal-badge">{{ if eq $status "live" }}Sale live{{ else if eq $status "ended" }}Ended{{ else }}Not live yet{{ end }}</span>
+    <span class="deal-badge">{{ if eq $status "live" }}Sale live{{ else if eq $status "ended" }}Ended{{ else }}No sale now{{ end }}</span>
   </div>
   <div class="deal-offer">{{ .Get "offer" }}</div>
   <div class="deal-body">{{ .Inner }}</div>

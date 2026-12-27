@@ -2,11 +2,11 @@
 robotsNoIndex: true
 title: "Mangools Black Friday 2026: KWFinder Discount, Dates and Which Plan"
 date: 2026-11-04
-lastmod: 2026-11-26
+lastmod: 2026-12-27
 draft: false
 author: "Vincent Pham"
 slug: "mangools-black-friday-2026"
-summary: "Mangools' 2026 sale is not live yet. Compare current plan prices, renewal totals and the right KWFinder bundle for your work."
+summary: "Mangools' Black Friday page no longer shows a 2026 sale. Compare plan prices, renewal totals and the right KWFinder bundle for your work."
 description: "Mangools Black Friday 2026 status, current KWFinder plan prices, 12 to 36 month renewal totals, and which Basic, Premium or Agency plan to choose."
 keywords: ["mangools black friday 2026", "kwfinder black friday", "mangools discount", "mangools coupon", "mangools basic vs premium"]
 categories: ["SEO Tools", "Reviews"]
@@ -18,7 +18,7 @@ cover:
   relative: false
 ---
 
-Mangools' official Black Friday page says the deal is coming, so the 2026 sale has not opened as of November 26. Current annual prices are $452.40 for Basic, $632.40 for Premium and $1,172.40 for Agency; the annual plan price stays the same while the subscription remains active. If you need keyword research now, Basic is the fit for a solo workflow under 100 daily lookups; wait for a published sale if your project can wait.
+Mangools' Black Friday page no longer shows a 2026 sale; it now redirects to the regular plans and pricing page (checked December 27, 2026). Current annual prices are $452.40 for Basic, $632.40 for Premium and $1,172.40 for Agency; the annual plan price stays the same while the subscription remains active. If you need keyword research now, Basic is the fit for a solo workflow under 100 daily lookups.
 
 **[Compare Mangools plans](https://mangools.com/kwfinder#a5d5c1d50feebf852f6d6f462 "affiliate")**
 
@@ -28,7 +28,7 @@ We will update this page when the 2026 sale goes live.
 
 ## Mangools Black Friday 2026: current status
 
-The [official Black Friday page](https://mangools.com/blackfriday#a5d5c1d50feebf852f6d6f462), checked November 26, 2026, says a deal is coming and invites visitors to sign up for notifications. It does not show a sale price, start date, end date or public coupon code. The [official discount guide](https://help.mangools.com/en/articles/17450722-discounts-and-coupon-codes#a5d5c1d50feebf852f6d6f462), checked November 26, says seasonal offers appear on the pricing page and dates and terms are not published in advance.
+The [official Black Friday page](https://mangools.com/blackfriday#a5d5c1d50feebf852f6d6f462), checked November 26, 2026, said a deal was coming and invited visitors to sign up for notifications. It showed no sale price, dates or public coupon code. On December 27, 2026 the same address opens the regular plans and pricing page. The [official discount guide](https://help.mangools.com/en/articles/17450722-discounts-and-coupon-codes#a5d5c1d50feebf852f6d6f462), checked November 26, says seasonal offers appear on the pricing page and dates and terms are not published in advance.
 
 | Plan | Current annual price, paid upfront | Current monthly price | Black Friday 2026 price |
 |---|---:|---:|---|
@@ -77,7 +77,7 @@ For the full feature-by-feature breakdown, read our [KWFinder review](/posts/man
 
 ### When does the Mangools Black Friday 2026 sale start and end?
 
-Mangools has not posted dates. Its official page says the deal is coming, but does not show when it starts or ends. We will update this page when the 2026 sale goes live.
+We never saw public 2026 sale dates on Mangools' Black Friday page. It now redirects to the regular plans and pricing page (checked December 27, 2026).
 
 ### Is there a Mangools Black Friday coupon code?
 

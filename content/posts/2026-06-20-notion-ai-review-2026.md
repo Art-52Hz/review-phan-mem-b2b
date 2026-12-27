@@ -59,7 +59,7 @@ Run the same task manually using the same brief and acceptance criteria. Record 
 
 If your existing workflow already meets the requirement, an upgrade needs a specific benefit worth its additional commitment. If the AI workflow fails a required check, more attractive writing does not compensate for the missing deliverable.
 
-For a project-level estimate, separate subscription allocation, add-ons and your chosen value of active working time. Label estimates clearly and keep cash payments distinct from hypothetical savings. Our [presentation export checklist](/posts/beautiful-ai-review-2026/) covers a separate client deliverable; use it when slide editing and handoff are part of your project.
+For a project-level estimate, separate subscription allocation, add-ons and your chosen value of active working time. Label estimates clearly and keep cash payments distinct from hypothetical savings. Our [Beautiful.ai review](/posts/beautiful-ai-review-2026/) covers a separate client deliverable; use it when slide editing and handoff are part of your project.
 
 ## Decide from your own evidence
 

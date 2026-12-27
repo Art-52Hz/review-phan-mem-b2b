@@ -19,7 +19,7 @@ A free account is a useful starting point when it can produce the client's requi
 
 ## Define the deliverable first
 
-Write down the file format, editability, resolution, recipient access and revision process. If the client needs an editable presentation, a flattened image is not equivalent. Use the [presentation handoff guide](/posts/beautiful-ai-review-2026/) to record what must remain editable.
+Write down the file format, editability, resolution, recipient access and revision process. If the client needs an editable presentation, a flattened image is not equivalent. Our [Beautiful.ai review](/posts/beautiful-ai-review-2026/) covers what its exports keep editable.
 
 ## Inspect the plan you will actually use
 

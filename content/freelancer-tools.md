@@ -41,7 +41,7 @@ Start with the job, not the brand. Write down what you have to deliver this mont
 
 ## How to choose without overpaying
 
-1. **Test on the free plan or trial first.** Systeme.io and TradingView have free plans; Beautiful.ai has a card-required trial, or 50 free slides without a card if you sign up through its ChatGPT or Claude connector. Build one real deliverable before you pay.
+1. **Test on the free plan or trial first.** Systeme.io and TradingView have free plans; Beautiful.ai has a 14-day trial that charges your card unless you cancel in time, or 50 free slides without a card if you sign up through its ChatGPT or Claude connector. Build one real deliverable before you pay.
 2. **Count the limit that matters to your work.** For KWFinder it is lookups per day, for TradingView it is alerts and indicators per chart, for Systeme.io it is contacts.
 3. **Check the refund window before choosing a yearly plan.** Several tools refund only within a short window or not at all once paid.
 4. **Bill the client for client-only tools.** If a tool only exists for one client project, put it on that project's invoice.

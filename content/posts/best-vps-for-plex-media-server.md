@@ -56,7 +56,7 @@ For a comparable remote Plex setup, this estimate adds one annual Plex Pass for 
 | Hostinger KVM 2 + Plex Pass | $215.76 | $359.76 | $139.98 | $715.50 |
 | UltaHost Professional + Plex Pass | Not calculated; current USD invoice not displayed | Not calculated | $139.98 | Not calculated |
 
-Hostinger totals use 24 x $6.49 or $8.99 initially and 24 x $11.99 or $14.99 at renewal. Plex Pass is $69.99/year on Plex's current US pricing information, or $139.98 for two annual renewals. The live Plex plans page also advertises a limited Fan Friday gift promotion through December 1, 2026; account checkout may show a different offer and gifts are not assumed in this model. Taxes, optional backup or storage expansion, and a separate viewer pass are excluded. If the server admin already has Plex Pass, remove that $139.98 from the Hostinger model. Sources: [Hostinger VPS pricing](https://www.hostinger.com/vps-hosting), [UltaHost VPS plan pricing](https://ultahost.com/vps-hosting#art52hz), and [Plex Pass pricing and current promotion](https://www.plex.tv/plans/), all checked November 28, 2026.
+Hostinger totals use 24 x $6.49 or $8.99 initially and 24 x $11.99 or $14.99 at renewal. Plex Pass is $69.99/year on Plex's current US pricing information, or $139.98 for two annual renewals. Taxes, optional backup or storage expansion, and a separate viewer pass are excluded. If the server admin already has Plex Pass, remove that $139.98 from the Hostinger model. Sources: [Hostinger VPS pricing](https://www.hostinger.com/vps-hosting), [UltaHost VPS plan pricing](https://ultahost.com/vps-hosting#art52hz), and [Plex Pass pricing](https://www.plex.tv/plans/), all checked November 28, 2026.
 
 ## Decide whether your clients will Direct Play
 

@@ -60,7 +60,7 @@ For Creator, yearly billing becomes cheaper from the eighth month ($29 x 8 = $23
 - **Course or training team generating voiceovers every week:** Choose Business if the 96 hour allowance and features such as Emphasis, Variability, Say It My Way or PowerPoint integration match the workflow. Both self-serve plans list one editor, so do not buy Business expecting extra editor seats.
 - **One short project or an unapproved voice sample:** Use Murf's free plan to preview first, but do not budget it for delivery: the free tier has no downloads or commercial rights. If you need an export, one month of Creator at $29 is the smallest bill.
 - **Developer who needs voice inside an app:** Murf's API is a separate product with its own pay-as-you-go pricing; it cannot be combined with a Studio subscription. Check the API tab on the [pricing page](https://murf.ai/pricing) instead of buying Creator.
-- **Student, school or non-profit:** Murf offers 20% off subscriptions. Students email a valid student ID to Murf's community team; schools and non-profits apply through Murf's [educators and non-profits page](https://murf.ai/educators-and-non-profits).
+- **Student, school or non-profit:** Murf offers 20% off subscriptions. Email Murf's community team from your school or non-profit email address with an ID issued by that organization; details are on Murf's [educators and non-profits page](https://murf.ai/educators-and-non-profits). The coupon works on one account and expires after a week, so apply when you are ready to buy.
 - **TV or commercial radio distribution:** Ask Murf about Enterprise. Murf reserves broadcasting rights for Enterprise, so Creator or Business should not be treated as covering broadcast airwaves.
 
 Murf's [commercial use guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created) distinguishes paid-plan commercial use from broadcast rights; its [pricing table](https://murf.ai/pricing) lists the editor limit and Business features. Both checked December 23, 2026.
@@ -94,7 +94,7 @@ The lesson for the Free plan: keep blocks short. One long paragraph means every 
 
 ## Commercial rights and cancellation
 
-Murf says paid Studio plans grant commercial rights for voiceovers used in original YouTube or streaming content. It recommends a Business license when the subscriber represents a registered business. TV and commercial radio need Full Broadcasting Rights, which Murf's pricing page lists only as an Enterprise add-on (checked December 17, 2026). Confirm the publishing entity and distribution channel before you commit.
+Murf says paid Studio plans grant commercial rights for voiceovers used in original YouTube or streaming content. It recommends a Business license when the subscriber represents a registered business. TV and commercial radio need Full Broadcasting Rights, which Murf's pricing page lists only as an Enterprise add-on (checked December 25, 2026). Confirm the publishing entity and distribution channel before you commit.
 
 Murf's [terms of service](https://murf.ai/legal/terms-of-service), checked December 23, 2026, say cancellation during a subscription period does not refund the most recently charged fees. Access continues through the current period. Murf's [cancellation instructions](https://help.murf.ai/cancelling-a-murf-subscription) recommend canceling at least one day before renewal to avoid an unplanned charge.
 
@@ -118,7 +118,7 @@ Cancel in Workspace Settings at least one day before the renewal date. Murf says
 
 ### Do unused minutes roll over?
 
-Yes, for one cycle. Unused voice generation time carries forward when the plan auto-renews or is paused: to the next month on a monthly plan, to the next year on a yearly one. Carried-over time does not roll a second time, and you lose it if you cancel. Source: [Murf VGT validity](https://help.murf.ai/vgt-validity), checked December 17, 2026.
+Yes, for one cycle. Unused voice generation time carries forward when the plan auto-renews or is paused: to the next month on a monthly plan, to the next year on a yearly one. Carried-over time does not roll a second time, and you lose it if you cancel. Source: [Murf VGT validity](https://help.murf.ai/vgt-validity), checked December 25, 2026.
 
 ### Is the Murf API included in Creator or Business?
 
@@ -126,7 +126,7 @@ No. Murf says the API is a separate offering with its own pricing, plans and int
 
 ### Does Murf have a student or non-profit discount?
 
-Yes, 20% off for students, educators and non-profits. Yearly plans get a flat 20%; monthly plans get it for the first six months only. Source: [Murf educators and non-profits page](https://murf.ai/educators-and-non-profits), checked December 17, 2026.
+Yes, 20% off for students, educators and non-profits. You need an email address from the school or non-profit. Yearly plans get a flat 20%; monthly plans get it for the first six months only. Source: [Murf educators and non-profits page](https://murf.ai/educators-and-non-profits), checked December 25, 2026.
 
 ### Which Murf plan covers a product video voiceover with commercial rights?
 
@@ -134,7 +134,7 @@ Any paid Studio plan. Murf says paid plans include commercial rights for voiceov
 
 ### Does Murf AI pay creators?
 
-Not for using the voices. Creator and Business are plans you pay for; Murf does not pay you for the voiceovers you make. What it does pay is an affiliate fee: under its public [affiliate program terms](https://murf.ai/legal/affiliate-program-terms-of-service), a referrer earns 20% of the revenue from each paying customer for two years after their first transaction, on the last link clicked within 90 days, approved around the 1st of each month after a 30-60 day refund window. Refunds cancel the fee, and bidding on Murf's trademark in search ads forfeits it. Checked December 8, 2026. (We are a Murf affiliate; see our disclosure.)
+Not for using the voices. Creator and Business are plans you pay for; Murf does not pay you for the voiceovers you make. What it does pay is an affiliate fee: under its public [affiliate program terms](https://murf.ai/legal/affiliate-program-terms-of-service), a referrer earns 20% of the revenue from each paying customer for two years after their first transaction, on the last link clicked within 90 days, approved around the 1st of each month after a 30-60 day refund window. Refunds cancel the fee, and bidding on Murf's trademark in search ads forfeits it. Checked December 25, 2026. (We are a Murf affiliate; see our disclosure.)
 
 ## Related voiceover guides
 

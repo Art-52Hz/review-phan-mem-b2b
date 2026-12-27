@@ -38,7 +38,7 @@ The [official ElevenCreative pricing page](https://elevenlabs.io/pricing), check
 | Starter | $6 | 30,000 |
 | Creator | $22 | 121,000 |
 
-The same page shows introductory offers: Starter $1 for the first month through October 18, and Creator $11 for the first month. Prices exclude taxes. These are temporary offers, not the recurring amounts in the table. Check the offer presented to your account before paying.
+On December 27, 2026 the same page shows introductory offers: Starter $1 for the first month (ends January 12), then $6 a month, and Creator $11 for the first month, then $22. Prices exclude taxes. These are temporary offers, not the recurring amounts in the table. Check the offer presented to your account before paying.
 
 Its FAQ describes annual billing as ten times the standard monthly price. On that basis, Starter is $60 and Creator $220 before taxes for an annual term; an annual monthly-equivalent is not the amount paid each month.
 

@@ -9,7 +9,7 @@ Start with the deliverable your client needs. The guides below help you define r
 
 - **Produce narration:** use the [voiceover scorecard](/posts/voiceover-evaluation-scorecard/) to separate pronunciation and revision effort from export and usage requirements. If your shortlist is ElevenLabs and Murf, [compare the same brief](/posts/elevenlabs-vs-murf-ai-2026/) before choosing.
 - **Write client content:** follow the [AI writing evaluation checklist](/posts/best-ai-writing-tools-2026/) to check source accuracy, editing work and acceptance against one brief. A polished draft still needs review.
-- **Deliver editable slides:** use the [presentation handoff checklist](/posts/beautiful-ai-review-2026/) to confirm the receiving format and what the client can edit.
+- **Deliver editable slides:** use our [Beautiful.ai review](/posts/beautiful-ai-review-2026/) to confirm the receiving format and what the client can edit.
 - **Evaluate a workspace task:** the [Notion AI workflow guide](/posts/notion-ai-review-2026/) helps check plan access, source fidelity, missing information and the final handoff. Documented features are not measured time savings.
 
 ## Put the full project cost beside the sample

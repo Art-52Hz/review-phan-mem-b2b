@@ -17,12 +17,12 @@ cover:
 
 **Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. We may receive compensation from Murf AI for purchases made through Murf links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-For a small commercial voiceover, choose ElevenLabs Starter: it costs $6 month to month or $60 for a year, and includes a commercial license. Choose Murf Creator when Canva narration and a predictable 24-hour annual allowance matter more than a smaller first invoice. Murf's free trial cannot export audio, so it is a preview rather than a zero-cost delivery plan.
+For a small commercial voiceover, choose ElevenLabs Starter: it costs $1 for the first month (until January 12, 2027), then $6 month to month, or $60 for a year, and includes a commercial license. Choose Murf Creator when Canva narration and a predictable 24-hour annual allowance matter more than a smaller first invoice. Murf's free trial cannot export audio, so it is a preview rather than a zero-cost delivery plan.
 
 [See ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt) or [compare Murf plans](https://get.murf.ai/hebxeow3cn2z).
 
 {{< picks title="Which one should you pick?" checked="Dec 23, 2026" >}}
-{{% pick label="Choose ElevenLabs if" name="Starter" price="$6/mo or $60/year" renew="$6/mo or $60/year" note="Paid Starter includes a commercial license; taxes excluded." %}}
+{{% pick label="Choose ElevenLabs if" name="Starter" price="$1 first month until Jan 12, then $6/mo; or $60/year" renew="$6/mo or $60/year" note="Paid Starter includes a commercial license; taxes excluded." %}}
 You make occasional client or monetized video narration, already edit elsewhere, and want the lowest published paid commitment.
 
 **[Start with ElevenLabs](https://try.elevenlabs.io/01vzwhie5ubt)**
