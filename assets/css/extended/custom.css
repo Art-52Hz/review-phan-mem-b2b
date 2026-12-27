@@ -475,3 +475,5 @@ aside[aria-label="Related reading"] li a:hover { border-color: var(--accent); co
 @media (min-width: 721px) {
   .post-single .entry-cover img { max-height: 240px; width: 100%; object-fit: cover; object-position: left center; }
 }
+.home-info.hero .hero-note { margin-top: 14px; font-size: 14px; color: var(--secondary); }
+.home-info.hero .hero-note a { color: var(--accent); box-shadow: none; }

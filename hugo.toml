@@ -35,8 +35,8 @@ enableRobotsTXT = true
     iconHeight = 30
 
   [params.homeInfoParams]
-    Title = "Know the real price **before** you buy that VPS or AI tool"
-    Subtitle = "Plain-English reviews and side-by-side comparisons of VPS hosting, AI voice, trading and SEO tools — with the renewal price, the limits and who each plan actually fits."
+    Title = "VPS and AI voice prices, **renewal included**"
+    Subtitle = "We measure before we recommend: self-hosted n8n peaked at 929 MB of RAM with 50 runs at once, and ElevenLabs v4 charged one credit per character. Choose by your job, not the promo."
 
 [menu]
   [[menu.main]]

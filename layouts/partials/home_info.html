@@ -1,17 +1,12 @@
 {{- with site.Params.homeInfoParams }}
 <section class="first-entry home-info hero">
-  <p class="hero-eyebrow">Independent buying guides · prices re-checked monthly</p>
   <h1>{{ .Title | markdownify }}</h1>
   <p class="hero-sub">{{ .Subtitle | markdownify }}</p>
   <div class="hero-actions">
-    <a class="btn btn-primary" href="/vps-price-index-2026/">Compare VPS prices</a>
-    <a class="btn btn-ghost" href="/posts/">Browse all guides</a>
+    <a class="btn btn-primary" href="/posts/best-vps-for-n8n/">Pick a VPS for n8n</a>
+    <a class="btn btn-ghost" href="/posts/elevenlabs-pricing-plans-explained/">See ElevenLabs plans</a>
   </div>
-  <ul class="hero-trust">
-    <li>Renewal price shown, not just the promo</li>
-    <li>Sources linked and dated</li>
-    <li>Affiliate links always disclosed</li>
-  </ul>
+  <p class="hero-note">Prices dated and linked to the official page · affiliate links disclosed · <a href="/posts/">all guides</a></p>
 </section>
 {{- end }}
 
