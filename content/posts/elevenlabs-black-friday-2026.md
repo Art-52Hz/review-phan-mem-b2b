@@ -16,9 +16,9 @@ cover:
   relative: false
 ---
 
-ElevenLabs' Black Friday 2026 sale ended on December 1. The [official pricing page](https://elevenlabs.io/pricing), checked December 26, 2026, shows regular prices: Starter $6, Creator $22 and Pro $99 a month. Billed yearly they are $60, $220 and $990. Until January 12, the first month is $1 on Starter and $11 on Creator. For a short commercial job, choose Starter monthly.
+**Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-**Affiliate disclosure:** Some links are affiliate links. We may earn a commission from qualifying purchases through our ElevenLabs links, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).
+ElevenLabs' Black Friday 2026 sale ended on December 1. The [official pricing page](https://elevenlabs.io/pricing), checked December 26, 2026, shows regular prices: Starter $6, Creator $22 and Pro $99 a month. Billed yearly they are $60, $220 and $990. Until January 12, the first month is $1 on Starter and $11 on Creator. For a short commercial job, choose Starter monthly.
 
 [Compare ElevenLabs plans through our referral link](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 

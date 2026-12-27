@@ -16,9 +16,9 @@ cover:
   relative: false
 ---
 
-ElevenLabs pricing becomes useful when you connect it to a project you can describe: the script, the revisions you include and the output your client needs. Start with the actual invoice and a credit estimate before choosing a subscription.
+**Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-**Affiliate disclosure:** A qualifying purchase through our ElevenLabs referral link may earn us a commission. [Read the disclosure](/affiliate-disclosure/).
+ElevenLabs pricing becomes useful when you connect it to a project you can describe: the script, the revisions you include and the output your client needs. Start with the actual invoice and a credit estimate before choosing a subscription.
 
 **Checked October 11, 2026:** Prices below are a dated public-page snapshot, not a quotation for your account. This guide contains planning arithmetic, not a paid production benchmark. For pronunciation and delivery evaluation, use our [ElevenLabs review](/posts/elevenlabs-ai-review-2026/) and [voiceover scorecard](/posts/voiceover-evaluation-scorecard/).
 

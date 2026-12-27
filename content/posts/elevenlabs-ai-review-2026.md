@@ -14,9 +14,10 @@ cover:
 lastmod: 2026-12-26
 description: "We ran ElevenLabs on a 6-minute script and on five hard names: what it charged, what Free can't do, and which plan to start on."
 ---
-ElevenLabs is the voice tool we'd start a freelancer on. On our account it charged one credit per character on Eleven v4 (4,433 credits for a 5:54 narration), about half that on Flash v2.5, and returned two takes per click. Free output can't be used for clients; Starter ($1 for the first month until January 12, then $6) is the cheapest plan with a commercial license. [Compare ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
-**Affiliate disclosure:** We may earn a commission on qualifying purchases through marked links. [Read our disclosure](/affiliate-disclosure/).
+**Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
+
+ElevenLabs is the voice tool we'd start a freelancer on. On our account it charged one credit per character on Eleven v4 (4,433 credits for a 5:54 narration), about half that on Flash v2.5, and returned two takes per click. Free output can't be used for clients; Starter ($1 for the first month until January 12, then $6) is the cheapest plan with a commercial license. [Compare ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
 Prices checked December 26, 2026 on ElevenLabs' [pricing page](https://elevenlabs.io/pricing), output rights in its [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform) the same day. Prices exclude tax. We have measured credits and length, not judged pronunciation by ear yet.
 

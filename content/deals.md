@@ -11,9 +11,9 @@ ShowShareButtons: true
 hidemeta: true
 ---
 
-Every deal below comes from the provider's own pricing page, with the date we last checked it. We list a sale only when the official page shows it, and we show the renewal price next to the sale price, because renewal is what you pay from year two. We don't invent coupon codes: where a discount needs no code, the button takes you to the offer. [How we check prices](/how-we-check-prices/).
+**Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. We may receive compensation from Murf AI for purchases made through Murf links on this page. Other buttons on this page are affiliate links too; we may earn a commission at no extra cost to you. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-*Affiliate disclosure: buttons on this page are affiliate or referral links. If you buy through them we may earn a commission, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
+Every deal below comes from the provider's own pricing page, with the date we last checked it. We list a sale only when the official page shows it, and we show the renewal price next to the sale price, because renewal is what you pay from year two. We don't invent coupon codes: where a discount needs no code, the button takes you to the offer. [How we check prices](/how-we-check-prices/).
 
 ## VPS hosting
 

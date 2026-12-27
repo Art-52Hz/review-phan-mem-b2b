@@ -15,13 +15,13 @@ cover:
   relative: false
 ---
 
+**Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. We may receive compensation from Murf AI for purchases made through Murf links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
+
 For about 30 finished minutes a month, ElevenLabs Starter is $60 a year, Narakeet's one-time credits add up to $72, ElevenLabs Creator is $220 and Murf Creator is $228. TTSMaker Free costs $0 and permits commercial use, but caps each conversion at 500 characters. Starter only just covers 30 minutes, so retakes push you to a top-up. Choose by how much audio you finish and revise, not by the headline price alone.
 
 [Compare the ElevenLabs Creator plan](https://try.elevenlabs.io/01vzwhie5ubt) if you need its larger monthly allowance or voice features. Monthly billing is $11 for the first month, then $22. Starter is $1 for the first month until January 12, then $6. Prices exclude taxes. [ElevenLabs pricing](https://elevenlabs.io/pricing), checked December 24, 2026.
 
 Want a studio editor instead of credits? [Try your script on Murf free](https://get.murf.ai/hebxeow3cn2z).
-
-**Affiliate disclosure:** We may earn a commission from qualifying purchases through the ElevenLabs and Murf links in this article. [Read our disclosure](/affiliate-disclosure/).
 
 ## Compare the tools for a real monthly workload
 

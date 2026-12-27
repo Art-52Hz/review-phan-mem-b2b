@@ -16,9 +16,9 @@ cover:
   relative: false
 ---
 
-For a paid client voiceover, choose ElevenLabs Starter if you need a low-cost commercial license and credit-based TTS; choose Murf Creator if timeline editing and a predictable annual voice-generation allowance fit your workflow. Murf Business is for buyers who need its Business License. Before selecting either, test the same client-safe script and price the renewal, not only the first invoice.
+**Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. We may receive compensation from Murf AI for purchases made through Murf links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-**Affiliate disclosure:** We may earn a commission if you buy through our ElevenLabs or Murf links, at no extra cost to you.
+For a paid client voiceover, choose ElevenLabs Starter if you need a low-cost commercial license and credit-based TTS; choose Murf Creator if timeline editing and a predictable annual voice-generation allowance fit your workflow. Murf Business is for buyers who need its Business License. Before selecting either, test the same client-safe script and price the renewal, not only the first invoice.
 
 **[Compare ElevenLabs and Murf plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
 

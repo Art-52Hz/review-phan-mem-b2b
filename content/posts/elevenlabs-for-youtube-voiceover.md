@@ -15,9 +15,9 @@ cover:
   relative: false
 ---
 
-For monetized YouTube narration, use a paid plan for the final audio: Free output is non-commercial. Starter's 30,000 monthly credits cover about four 5,000-character scripts only if you budget 2,000 extra credits per video for revisions; Creator is the safer fit for eight such videos. YouTube monetization still depends on the channel's original value, not the voice license.
+**Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-**Affiliate disclosure:** We may earn a commission from qualifying purchases through the ElevenLabs links below. [Read our disclosure](/affiliate-disclosure/).
+For monetized YouTube narration, use a paid plan for the final audio: Free output is non-commercial. Starter's 30,000 monthly credits cover about four 5,000-character scripts only if you budget 2,000 extra credits per video for revisions; Creator is the safer fit for eight such videos. YouTube monetization still depends on the channel's original value, not the voice license.
 
 [See ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 

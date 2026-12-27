@@ -6,11 +6,11 @@ description: "Paste a script to see its ElevenLabs credits, the cheapest plan, a
 keywords: ["elevenlabs credit calculator", "elevenlabs pronunciation", "text to speech mispronounced names", "elevenlabs cost calculator", "elevenlabs credits per character", "ai voiceover cost calculator"]
 ---
 
+**Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
+
 Paste a script and say how many like it you make each month. Pick your model too: Flash v2.5 used half the credits of Eleven v4 in our test. The calculator counts the credits, adds room for retakes and finds the plan with the lowest monthly bill, top-ups included. Your script is counted in your browser and is never sent to us.
 
 {{< voice-credits >}}
-
-**Affiliate disclosure:** We may earn a commission from qualifying purchases through the ElevenLabs links below. [Read our disclosure](/affiliate-disclosure/).
 
 **[See the plans on ElevenLabs](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**. Until January 12, 2027, Starter's first month is $1 and then $6 a month. Creator's first month is $11, then $22. The calculator uses the regular prices.
 

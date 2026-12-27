@@ -15,6 +15,8 @@ cover:
   relative: false
 ---
 
+**Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. We may receive compensation from Murf AI for purchases made through Murf links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
+
 For a small commercial voiceover, choose ElevenLabs Starter: it costs $6 month to month or $60 for a year, and includes a commercial license. Choose Murf Creator when Canva narration and a predictable 24-hour annual allowance matter more than a smaller first invoice. Murf's free trial cannot export audio, so it is a preview rather than a zero-cost delivery plan.
 
 [See ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt) or [compare Murf plans](https://get.murf.ai/hebxeow3cn2z).
@@ -31,8 +33,6 @@ You make recurring Canva explainers and expect enough annual work to use a time-
 **[See Murf plans](https://get.murf.ai/hebxeow3cn2z)**
 {{% /pick %}}
 {{< /picks >}}
-
-**Affiliate disclosure:** We may earn a commission from qualifying purchases through the ElevenLabs and Murf links in this article. [Read our disclosure](/affiliate-disclosure/).
 
 Prices, allowances and license statements below were checked on the official vendor pages on December 23, 2026. Taxes are excluded.
 

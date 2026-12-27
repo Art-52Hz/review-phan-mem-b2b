@@ -17,6 +17,8 @@ cover:
   relative: false
 ---
 
+**Affiliate disclosure:** We may receive compensation from Murf AI for purchases made through Murf links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
+
 **Murf showed no Black Friday 2026 price on its official pricing page when we checked on November 26 and again on December 26, 2026.** Creator remains $29 month to month or $228 billed yearly; Business is $99 month to month or $792 yearly. Choose Creator for recurring solo narration, Business only for a confirmed business-license or feature need, and wait if you are still auditioning a voice.
 
 {{< picks title="Which one should you pick?" checked="Dec 26, 2026" >}}
@@ -33,8 +35,6 @@ Use Free to preview a script and voice, not to deliver a downloadable client pro
 If the voice, workload or usage rights are still uncertain, do not pay for a year yet. **[Compare Murf plans](https://get.murf.ai/hebxeow3cn2z)**
 {{% /pick %}}
 {{< /picks >}}
-
-*Affiliate disclosure: We may earn a commission from Murf links in this article, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
 Based on Murf's official pricing page, checked December 26, 2026.
 

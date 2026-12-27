@@ -15,9 +15,9 @@ cover:
   relative: false
 ---
 
-For your own short narration, choose Starter and Instant Voice Cloning; choose Creator only when you need a Professional Voice Clone or its larger credit pool. As of Dec 26, 2026, Creator is $220 per year on annual billing, or $11 for the first month and then $22 on monthly billing.
+**Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-**Affiliate disclosure:** Some links are affiliate links. We may earn a commission from qualifying purchases. [Read our disclosure](/affiliate-disclosure/).
+For your own short narration, choose Starter and Instant Voice Cloning; choose Creator only when you need a Professional Voice Clone or its larger credit pool. As of Dec 26, 2026, Creator is $220 per year on annual billing, or $11 for the first month and then $22 on monthly billing.
 
 [See ElevenLabs plans for voice cloning](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 

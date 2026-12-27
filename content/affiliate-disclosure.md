@@ -36,3 +36,7 @@ We are reviewing older articles to remove unsupported test claims, scores and st
 Check the current billing period, payment due now, renewal amount, required features and intended-use permissions before purchasing. Related reviews can help structure that decision, but the vendor's offer and your requirements still need to match.
 
 For questions about a link or an article, [contact us](/contact/). Read [About AI Pro Freelancer](/about/) for our current research and publishing approach.
+
+## Trademarks
+
+ElevenLabs and the ElevenLabs logo are registered trademarks or trademarks of ElevenLabs, Inc. Used with permission. AI Pro Freelancer is not sponsored by, endorsed by, or affiliated with ElevenLabs except as an independent participant in the ElevenLabs Creator Affiliate Program.

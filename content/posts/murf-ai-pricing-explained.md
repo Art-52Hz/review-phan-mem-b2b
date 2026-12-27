@@ -17,9 +17,9 @@ cover:
   hiddenInSingle: true
 ---
 
-Murf Studio Creator costs $228 per year and Business costs $792 per year when billed annually; month to month they are $29 and $99. Creator suits an individual freelancer; choose Business when you need its business license or its extra generation capacity and production controls. The 12, 24 and 36 month totals below assume the annual plan renews at the same published price. Refunds are narrow: Murf only refunds a new subscription within 24 hours of purchase and with under 10 minutes of voice generation used, so test on Free first.
+**Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. We may receive compensation from Murf AI for purchases made through Murf links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-**Affiliate disclosure:** We may earn a commission from purchases through the Murf and ElevenLabs links on this page, at no extra cost to you.
+Murf Studio Creator costs $228 per year and Business costs $792 per year when billed annually; month to month they are $29 and $99. Creator suits an individual freelancer; choose Business when you need its business license or its extra generation capacity and production controls. The 12, 24 and 36 month totals below assume the annual plan renews at the same published price. Refunds are narrow: Murf only refunds a new subscription within 24 hours of purchase and with under 10 minutes of voice generation used, so test on Free first.
 
 **[Try your script on Murf free (no card)](https://get.murf.ai/hebxeow3cn2z "affiliate")**
 
