@@ -426,3 +426,52 @@ aside[aria-label="Related reading"] li a:hover { border-color: var(--accent); co
 .post-content .voice-promo .vp-btn { font-weight: 700; color: #fff; background: var(--accent); padding: 8px 16px; border-radius: 999px; white-space: nowrap; }
 .post-content .voice-promo .vp-btn:hover { filter: brightness(1.1); }
 .post-content .voice-promo .vp-more { font-weight: 600; color: var(--accent); }
+
+/* ---------- 27/12/2026: clearer buying path on phones and in posts ---------- */
+/* Bold one-link paragraphs ("**[Compare ... plans](...)**") read as buttons */
+.post-content p > strong:only-child > a,
+.post-content p > a:only-child[data-affiliate="true"] {
+  display: inline-block; margin: 4px 0; padding: 11px 20px; border-radius: 999px;
+  background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; box-shadow: none; line-height: 1.3;
+}
+[data-theme="dark"] .post-content p > strong:only-child > a,
+[data-theme="dark"] .post-content p > a:only-child[data-affiliate="true"] { color: #04201d; }
+.post-content p > strong:only-child > a:hover,
+.post-content p > a:only-child[data-affiliate="true"]:hover { background: var(--accent-strong); }
+/* Last link in a pick card becomes its button */
+.pick-card .pick-body a:last-of-type {
+  display: block; margin-top: 12px; padding: 10px 16px; border-radius: 999px; text-align: center;
+  background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; box-shadow: none;
+}
+[data-theme="dark"] .pick-card .pick-body a:last-of-type { color: #04201d; }
+.pick-card .pick-body a:last-of-type:hover { background: var(--accent-strong); }
+/* Plain (non-affiliate) vendor buttons on the home table: outline, not the deal colour */
+.home-quicklook .hq-btn.hq-btn-plain { background: transparent; color: var(--primary); border: 1.5px solid var(--tertiary); }
+.home-quicklook .hq-btn.hq-btn-plain:hover { border-color: var(--accent); color: var(--accent); filter: none; }
+@media (max-width: 720px) {
+  /* Shorter hero so the price table shows on the first screen */
+  .home-info.hero { padding: 24px 20px; margin-top: 8px; }
+  .home-info.hero h1 { font-size: 28px; line-height: 1.15; }
+  .home-info.hero p { font-size: 15px; }
+  .home-info.hero .btn { padding: 10px 14px; font-size: 14px; white-space: nowrap; }
+  /* Posts: the answer and the first button before the decorative cover image */
+  .post-single .entry-cover { display: none; }
+  .home-info.hero .hero-trust { display: none; }
+  .home-info.hero .hero-actions { flex-wrap: nowrap; gap: 8px; }
+  .home-info.hero .hero-eyebrow { font-size: 13px; }
+  .post-content p > strong:only-child > a,
+  .post-content p > a:only-child[data-affiliate="true"] { display: block; text-align: center; }
+}
+/* Tables: scroll sideways on phones instead of squeezing into tall, narrow cells */
+.post-content del { opacity: .75; text-decoration-thickness: 2px; }
+@media (max-width: 720px) {
+  .post-content table:not(.highlight table) { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .post-content table:not(.highlight table) th,
+  .post-content table:not(.highlight table) td { min-width: 210px; vertical-align: top; }
+  .post-content table:not(.highlight table) th:first-child,
+  .post-content table:not(.highlight table) td:first-child { min-width: 140px; }
+}
+/* Desktop: smaller cover so the answer starts on the first screen */
+@media (min-width: 721px) {
+  .post-single .entry-cover img { max-height: 240px; width: 100%; object-fit: cover; object-position: left center; }
+}
