@@ -22,11 +22,11 @@ For a self-managed Nextcloud server, start with Hostinger KVM 2 if 100 GB fits y
 {{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
 {{% pick label="Best for a small personal pilot" name="Hostinger KVM 1" price="$6.49/mo for 24 months" renew="$11.99/mo for 24 months" note="50 GB NVMe; weekly VPS backups included" %}}
 Choose this when your active files, versions and application data fit within 50 GB with room to grow. The first invoice is $155.76.
-[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)
+[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)
 {{% /pick %}}
 {{% pick label="Best for self-managed headroom" name="Hostinger KVM 2" price="$8.99/mo for 24 months" renew="$14.99/mo for 24 months" note="100 GB NVMe; weekly VPS backups included" %}}
 Choose this for a larger working set or when Nextcloud shares the server with its database and supporting services. The first invoice is $215.76.
-[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)
+[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)
 {{% /pick %}}
 {{% pick label="Best when server management matters" name="UltaHost VPS Professional" price="$15.87/mo for 24 months" renew="$15.87/mo for 24 months" note="Managed server; confirm application support in writing" %}}
 Choose this if the provider confirms that its management covers your operating system, database and Nextcloud recovery needs. The first invoice is $380.89.
@@ -52,7 +52,7 @@ Based on official plan and documentation pages checked November 28, 2026. Costs 
 | UltaHost VPS Professional | 3 cores | 4 GB DDR5 | 75 GB | $15.87 | $15.87 | Evaluate when managed server help has value |
 | RoseHosting NVMe 4 VPS (managed) | 3 dedicated cores | 4 GB DDR5 | 80 GB | $64.99 ($58.49 with 12 months upfront) | Same price (fixed) | Host installs Nextcloud and runs server support for you |
 
-Hostinger displays its prices for 24-month terms, bills the full term upfront and lists the renewal price for another 24 months. UltaHost currently displays a Professional offer of $15.87 per month, renewing at the same $15.87 per month for two years. These are dated offer prices; confirm the cart total, currency and applicable taxes before ordering. Sources: [Hostinger VPS pricing and term details](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 28, 2026; [Hostinger plan specifications](https://www.hostinger.com/support/6976044-parameters-and-limits-of-hosting-plans-in-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 28, 2026; [UltaHost VPS pricing and specifications](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026. RoseHosting bills monthly or yearly with a stated fixed price on renewal, and its team installs Nextcloud for you; data center in St. Louis, USA. Source: [RoseHosting Nextcloud hosting](https://secure.rosehosting.com/clientarea/?affid=2831&campaign=nextcloud-hosting), checked December 1, 2026.
+Hostinger displays its prices for 24-month terms, bills the full term upfront and lists the renewal price for another 24 months. UltaHost currently displays a Professional offer of $15.87 per month, renewing at the same $15.87 per month for two years. These are dated offer prices; confirm the cart total, currency and applicable taxes before ordering. Sources: [Hostinger VPS pricing and term details](https://www.hostinger.com/vps-hosting), checked November 28, 2026; [Hostinger plan specifications](https://www.hostinger.com/support/6976044-parameters-and-limits-of-hosting-plans-in-hostinger/), checked November 28, 2026; [UltaHost VPS pricing and specifications](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026. RoseHosting bills monthly or yearly with a stated fixed price on renewal, and its team installs Nextcloud for you; data center in St. Louis, USA. Source: [RoseHosting Nextcloud hosting](https://secure.rosehosting.com/clientarea/?affid=2831&campaign=nextcloud-hosting), checked December 1, 2026.
 
 Hostinger includes weekly VPS backups on the listed plans. A weekly provider backup does not tell you whether your required recovery point is met or whether an application-level restore works. UltaHost describes Professional as a managed server; ask whether that includes Nextcloud installation, database work, app upgrades and recovery before counting it as outsourced administration.
 
@@ -126,4 +126,4 @@ Yes, if the server can securely reach and mount the storage you choose. Confirm 
 
 For a self-managed Nextcloud pilot, KVM 1 is the lower-cash starting point when 50 GB is sufficient; KVM 2 is the stronger default when your measured files and supporting services need more room. Choose UltaHost Professional for management only when its written scope covers the tasks you want to hand off. In each case, budget the renewal invoice and prove that you can restore the application before migrating your only copy of important files.
 
-**[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**

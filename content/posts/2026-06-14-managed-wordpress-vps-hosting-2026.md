@@ -17,11 +17,11 @@ For a standard portfolio or client site without a server operator, choose manage
 
 **Affiliate disclosure:** We may earn a commission from qualifying purchases through marked links. Read our [affiliate disclosure](/affiliate-disclosure/).
 
-[Compare Hostinger's current offer](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")
+[Compare Hostinger's current offer](https://www.hostinger.com/wordpress-hosting)
 
 {{< picks title="Which one should you pick?" checked="Dec 21, 2026" >}}
-{{% pick label="Best for a standard WordPress site" name="Hostinger WordPress Premium" price="$2.99/mo, $143.52 for 48 months" renew="$10.99/mo, $131.88 per 12 months" note="30-day money-back guarantee" %}}Choose this when the site fits the plan and you prefer WordPress hosting tools over server administration. [Choose Hostinger WordPress](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate"){{% /pick %}}
-{{% pick label="Best for a fixed server requirement" name="Hostinger KVM 1 VPS" price="$6.49/mo, $155.76 for 24 months" renew="$11.99/mo, $287.76 for 24 months" note="30-day money-back guarantee" %}}Choose it when you need VPS control and have an operator for Linux updates, security and recovery. [Choose Hostinger VPS](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate"){{% /pick %}}
+{{% pick label="Best for a standard WordPress site" name="Hostinger WordPress Premium" price="$2.99/mo, $143.52 for 48 months" renew="$10.99/mo, $131.88 per 12 months" note="30-day money-back guarantee" %}}Choose this when the site fits the plan and you prefer WordPress hosting tools over server administration. [Choose Hostinger WordPress](https://www.hostinger.com/wordpress-hosting){{% /pick %}}
+{{% pick label="Best for a fixed server requirement" name="Hostinger KVM 1 VPS" price="$6.49/mo, $155.76 for 24 months" renew="$11.99/mo, $287.76 for 24 months" note="30-day money-back guarantee" %}}Choose it when you need VPS control and have an operator for Linux updates, security and recovery. [Choose Hostinger VPS](https://www.hostinger.com/wordpress-hosting){{% /pick %}}
 {{% pick label="Best for a low upfront managed VPS offer" name="UltaHost VPS Basic" price="$5.52/mo, $132.49 for 24 months" renew="$5.52/mo, $132.48 for 24 months" note="Refund terms vary by billing term" %}}Choose this if the 1 GB RAM allocation suits the workload and UltaHost confirms the support and panel scope for your order. [Compare UltaHost VPS](https://ultahost.com/#art52hz){{% /pick %}}
 {{< /picks >}}
 
@@ -35,7 +35,7 @@ Prices below are the public USD offers checked December 21, 2026. Introductory r
 | Hostinger KVM 1 VPS | $6.49/mo x 24 = $155.76 | $11.99/mo x 24 = $287.76 | 1 vCPU, 4 GB RAM, 50 GB NVMe, 4 TB bandwidth, weekly backups |
 | UltaHost VPS Basic | $132.49 billed every 2 years | $5.52/mo x 24 = $132.48 | 1 CPU core, 1 GB RAM, 30 GB NVMe, managed server |
 
-Sources (prices checked December 21, 2026): [Hostinger WordPress Premium pricing and features](https://www.hostinger.com/wordpress-hosting?REFERRALCODE=ACFTUNGSAAEO), [Hostinger VPS pricing and features](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), and [UltaHost VPS Basic pricing and features](https://ultahost.com/vps-hosting#art52hz). Each offer says the monthly equivalent is paid upfront. UltaHost lists Hestia, CyberPanel, cPanel and Plesk without marking which cost extra; this comparison does not add a panel license because no selected paid panel is required by the plan card. The checkout price for an optional license is not displayed in the cited plan card.
+Sources (prices checked December 21, 2026): [Hostinger WordPress Premium pricing and features](https://www.hostinger.com/wordpress-hosting), [Hostinger VPS pricing and features](https://www.hostinger.com/vps-hosting), and [UltaHost VPS Basic pricing and features](https://ultahost.com/vps-hosting#art52hz). Each offer says the monthly equivalent is paid upfront. UltaHost lists Hestia, CyberPanel, cPanel and Plesk without marking which cost extra; this comparison does not add a panel license because no selected paid panel is required by the plan card. The checkout price for an optional license is not displayed in the cited plan card.
 
 ## The renewal bill changes the comparison
 
@@ -99,4 +99,4 @@ Only when the client or contracted operator accepts server maintenance and recov
 
 Use managed WordPress for conventional sites when server work has no owner. Use a VPS when control is a real requirement and ongoing operations are funded. Before placing an order, compare the selected configuration, full renewal amount and written support scope.
 
-[Choose Hostinger WordPress hosting](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate") or [compare UltaHost VPS configurations](https://ultahost.com/#art52hz "affiliate") if their duties and total cost fit your project.
+[Choose Hostinger WordPress hosting](https://www.hostinger.com/wordpress-hosting) or [compare UltaHost VPS configurations](https://ultahost.com/#art52hz "affiliate") if their duties and total cost fit your project.

@@ -24,7 +24,7 @@ cover:
 {{% pick label="Choose Hostinger if" name="Hostinger KVM 1" price="$6.49/mo · $155.76 for 24 months" renew="$11.99/mo" note="Hostinger advertises a 30-day money-back guarantee (eligibility applies)" %}}
 You want a guided dashboard, weekly backups and a renewal rate you can see before you pay. 1 vCPU, 4 GB RAM, 50 GB NVMe.
 
-**[See Hostinger KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[See Hostinger KVM 1](https://www.hostinger.com/vps-hosting)**
 {{% /pick %}}
 {{% pick label="Choose Contabo if" name="Contabo Cloud VPS 4" price="$6.93/mo · $166.32 for 24 months" renew="not shown publicly" %}}
 You administer Linux yourself and want the most listed RAM per dollar: 4 vCPU, 8 GB RAM, 100 GB SSD. Ask for the renewal invoice before ordering.
@@ -33,9 +33,9 @@ You administer Linux yourself and want the most listed RAM per dollar: 4 vCPU, 8
 {{% /pick %}}
 {{< /picks >}}
 
-**[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**
 
-*Affiliate disclosure: Hostinger links are referral links; we may earn a commission from an eligible purchase. Contabo links are editorial sources. [Read our disclosure](/affiliate-disclosure/).*
+*Disclosure: Hostinger and Contabo links are plain links; we earn nothing from either. [Read our disclosure](/affiliate-disclosure/).*
 
 Hostinger prices were rechecked December 16 and Contabo prices December 17, 2026, both in US dollars; support documents were checked November 20, 2026. Contabo shows other currencies, with or without VAT, depending on your country. Amounts below are provider-listed prices; taxes, currency conversion and checkout selections can change the payable total.
 
@@ -50,7 +50,7 @@ Hostinger prices were rechecked December 16 and Contabo prices December 17, 2026
 | Administration | Self-managed VPS with dashboard tools; you maintain the OS and apps | Unmanaged VPS; you maintain the OS and apps |
 | Better fit | A solo operator who values a guided dashboard and a clear renewal rate | A Linux operator prioritizing listed RAM and storage per dollar |
 
-Official sources checked November 20, 2026: [Hostinger VPS price, term and resources](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), [Contabo Cloud VPS price and term notes](https://contabo.com/en-us/vps/), [Contabo product specifications and support scope](https://docs.contabo.com/docs/servers-hosting/vps/), [Hostinger backup schedule](https://www.hostinger.com/support/1583232-how-to-back-up-or-restore-a-vps-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), and [Contabo Auto Backup add-on](https://contabo.com/en-us/auto-backup/).
+Official sources checked November 20, 2026: [Hostinger VPS price, term and resources](https://www.hostinger.com/vps-hosting), [Contabo Cloud VPS price and term notes](https://contabo.com/en-us/vps/), [Contabo product specifications and support scope](https://docs.contabo.com/docs/servers-hosting/vps/), [Hostinger backup schedule](https://www.hostinger.com/support/1583232-how-to-back-up-or-restore-a-vps-at-hostinger/), and [Contabo Auto Backup add-on](https://contabo.com/en-us/auto-backup/).
 
 ## What the bill adds up to
 
@@ -62,7 +62,7 @@ These are Linux VPS calculations for the same entry plans. No Windows or cPanel 
 | 24 months | $155.76 prepaid | $166.32 at $6.93/month | Hostinger official 24-month checkout amount; Contabo multiplication of its displayed first-24-month rate. Taxes and options may change checkout. |
 | 36 months of service | $443.52 cash billed through the first 24-month renewal | $351.12 planning estimate for two 24-month invoices | Hostinger: $155.76 initial bill plus a $287.76 renewal for the next 24-month term; that renewal also prepays months 37-48. Contabo: $166.32 first 24 months plus an estimated $184.80 renewal invoice (24 x $7.70); that renewal rate is not guaranteed and prepays months 37-48. |
 
-Hostinger's official page states $155.76 for 24 months and renewal at $11.99/month for the same term. That makes the next 24-month invoice $287.76; cumulative cash paid when renewing is $443.52. For the first 24 months, Hostinger KVM 1 is $10.56 cheaper. Through a second term, Contabo would be about $92 cheaper if it renewed at its reference price. Contabo's offer page shows $7.70 crossed out beside $6.93 and says the displayed price is the effective monthly rate for a 24-month subscription. It does not state that $7.70 is a guaranteed renewal price. The 36-month Contabo figure is therefore a planning estimate, not a quote. The one-month Core VPS 4 contract also has a new one-time setup fee; skip the one-month option in these totals and verify the fee if you need monthly flexibility. Sources: [VPS price, term and renewal details](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), [Contabo Cloud VPS offer and setup-fee note](https://contabo.com/en-us/vps/), and [Contabo setup fee terms](https://help.contabo.com/en/support/solutions/articles/103000398194-why-is-there-a-setup-fee-on-my-core-vps-4-storage-vps-10-order-), checked November 20, 2026.
+Hostinger's official page states $155.76 for 24 months and renewal at $11.99/month for the same term. That makes the next 24-month invoice $287.76; cumulative cash paid when renewing is $443.52. For the first 24 months, Hostinger KVM 1 is $10.56 cheaper. Through a second term, Contabo would be about $92 cheaper if it renewed at its reference price. Contabo's offer page shows $7.70 crossed out beside $6.93 and says the displayed price is the effective monthly rate for a 24-month subscription. It does not state that $7.70 is a guaranteed renewal price. The 36-month Contabo figure is therefore a planning estimate, not a quote. The one-month Core VPS 4 contract also has a new one-time setup fee; skip the one-month option in these totals and verify the fee if you need monthly flexibility. Sources: [VPS price, term and renewal details](https://www.hostinger.com/vps-hosting), [Contabo Cloud VPS offer and setup-fee note](https://contabo.com/en-us/vps/), and [Contabo setup fee terms](https://help.contabo.com/en/support/solutions/articles/103000398194-why-is-there-a-setup-fee-on-my-core-vps-4-storage-vps-10-order-), checked November 20, 2026.
 
 A software license changes the comparison only if you choose licensed software. These totals assume Linux and free software such as Ubuntu; add a Windows or control-panel license only after confirming its exact price in the order. Also budget any off-site backup you operate yourself. A host snapshot and an independent copy solve different recovery problems.
 
@@ -104,4 +104,4 @@ Only when your workload needs the additional memory and you can operate the serv
 
 ## Check the quote before you buy
 
-Write down the exact region, term, renewal invoice, backup setting and any license before ordering. For Hostinger, [compare VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO) after checking whether the resource tier fits. For Contabo, use the official pricing and support pages above as sources and ask for a complete renewal quote. See our [Hostinger KVM 1 vs KVM 2 guide](/posts/hostinger-kvm1-vs-kvm2-2026/) if you are deciding whether the smaller Hostinger tier is sufficient.
+Write down the exact region, term, renewal invoice, backup setting and any license before ordering. For Hostinger, [compare VPS plans](https://www.hostinger.com/vps-hosting) after checking whether the resource tier fits. For Contabo, use the official pricing and support pages above as sources and ask for a complete renewal quote. See our [Hostinger KVM 1 vs KVM 2 guide](/posts/hostinger-kvm1-vs-kvm2-2026/) if you are deciding whether the smaller Hostinger tier is sufficient.

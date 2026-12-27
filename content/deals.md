@@ -21,7 +21,7 @@ Every deal below comes from the provider's own pricing page, with the date we la
 {{% deal name="Hostinger VPS" status="waiting" offer="KVM 1 $6.49/mo · KVM 2 $8.99/mo (24-month term)" checked="Dec 26, 2026" guide="/posts/hostinger-black-friday-vps-2026/" %}}
 KVM 1 is $155.76 upfront for 24 months and renews at $11.99/mo. KVM 2 (2 vCPU, 8 GB RAM) is $215.76 upfront and renews at $14.99/mo.
 
-**[See Hostinger VPS prices](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[See Hostinger VPS prices](https://www.hostinger.com/)**
 {{% /deal %}}
 {{% deal name="UltaHost VPS" status="ended" offer="Sale ended Dec 5 · VPS Basic from $4.59/mo on 3 years ($165.29)" checked="Dec 26, 2026" guide="/posts/ultahost-vps-review/" %}}
 The 3-year term is $165.29 upfront and renews at the same $4.59/mo; the 2-year term is $132.49 ($5.52/mo). Managed VPS; read the refund rules before you prepay 2 or 3 years.

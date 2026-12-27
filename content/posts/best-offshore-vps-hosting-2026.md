@@ -16,7 +16,7 @@ For managed support and crypto checkout, shortlist UltaHost VPS Basic; for 4 GB 
 
 {{< picks title="Which one should you pick?" checked="Nov 30, 2026" >}}
 {{% pick label="Best for managed help" name="UltaHost VPS Basic" price="$5.52/mo" renew="$5.52/mo for 2 years" note="30-day money-back offer" %}}Choose this for a small site when the exact VPS city is available and you value the advertised managed service. [See UltaHost plans](https://ultahost.com/#art52hz){{% /pick %}}
-{{% pick label="Best for more entry RAM" name="Hostinger KVM 1" price="$6.49/mo" renew="$11.99/mo for 2 years" note="30-day money-back guarantee" %}}Choose this when 4 GB RAM and 50 GB NVMe fit your workload and you will administer Linux. [Compare Hostinger plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO){{% /pick %}}
+{{% pick label="Best for more entry RAM" name="Hostinger KVM 1" price="$6.49/mo" renew="$11.99/mo for 2 years" note="30-day money-back guarantee" %}}Choose this when 4 GB RAM and 50 GB NVMe fit your workload and you will administer Linux. [Compare Hostinger plans](https://www.hostinger.com/vps-hosting){{% /pick %}}
 {{< /picks >}}
 
 **Disclosure:** Some links are affiliate or referral links. We may earn a commission or referral reward if you purchase through them.
@@ -36,7 +36,7 @@ Based on official provider pricing and policy pages checked November 30, 2026.
 | Management shown on plan page | Managed VPS | VPS; plan your own administration |
 | Required add-on included in this calculation | None added; optional licenses and backups excluded | None added; optional licenses and backups excluded |
 
-These are calculations from public plan cards, not checkout receipts. The displayed monthly rates cover prepaid two-year terms, so they are not month-to-month cash prices. Taxes, optional control panels, extra backups, payment-provider fees, currency conversion and any changes at renewal are excluded. No official 12-month VPS price was displayed on the checked plan pages, so this comparison does not invent a 12-month total. Sources: [UltaHost VPS Basic price, term and inclusions](https://ultahost.com/vps-hosting#art52hz), checked November 30, 2026; [Hostinger KVM plan price, renewal and billing term](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 30, 2026.
+These are calculations from public plan cards, not checkout receipts. The displayed monthly rates cover prepaid two-year terms, so they are not month-to-month cash prices. Taxes, optional control panels, extra backups, payment-provider fees, currency conversion and any changes at renewal are excluded. No official 12-month VPS price was displayed on the checked plan pages, so this comparison does not invent a 12-month total. Sources: [UltaHost VPS Basic price, term and inclusions](https://ultahost.com/vps-hosting#art52hz), checked November 30, 2026; [Hostinger KVM plan price, renewal and billing term](https://www.hostinger.com/vps-hosting), checked November 30, 2026.
 
 ## Which one should you pick?
 
@@ -48,7 +48,7 @@ These are calculations from public plan cards, not checkout receipts. The displa
 
 ## Locations: confirm product availability
 
-Hostinger's VPS-specific location list includes France, Germany, Lithuania and the UK in Europe; India, Indonesia and Malaysia in Asia; Phoenix and Boston in the USA; and Brazil. The Netherlands and Asheville appear for other products but are explicitly unavailable for VPS. VPS location is chosen during setup; Hostinger says moving a VPS requires backup and reinstall. Source: [Hostinger VPS location list and transfer notes](https://www.hostinger.com/support/1583267-where-are-hostinger-servers-located/?REFERRALCODE=ACFTUNGSAAEO), checked November 30, 2026.
+Hostinger's VPS-specific location list includes France, Germany, Lithuania and the UK in Europe; India, Indonesia and Malaysia in Asia; Phoenix and Boston in the USA; and Brazil. The Netherlands and Asheville appear for other products but are explicitly unavailable for VPS. VPS location is chosen during setup; Hostinger says moving a VPS requires backup and reinstall. Source: [Hostinger VPS location list and transfer notes](https://www.hostinger.com/support/1583267-where-are-hostinger-servers-located/), checked November 30, 2026.
 
 UltaHost's data-center directory lists locations including Amsterdam, London, Frankfurt, Singapore, Tokyo and Sydney. The directory covers multiple services; it does not establish that VPS Basic is orderable in every city. Check the exact plan and operating system in the order flow before paying. Source: [UltaHost data-center directory](https://ultahost.com/data-center#art52hz), checked November 30, 2026.
 
@@ -56,7 +56,7 @@ UltaHost's data-center directory lists locations including Amsterdam, London, Fr
 
 UltaHost lists cards, PayPal, bank transfer and cryptocurrency. Its crypto instructions list BTC, BCH, BNB, USDT, TRX, LTC, DOGE, USDC, XMR and other currencies, and explain that network fees must not reduce the invoice amount. Supported coins can change, so use the live invoice's coin, network, amount and expiry as the final instruction. Sources: [UltaHost payment methods](https://ultahost.com/payments#art52hz), checked November 30, 2026; [UltaHost crypto invoice instructions](https://ultahost.com/knowledge-base/account-management/billing/crypto-currency-payments/#art52hz), checked November 30, 2026.
 
-Hostinger's payment methods depend on regional brand. Its Global and Vietnam lists include cards, e-wallet options and crypto; Vietnam also lists bank transfer. Verify the currency and payment choices in your account's checkout, and include any external conversion or wallet fee in your budget. Source: [Hostinger payment methods by regional brand](https://www.hostinger.com/support/1583236-what-payment-methods-are-available-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 30, 2026.
+Hostinger's payment methods depend on regional brand. Its Global and Vietnam lists include cards, e-wallet options and crypto; Vietnam also lists bank transfer. Verify the currency and payment choices in your account's checkout, and include any external conversion or wallet fee in your budget. Source: [Hostinger payment methods by regional brand](https://www.hostinger.com/support/1583236-what-payment-methods-are-available-at-hostinger/), checked November 30, 2026.
 
 ## Abuse policy: offshore does not mean complaint-proof
 

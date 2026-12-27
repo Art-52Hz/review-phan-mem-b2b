@@ -18,9 +18,9 @@ cover:
 
 **Choose KVM 1 for one modest service you can keep lean; choose KVM 2 when an app, database and jobs must share the VPS.** Hostinger's current 24-month offer is $155.76 upfront for KVM 1 and $215.76 for KVM 2; the renewal invoices are $287.76 and $359.76. The $60 first-term difference buys twice the listed vCPU, RAM, NVMe storage and bandwidth, but the plans are self-managed.
 
-**[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**
 
-*Affiliate disclosure: this article contains referral links. We may earn a commission at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
+*Disclosure: Hostinger links in this article are plain links. We earn nothing if you buy through them. [Read our disclosure](/affiliate-disclosure/).*
 
 ## What the extra $60 buys
 
@@ -41,13 +41,13 @@ The arithmetic is monthly equivalent x 24: KVM 1 is $6.49 x 24 = $155.76; KVM 2 
 
 The 36-month row is cash paid, not the cost allocated to only 36 months: renewal is billed for another two years, so the payment also covers months 37-48. A 12-month buyer still pays the displayed 24-month invoice. Confirm the checkout total before paying. No paid add-on is required by the pricing card. Optional control panels, backup products or licenses may add cost if your setup needs them; this table excludes optional purchases and tax.
 
-Prices and billing basis: [Hostinger VPS plan and pricing page](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 25, 2026. Specs: [Hostinger VPS parameters and limits](https://www.hostinger.com/support/6976044-parameters-and-limits-of-hosting-plans-in-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked December 16, 2026. The official support table says both plans have 300 MB/s I/O; KVM 2's documented difference is twice the cores, memory, disk and bandwidth. Both plans can use 100% of their vCPUs for short peaks, but hours of heavy use lead to a temporary CPU limit that lifts once demand drops ([Hostinger's CPU limit article](https://www.hostinger.com/support/6899741-what-is-the-cpu-use-limit-for-vps-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked December 19, 2026). Do not read the core count as a sustained-CPU guarantee.
+Prices and billing basis: [Hostinger VPS plan and pricing page](https://www.hostinger.com/vps-hosting), checked December 25, 2026. Specs: [Hostinger VPS parameters and limits](https://www.hostinger.com/support/6976044-parameters-and-limits-of-hosting-plans-in-hostinger/), checked December 16, 2026. The official support table says both plans have 300 MB/s I/O; KVM 2's documented difference is twice the cores, memory, disk and bandwidth. Both plans can use 100% of their vCPUs for short peaks, but hours of heavy use lead to a temporary CPU limit that lifts once demand drops ([Hostinger's CPU limit article](https://www.hostinger.com/support/6899741-what-is-the-cpu-use-limit-for-vps-at-hostinger/), checked December 19, 2026). Do not read the core count as a sustained-CPU guarantee.
 
 {{< picks title="Which one should you pick?" checked="Dec 25, 2026" >}}
-{{% pick label="Choose KVM 1 if" name="One small service" price="$6.49/mo" renew="$11.99/mo for 24 months" note="The first 24 months are $155.76 upfront." %}}Run one modest site, API, webhook receiver or learning environment, and you can keep the stack small. **[Choose KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**{{% /pick %}}
-{{% pick label="Choose KVM 2 if" name="Shared app and worker" price="$8.99/mo" renew="$14.99/mo for 24 months" note="The first 24 months are $215.76 upfront." %}}Run a database-backed app alongside scheduled jobs or multiple services, where memory and CPU work can overlap. Pay the extra $60 when that headroom has a job. **[Choose KVM 2](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**{{% /pick %}}
-{{% pick label="Choose KVM 1 if" name="Testing before commitment" price="$6.49/mo" renew="$11.99/mo for 24 months" note="It is still a 24-month upfront offer, not a monthly trial." %}}For a disposable test box, keep the initial invoice lower and avoid putting important production data there until you know the workload. **[Compare the current plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**{{% /pick %}}
-{{% pick label="Choose neither if" name="Hands-off operations" price="$6.49/mo starting equivalent" renew="24-month billing shown" note="Hostinger describes its VPS as self-managed." %}}If you need a provider to own operating-system patching, application recovery and incident response, a self-managed VPS is the wrong service model even if its specs fit. **[Review the VPS options](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**{{% /pick %}}
+{{% pick label="Choose KVM 1 if" name="One small service" price="$6.49/mo" renew="$11.99/mo for 24 months" note="The first 24 months are $155.76 upfront." %}}Run one modest site, API, webhook receiver or learning environment, and you can keep the stack small. **[Choose KVM 1](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
+{{% pick label="Choose KVM 2 if" name="Shared app and worker" price="$8.99/mo" renew="$14.99/mo for 24 months" note="The first 24 months are $215.76 upfront." %}}Run a database-backed app alongside scheduled jobs or multiple services, where memory and CPU work can overlap. Pay the extra $60 when that headroom has a job. **[Choose KVM 2](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
+{{% pick label="Choose KVM 1 if" name="Testing before commitment" price="$6.49/mo" renew="$11.99/mo for 24 months" note="It is still a 24-month upfront offer, not a monthly trial." %}}For a disposable test box, keep the initial invoice lower and avoid putting important production data there until you know the workload. **[Compare the current plans](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
+{{% pick label="Choose neither if" name="Hands-off operations" price="$6.49/mo starting equivalent" renew="24-month billing shown" note="Hostinger describes its VPS as self-managed." %}}If you need a provider to own operating-system patching, application recovery and incident response, a self-managed VPS is the wrong service model even if its specs fit. **[Review the VPS options](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
 {{< /picks >}}
 
 ## A practical selection rule
@@ -86,4 +86,4 @@ No. Hostinger describes its VPS as self-managed. It supplies templates, tutorial
 
 Buy KVM 1 for a focused, light service when the $60 saving matters and you can administer it. Buy KVM 2 when you can point to concurrent jobs or services that need twice the listed memory and cores. The next 24-month invoice is charged at renewal.
 
-**[Compare Hostinger KVM plans before checkout](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[Compare Hostinger KVM plans before checkout](https://www.hostinger.com/vps-hosting)**

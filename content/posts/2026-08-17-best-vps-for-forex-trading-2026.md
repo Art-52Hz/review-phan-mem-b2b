@@ -29,7 +29,7 @@ For a Windows terminal, choose **UltaHost Basic Windows VPS** at $16.10 a month,
 {{% pick rank="2" label="Cheapest for a Linux setup" name="Hostinger KVM 1" price="$6.49/mo · $155.76 for 24 months" renew="$11.99/mo" note="Hostinger advertises a 30-day money-back guarantee (eligibility applies)" %}}
 1 vCPU, 4 GB RAM. Linux only: MT5 runs through Wine, so test your broker build and EA first.
 
-**[See Hostinger KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[See Hostinger KVM 1](https://www.hostinger.com/vps-hosting)**
 {{% /pick %}}
 {{% pick rank="3" label="Best managed, trading-only option" name="ForexVPS Core" price="$25.60/mo · $307.20 billed yearly (winter sale, 35% off)" renew="list price $40/mo" note="14-day money-back on VPS plans; pick the location next to your broker's server" %}}
 2 CPU cores, 4 GB RAM, 100 GB storage, Windows Server, 22 locations. Rated for 1-2 trading platforms; managed, with one-click MetaTrader deployment.
@@ -65,7 +65,7 @@ UltaHost's Basic and Business Windows plans are $16.10 and $24.14 per month on a
 
 Hostinger's VPS plans use Linux templates. MetaQuotes publishes an MT5 installation route using Wine, but that is not a guarantee for every broker build, plug-in or EA. A separate Windows environment would change the cost comparison.
 
-Official sources: [UltaHost Windows VPS plan cards, resources and license FAQ](https://ultahost.com/windows-vps#art52hz), [Hostinger KVM VPS prices, renewal and resources](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), [UltaHost cancellation and refund policy](https://ultahost.com/refund#art52hz), and MetaQuotes' [MT5 installation guide for Linux](https://www.metatrader5.com/en/terminal/help/start_advanced/install_linux), all checked November 23, 2026. ForexVPS prices and specs from the [ForexVPS plan table](https://www.forexvps.net/?aff=142891), checked November 30, 2026; its 14-day money-back guarantee covers VPS plans, not dedicated servers.
+Official sources: [UltaHost Windows VPS plan cards, resources and license FAQ](https://ultahost.com/windows-vps#art52hz), [Hostinger KVM VPS prices, renewal and resources](https://www.hostinger.com/vps-hosting), [UltaHost cancellation and refund policy](https://ultahost.com/refund#art52hz), and MetaQuotes' [MT5 installation guide for Linux](https://www.metatrader5.com/en/terminal/help/start_advanced/install_linux), all checked November 23, 2026. ForexVPS prices and specs from the [ForexVPS plan table](https://www.forexvps.net/?aff=142891), checked November 30, 2026; its 14-day money-back guarantee covers VPS plans, not dedicated servers.
 
 ## What you actually pay over 12, 24 or 36 months
 
@@ -89,7 +89,7 @@ A strict 12-month commitment is not shown for these offers. Ask for a monthly ch
 - **You cannot commit cash for two years:** choose neither displayed offer yet. Request a one-month price and compare the actual checkout total.
 - **You only view charts or need alerts while away:** skip a VPS for now and read our [TradingView for forex guide](/posts/tradingview-for-forex-traders/); a VPS is for keeping a local terminal or EA running.
 
-**[Compare Hostinger plans for a Linux terminal setup](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[Compare Hostinger plans for a Linux terminal setup](https://www.hostinger.com/vps-hosting)**
 
 ## Check broker fit before buying
 

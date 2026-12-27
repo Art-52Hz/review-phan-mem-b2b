@@ -20,7 +20,7 @@ For a small self-hosted mail server, shortlist UltaHost VPS Business only after 
 
 {{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
 {{% pick label="Choose for a small self-hosted mail server" name="UltaHost VPS Business" price="$234.69 / 24 months" renew="$9.78/mo shown for 24 months" note="Ask support to confirm port 25 and PTR for your order before buying." %}}The current policy says annual non-Basic VPS plans have port 25 open by default, while requests for other eligible orders still face review. **[Start with UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
-{{% pick label="Choose if you want a self-managed alternative" name="Hostinger KVM 1" price="$155.76 / 24 months" renew="$11.99/mo for 24 months" note="The VPS page does not promise port 25 approval or mail delivery." %}}Use it only after support confirms the network requirements for your account and region. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
+{{% pick label="Choose if you want a self-managed alternative" name="Hostinger KVM 1" price="$155.76 / 24 months" renew="$11.99/mo for 24 months" note="The VPS page does not promise port 25 approval or mail delivery." %}}Use it only after support confirms the network requirements for your account and region. **[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
 {{% pick label="Choose for business-critical inboxes" name="Hosted email" price="Provider-dependent" renew="Check mailbox terms" note="A mailbox provider operates the mail service and sending reputation." %}}Use a hosted mailbox service when customer messages, account recovery or reliable inbox placement matter more than server control.{{% /pick %}}
 {{< /picks >}}
 
@@ -41,7 +41,7 @@ Before paying, ask support to confirm in writing that your exact plan, region an
 
 UltaHost says the annual non-Basic plan rule applies by default, but written confirmation is still prudent for a production mail server. For VPS Basic and other cases, a payment above $117 only makes a request eligible for review. Its [VPS plans page](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026, currently shows Business renewal at $9.78 per month for a two-year term. The displayed pricing and the separate campaign table do not show the same rate basis, so keep the offer, renewal and final checkout invoice distinct.
 
-Hostinger's [official VPS pricing page](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 17, 2026, lists KVM 1 at $6.49 per month for a 24-month plan, $155.76 paid upfront, then $11.99 per month for a two-year renewal. The same page explains that its monthly equivalent divides the full prepaid plan by its months. It does not publish a guarantee that port 25 is open for every new account or that mail from a VPS IP will reach inboxes. Ask before purchase.
+Hostinger's [official VPS pricing page](https://www.hostinger.com/vps-hosting), checked December 17, 2026, lists KVM 1 at $6.49 per month for a 24-month plan, $155.76 paid upfront, then $11.99 per month for a two-year renewal. The same page explains that its monthly equivalent divides the full prepaid plan by its months. It does not publish a guarantee that port 25 is open for every new account or that mail from a VPS IP will reach inboxes. Ask before purchase.
 
 ## The real prepaid and renewal bill
 

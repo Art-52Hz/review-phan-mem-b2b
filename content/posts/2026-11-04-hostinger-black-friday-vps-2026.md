@@ -17,7 +17,7 @@ cover:
   relative: false
 ---
 
-> **Update December 21, 2026:** The sale is over. Hostinger's VPS page no longer shows a Black Friday or Cyber Week banner. Today's 24-month prices are KVM 1 $6.49/mo ($155.76), KVM 2 $8.99/mo ($215.76), KVM 4 $12.99/mo ($311.76) and KVM 8 $25.99/mo ($623.76). **[See current Hostinger VPS prices](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+> **Update December 21, 2026:** The sale is over. Hostinger's VPS page no longer shows a Black Friday or Cyber Week banner. Today's 24-month prices are KVM 1 $6.49/mo ($155.76), KVM 2 $8.99/mo ($215.76), KVM 4 $12.99/mo ($311.76) and KVM 8 $25.99/mo ($623.76). **[See current Hostinger VPS prices](https://www.hostinger.com/vps-hosting)**
 
 Hostinger's Black Friday 2026 VPS sale has ended. Choose KVM 2 for a Linux app plus database if you need the extra memory: $215.76 upfront covers 24 months, and one same-length renewal ($359.76) brings the four-year bill to $575.52. Choose KVM 1 for a lean single-service deployment; the seasonal label alone is no reason to buy a larger server.
 
@@ -25,12 +25,12 @@ Hostinger's Black Friday 2026 VPS sale has ended. Choose KVM 2 for a Linux app p
 {{% pick rank="1" label="Best for one app or site" name="Hostinger KVM 1" price="$6.49/mo · $155.76 for 24 months" renew="$11.99/mo" %}}
 1 vCPU, 4 GB RAM, 50 GB NVMe. Four-year total with one renewal: $443.52.
 
-**[See KVM 1 price](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[See KVM 1 price](https://www.hostinger.com/vps-hosting)**
 {{% /pick %}}
 {{% pick rank="2" label="Best for app + database" name="Hostinger KVM 2" price="$8.99/mo · $215.76 for 24 months" renew="$14.99/mo" %}}
 2 vCPU, 8 GB RAM, 100 GB NVMe. Four-year total with one renewal: $575.52.
 
-**[See KVM 2 price](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[See KVM 2 price](https://www.hostinger.com/vps-hosting)**
 {{% /pick %}}
 {{< /picks >}}
 
@@ -49,15 +49,15 @@ Hostinger's Black Friday 2026 VPS sale has ended. Choose KVM 2 for a Linux app p
 {{< /tests >}}
 
 
-**[Compare Hostinger plans through our referral link](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[Compare Hostinger plans on the official page](https://www.hostinger.com/vps-hosting)**
 
-*Affiliate disclosure: qualifying purchases through our referral links may earn us a commission at no extra cost to you.*
+*Disclosure: Hostinger links here are plain links with no referral code. The UltaHost link is an affiliate link and may earn us a commission at no extra cost to you.*
 
 > **Black Friday 2026:** Hostinger's official sale ran through December 14 and has ended. UltaHost's sale has ended too; today's UltaHost totals are [in the section below](#ultahost-after-black-friday).
 
 ## Total money committed: 24 months plus renewal
 
-The [official VPS billing and renewal cards](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 21, 2026, specify upfront payment and renewal for the same term. The table models a plain Linux server with no paid panel and the included weekly backups. It is a pre-tax infrastructure budget; future renewal rates are assumed unchanged from today's published rates.
+The [official VPS billing and renewal cards](https://www.hostinger.com/vps-hosting), checked December 21, 2026, specify upfront payment and renewal for the same term. The table models a plain Linux server with no paid panel and the included weekly backups. It is a pre-tax infrastructure budget; future renewal rates are assumed unchanged from today's published rates.
 
 | Plan | Pay now: months 1-24 | Renewal/month | Next 24-month invoice | Total through month 48 | Effective monthly cost |
 |---|---|---|---|---|---|
@@ -81,7 +81,7 @@ There is an important cash-flow trap at month 36: under this same-term renewal m
 | Extra backup storage, domain renewal, API usage | Excluded; workload-dependent |
 | Tax | Excluded; depends on billing location and invoice |
 
-Hostinger's [control-panel licensing guide](https://www.hostinger.com/support/7034536-how-to-purchase-a-control-panel-license-for-vps-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 15, 2026, distinguishes free templates from separately purchased licenses. Public license prices were not displayed there. A client requiring cPanel therefore needs a separate quote before this becomes an all-in budget. Never treat an unquoted license as free.
+Hostinger's [control-panel licensing guide](https://www.hostinger.com/support/7034536-how-to-purchase-a-control-panel-license-for-vps-at-hostinger/), checked November 15, 2026, distinguishes free templates from separately purchased licenses. Public license prices were not displayed there. A client requiring cPanel therefore needs a separate quote before this becomes an all-in budget. Never treat an unquoted license as free.
 
 For your own worksheet, add 48 x the quoted monthly license and backup charges to the four-year total, then apply the tax shown on the invoice. Keep your administration time as a separate operating cost. The no-panel setup saves a software subscription only if you can actually maintain it.
 
@@ -108,7 +108,7 @@ These are buying recommendations, not measured capacity guarantees. The [KVM 1 v
 | A short experiment with no confirmed long-term use | A short billing term before committing | Obtain its actual quote; do not annualize the two-year promotion |
 | A Windows-only trading application | A Windows VPS instead | Require an explicit Windows license and compatible application setup |
 
-Hostinger's [server capabilities documentation](https://www.hostinger.com/support/which-server-capabilities-are-supported-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 15, 2026, says its VPS templates are Linux-based and Windows VPS is unavailable. That removes the old article's blanket recommendation of KVM 1 for MT4.
+Hostinger's [server capabilities documentation](https://www.hostinger.com/support/which-server-capabilities-are-supported-at-hostinger/), checked November 15, 2026, says its VPS templates are Linux-based and Windows VPS is unavailable. That removes the old article's blanket recommendation of KVM 1 for MT4.
 
 If nobody will maintain the OS and restore the application, resolve that responsibility before buying. Compare support scope in our [UltaHost vs Hostinger guide](/posts/ultahost-vs-hostinger-vps-2026/). Ask each provider who handles failed updates and application recovery; a cheaper server can be a poor choice if the work falls to someone unavailable.
 
@@ -140,4 +140,4 @@ Compare the renewal invoice with the replacement server, overlap period, license
 
 No. The [official refund policy](https://www.hostinger.com/legal/refund-policy), checked November 15, 2026, includes KVM VPS under its 30-day standard terms but excludes VPS licenses and KVM upgrades; crypto payments are also non-refundable. This matters to the same KVM 2 buyer considering a trial deployment: do not purchase optional licenses assuming the whole basket is reversible.
 
-**[Check your selected Hostinger plan through our referral link](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+**[Check your selected Hostinger plan on the official page](https://www.hostinger.com/vps-hosting)**

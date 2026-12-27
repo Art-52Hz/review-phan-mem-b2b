@@ -16,12 +16,12 @@ cover:
 
 Stay on shared hosting if your application fits its published limits and you want the provider to maintain the server. Move to a VPS when a confirmed software, access, or resource constraint blocks work and someone can own server maintenance. In this dated sample, the first invoice ranges from $103.59 for UltaHost Shared Starter (three years) to $143.52 for Hostinger Premium (four years); UltaHost VPS Basic is $132.49 for two years and $264.97 by month 36 after one renewal.
 
-**[Start with Hostinger hosting plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)** or **[compare UltaHost VPS plans](https://ultahost.com/#art52hz)** when your requirements are clear.
+**[Start with Hostinger hosting plans](https://www.hostinger.com/vps-hosting)** or **[compare UltaHost VPS plans](https://ultahost.com/#art52hz)** when your requirements are clear.
 
 Some links are affiliate links. Based on official pricing pages checked December 26, 2026. Totals use the listed USD terms before tax; domain purchase, migration labor and optional paid software are excluded.
 
 {{< picks title="Which one should you pick?" checked="Dec 26, 2026" >}}
-{{% pick label="Choose a simple managed start if" name="Hostinger Premium shared" price="$2.99/mo" renew="$10.99/mo" note="$143.52 for 48 months, paid upfront" %}}For a small WordPress or portfolio site that fits 3 websites and 20 GB SSD. **[Start with Hostinger hosting](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**.{{% /pick %}}
+{{% pick label="Choose a simple managed start if" name="Hostinger Premium shared" price="$2.99/mo" renew="$10.99/mo" note="$143.52 for 48 months, paid upfront" %}}For a small WordPress or portfolio site that fits 3 websites and 20 GB SSD. **[Start with Hostinger hosting](https://www.hostinger.com/vps-hosting)**.{{% /pick %}}
 {{% pick label="Choose a low-cost one-site host if" name="UltaHost Shared Starter" price="$2.88/mo" renew="$2.88/mo" note="3-year term; 30 GB NVMe; one domain" %}}For a small site that fits its listed allowance and where managed server upkeep matters. **[Compare UltaHost shared plans](https://ultahost.com/#art52hz)**.{{% /pick %}}
 {{% pick label="Choose a managed VPS if" name="UltaHost VPS Basic" price="$5.52/mo" renew="$5.52/mo" note="2-year term; 1 GB RAM" %}}For an application that needs a separate server environment and a defined person to manage it. **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz)**.{{% /pick %}}
 {{< /picks >}}
@@ -102,7 +102,7 @@ No. Traffic alone does not identify the bottleneck. Check resource reports and t
 
 ## Official prices and policies
 
-- [Hostinger hosting plans and renewal prices](https://www.hostinger.com/pricing?REFERRALCODE=ACFTUNGSAAEO), checked December 26, 2026.
+- [Hostinger hosting plans and renewal prices](https://www.hostinger.com/pricing), checked December 26, 2026.
 - [Hostinger terms on renewal fees](https://www.hostinger.com/legal/universal-terms-of-service-agreement), checked November 30, 2026.
 - [UltaHost Shared Starter pricing and included features](https://ultahost.com/shared-hosting#art52hz), checked December 26, 2026.
 - [UltaHost VPS Basic pricing, resources and panel options](https://ultahost.com/vps-hosting#art52hz), checked December 26, 2026.

@@ -18,7 +18,7 @@ cover:
 
 **For an API-based AI agent with Docker, a database and n8n's Assistant sandbox, choose Hostinger KVM 2: its 2 vCPU and 8 GB RAM clear n8n's published 2-vCPU, 4-GB minimum. Choose UltaHost Professional if managed server support is worth its higher 36-month bill.**
 
-**[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")** | **[Start with UltaHost VPS](https://ultahost.com/#art52hz "affiliate")**
+**[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)** | **[Start with UltaHost VPS](https://ultahost.com/#art52hz "affiliate")**
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on a qualifying purchase at no extra cost to you. Read our [affiliate disclosure](/affiliate-disclosure/).
 
@@ -33,7 +33,7 @@ Based on official plan pages checked December 26, 2026. Costs below are arithmet
 | UltaHost VPS Basic | $5.52/mo, 24 months; renews at $5.52/mo | $5.52/mo for 24 months | 1 CPU, 1 GB RAM, 30 GB NVMe | Tiny bot only; too little memory for the n8n Assistant requirement |
 | UltaHost VPS Professional | $15.87/mo, 24 months; renews at $15.87/mo | $15.87/mo for 24 months | 3 CPU, 4 GB RAM, 75 GB NVMe | 4-GB baseline when managed-server support is a priority |
 
-Sources: [Hostinger VPS plan prices and specifications](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 26, 2026; [UltaHost VPS plan prices and specifications](https://ultahost.com/vps-hosting#art52hz), checked December 26, 2026; [n8n Docker Compose requirements](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose), checked December 26, 2026. Hostinger says its 24-month total is paid upfront. The UltaHost cards show a 2-year renewal price; this comparison treats the current card rate as the initial 24-month rate and the stated renewal rate as applying after it.
+Sources: [Hostinger VPS plan prices and specifications](https://www.hostinger.com/vps-hosting), checked December 26, 2026; [UltaHost VPS plan prices and specifications](https://ultahost.com/vps-hosting#art52hz), checked December 26, 2026; [n8n Docker Compose requirements](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose), checked December 26, 2026. Hostinger says its 24-month total is paid upfront. The UltaHost cards show a 2-year renewal price; this comparison treats the current card rate as the initial 24-month rate and the stated renewal rate as applying after it.
 
 ## What the 12, 24 and 36-month bill adds up to
 
@@ -53,8 +53,8 @@ Formula: initial monthly rate x up to 24 months, then renewal monthly rate x mon
 ## Which one should you pick?
 
 {{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
-{{% pick rank="1" label="Best for a Docker agent stack" name="Hostinger KVM 2" price="$8.99/mo for 24 months" renew="$14.99/mo" note="The 24-month term is paid upfront" %}}Choose it for an API-based agent with n8n Assistant sandbox, a database and other containers: its listed 2 vCPU and 8 GB RAM exceed n8n's published 2-vCPU, 4-GB baseline. **[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
-{{% pick label="Choose a lean single bot" name="Hostinger KVM 1" price="$6.49/mo for 24 months" renew="$11.99/mo" note="Budget for $155.76 upfront" %}}Pick it when the agent calls a remote model API, runs alone and its own software requirements fit 1 vCPU and 4 GB RAM. It does not meet the cited full n8n Assistant Compose baseline. **[Start with Hostinger KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
+{{% pick rank="1" label="Best for a Docker agent stack" name="Hostinger KVM 2" price="$8.99/mo for 24 months" renew="$14.99/mo" note="The 24-month term is paid upfront" %}}Choose it for an API-based agent with n8n Assistant sandbox, a database and other containers: its listed 2 vCPU and 8 GB RAM exceed n8n's published 2-vCPU, 4-GB baseline. **[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
+{{% pick label="Choose a lean single bot" name="Hostinger KVM 1" price="$6.49/mo for 24 months" renew="$11.99/mo" note="Budget for $155.76 upfront" %}}Pick it when the agent calls a remote model API, runs alone and its own software requirements fit 1 vCPU and 4 GB RAM. It does not meet the cited full n8n Assistant Compose baseline. **[Start with Hostinger KVM 1](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
 {{% pick label="Choose a managed 4-GB server" name="UltaHost VPS Professional" price="$15.87/mo for 24 months" renew="$15.87/mo" note="Confirm the support scope for your stack" %}}Choose it if 3 CPU cores and 4 GB RAM fit your agent and you value the provider's advertised server management; get the exact Docker, database and recovery tasks confirmed before purchase. **[Start with UltaHost VPS](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
 {{% pick label="Choose local model inference" name="A GPU or larger-memory server" price="Depends on model and hardware" renew="Check provider quote" note="These plans are not local-inference recommendations" %}}Do not buy one of these general-purpose plans for local model inference without first matching the model's RAM, accelerator and runtime requirements. Read our [Ollama VPS guide](/posts/best-vps-for-ollama/) before pricing that workload.{{% /pick %}}
 {{< /picks >}}
@@ -69,7 +69,7 @@ For n8n's Docker Compose setup, which includes the sandbox runner, the official 
 
 If a database, browser worker, vector store or several concurrent runs share the server, list their requirements and peak overlap first. For a broader container-storage checklist, read the [Docker VPS buying guide](/posts/best-vps-for-docker/). Compare the platform tiers in [Hostinger KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/).
 
-UltaHost advertises managed VPS service, but confirm what that means for your specific deployment: OS updates, Docker, database recovery and custom application debugging are distinct tasks. Hostinger's VPS is self-managed; its [VPS management documentation](https://www.hostinger.com/support/8311982-what-is-managed-hosting-in-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 27, 2026, describes that responsibility. Do not assume either host will maintain agent prompts or integrations unless the written service scope says so.
+UltaHost advertises managed VPS service, but confirm what that means for your specific deployment: OS updates, Docker, database recovery and custom application debugging are distinct tasks. Hostinger's VPS is self-managed; its [VPS management documentation](https://www.hostinger.com/support/8311982-what-is-managed-hosting-in-hostinger/), checked November 27, 2026, describes that responsibility. Do not assume either host will maintain agent prompts or integrations unless the written service scope says so.
 
 ## Running a Claude + Hermes + n8n + Tailscale stack on one VPS
 
@@ -91,9 +91,9 @@ That gives three practical sizes:
 - **Hermes Agent plus n8n with the Assistant sandbox:** Hostinger KVM 2 (2 vCPU, 8 GB RAM) at $8.99/mo for 24 months ($215.76 upfront, renews at $14.99/mo) is the smallest Hostinger plan that clears n8n's 2-vCPU, 4-GB figure with memory to spare.
 - **Everything above plus a database, a browser worker or several agents:** Hostinger KVM 4 (4 vCPU, 16 GB RAM) at $12.99/mo for 24 months ($311.76 upfront, renews at $28.99/mo).
 
-**[Compare Hostinger KVM plans for an agent stack](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
+**[Compare Hostinger KVM plans for an agent stack](https://www.hostinger.com/vps-hosting)**
 
-Sources: [Hermes Agent README](https://github.com/NousResearch/hermes-agent), checked December 5, 2026; [Hostinger VPS plan prices and specifications](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 26, 2026. These are requirement and price comparisons, not performance tests.
+Sources: [Hermes Agent README](https://github.com/NousResearch/hermes-agent), checked December 5, 2026; [Hostinger VPS plan prices and specifications](https://www.hostinger.com/vps-hosting), checked December 26, 2026. These are requirement and price comparisons, not performance tests.
 
 Keep secrets off the notes vault: API keys belong in the agent's environment file, not in markdown that syncs to GitHub. If the repository holding your notes is public, anything the agent writes there is public too.
 
@@ -137,4 +137,4 @@ No. Obsidian runs on your computer or phone. The agent only needs the vault's ma
 
 Not automatically. UltaHost describes server management and support, but you should ask whether the quote covers Docker configuration, database recovery or debugging custom application code. Keep the answer in writing before choosing it for managed support.
 
-**[Compare Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")** | **[Start with UltaHost VPS](https://ultahost.com/#art52hz "affiliate")**
+**[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)** | **[Start with UltaHost VPS](https://ultahost.com/#art52hz "affiliate")**

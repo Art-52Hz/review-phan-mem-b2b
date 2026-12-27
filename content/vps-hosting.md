@@ -59,7 +59,7 @@ Already know the provider? These guides compare individual plans, discounts and 
 | [Hostinger Black Friday VPS 2026 (Ended)](/posts/hostinger-black-friday-vps-2026/) | Sale ended Dec 14: sale prices vs what KVM plans cost now, with renewal totals |
 | [Hostinger KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/) | Which Plan Size You Need |
 | [UltaHost VPS Basic vs Business](/posts/ultahost-vps-basic-vs-business-2026/) | Is 1 GB RAM Enough? |
-| [Hostinger VPS Discount](/posts/hostinger-black-friday-vps-2026/) | Referral Price and Renewal |
+| [Hostinger VPS Discount](/posts/hostinger-black-friday-vps-2026/) | Price and Renewal |
 | [UltaHost vs Contabo (2026)](/posts/ultahost-vs-contabo-2026/) | 24-month totals, renewal uncertainty, management scope and plan picks |
 | [Cheapest VPS for MT4](/posts/best-vps-for-forex-trading-2026/) | Minimum Specs and Monthly Cost |
 | [Best VPS for Self-Hosted n8n (2026): RAM per Workflow, Queue Mode and Monthly Cost](/posts/best-vps-for-n8n/) | RAM by workload, queue-mode stack, license and 12/24/36-month cash totals |

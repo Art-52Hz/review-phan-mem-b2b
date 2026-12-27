@@ -18,7 +18,7 @@ A dedicated server is worth the jump only when your workload needs physical isol
 
 {{< picks title="Which one should you pick?" checked="Nov 30, 2026" >}}
 {{% pick label="Choose Hostinger if" name="KVM 1 VPS" price="$155.76 / 24 months" renew="$11.99/mo for 24 months" note="Self-managed; weekly backups included" %}}
-Your application fits 1 vCPU, 4 GB RAM and 50 GB NVMe, and you can administer Linux. **[See Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+Your application fits 1 vCPU, 4 GB RAM and 50 GB NVMe, and you can administer Linux. **[See Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**
 {{% /pick %}}
 {{% pick label="Choose UltaHost if" name="Ulta-X1 dedicated" price="$93.50/mo for 24 months" renew="$93.50/mo for 24 months" note="New dedicated orders are non-refundable" %}}
 You have a physical isolation or hardware requirement, and the specified Xeon, 16 GB DDR3, 256 GB SSD and 300 Mbit/s port fit it. **[Compare UltaHost dedicated plans](https://ultahost.com/#art52hz)**
@@ -38,7 +38,7 @@ The entry dedicated offer is not a small step up from the VPS option. On the lis
 | Total for 48 months | $443.52 | $4,488.00 |
 | Required license or add-on in this model | $0 for Linux; weekly backups included | $0 for Linux; no paid add-on assumed |
 
-Hostinger lists the KVM 1 upfront total, renewal rate, hardware and weekly backups on its [official VPS pricing page](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked November 30, 2026. UltaHost lists the Ulta-X1 price, renewal rate and hardware on its [official dedicated server pricing page](https://ultahost.com/dedicated-server-windows#art52hz), checked November 30, 2026. The table assumes one 24-month purchase followed by one full 24-month renewal at the displayed rate. Taxes, exchange fees, migration, optional control panels, Windows licensing and separately purchased backups are excluded because no required charge for them is listed for this Linux baseline. Check checkout for the invoice total.
+Hostinger lists the KVM 1 upfront total, renewal rate, hardware and weekly backups on its [official VPS pricing page](https://www.hostinger.com/vps-hosting), checked November 30, 2026. UltaHost lists the Ulta-X1 price, renewal rate and hardware on its [official dedicated server pricing page](https://ultahost.com/dedicated-server-windows#art52hz), checked November 30, 2026. The table assumes one 24-month purchase followed by one full 24-month renewal at the displayed rate. Taxes, exchange fees, migration, optional control panels, Windows licensing and separately purchased backups are excluded because no required charge for them is listed for this Linux baseline. Check checkout for the invoice total.
 
 The dedicated risk is also different: UltaHost's [refund policy](https://ultahost.com/refund#art52hz), checked November 30, 2026, says new dedicated server purchases are not refundable. Its [terms](https://ultahost.com/terms), checked November 30, say service renews at the then-current, non-promotional rate for the original contract term. Treat the $93.50 renewal as today's displayed rate, not a promise that the rate can never change.
 
@@ -84,4 +84,4 @@ Its current policy says new dedicated purchases are not refundable. Read the [of
 
 Compare smaller VPS options in [Best VPS Under $10](/posts/best-vps-under-10-dollars-2026/), review the full [Hostinger versus UltaHost VPS costs](/posts/ultahost-vs-hostinger-vps-2026/), or use the [VPS cost calculator](/tools/vps-cost-calculator/) to test a different renewal rate.
 
-**[Start with Hostinger KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)** if the VPS resources fit. If they do not, compare the exact dedicated configuration and its no-refund policy before ordering.
+**[Start with Hostinger KVM 1](https://www.hostinger.com/vps-hosting)** if the VPS resources fit. If they do not, compare the exact dedicated configuration and its no-refund policy before ordering.

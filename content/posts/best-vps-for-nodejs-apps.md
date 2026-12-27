@@ -18,7 +18,7 @@ cover:
 
 **Choose Hostinger KVM 1 for a lean Node.js API with an external database; choose KVM 2 when the app, database and workers share a server. UltaHost VPS Professional is the closer resource match if you want a provider-marketed managed VPS, but confirm exactly what its management covers before ordering.**
 
-**[See Hostinger VPS options](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
+**[See Hostinger VPS options](https://www.hostinger.com/vps-hosting)**
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [disclosure](/affiliate-disclosure/).
 
@@ -40,8 +40,8 @@ Sources: [Hostinger VPS plan prices, specifications and upfront billing][hosting
 ## Which one should you pick?
 
 {{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
-{{% pick label="Best for a lean API" name="Hostinger KVM 1" price="$155.76 / 24 months" renew="$287.76 / 24 months" note="Weekly backups included" %}}Pick this when Node.js is the main process and the database is hosted separately. The 4 GB RAM offer costs $23.27 more upfront than the 1 GB UltaHost Basic, but it leaves more room for builds and logs. **[Choose Hostinger KVM 1](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
-{{% pick label="Best for one VPS with app and data" name="Hostinger KVM 2" price="$215.76 / 24 months" renew="$359.76 / 24 months" note="8 GB RAM and weekly backups" %}}Choose KVM 2 for a modest app that also runs a database, Redis or a worker, and where you will administer Linux yourself. Validate memory use with your staging workload before moving production. **[Choose Hostinger KVM 2](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
+{{% pick label="Best for a lean API" name="Hostinger KVM 1" price="$155.76 / 24 months" renew="$287.76 / 24 months" note="Weekly backups included" %}}Pick this when Node.js is the main process and the database is hosted separately. The 4 GB RAM offer costs $23.27 more upfront than the 1 GB UltaHost Basic, but it leaves more room for builds and logs. **[Choose Hostinger KVM 1](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
+{{% pick label="Best for one VPS with app and data" name="Hostinger KVM 2" price="$215.76 / 24 months" renew="$359.76 / 24 months" note="8 GB RAM and weekly backups" %}}Choose KVM 2 for a modest app that also runs a database, Redis or a worker, and where you will administer Linux yourself. Validate memory use with your staging workload before moving production. **[Choose Hostinger KVM 2](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
 {{% pick label="Best for guided server administration" name="UltaHost VPS Professional" price="$380.89 / 24 months" renew="$380.88 / 24 months" note="Managed server and free SSL listed" %}}Shortlist this 4 GB plan if you value a managed-server offer and will first confirm support for your Node.js runtime, reverse proxy, PM2 or systemd, and database recovery. The plan card does not itself promise application debugging. **[Choose UltaHost VPS Professional](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
 {{% pick label="Best for a throwaway demo only" name="UltaHost VPS Basic" price="$132.49 / 24 months" renew="$132.48 / 24 months" note="Managed server and free SSL listed" %}}Use this low-cost 1 GB option only for a small demo or single light service with little else on the machine. Do not treat the low invoice as evidence it can also run a database, build pipeline and worker comfortably. **[Choose UltaHost VPS Basic](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
 {{< /picks >}}
@@ -92,7 +92,7 @@ Consider a managed platform when you want the provider to own more deployment an
 
 For a solo developer comfortable with Linux, Hostinger KVM 1 is the value choice for an API with external data, and KVM 2 is the safer shortlist when app, database and worker share a host. Pick UltaHost Professional if its support scope is confirmed and worth the higher term bill. Do not buy by monthly-equivalent alone: compare the prepaid invoice and next renewal.
 
-**[Compare Hostinger VPS options](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
+**[Compare Hostinger VPS options](https://www.hostinger.com/vps-hosting)**
 
 [hostinger-pricing]: https://www.hostinger.com/vps-hosting
 [ultahost-pricing]: https://ultahost.com/vps-hosting

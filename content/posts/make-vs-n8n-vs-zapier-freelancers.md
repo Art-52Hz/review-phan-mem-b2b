@@ -17,7 +17,7 @@ cover:
 
 **If you run client automations in one account, Make Core is the cheapest hosted option in the example below: US visitors see $12 a month on yearly billing for up to six clients and $21 for ten. n8n catches up when workflows get long, because it bills per run, not per step. Zapier costs the most from the first client, so choose it when the client wants to edit the automation and pays for the account.**
 
-*Disclosure: the Make and Hostinger links below are affiliate links. We may earn a commission at no extra cost to you. We also sell an n8n workflow pack. We have no affiliate deal with Zapier or n8n. [Read our disclosure](/affiliate-disclosure/).*
+*Disclosure: the Make link below is an affiliate link. Hostinger links are plain links. We may earn a commission at no extra cost to you. We also sell an n8n workflow pack. We have no affiliate deal with Zapier or n8n. [Read our disclosure](/affiliate-disclosure/).*
 
 ## They count different things
 
@@ -63,7 +63,7 @@ Now make the workflow longer. With 12 steps instead of five, one client uses 3,3
 
 ## Self-hosting n8n
 
-The free Community Edition has no charge per run. You pay for the server, and you do the updates, backups and repairs yourself. Our [VPS guide for n8n](/posts/best-vps-for-n8n/) compares plans. A [Hostinger KVM 2](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate") works out to $8.99 a month on a 24-month term paid upfront ($215.76) and renews at $14.99.
+The free Community Edition has no charge per run. You pay for the server, and you do the updates, backups and repairs yourself. Our [VPS guide for n8n](/posts/best-vps-for-n8n/) compares plans. A [Hostinger KVM 2](https://www.hostinger.com/vps-hosting) works out to $8.99 a month on a 24-month term paid upfront ($215.76) and renews at $14.99.
 
 Read n8n's license before you host client workflows yourself. The VPS guide explains which client work it allows.
 

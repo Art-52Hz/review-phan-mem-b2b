@@ -17,9 +17,9 @@ cover:
 **For a self-managed WordPress site, start with Hostinger KVM 1 if you need 4 GB RAM; choose UltaHost VPS Basic when managed-server help and its lower two-year renewal matter more.** If you do not want to patch Linux or own recovery, use managed WordPress hosting instead of either VPS.
 
 {{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
-{{% pick label="Best for a small site you administer" name="Hostinger KVM 1" price="$155.76 / 24 months" renew="$11.99/mo for 24 months" note="Self-managed; 4 GB RAM and weekly backups included" %}}You can maintain the server and want four times the memory listed on UltaHost Basic. **[Start with Hostinger VPS](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
+{{% pick label="Best for a small site you administer" name="Hostinger KVM 1" price="$155.76 / 24 months" renew="$11.99/mo for 24 months" note="Self-managed; 4 GB RAM and weekly backups included" %}}You can maintain the server and want four times the memory listed on UltaHost Basic. **[Start with Hostinger VPS](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
 {{% pick label="Best for provider server help" name="UltaHost VPS Basic" price="$132.49 / 24 months" renew="$5.52/mo for 24 months" note="No paid panel included; cPanel plans cost more" %}}Your site is light, you want a managed-server offer, and 1 GB RAM is enough for your planned stack. **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
-{{% pick label="Best for a growing store" name="Hostinger KVM 2" price="$215.76 / 24 months" renew="$14.99/mo for 24 months" note="2 vCPU, 8 GB RAM, 100 GB NVMe" %}}Your staging or store workload needs more headroom and you have an administrator for the server. **[View Hostinger KVM options](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**{{% /pick %}}
+{{% pick label="Best for a growing store" name="Hostinger KVM 2" price="$215.76 / 24 months" renew="$14.99/mo for 24 months" note="2 vCPU, 8 GB RAM, 100 GB NVMe" %}}Your staging or store workload needs more headroom and you have an administrator for the server. **[View Hostinger KVM options](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
 {{% pick label="Best when you do not manage Linux" name="Managed WordPress hosting" price="Check provider quote" renew="Check provider quote" note="Avoid taking on server patching and recovery" %}}You want to spend your time in WordPress, not maintain the operating system. Read [managed WordPress vs VPS hosting](/posts/managed-wordpress-vps-hosting-2026/) before choosing a provider.{{% /pick %}}
 {{< /picks >}}
 
@@ -27,7 +27,7 @@ cover:
 
 *Hostinger KVM prices rechecked December 17, 2026.*
 
-**Affiliate disclosure:** The marked Hostinger and UltaHost links may earn us a commission on a qualifying purchase. Read our [affiliate disclosure](/affiliate-disclosure/).
+**Affiliate disclosure:** The marked UltaHost links may earn us a commission on a qualifying purchase. Read our [affiliate disclosure](/affiliate-disclosure/).
 
 Prices were rechecked on official provider pages on December 17, 2026; included features were checked November 27, 2026. Totals exclude tax and currency conversion.
 
@@ -40,7 +40,7 @@ Prices were rechecked on official provider pages on December 17, 2026; included 
 | UltaHost VPS Basic | $132.49 for 24 months ($5.52/mo equivalent) | $5.52/mo for another 24 months | 1 CPU core, 1 GB RAM, 30 GB NVMe | Managed server, free SSL |
 | UltaHost VPS Business | $234.69 for 24 months ($9.78/mo equivalent) | $9.78/mo for another 24 months | 2 CPU cores, 2 GB RAM, 50 GB NVMe | Managed server, free SSL, DDoS protection |
 
-Sources: [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026. The Hostinger offer charges the full 24-month amount upfront. UltaHost's two-year offer, rechecked December 17, 2026, shows $5.52/mo for Basic and $9.78/mo for Business, and both cards list the same rate at renewal.
+Sources: [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026. The Hostinger offer charges the full 24-month amount upfront. UltaHost's two-year offer, rechecked December 17, 2026, shows $5.52/mo for Basic and $9.78/mo for Business, and both cards list the same rate at renewal.
 
 ## The real 24- and 36-month bill
 
@@ -71,7 +71,7 @@ For the broader provider comparison, see [UltaHost vs Hostinger VPS](/posts/ulta
 
 ## What to confirm before ordering
 
-Ask who patches the operating system, configures the firewall, monitors disk and memory, and restores the database and uploads after a failed update. UltaHost describes its VPS as managed, but its page does not mark which panels cost extra; get the exact support and license scope for your selected configuration in writing. Hostinger describes VPS as a self-managed product in its [managed hosting explanation](https://www.hostinger.com/support/8311982-what-is-managed-hosting-in-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked Nov 27, 2026.
+Ask who patches the operating system, configures the firewall, monitors disk and memory, and restores the database and uploads after a failed update. UltaHost describes its VPS as managed, but its page does not mark which panels cost extra; get the exact support and license scope for your selected configuration in writing. Hostinger describes VPS as a self-managed product in its [managed hosting explanation](https://www.hostinger.com/support/8311982-what-is-managed-hosting-in-hostinger/), checked Nov 27, 2026.
 
 The [official WordPress requirements](https://wordpress.org/about/requirements/), checked Nov 27, 2026, recommend PHP 8.3 or newer, MariaDB 10.11 or newer or MySQL 8.0 or newer, and HTTPS. Confirm the image or panel you select can provide a compatible stack. Keep an independent backup of files and database, test restoration on staging, and leave the old host available until the migrated site passes your checks.
 

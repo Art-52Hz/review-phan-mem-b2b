@@ -30,7 +30,7 @@ Choose Business when the software specification or concurrent processes need 4 G
 {{% pick label="Best when Linux is supported" name="Hostinger KVM 1" price="$6.49/mo introductory rate" renew="$11.99/mo for 2 years" note="Linux templates only; not a Windows VPS" %}}
 Choose Hostinger only if your application runs on Linux. Its current entry VPS is $155.76 upfront for 24 months and renews at $287.76 for 24 months.
 
-[See Hostinger VPS options](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)
+[See Hostinger VPS options](https://www.hostinger.com/vps-hosting)
 {{% /pick %}}
 {{< /picks >}}
 
@@ -48,7 +48,7 @@ UltaHost and Hostinger prices, renewal terms and UltaHost's license answer were 
 
 The UltaHost Windows page lists Basic at $16.10/mo and Business at $24.14/mo, each with renewal at the same monthly rate for two years. The crossed-out $20.29 and $29.39 are the month-to-month rates. The first bill is the total shown on the plan card; the renewal bill is the listed renewal rate x 24. Tax, your Windows license, optional backups and application licenses are excluded.
 
-Sources: [UltaHost Windows VPS plan cards, specifications and license FAQ](https://ultahost.com/windows-vps#art52hz), checked December 21, 2026; [Hostinger VPS prices, renewal and resources](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 21, 2026; [Hostinger supported server capabilities](https://www.hostinger.com/support/which-server-capabilities-are-supported-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 26, 2026.
+Sources: [UltaHost Windows VPS plan cards, specifications and license FAQ](https://ultahost.com/windows-vps#art52hz), checked December 21, 2026; [Hostinger VPS prices, renewal and resources](https://www.hostinger.com/vps-hosting), checked December 21, 2026; [Hostinger supported server capabilities](https://www.hostinger.com/support/which-server-capabilities-are-supported-at-hostinger/), checked November 26, 2026.
 
 ### What the term total means
 

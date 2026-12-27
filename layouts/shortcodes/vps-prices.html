@@ -31,5 +31,5 @@
 <script id="vps-data" type="application/json">{{ $data | jsonify | safeJS }}</script>
 <script src="/js/vps-cost-calculator.js" defer></script>
 {{ end }}
-<p><strong>Affiliate disclosure:</strong> Hostinger and UltaHost links below are affiliate/referral links. An eligible purchase may earn us a commission.</p>
-<p class="vps-ctas">{{ range (index site.Data "affiliate-catalog").records }}{{ if in (slice "hostinger" "ultahost") .program_id }}<a href="{{ .referral_url }}" rel="sponsored nofollow noopener noreferrer" data-affiliate="true" data-article="{{ $.Page.File.ContentBaseName }}">Compare {{ .label }} plans &rarr;</a> {{ end }}{{ end }}</p>
+<p><strong>Affiliate disclosure:</strong> the UltaHost link below is an affiliate link; the Hostinger link is a plain link. An eligible purchase may earn us a commission.</p>
+<p class="vps-ctas">{{ range (index site.Data "affiliate-catalog").records }}{{ if eq .program_id "ultahost" }}<a href="{{ .referral_url }}" rel="sponsored nofollow noopener noreferrer" data-affiliate="true" data-article="{{ $.Page.File.ContentBaseName }}">Compare {{ .label }} plans &rarr;</a> {{ end }}{{ end }}<a href="https://www.hostinger.com/vps-hosting" rel="noopener">Compare Hostinger VPS plans &rarr;</a></p>

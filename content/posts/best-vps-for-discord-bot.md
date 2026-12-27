@@ -24,10 +24,10 @@ cover:
 For one small bot with no local database, Basic costs $23.27 less upfront than Hostinger KVM 1. **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz)**
 {{% /pick %}}
 {{% pick label="Best for one bot plus a database" name="Hostinger KVM 1" price="$155.76 / 24 months" renew="$11.99/mo, billed for another 24 months" note="4 GB RAM and weekly backups" %}}
-Pick this if Postgres, Redis or a second service will share the machine. **[See Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
+Pick this if Postgres, Redis or a second service will share the machine. **[See Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**
 {{% /pick %}}
 {{% pick label="Best for several services" name="Hostinger KVM 2" price="$215.76 / 24 months" renew="$14.99/mo, billed for another 24 months" note="8 GB RAM" %}}
-Choose it when your bot also needs a dashboard, cache or other apps on the same VPS. **[Start with Hostinger KVM 2](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO "affiliate")**
+Choose it when your bot also needs a dashboard, cache or other apps on the same VPS. **[Start with Hostinger KVM 2](https://www.hostinger.com/vps-hosting)**
 {{% /pick %}}
 {{< /picks >}}
 
@@ -63,7 +63,7 @@ Hostinger bills renewal for the same 24-month term: KVM 1 at $11.99/month ($287.
 
 For comparison, UltaHost Basic's first 24-month bill is $23.27 less than KVM 1's, while KVM 1 supplies 3 GB more RAM and weekly backups. Basic is the budget choice only if one GB fits your runtime and other processes. There is no mandatory cPanel or paid panel in these Linux totals; add an optional license only if your chosen setup actually needs it. Taxes may change the invoice.
 
-Sources: [Hostinger official VPS pricing and renewals](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), checked December 17, 2026; [Hostinger plan limits](https://www.hostinger.com/support/6976044-parameters-and-limits-of-hosting-plans-in-hostinger/?REFERRALCODE=ACFTUNGSAAEO), checked November 28, 2026; [UltaHost official Black Friday VPS prices, specs and renewal terms](https://ultahost.com/blog/black-friday-vps-deals-2026/#art52hz), checked November 28, 2026. The UltaHost campaign says the promotional totals exclude tax and optional add-ons.
+Sources: [Hostinger official VPS pricing and renewals](https://www.hostinger.com/vps-hosting), checked December 17, 2026; [Hostinger plan limits](https://www.hostinger.com/support/6976044-parameters-and-limits-of-hosting-plans-in-hostinger/), checked November 28, 2026; [UltaHost official Black Friday VPS prices, specs and renewal terms](https://ultahost.com/blog/black-friday-vps-deals-2026/#art52hz), checked November 28, 2026. The UltaHost campaign says the promotional totals exclude tax and optional add-ons.
 
 ## Which one should you pick for your setup?
 

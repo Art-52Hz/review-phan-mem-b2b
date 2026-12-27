@@ -19,16 +19,16 @@ cover:
 
 {{< picks title="Which one should you pick?" checked="Dec 25, 2026" >}}
 {{% pick label="Choose Hostinger if" name="KVM 1" price="$155.76 / 24 months" renew="$11.99/mo for 24 months" note="You run the server; weekly backups included" %}}
-You want 4 GB RAM and can look after Linux yourself. **[See Hostinger VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO)**
+You want 4 GB RAM and can look after Linux yourself. **[See Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**
 {{% /pick %}}
 {{% pick label="Choose UltaHost if" name="VPS Basic" price="$132.49 / 2 years" renew="$5.52/mo for 2 years" note="Sold as a managed server; ask what that covers" %}}
 Your project fits in 1 GB RAM and you want help with setup. **[Compare UltaHost plans](https://ultahost.com/#art52hz)**
 {{% /pick %}}
 {{< /picks >}}
 
-*Affiliate disclosure: This page contains Hostinger and UltaHost referral links. An eligible purchase may earn us a commission at no extra cost to you.*
+*Affiliate disclosure: UltaHost links on this page are affiliate links; Hostinger links are plain links with no referral code. An eligible purchase may earn us a commission at no extra cost to you.*
 
-Prices come from [Hostinger's VPS pricing page](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO) and [UltaHost's VPS pricing cards](https://ultahost.com/vps-hosting#art52hz), checked December 25, 2026. They are in USD, before tax. We haven't run speed or uptime tests on either, so this page doesn't rank performance.
+Prices come from [Hostinger's VPS pricing page](https://www.hostinger.com/vps-hosting) and [UltaHost's VPS pricing cards](https://ultahost.com/vps-hosting#art52hz), checked December 25, 2026. They are in USD, before tax. We haven't run speed or uptime tests on either, so this page doesn't rank performance.
 
 ## What you get for the money
 
@@ -70,7 +70,7 @@ To test your own term and plan, use the [VPS cost calculator](/tools/vps-cost-ca
 
 ## Who fixes it at 2 a.m.?
 
-**At Hostinger, you do.** Its VPS plans are self-managed, as the [management explanation](https://www.hostinger.com/support/8311982-what-is-managed-hosting-in-hostinger/?REFERRALCODE=ACFTUNGSAAEO) says. You get root access, and system updates, security and your app are your job.
+**At Hostinger, you do.** Its VPS plans are self-managed, as the [management explanation](https://www.hostinger.com/support/8311982-what-is-managed-hosting-in-hostinger/) says. You get root access, and system updates, security and your app are your job.
 
 **UltaHost sells its VPS as managed.** Every plan card says "Managed Server", but the page doesn't list what the team will and won't do. Ask support in writing before you pay: will they install your app, update the system and restore a backup for you?
 
@@ -96,7 +96,7 @@ Sources: [Hostinger refund policy](https://www.hostinger.com/legal/refund-policy
 
 ## Backups
 
-Hostinger includes weekly backups, and you can restore one from the dashboard. Its [backup instructions](https://www.hostinger.com/support/1583232-how-to-back-up-or-restore-a-vps-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO) show how. UltaHost's VPS page, checked December 26, 2026, lists free weekly backups, keeps up to 5 restore points and adds manual snapshots. Ask whether a restore costs extra.
+Hostinger includes weekly backups, and you can restore one from the dashboard. Its [backup instructions](https://www.hostinger.com/support/1583232-how-to-back-up-or-restore-a-vps-at-hostinger/) show how. UltaHost's VPS page, checked December 26, 2026, lists free weekly backups, keeps up to 5 restore points and adds manual snapshots. Ask whether a restore costs extra.
 
 ## Read next
 

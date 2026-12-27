@@ -227,36 +227,6 @@
       }
     },
     {
-      "program_id": "hostinger",
-      "offer_id": "hostinger-referral",
-      "label": "Hostinger Referral",
-      "source_url": "https://www.hostinger.com/",
-      "referral_url": "https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO",
-      "evidence": {
-        "source_url": "https://hpanel.hostinger.com/",
-        "captured_at": "2026-10-28",
-        "note": "Claude verified in hPanel on 2026-10-28 per assignment giao-viec/01-gan-lai-link-affiliate.md. Referral 20%; Same issued code; switched 2026-10-28 from /vn to the global English landing that Hostinger's own redirect uses (hostinger.com/?REFERRALCODE=... -> /refer?REFERRALCODE=..., page title 'Your exclusive Hostinger discount', lang en-US). Not independently verified by Codex."
-      },
-      "commission": {
-        "kind": "percent",
-        "value": "20",
-        "currency": null
-      },
-      "cookie_days": null,
-      "keywords": [
-        "Hostinger VPS",
-        "Hostinger hosting"
-      ],
-      "intent": "review",
-      "status": "account_link_verified",
-      "subid_parameter": "",
-      "subid_documentation": {
-        "source_url": "https://www.hostinger.com/support/6080777-how-to-use-the-referral-program-at-hostinger/",
-        "checked_at": "2026-10-28",
-        "note": "No official SubID parameter established for this issued link format; left blank. This does not prove the program has no SubID support."
-      }
-    },
-    {
       "cookie_days": null,
       "intent": "review",
       "source_url": "https://systeme.io/",

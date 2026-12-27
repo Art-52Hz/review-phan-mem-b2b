@@ -23,19 +23,19 @@ For a small vanilla server of up to 10 players, shortlist **Hostinger Game Panel
 
 {{< picks title="Which one should you pick?" checked="November 24, 2026" >}}
 {{% pick rank="1" label="Best for a low-maintenance vanilla group" name="Hostinger Game Panel 2" price="$9.49/mo equivalent; $227.76 upfront for 24 months" renew="$14.99/mo; $587.52 across 48 months at today's rates" note="30-day money-back guarantee; check the refund policy" %}}
-Choose this if you want the game panel, 8 GB RAM and a one-click setup route. [See Game Panel plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO).
+Choose this if you want the game panel, 8 GB RAM and a one-click setup route. [See Game Panel plans](https://www.hostinger.com/vps-hosting).
 {{% /pick %}}
 {{% pick label="Best for a Linux administrator" name="Hostinger KVM 2" price="$8.99/mo equivalent; $215.76 upfront for 24 months" renew="$14.99/mo; $575.52 across 48 months at today's rates" %}}
-Choose this if you will install, update and recover the server yourself; it has the same headline 8 GB RAM as Game Panel 2 at a lower first invoice. [Compare VPS plans](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO).
+Choose this if you will install, update and recover the server yourself; it has the same headline 8 GB RAM as Game Panel 2 at a lower first invoice. [Compare VPS plans](https://www.hostinger.com/vps-hosting).
 {{% /pick %}}
 {{% pick label="Best for a very light vanilla pilot" name="Hostinger Game Panel 1" price="$6.99/mo equivalent; $167.76 upfront for 24 months" renew="$11.99/mo; $455.52 across 48 months at today's rates" %}}
-Choose this only for a small, light world where you accept 4 GB total RAM and have checked the workload. [Start with Game Panel](https://www.hostinger.com/refer?REFERRALCODE=ACFTUNGSAAEO).
+Choose this only for a small, light world where you accept 4 GB total RAM and have checked the workload. [Start with Game Panel](https://www.hostinger.com/vps-hosting).
 {{% /pick %}}
 {{< /picks >}}
 
 *Hostinger KVM prices rechecked December 16, 2026.*
 
-Prices and plan terms below were checked November 24, 2026 on Hostinger's [official Minecraft pricing page](https://www.hostinger.com/vps/minecraft-hosting?REFERRALCODE=ACFTUNGSAAEO), [VPS pricing page](https://www.hostinger.com/vps-hosting?REFERRALCODE=ACFTUNGSAAEO), and [Game Panel sizing guide](https://www.hostinger.com/support/7854557-how-to-choose-a-game-panel-server-hosting-plan-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO). Promotional monthly equivalents require upfront payment. Amounts exclude tax; no paid license or mandatory add-on is listed on these plan pages.
+Prices and plan terms below were checked November 24, 2026 on Hostinger's [official Minecraft pricing page](https://www.hostinger.com/vps/minecraft-hosting), [VPS pricing page](https://www.hostinger.com/vps-hosting), and [Game Panel sizing guide](https://www.hostinger.com/support/7854557-how-to-choose-a-game-panel-server-hosting-plan-at-hostinger/). Promotional monthly equivalents require upfront payment. Amounts exclude tax; no paid license or mandatory add-on is listed on these plan pages.
 
 ## RAM by player scenario
 
@@ -60,13 +60,13 @@ The table counts 24 prepaid months at the displayed offer, then another 24 month
 | Game Panel 2 | 24 x $9.49 = $227.76 | 24 x $14.99 = $359.76 | $0 listed | $587.52 | $12.24 | 8 GB |
 | KVM 2 | 24 x $8.99 = $215.76 | 24 x $14.99 = $359.76 | $0 listed | $575.52 | $11.99 | 8 GB |
 
-Game Panel 2 costs $12 more than KVM 2 over this 48-month calculation, buying the game-oriented panel workflow. Both require a substantial prepaid first invoice. If the group may stop after one season, compare a shorter term at checkout before accepting a four-year cost model. Hostinger advertises a 30-day money-back guarantee; read its [official refund policy](https://www.hostinger.com/refund-policy?REFERRALCODE=ACFTUNGSAAEO) for eligibility and exclusions before relying on it.
+Game Panel 2 costs $12 more than KVM 2 over this 48-month calculation, buying the game-oriented panel workflow. Both require a substantial prepaid first invoice. If the group may stop after one season, compare a shorter term at checkout before accepting a four-year cost model. Hostinger advertises a 30-day money-back guarantee; read its [official refund policy](https://www.hostinger.com/refund-policy) for eligibility and exclusions before relying on it.
 
 For the general VPS purchase decision, continue to our [VPS hosting hub](/vps-hosting/) and [VPS price index](/vps-price-index-2026/). If you are comparing the manual administration tiers, see [Hostinger KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/).
 
 ## Setup choices that change the bill or workload
 
-- **Java or Bedrock:** choose the edition your group plays and verify client compatibility before creating a world. Hostinger's [setup guide](https://www.hostinger.com/support/5605828-how-to-create-and-start-a-minecraft-server-at-hostinger/?REFERRALCODE=ACFTUNGSAAEO) explains creating an instance and selecting the edition.
+- **Java or Bedrock:** choose the edition your group plays and verify client compatibility before creating a world. Hostinger's [setup guide](https://www.hostinger.com/support/5605828-how-to-create-and-start-a-minecraft-server-at-hostinger/) explains creating an instance and selecting the edition.
 - **Mods:** check the exact pack's server-side memory and Java requirements. A 6-8 GB general recommendation does not guarantee a large pack will fit.
 - **Backups:** Game Panel product page currently lists automatic weekly backups. Decide whether that recovery interval is enough for your world and keep an independent copy of important saves.
 - **Administration:** Game Panel reduces setup steps, but you still own player access, updates and recovery decisions. With KVM you also own installation and Linux maintenance.
