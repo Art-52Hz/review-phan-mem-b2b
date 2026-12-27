@@ -17,4 +17,4 @@ The snapshot covers these advertised product families, not every VPS seller or c
 
 For reuse, cite "AI Pro Freelancer VPS Price Index, checked December 22, 2026" and link to this page. Download the [underlying JSON snapshot](/data/vps-prices.json) to inspect every captured offer, including additional RAM tiers and the UltaHost and Contabo Windows prices.
 
-Use the [VPS cost calculator](/tools/vps-cost-calculator/) to filter by operating system, RAM and term. Browse our [VPS hosting hub](/vps-hosting/) for purchase guides.
+Use the [VPS cost calculator](/tools/vps-cost-calculator/) to filter by operating system, RAM and term. Browse our [VPS hosting hub](/vps-hosting/) for purchase guides. If the server is for n8n, see how much memory it actually used in [our n8n RAM test](/posts/best-vps-for-n8n/#ram-test).

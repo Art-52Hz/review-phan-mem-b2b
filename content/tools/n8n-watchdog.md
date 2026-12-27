@@ -110,4 +110,4 @@ The two "no run" rows are the ones we reproduced in our test: the heartbeat emai
 - Alerts keep pointing at the same workflow and you can't see why? Send it for a fixed-price [n8n workflow audit](/n8n-workflow-fix/): $29 for the written fixes, $59 for the fixed workflow back, tested, within 48 hours of payment.
 - Use n8n for client work? The [Freelancer Client Pack for n8n](/store/) ($19 once) scores enquiries, sends HTML quotes and chases unpaid invoices on schedule.
 
-Still choosing where to run n8n? Compare [n8n Cloud and self-hosting costs](/tools/n8n-cloud-vs-self-hosted-cost/).
+Still choosing where to run n8n? Compare [n8n Cloud and self-hosting costs](/tools/n8n-cloud-vs-self-hosted-cost/), or see how much RAM n8n used under load in [our VPS guide for n8n](/posts/best-vps-for-n8n/#ram-test).
