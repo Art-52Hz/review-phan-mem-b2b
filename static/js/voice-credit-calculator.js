@@ -32,7 +32,12 @@
       '<div class="vps-card"><strong>Cheapest plan for this month: ' + best.p.name + '</strong>' +
       '<p style="font-size:2rem;font-weight:700;margin:.2em 0">' + usd(best.c) + '/month</p>' +
       '<p>' + int(credits) + ' credits a month, ' + int(perJob) + ' per script including retakes.</p>' +
-      '<p>About ' + (chars / 750).toFixed(1) + ' minutes of finished audio per script, ' + usd(best.c / jobs) + ' each.</p></div>' +
+      '<p>About ' + (chars / 750).toFixed(1) + ' minutes of finished audio per script, ' + usd(best.c / jobs) + ' each.</p>' +
+      // Next step after the result (28/12/2026). Affiliate link, disclosed at the top of the page.
+      '<p><strong>Next step:</strong> ' + (best.p.name === "Free"
+        ? 'Free covers this volume, but it has no commercial license. Voice one real script there first.'
+        : 'Voice one real script on the Free plan (10,000 credits) to check your own numbers, then choose ' + best.p.name + '.') +
+      ' <a href="https://try.elevenlabs.io/01vzwhie5ubt?sid=voice-calc-result" rel="sponsored nofollow noopener noreferrer" data-affiliate="true" data-article="voice-calc-result">Open ElevenLabs plans (affiliate link)</a></p></div>' +
       '<div class="vps-card"><strong>Other plans at the same volume</strong><ul>' +
       rows.filter(function (r) { return r !== best; }).slice(0, 4).map(function (r) {
         return "<li>" + r.p.name + ": " + usd(r.c) + (credits > r.p.credits ? " (" + usd(r.p.price) + " + top-up)" : "") + "</li>";
