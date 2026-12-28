@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for n8n (2026): RAM Test and Real Cost"
 date: 2026-10-30
-lastmod: 2026-12-26
+lastmod: 2026-12-28
 slug: "best-vps-for-n8n"
 summary: "Choose a VPS for n8n by memory, upfront payment, renewal and maintenance responsibility, with Hostinger and UltaHost compared."
 draft: false
@@ -155,6 +155,19 @@ On your own server nobody tells you when a workflow fails at night. The free [n8
 Once the server is up, import ready-made client workflows instead of building from scratch. The [Freelancer Client Pack for n8n](/store/) ($19 one-time) covers lead scoring, quotes and invoice reminders.
 
 Already running AI steps? OpenAI retires `gpt-4o`, `gpt-4.1` and `whisper-1` from January 2027. Our free scanner [finds them in your n8n workflows](/posts/n8n-openai-model-shutdown/).
+
+## What a new server usually lacks: 362 public templates checked (December 2026)
+
+A fresh VPS runs whatever you import, so we checked what imported workflows tend to be missing. We ran our [workflow checker](/tools/n8n-workflow-checker/) over the 362 workflows in the public awesome-n8n-templates collection (December 22, 2026) and read a random sample of its warnings by hand: 19 of 20 were correct. Of the 220 templates that start on their own (schedule, webhook, form or app trigger):
+
+| Missing | Templates |
+|---|---:|
+| No error workflow selected | 212 of 220 |
+| Outside calls with no Retry On Fail | 175 of 220 |
+| Can write or send twice if a run is retried | 105 of 220 |
+| Webhook with no authentication | 70 of 75 with a webhook |
+
+Most of the 212 is expected, because a template can't carry your own error-workflow ID. The part people miss is the next step: on n8n 2.x the error workflow itself has to be **published**, or it never runs. We reproduced that on 2.50.11 and 2.50.19. The [first-week settings](#first-week-settings) above cover the fix; the full method is in [our write-up on DEV.to](https://dev.to/aiprofreelancer/i-checked-362-public-n8n-templates-for-ways-they-fail-quietly-k53).
 
 ## Questions n8n users ask
 

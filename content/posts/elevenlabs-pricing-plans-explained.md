@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Pricing (2026): Plans, Credits and Overage Cost"
 date: 2026-10-30T09:00:00+07:00
-lastmod: 2026-12-26
+lastmod: 2026-12-28
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-pricing-plans-explained"
@@ -88,6 +88,18 @@ Price client work per job, not per plan. We used the same 750 characters a minut
 | 5-minute YouTube voiceover | ~4,696 | 6, $0.94 | 25, $0.85 | 127, $0.77 |
 
 Cost is the regular monthly price divided by the plan's credits. A 5-minute voiceover uses about a dollar of credits on any of these plans, so what decides the plan is how many you ship a month. Speed varies by voice, model and punctuation: run a 200-character test of your own voice before you quote a client. The table assumes 1 credit per character; on Flash v2.5 our test used about half. Through the API, Flash and Turbo cost half as much as v4, v3 and Multilingual v2 ($0.04 vs $0.08 per 1,000 characters, [API pricing](https://elevenlabs.io/pricing/api), checked December 19, 2026).
+
+### Non-English narration: our Vietnamese test (December 27, 2026)
+
+Credits follow characters, not seconds, so a language that reads more slowly per character costs more per minute. We generated two Vietnamese clips on Eleven v4 in the web app and read the balance before and after each one.
+
+| Clip | Characters | Credits charged | Audio length | Credits per minute |
+|---|---:|---:|---:|---:|
+| Vietnamese voice 1 | 253 | 253 | 14.8 s | ~1,025 |
+| Vietnamese voice 2 | 243 | 243 | 13.9 s | ~1,050 |
+| English tutorial script (for comparison) | 4,433 | 4,433 | 5:54 | ~750 |
+
+Our Vietnamese clips cost about 35-40% more credits per minute than the English script. On that rate, Starter's 30,000 credits cover roughly 29 minutes of Vietnamese and Creator's 121,000 about 116 minutes, before retakes. Two short clips are a small sample, so run a 200-300 character test in your own language and voice before you pick a plan.
 
 ## Model test: same script, four models (December 21, 2026)
 
@@ -212,6 +224,10 @@ Credits reset on your own monthly cycle, not on the 1st of the calendar month. E
 ### How many credits does one minute of speech use?
 
 There is no single fixed minute conversion for every model and route. On the website, budget 1 credit per character, then add retries and rewrites. That is the rate in the [ElevenLabs help center](https://elevenlabs.io/docs/help-center/account/general/have-characters-changed) (checked December 21, 2026) and what we were charged on v4, v3 and Multilingual v2. Flash v2.5 charged us 506 credits for 1,011 characters in two separate runs. Some shared Voice Library voices cost more. In our December 8 Free-plan test on Eleven v4, 193 characters cost 193 credits and produced about 13 seconds of audio, roughly 15 characters per second. Source: [official credit FAQ](https://elevenlabs.io/pricing), checked December 23, 2026.
+
+### I need about 400,000 credits a month. Which plan?
+
+A reader asked us this in December. Pro ($99 a month, 600,000 credits) covers it with room for retakes. Creator ($22, 121,000 credits) plus about 279,000 extra credits works out near $72 at the ~$0.18 extra-minute price in the [plan comparison](https://elevenlabs.io/pricing) (checked December 28, 2026), but only if your account can buy that much overage and the volume is a one-off. For a steady 400,000 a month, Pro is simpler and leaves headroom. Check the exact overage price in your account before you commit.
 
 ### Does regenerating cost credits?
 
