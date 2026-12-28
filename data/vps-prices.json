@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-22",
+  "checked": "2026-12-28",
   "plans": [
     {
       "id": "hostinger-kvm-1-linux",
@@ -14,7 +14,7 @@
       "renewal_monthly_usd": 11.99,
       "setup_usd": 0,
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "hostinger-kvm-2-linux",
@@ -28,7 +28,7 @@
       "renewal_monthly_usd": 14.99,
       "setup_usd": 0,
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "hostinger-kvm-4-linux",
@@ -42,7 +42,7 @@
       "renewal_monthly_usd": 28.99,
       "setup_usd": 0,
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "hostinger-kvm-8-linux",
@@ -56,7 +56,7 @@
       "renewal_monthly_usd": 49.99,
       "setup_usd": 0,
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "ultahost-vps-basic-linux",
@@ -68,9 +68,10 @@
       "term_months": 24,
       "monthly_usd": 5.52,
       "renewal_monthly_usd": 5.52,
+      "upfront_usd": 132.49,
       "setup_usd": 0,
       "source_url": "https://ultahost.com/vps-hosting",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "ultahost-vps-business-linux",
@@ -82,9 +83,10 @@
       "term_months": 24,
       "monthly_usd": 9.78,
       "renewal_monthly_usd": 9.78,
+      "upfront_usd": 234.69,
       "setup_usd": 0,
       "source_url": "https://ultahost.com/vps-hosting",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "ultahost-vps-professional-linux",
@@ -96,9 +98,10 @@
       "term_months": 24,
       "monthly_usd": 15.87,
       "renewal_monthly_usd": 15.87,
+      "upfront_usd": 380.89,
       "setup_usd": 0,
       "source_url": "https://ultahost.com/vps-hosting",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "ultahost-vps-enterprise-linux",
@@ -110,9 +113,10 @@
       "term_months": 24,
       "monthly_usd": 20.69,
       "renewal_monthly_usd": 20.69,
+      "upfront_usd": 496.59,
       "setup_usd": 0,
       "source_url": "https://ultahost.com/vps-hosting",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "ultahost-windows-basic",
@@ -128,7 +132,7 @@
       "setup_usd": 0,
       "license_note": "Bring your own Windows license; not included",
       "source_url": "https://ultahost.com/windows-vps",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "ultahost-windows-business",
@@ -144,7 +148,7 @@
       "setup_usd": 0,
       "license_note": "Bring your own Windows license; not included",
       "source_url": "https://ultahost.com/windows-vps",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "ultahost-windows-professional",
@@ -160,7 +164,7 @@
       "setup_usd": 0,
       "license_note": "Bring your own Windows license; not included",
       "source_url": "https://ultahost.com/windows-vps",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "ultahost-windows-enterprise",
@@ -176,7 +180,7 @@
       "setup_usd": 0,
       "license_note": "Bring your own Windows license; not included",
       "source_url": "https://ultahost.com/windows-vps",
-      "checked": "2026-12-22"
+      "checked": "2026-12-27"
     },
     {
       "id": "contabo-cloud-vps-4-linux",
@@ -190,7 +194,7 @@
       "renewal_monthly_usd": null,
       "setup_usd": null,
       "source_url": "https://contabo.com/en-us/vps/",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "id": "contabo-cloud-vps-4-windows",
@@ -204,7 +208,7 @@
       "renewal_monthly_usd": null,
       "setup_usd": null,
       "source_url": "https://contabo.com/en/windows-servers-vps",
-      "checked": "2026-12-22"
+      "checked": "2026-12-28"
     },
     {
       "id": "contabo-cloud-vps-6-linux",
@@ -218,7 +222,7 @@
       "renewal_monthly_usd": null,
       "setup_usd": null,
       "source_url": "https://contabo.com/en-us/vps/",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "id": "contabo-cloud-vps-6-windows",
@@ -232,7 +236,7 @@
       "renewal_monthly_usd": null,
       "setup_usd": 0,
       "source_url": "https://contabo.com/en/windows-servers-vps",
-      "checked": "2026-12-22"
+      "checked": "2026-12-28"
     },
     {
       "id": "contabo-cloud-vps-8-linux",
@@ -246,7 +250,7 @@
       "renewal_monthly_usd": null,
       "setup_usd": null,
       "source_url": "https://contabo.com/en-us/vps/",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "id": "contabo-cloud-vps-8-windows",
@@ -260,7 +264,7 @@
       "renewal_monthly_usd": null,
       "setup_usd": 0,
       "source_url": "https://contabo.com/en/windows-servers-vps",
-      "checked": "2026-12-22"
+      "checked": "2026-12-28"
     },
     {
       "id": "contabo-cloud-vps-12-linux",
@@ -274,7 +278,7 @@
       "renewal_monthly_usd": null,
       "setup_usd": null,
       "source_url": "https://contabo.com/en-us/vps/",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "id": "contabo-cloud-vps-12-windows",
@@ -288,7 +292,7 @@
       "renewal_monthly_usd": null,
       "setup_usd": 0,
       "source_url": "https://contabo.com/en/windows-servers-vps",
-      "checked": "2026-12-22"
+      "checked": "2026-12-28"
     },
     {
       "id": "contabo-cloud-vps-16-linux",
@@ -302,7 +306,7 @@
       "renewal_monthly_usd": null,
       "setup_usd": null,
       "source_url": "https://contabo.com/en-us/vps/",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "id": "contabo-cloud-vps-16-windows",
@@ -316,7 +320,7 @@
       "renewal_monthly_usd": null,
       "setup_usd": 0,
       "source_url": "https://contabo.com/en/windows-servers-vps",
-      "checked": "2026-12-22"
+      "checked": "2026-12-28"
     },
     {
       "id": "contabo-cloud-vps-18-linux",
@@ -330,7 +334,7 @@
       "renewal_monthly_usd": null,
       "setup_usd": null,
       "source_url": "https://contabo.com/en-us/vps/",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "id": "contabo-cloud-vps-18-windows",
@@ -344,7 +348,7 @@
       "renewal_monthly_usd": null,
       "setup_usd": 0,
       "source_url": "https://contabo.com/en/windows-servers-vps",
-      "checked": "2026-12-22"
+      "checked": "2026-12-28"
     }
   ]
 }

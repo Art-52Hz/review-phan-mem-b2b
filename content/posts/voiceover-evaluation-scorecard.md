@@ -2,7 +2,7 @@
 title: "AI Voiceover for Client Work (2026): ElevenLabs vs Murf Scorecard and Commercial Rights"
 robotsNoIndex: true
 date: 2026-10-03T10:00:00+07:00
-lastmod: 2026-12-17
+lastmod: 2026-12-26
 draft: false
 author: "Vincent Pham"
 slug: "voiceover-evaluation-scorecard"
@@ -20,9 +20,9 @@ cover:
 
 For a paid client voiceover, choose ElevenLabs Starter if you need a low-cost commercial license and credit-based TTS; choose Murf Creator if timeline editing and a predictable annual voice-generation allowance fit your workflow. Murf Business is for buyers who need its Business License. Before selecting either, test the same client-safe script and price the renewal, not only the first invoice.
 
-**[Compare ElevenLabs and Murf plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
+**[Compare ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
 
-Prices and terms below are from the vendors' official pages checked November 29, 2026. ElevenLabs and Murf prices were checked again on December 17, 2026; the totals use the regular annual prices. Prices are USD before taxes.
+Prices and license terms below are from the vendors' official pages checked December 26, 2026. The totals use the regular annual prices, in USD before tax. On monthly billing, ElevenLabs Starter's first month is $1 until January 12, then $6 a month.
 
 ## Client-work scorecard
 
@@ -49,9 +49,9 @@ Rate each item from 1 to 5 for this particular brief and add a note with the evi
 
 These totals multiply the published yearly invoice by each renewal year. ElevenLabs Starter uses the regular annual $60 price. Murf's listed annual invoices include its paid-plan commercial rights and Business License where shown, so the required add-on line is $0. No optional credits, custom terms, tax or currency conversion are included.
 
-Sources: [ElevenLabs official pricing and promotion](https://elevenlabs.io/pricing), [ElevenLabs billing and commercial-use documentation](https://elevenlabs.io/docs/overview/administration/billing), [Murf official Studio pricing](https://murf.ai/pricing), and [Murf commercial rights guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created), checked November 29, 2026.
+Sources: [ElevenLabs official pricing and promotion](https://elevenlabs.io/pricing), [ElevenLabs billing and commercial-use documentation](https://elevenlabs.io/docs/overview/administration/billing), [Murf official Studio pricing](https://murf.ai/pricing), and [Murf commercial rights guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created), checked December 26, 2026.
 
-ElevenLabs measures TTS use in credits: its pricing FAQ says web Text to Speech costs 1 credit per character, and its paid plans grant commercial rights to generated content. The current price page lists 30,000 monthly credits on Starter and 121,000 on Creator. Murf sells Studio generation time and project editing; the price table lists Creator's commercial rights and Business License on Business. Free Murf Studio has no project downloads or commercial rights, and ElevenLabs Free output is non-commercial with attribution. Sources: [ElevenLabs pricing FAQ](https://elevenlabs.io/pricing) and [Murf Studio pricing](https://murf.ai/pricing), checked November 29, 2026.
+ElevenLabs measures TTS use in credits. Its billing docs say the credits used depend on the model and on whether you generate on the website or through the API; paid plans get commercial rights, and Free output is non-commercial with attribution. The price page lists 30,000 monthly credits on Starter and 121,000 on Creator. Murf sells Studio generation time: Creator includes 24 hours a year with commercial rights, Business 96 hours a year plus the Business License, and Free 10 minutes with no commercial rights. Sources: [ElevenLabs billing docs](https://elevenlabs.io/docs/overview/administration/billing), [ElevenLabs pricing](https://elevenlabs.io/pricing) and [Murf Studio pricing](https://murf.ai/pricing), checked December 26, 2026.
 
 ## Which one should you pick?
 

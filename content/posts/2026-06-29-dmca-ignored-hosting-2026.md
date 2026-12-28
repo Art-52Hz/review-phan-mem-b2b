@@ -3,7 +3,7 @@
 robotsNoIndex: true
 title: "DMCA Ignored Hosting (2026): What Providers Actually Promise"
 date: 2026-06-29
-lastmod: 2026-12-17
+lastmod: 2026-12-26
 slug: "dmca-ignored-hosting-2026"
 draft: false
 description: "Evaluate DMCA ignored hosting claims against actual provider policies. Check complaint handling, content permissions, backups and migration before buying."
@@ -21,7 +21,7 @@ UltaHost and Hostinger both publish procedures for acting on copyright complaint
 
 [Compare UltaHost plans](https://ultahost.com/#art52hz "affiliate") once the policy and commitment below fit your site.
 
-*Based on official pricing checked December 6, 2026 and policies checked November 15, 2026; this is a document comparison, not a service-performance test.*
+*Based on official pricing and UltaHost's refund policy checked December 26, 2026, and other policies checked November 15, 2026; this is a document comparison, not a service-performance test.*
 
 ## What the providers actually promise
 
@@ -39,9 +39,9 @@ For your shortlist, write one acceptance condition: "I need to know whether a co
 
 ## Total real cost: usage budget versus cash paid
 
-The UltaHost **VPS Basic** card shows **$5.52/month, billed $132.49 every 2 years**, renewing at **$5.52/month for another 2 years**. The lower first-term price we saw in early December has ended. It lists 1 CPU core, 1 GB RAM and 30 GB NVMe. Hestia and CyberPanel are listed as one-click panels. Source: [UltaHost VPS pricing and panel options](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026.
+The UltaHost **VPS Basic** card shows **$5.52/month, billed $132.49 every 2 years**, renewing at **$5.52/month for another 2 years**. The page now opens on the 3-year term, $165.29 upfront ($4.59/month) renewing at the same rate. It lists 1 CPU core, 1 GB RAM and 30 GB NVMe. Hestia and CyberPanel are listed as one-click panels. Source: [UltaHost VPS pricing and panel options](https://ultahost.com/vps-hosting#art52hz), checked December 26, 2026.
 
-For comparison, Hostinger KVM 1 displays **$155.76 upfront for 24 months** ($6.49/month, as listed on the official page, checked December 22, 2026), then **$11.99/month for the same term**. It includes 4 GB RAM and 50 GB NVMe, so these are different configurations, not a performance-equivalent price contest. Source: [Hostinger VPS pricing and renewal terms](https://www.hostinger.com/pricing/vps-hosting), checked December 17, 2026.
+For comparison, Hostinger KVM 1 displays **$155.76 upfront for 24 months** ($6.49/month, as listed on the official page, checked December 26, 2026), then **$11.99/month for the next 24 months**. It includes 4 GB RAM and 50 GB NVMe, so these are different configurations, not a performance-equivalent price contest. Source: [Hostinger VPS pricing and renewal terms](https://www.hostinger.com/pricing/vps-hosting), checked December 26, 2026.
 
 The following calculation uses UltaHost Basic, Linux and a free panel, retaining the same two-year billing cycle. It assumes an existing domain and no optional paid software. Mandatory paid add-ons shown for this configuration: none; panel license: $0. Taxes depend on the buyer and are excluded. Future renewals use today's published rate, not a guaranteed future invoice.
 
@@ -54,13 +54,13 @@ The following calculation uses UltaHost Basic, Linux and a free panel, retaining
 
 These are our calculations, not separate 12- or 36-month offers. **A one-year project using this two-year offer needs $132.49 of hosting cash, not $66.25.** Changing the billing term requires a new quote; do not carry the two-year rate into a monthly plan.
 
-The comparable Hostinger two-term hosting calculation is $124.56 + (24 x $11.99) = **$412.32 over 48 months**, before tax and optional extras. The difference is $147.35, but buying the cheaper configuration only makes sense if its smaller memory and storage fit your application.
+The comparable Hostinger two-term hosting calculation is $155.76 + (24 x $11.99) = **$443.52 over 48 months**, before tax and optional extras. The difference is $178.55, but buying the cheaper configuration only makes sense if its smaller memory and storage fit your application.
 
 A real operating budget also needs an independent backup destination, domain renewal and any paid application licenses you actually use. Those costs are not priced here because the selection is buyer-specific. Enter their quotes before calling this your complete website budget. For a paid panel, add its full renewal cost across every billed month; do not assume an installation option means the license is included. The [UltaHost buying guide](/posts/ultahost-vps-review/) covers the wider deployment decision.
 
 ### The refund detail that changes the decision
 
-UltaHost's refund page contains both a general first-30-days VPS refund statement and an explicit exclusion for yearly, biennial and triennial VPS cancellation. It also excludes paid panel extras from refunds. Consequently, the table assumes **no refund of unused months**. Obtain written clarification for the exact term before relying on the marketing guarantee. Source: [UltaHost VPS cancellation and refund exclusions](https://ultahost.com/refund#art52hz), checked November 15, 2026.
+UltaHost's refund policy, revised December 25, 2026, gives a new VPS 30 days from the first payment. On a yearly, 2-year or 3-year plan it refunds the amount paid minus the days used, charged at the plan's monthly price, and promo plans follow the same window. Control panel and software licenses are never refunded. After day 30 there is no refund, so the table assumes **no refund of unused months**. Source: [UltaHost VPS cancellation and refund policy](https://ultahost.com/refund#art52hz), checked December 26, 2026.
 
 ## Received a notice today? A 48-hour plan
 

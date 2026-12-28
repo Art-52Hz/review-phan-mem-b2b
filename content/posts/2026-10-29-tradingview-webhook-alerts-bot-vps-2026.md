@@ -36,11 +36,11 @@ cover:
 
 TradingView sends an HTTP POST to the URL saved in an alert. A valid JSON message is sent as `application/json`; other message text is sent as `text/plain`. Webhooks require 2FA. TradingView accepts ports 80 and 443, cancels a request if the remote server takes over three seconds, and does not currently support IPv6. It also warns that delivery can occasionally fail, so check the alert log's Webhook status. These details are from the [official webhook setup instructions](https://www.tradingview.com/support/solutions/43000529348-how-to-configure-webhook-alerts/?aff_id=1173587), checked Nov 29, 2026.
 
-The official [TradingView plan page](https://www.tradingview.com/pricing/?aff_id=1173587), checked Nov 29, lists Essential at 20 price alerts and 20 technical alerts. The webhook setup is an alert action; the plan's alert limits, rather than a separate VPS license, set how many active alerts fit. For plan limits by workload, see [TradingView plans explained](/posts/tradingview-plans-explained-2026/).
+The official [TradingView plan page](https://www.tradingview.com/pricing/?aff_id=1173587), checked December 26, 2026, lists Essential at 20 price alerts and 20 technical alerts. The webhook setup is an alert action; the plan's alert limits, rather than a separate VPS license, set how many active alerts fit. For plan limits by workload, see [TradingView plans explained](/posts/tradingview-plans-explained-2026/).
 
 ## Real cost for 12, 24 and 36 months
 
-This model uses today's US public prices, before tax, and assumes the listed renewal rates stay unchanged. The official [plan pricing](https://www.tradingview.com/pricing/?aff_id=1173587), checked December 18, 2026, shows Essential at $12.95 per month billed annually, or $155.40 for 12 months at the current annual price. TradingView says discounts apply to the first 12 months only and annual subscriptions renew at a regular rate; this estimate uses the current annual displayed rate for each renewal. Hostinger's [KVM 1 plan card](https://www.hostinger.com/vps-hosting), checked December 18, 2026, says $155.76 today for 24 months, then $11.99 per month for another 24-month term.
+This model uses today's US public prices, before tax, and assumes the listed renewal rates stay unchanged. The official [plan pricing](https://www.tradingview.com/pricing/?aff_id=1173587), checked December 26, 2026, shows Essential at $12.95 per month billed annually, or $155.40 for 12 months at the current annual price. TradingView says discounts apply to the first 12 months only and annual subscriptions renew at a regular rate; this estimate uses the current annual displayed rate for each renewal. Hostinger's [KVM 1 plan card](https://www.hostinger.com/vps-hosting), checked December 26, 2026, says $155.76 today for 24 months, then $11.99 per month for another 24-month term.
 
 | Horizon | TradingView paid invoices | VPS paid invoices | Total cash paid by that point | What it covers |
 |---|---:|---:|---:|---|
@@ -128,7 +128,7 @@ TradingView says webhook delivery may occasionally fail and exposes a Webhook st
 ## Sources checked Nov 29, 2026
 
 - [TradingView webhook configuration and delivery limits](https://www.tradingview.com/support/solutions/43000529348-how-to-configure-webhook-alerts/?aff_id=1173587), official support.
-- [TradingView plan pricing and alert limits](https://www.tradingview.com/pricing/?aff_id=1173587), official page (prices rechecked December 18, 2026).
+- [TradingView plan pricing and alert limits](https://www.tradingview.com/pricing/?aff_id=1173587), official page (prices rechecked December 26, 2026).
 - [TradingView renewal pricing policy](https://www.tradingview.com/support/solutions/43000473377-i-got-charged-without-receiving-a-second-year-discount/?aff_id=1173587), official support.
 - [Hostinger VPS pricing and billing terms](https://www.hostinger.com/vps-hosting), official plan page.
 - User questions: [Essential and webhook access](https://www.reddit.com/r/TradingView/comments/1rz4bab/essential_plan_and_webhook/) and [automated trading via webhook](https://www.reddit.com/r/TradingView/comments/1vb13xk/automated_trading_through_webhook_or_other_ways/), Reddit. Used as examples of real user questions, not as product or pricing evidence.

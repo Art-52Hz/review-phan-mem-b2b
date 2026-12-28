@@ -1,7 +1,8 @@
 ---
 title: "How Much VPS RAM Do You Need (2026): Sizing by App with Real Plan Prices"
 date: 2026-11-05
-lastmod: 2026-12-23
+lastmod: 2026-12-27
+pricesChecked: 2026-12-27
 slug: "how-to-choose-vps-ram"
 summary: "Choose VPS RAM around your app, database and overlapping jobs. Compare Hostinger plans with UltaHost and check memory before upgrading."
 description: "We ran n8n, WordPress, two databases and three more containers: 840 MB at rest, n8n alone 526 MB. See how much VPS RAM you need and what it costs."
@@ -22,7 +23,7 @@ For one small Linux app, shortlist 4 GB; for an app plus database and overlappin
 
 Affiliate disclosure: Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [disclosure](/affiliate-disclosure/).
 
-Prices and listed resources below were checked on December 23, 2026. The memory numbers in the next section are our own measurements; the plan picks are starting points, not performance guarantees.
+Prices and listed resources below were checked on December 27, 2026. The memory numbers in the next section are our own measurements; the plan picks are starting points, not performance guarantees.
 
 ## What common apps really use: our measurement
 
@@ -49,22 +50,20 @@ The host used about 680 MB more with all seven running, a bit less than the sum,
 
 ## Current Linux plan costs, including renewal
 
-Both providers display monthly-equivalent rates on 24-month terms paid upfront. The first invoice covers months 1-24. At month 24, the next 24-month renewal is charged. The 12- and 24-month columns therefore show the same cash already paid; month 36 includes the renewal invoice, which also pays for months 37-48.
+Both providers charge the whole term upfront. Hostinger shows 24-month terms; UltaHost's page now opens on 3-year prices, so the table uses its 2 Years tab. The first invoice covers months 1-24, and the renewal invoice at month 24 pays for months 25-48.
 
-| Plan | RAM / CPU | First 24-month invoice | Renewal invoice at month 24 | Cash paid by month 12 | Cash paid by month 24 | Cash paid by month 36 |
-|---|---|---:|---:|---:|---:|---:|
-| UltaHost VPS Basic | 1 GB / 1 core | $132.49 ($5.52/mo) | $132.48 ($5.52 x 24) | $132.49 | $132.49 | $264.97 |
-| UltaHost VPS Business | 2 GB / 2 cores | $234.69 ($9.78/mo) | $234.72 ($9.78 x 24) | $234.69 | $234.69 | $469.41 |
-| UltaHost VPS Professional | 4 GB / 3 cores | $380.89 ($15.87/mo) | $380.88 ($15.87 x 24) | $380.89 | $380.89 | $761.77 |
-| Hostinger KVM 1 | 4 GB / 1 vCPU | $155.76 ($6.49 x 24) | $287.76 ($11.99 x 24) | $155.76 | $155.76 | $443.52 |
-| Hostinger KVM 2 | 8 GB / 2 vCPU | $215.76 ($8.99 x 24) | $359.76 ($14.99 x 24) | $215.76 | $215.76 | $575.52 |
-| Hostinger KVM 4 | 16 GB / 4 vCPU | $311.76 ($12.99 x 24) | $695.76 ($28.99 x 24) | $311.76 | $311.76 | $1,007.52 |
+| Plan | RAM / CPU | First 24-month invoice | Renewal invoice at month 24 | Cash paid by month 36 |
+|---|---|---:|---:|---:|
+| UltaHost VPS Basic | 1 GB / 1 core | $132.49 ($5.52/mo) | $132.48 ($5.52 x 24) | $264.97 |
+| UltaHost VPS Business | 2 GB / 2 cores | $234.69 ($9.78/mo) | $234.72 ($9.78 x 24) | $469.41 |
+| UltaHost VPS Professional | 4 GB / 3 cores | $380.89 ($15.87/mo) | $380.88 ($15.87 x 24) | $761.77 |
+| Hostinger KVM 1 | 4 GB / 1 vCPU | $155.76 ($6.49 x 24) | $287.76 ($11.99 x 24) | $443.52 |
+| Hostinger KVM 2 | 8 GB / 2 vCPU | $215.76 ($8.99 x 24) | $359.76 ($14.99 x 24) | $575.52 |
+| Hostinger KVM 4 | 16 GB / 4 vCPU | $311.76 ($12.99 x 24) | $695.76 ($28.99 x 24) | $1,007.52 |
 
-Sources: [Hostinger VPS plan prices, resources and billing terms](https://www.hostinger.com/vps-hosting), checked December 23, 2026; [UltaHost VPS plan prices, resources and billing terms](https://ultahost.com/vps-hosting#art52hz), checked December 23, 2026. The 36-month cash total includes the full 24-month renewal invoice even though 12 months of that renewed term remain unused at month 36. Taxes and checkout changes are excluded.
+Sources: [Hostinger VPS plan prices, resources and billing terms](https://www.hostinger.com/vps-hosting), checked December 27, 2026; [UltaHost VPS plan prices, resources and billing terms](https://ultahost.com/vps-hosting#art52hz), checked December 27, 2026. The 36-month cash total includes the full 24-month renewal invoice even though 12 months of that renewed term remain unused at month 36. Taxes and checkout changes are excluded.
 
-These Linux plan cards show no mandatory paid software license or required add-on. Hostinger lists weekly backups in its plans; UltaHost lists a managed server. Paid control panels such as cPanel or Plesk may be optional selections, and their price is not included here. The table assumes no optional panel, domain, offsite backup or third-party software purchase.
-
-The price difference is also a service difference: UltaHost includes managed-server service, while Hostinger's cards emphasize configurable KVM resources and weekly backups. A managed label does not define which application tasks support will perform, so confirm the scope before choosing it for client work.
+Neither provider's Linux cards list a required paid license or add-on, and both list free weekly backups. The table assumes no paid panel, domain or offsite backup. The real difference is service: UltaHost cards say "Managed Server", Hostinger's do not. A managed label does not say which application tasks support will handle, so confirm the scope before choosing it for client work.
 
 ## Which one should you pick?
 
@@ -82,7 +81,7 @@ Write down what was running beside each peak. If a nightly import can be moved o
 
 For containers, include the database and workers as separate running services. Docker says containers have no resource constraints by default; host memory pressure can lead the kernel to kill processes. Set realistic limits and leave room for the host. Its [resource constraints guide](https://docs.docker.com/engine/containers/resource_constraints/), checked December 23, 2026, notes that swap is slower than RAM and is a buffer rather than equivalent capacity.
 
-n8n's [memory troubleshooting documentation](https://docs.n8n.io/hosting/scaling/memory-errors/), checked November 27, 2026, identifies JSON and binary data size, Code nodes, manual runs and overlapping workflows as factors that increase memory use. Smaller batches and fewer simultaneous executions may solve the pressure without a plan upgrade.
+n8n's [memory troubleshooting documentation](https://docs.n8n.io/hosting/scaling/memory-errors/), checked December 27, 2026, identifies JSON and binary data size, Code nodes, manual runs and overlapping workflows as factors that increase memory use. Smaller batches and fewer simultaneous executions may solve the pressure without a plan upgrade.
 
 When an app reports out-of-memory errors, compare its logs with host available memory and container limits. If only one container reaches its limit, tune that limit or the app. If the host runs out during a representative overlap, shortlist the next plan size. Check CPU and storage at the same time: more RAM will not fix a CPU-bound job or slow disk work.
 

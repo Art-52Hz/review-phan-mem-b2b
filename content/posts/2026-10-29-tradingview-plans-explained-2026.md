@@ -5,7 +5,7 @@ lastmod: 2026-12-26
 slug: "tradingview-plans-explained-2026"
 summary: "What each TradingView plan costs per month and per year, which limits change between tiers, and the cheapest plan that covers webhook alerts, multi-condition alerts and backtesting."
 draft: false
-description: "Essential is $12.95/mo billed yearly or $14.95 monthly, with a 2-year offer until Jan 1, 2027. What Free, Essential, Plus and Premium add. Checked Dec 25, 2026."
+description: "Essential is $12.95/mo billed yearly or $14.95 monthly, with a 2-year offer until Jan 1, 2027. What Free, Essential, Plus and Premium add. Checked Dec 28, 2026."
 keywords: ["tradingview plans", "tradingview pricing 2026", "tradingview essential vs plus", "tradingview webhook alerts plan"]
 categories: ["Trading Tools"]
 tags: ["tradingview", "forex", "trading", "alerts"]
@@ -22,7 +22,7 @@ cover:
 
 *Affiliate disclosure: some links are affiliate links. We may earn a commission if you subscribe through them, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Usual annual prices were checked December 24, 2026 on [TradingView's official pricing page](https://www.tradingview.com/pricing/?aff_id=1173587); plan limits and the 2-year offer were checked December 25; the 2-year prices were still the same on December 26. Tax, account-specific offers and separate exchange data can change checkout totals.
+Usual annual prices were checked December 24, 2026 on [TradingView's official pricing page](https://www.tradingview.com/pricing/?aff_id=1173587); plan limits, monthly prices and the 2-year offer were checked again December 28, and none had changed. Tax, account-specific offers and separate exchange data can change checkout totals.
 
 ## 2-year offer until January 1, 2027: up to 70% off
 

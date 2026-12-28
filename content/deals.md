@@ -48,7 +48,7 @@ No sale banner on the official Studio pricing page. Creator is $228 billed yearl
 ## Trading and SEO tools
 
 {{< deals >}}
-{{% deal name="TradingView" status="live" offer="2-year plans 30% to 70% off, until Jan 1, 2027" checked="Dec 25, 2026" guide="/posts/tradingview-plans-explained-2026/" %}}
+{{% deal name="TradingView" status="live" offer="2-year plans 30% to 70% off, until Jan 1, 2027" checked="Dec 28, 2026" guide="/posts/tradingview-plans-explained-2026/" %}}
 One payment for 2 years: Essential $251.75, Plus $503.16, Premium $676.24, Ultimate $1,727.57. After that it renews at the regular annual price. Premium for 2 years costs less than one year at its usual annual price ($719.40). You only see these prices after you sign in to a free TradingView account; signed out, we saw monthly and yearly prices only.
 
 **[See TradingView plans](https://www.tradingview.com/?aff_id=1173587)**

@@ -22,7 +22,7 @@ cover:
 ## They count different things
 
 - **Zapier counts tasks.** Each action that finishes is one task. Triggers are free, and so are built-in tools such as Filter, Formatter, Paths and Delay.
-- **Make counts credits.** Outside AI modules, one module run is one credit. The trigger counts too, but only when it returns new data ([Make's credit rules](https://help.make.com/how-features-use-credits), checked December 18, 2026).
+- **Make counts credits.** Outside AI modules, one module run is one credit. The trigger counts too, but only when it returns new data ([Make's credit rules](https://help.make.com/how-features-use-credits), checked December 26, 2026).
 - **n8n Cloud counts executions.** One run of a workflow is one execution, whether it has five steps or fifty.
 
 Our [Make pricing guide](/posts/make-pricing-credits-explained/) counts the credits for four typical workflows.
@@ -49,7 +49,7 @@ The first price is per month on yearly billing. The price in brackets is month t
 | 5 | $129 ($193.50), 10,000 tasks | $12 ($16), 10,000 credits | €20 (€24), 2,500 executions |
 | 10 | $189 ($283.50), 20,000 tasks | $21 ($28), 20,000 credits | €50 (€60), 10,000 executions |
 
-Prices were checked on December 17, 2026, on the [Zapier](https://zapier.com/pricing), [Make](https://www.make.com/en/pricing) and [n8n](https://n8n.io/pricing/) pricing pages, before tax. Make shows different prices by region. The table uses what a US visitor sees; from Vietnam the same 10,000-credit Core plan showed $9 ($10.59).
+Prices were read on December 17, 2026, on the [Zapier](https://zapier.com/pricing), [Make](https://www.make.com/en/pricing) and [n8n](https://n8n.io/pricing/) pricing pages, before tax; Make's yearly Core price and n8n's yearly prices were checked again on December 26, 2026. Make shows different prices by region. The table uses what a US visitor sees; from Vietnam the same 10,000-credit Core plan showed $9 ($10.59).
 
 **[Start with Make](https://www.make.com/en/register?pc=aiprofreelancer "affiliate")**. New accounts opened through our link get one month of Core with 10,000 credits free, according to Make's affiliate dashboard on December 17, 2026.
 

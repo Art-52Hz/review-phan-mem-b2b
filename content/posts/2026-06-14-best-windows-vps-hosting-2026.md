@@ -36,7 +36,7 @@ Choose Hostinger only if your application runs on Linux. Its current entry VPS i
 
 **Affiliate disclosure:** We may earn a commission on qualifying purchases through affiliate links. [Read our disclosure](/affiliate-disclosure/).
 
-UltaHost and Hostinger prices, renewal terms and UltaHost's license answer were checked on December 21, 2026. An earlier version of this page said UltaHost includes the Windows license; its FAQ no longer says that. Totals are before tax; no hands-on performance results are claimed.
+UltaHost and Hostinger prices, renewal terms and UltaHost's license answer were checked on December 26, 2026. Totals are before tax; no hands-on performance results are claimed.
 
 ## Windows VPS plans compared by full term cost
 
@@ -48,7 +48,7 @@ UltaHost and Hostinger prices, renewal terms and UltaHost's license answer were 
 
 The UltaHost Windows page lists Basic at $16.10/mo and Business at $24.14/mo, each with renewal at the same monthly rate for two years. The crossed-out $20.29 and $29.39 are the month-to-month rates. The first bill is the total shown on the plan card; the renewal bill is the listed renewal rate x 24. Tax, your Windows license, optional backups and application licenses are excluded.
 
-Sources: [UltaHost Windows VPS plan cards, specifications and license FAQ](https://ultahost.com/windows-vps#art52hz), checked December 21, 2026; [Hostinger VPS prices, renewal and resources](https://www.hostinger.com/vps-hosting), checked December 21, 2026; [Hostinger supported server capabilities](https://www.hostinger.com/support/which-server-capabilities-are-supported-at-hostinger/), checked November 26, 2026.
+Sources: [UltaHost Windows VPS plan cards, specifications and license FAQ](https://ultahost.com/windows-vps#art52hz), checked December 26, 2026; [Hostinger VPS prices, renewal and resources](https://www.hostinger.com/vps-hosting), checked December 26, 2026; [Hostinger supported server capabilities](https://www.hostinger.com/support/which-server-capabilities-are-supported-at-hostinger/), checked December 25, 2026.
 
 ### What the term total means
 
@@ -73,7 +73,7 @@ For a concrete setup walkthrough, see our [UltaHost Windows VPS plans and RDP se
 
 UltaHost does not sell Windows licenses: you supply your own and activate Windows with it. Remote Desktop works for up to 2 users at the same time (the standard admin sessions), and it does not sell Remote Desktop Services licenses for more. Before you order, ask UltaHost which Windows edition is installed and whether your license can be used on a hosted server. Microsoft says each user or device connecting to a Remote Desktop Services session host needs an RDS client access license. For a shared desktop with 3 or more people, pick a provider that can license it.
 
-Sources: [UltaHost Windows VPS FAQ](https://ultahost.com/windows-vps#art52hz), checked December 21, 2026; [Microsoft RDS CAL licensing documentation](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-client-access-license), checked November 26, 2026.
+Sources: [UltaHost Windows VPS FAQ](https://ultahost.com/windows-vps#art52hz), checked December 26, 2026; [Microsoft RDS CAL licensing documentation](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/rds-client-access-license), checked November 26, 2026.
 
 ## Windows VPS buying questions
 

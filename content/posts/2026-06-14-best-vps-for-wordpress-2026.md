@@ -24,13 +24,13 @@ cover:
 {{% pick label="Best when you do not manage Linux" name="Managed WordPress hosting" price="Check provider quote" renew="Check provider quote" note="Avoid taking on server patching and recovery" %}}You want to spend your time in WordPress, not maintain the operating system. See [managed WordPress or a VPS?](#managed-wordpress-hosting-or-a-vps) below before choosing a provider.{{% /pick %}}
 {{< /picks >}}
 
-*UltaHost prices rechecked December 17, 2026.*
+*UltaHost prices rechecked December 25, 2026.*
 
-*Hostinger KVM prices rechecked December 17, 2026.*
+*Hostinger KVM prices rechecked December 26, 2026.*
 
 **Affiliate disclosure:** The marked UltaHost links may earn us a commission on a qualifying purchase. Read our [affiliate disclosure](/affiliate-disclosure/).
 
-Prices were rechecked on official provider pages on December 17, 2026; included features were checked November 27, 2026. Totals exclude tax and currency conversion.
+Prices were rechecked on official provider pages on December 25-26, 2026, included features on December 26, 2026. Totals exclude tax and currency conversion.
 
 ## Hostinger vs UltaHost: plans and renewal prices
 
@@ -41,7 +41,7 @@ Prices were rechecked on official provider pages on December 17, 2026; included 
 | UltaHost VPS Basic | $132.49 for 24 months ($5.52/mo equivalent) | $5.52/mo for another 24 months | 1 CPU core, 1 GB RAM, 30 GB NVMe | Managed server, free SSL |
 | UltaHost VPS Business | $234.69 for 24 months ($9.78/mo equivalent) | $9.78/mo for another 24 months | 2 CPU cores, 2 GB RAM, 50 GB NVMe | Managed server, free SSL, DDoS protection |
 
-Sources: [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026. The Hostinger offer charges the full 24-month amount upfront. UltaHost's two-year offer, rechecked December 17, 2026, shows $5.52/mo for Basic and $9.78/mo for Business, and both cards list the same rate at renewal.
+Sources: [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 25-26, 2026. The Hostinger offer charges the full 24-month amount upfront. UltaHost's two-year offer, rechecked December 25, 2026, shows $5.52/mo for Basic and $9.78/mo for Business, and both cards list the same rate at renewal.
 
 ## The real 24- and 36-month bill
 

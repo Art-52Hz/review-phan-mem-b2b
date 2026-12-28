@@ -109,13 +109,13 @@ These are buying recommendations, not measured capacity guarantees. The [KVM 1 v
 | A short experiment with no confirmed long-term use | A short billing term before committing | Obtain its actual quote; do not annualize the two-year promotion |
 | A Windows-only trading application | A Windows VPS instead | Require an explicit Windows license and compatible application setup |
 
-Hostinger's [server capabilities documentation](https://www.hostinger.com/support/which-server-capabilities-are-supported-at-hostinger/), checked November 15, 2026, says its VPS templates are Linux-based and Windows VPS is unavailable. That removes the old article's blanket recommendation of KVM 1 for MT4.
+Hostinger's [server capabilities documentation](https://www.hostinger.com/support/which-server-capabilities-are-supported-at-hostinger/), checked December 25, 2026, says its VPS templates are Linux-based and Windows VPS is unavailable. That removes the old article's blanket recommendation of KVM 1 for MT4.
 
 If nobody will maintain the OS and restore the application, resolve that responsibility before buying. Compare support scope in our [UltaHost vs Hostinger guide](/posts/ultahost-vs-hostinger-vps-2026/). Ask each provider who handles failed updates and application recovery; a cheaper server can be a poor choice if the work falls to someone unavailable.
 
 ## FAQ: questions buyers are actually asking
 
-The linked discussions supply the questions, not pricing evidence. Answers use the official sources above and policies checked November 15, 2026.
+Answers use the official sources above and policies checked December 25, 2026.
 
 ### Is the Hostinger Black Friday sale still live?
 
@@ -123,7 +123,7 @@ No. The official campaign FAQ listed October 19 through December 14, 2026, and t
 
 ### Do I need a coupon code, and can a referral stack?
 
-While the sale ran, the campaign FAQ said the discount was applied automatically. Do not rely on codes copied from a [renewal-coupon thread](https://www.reddit.com/r/Hostinger/comments/1vp48bk/any_working_coupon_code_for_hosting_renewal/). The [referral agreement](https://www.hostinger.com/legal/referral-program-agreement), checked November 15, 2026, says incentives cannot be combined for the same purchase. We have not subtracted a second discount from any total.
+While the sale ran, the campaign FAQ said the discount was applied automatically. Do not rely on codes copied from a [renewal-coupon thread](https://www.reddit.com/r/Hostinger/comments/1vp48bk/any_working_coupon_code_for_hosting_renewal/). The [referral agreement](https://www.hostinger.com/legal/referral-program-agreement), checked December 25, 2026, says incentives cannot be combined for the same purchase. We have not subtracted a second discount from any total.
 
 ### Can an existing customer renew at the Black Friday price?
 
@@ -139,6 +139,6 @@ Compare the renewal invoice with the replacement server, overlap period, license
 
 ### Does the refund promise cover my whole setup?
 
-No. The [official refund policy](https://www.hostinger.com/legal/refund-policy), checked November 15, 2026, includes KVM VPS under its 30-day standard terms but excludes VPS licenses and KVM upgrades; crypto payments are also non-refundable. This matters to the same KVM 2 buyer considering a trial deployment: do not purchase optional licenses assuming the whole basket is reversible.
+No. The [official refund policy](https://www.hostinger.com/legal/refund-policy), checked December 25, 2026, includes KVM VPS under its 30-day standard terms but excludes VPS licenses and KVM upgrades; crypto payments are also non-refundable. This matters to the same KVM 2 buyer considering a trial deployment: do not purchase optional licenses assuming the whole basket is reversible.
 
 **[Check your selected Hostinger plan on the official page](https://www.hostinger.com/vps-hosting)**

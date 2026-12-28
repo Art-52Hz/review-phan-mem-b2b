@@ -1,7 +1,8 @@
 ---
 title: "Best Cheap VPS for Docker (2026): RAM, Storage and Monthly Cost"
 date: 2026-11-05
-lastmod: 2026-12-23
+lastmod: 2026-12-27
+pricesChecked: 2026-12-27
 slug: "best-vps-for-docker"
 summary: "Choose Hostinger KVM 1 for a lean Docker app or KVM 2 for an app and database. Compare prepaid costs, renewals and UltaHost's managed alternative."
 description: "Seven containers (n8n, WordPress, MariaDB, Postgres, Redis, Caddy, Uptime Kuma) used 840 MB at rest in our test. Pick a Docker VPS by RAM, storage and cost."
@@ -18,13 +19,13 @@ cover:
 
 **For a small Docker app, start with Hostinger KVM 1: 4 GB RAM and 50 GB NVMe for $155.76 upfront, then $287.76 for its next 24 months at today's listed renewal. Choose KVM 2 for 8 GB if you are running an app, database and worker together; choose UltaHost Professional if you want a managed 4 GB option and accept the higher bill.**
 
-{{< picks title="Which one should you pick?" checked="Dec 23, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 27, 2026" >}}
 {{% pick rank="1" label="Best for a lean app" name="Hostinger KVM 1" price="$6.49/mo, $155.76 upfront for 24 months" renew="$11.99/mo, $287.76 for the next 24 months" note="Docker template and weekly backups are included" %}} Choose this for a small API or a few light containers that you can administer. **[See Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**. {{% /pick %}}
 {{% pick label="Best for app plus database" name="Hostinger KVM 2" price="$8.99/mo, $215.76 upfront for 24 months" renew="$14.99/mo, $359.76 for the next 24 months" note="Docker template and weekly backups are included" %}} Choose this when a database, worker or deployment job shares the host and needs more headroom. **[Compare Hostinger plans](https://www.hostinger.com/vps-hosting)**. {{% /pick %}}
 {{% pick label="Best for managed support" name="UltaHost VPS Professional" price="$15.87/mo, $380.89 upfront for 24 months" renew="$15.87/mo, $380.88 for the next 24 months" note="Weekly backups are listed as free" %}} Choose this when you want a managed 4 GB server; confirm in writing whether support covers your specific Docker and database tasks. **[See UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**. {{% /pick %}}
 {{< /picks >}}
 
-Based on provider pricing and documentation checked December 23, 2026. Totals are before tax, optional products and any checkout-specific adjustments.
+Based on provider pricing checked December 27, 2026 and Docker documentation checked December 23, 2026. Totals are before tax, optional products and any checkout-specific adjustments.
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [disclosure](/affiliate-disclosure/).
 
@@ -38,15 +39,16 @@ The table adds the first 24-month prepayment to the next 24 months at the renewa
 | Hostinger KVM 2 | 8 GB / 100 GB / 2 | $215.76 | $359.76 | **$575.52** | $0; Docker template included |
 | UltaHost VPS Professional | 4 GB / 75 GB / 3 | $380.89 | $380.88 | **$761.77** | $0 listed for Docker; no paid panel needed |
 
-Hostinger's current plan cards list 24-month terms, say plans are paid upfront and show renewal rates of $11.99/month for KVM 1 and $14.99/month for KVM 2. I calculated each term as the displayed monthly equivalent x 24. UltaHost's selected two-year cards show $15.87/month for Professional and the same renewal rate. Arithmetic: $6.49 x 24 = $155.76; $11.99 x 24 = $287.76; $8.99 x 24 = $215.76; $14.99 x 24 = $359.76; $15.87 x 24 = $380.88. Prices and specifications: [Hostinger VPS plan cards](https://www.hostinger.com/vps-hosting), [Hostinger Docker VPS details](https://www.hostinger.com/docker-hosting), and [UltaHost VPS plan cards](https://ultahost.com/vps-hosting#art52hz), checked December 23, 2026.
+Hostinger's plan cards say plans are paid upfront, state the first invoice ("Today you pay $155.76 for 24 months" for KVM 1, $215.76 for KVM 2) and list renewals of $11.99/month for KVM 1 and $14.99/month for KVM 2. UltaHost's page now opens on 3-year prices; its 2 Years tab shows $15.87/month for Professional, $380.89 billed every 2 years, renewing at the same rate. Arithmetic: $6.49 x 24 = $155.76; $11.99 x 24 = $287.76; $8.99 x 24 = $215.76; $14.99 x 24 = $359.76; $15.87 x 24 = $380.88. Prices and specifications: [Hostinger VPS plan cards](https://www.hostinger.com/vps-hosting), [Hostinger Docker VPS details](https://www.hostinger.com/docker-hosting), and [UltaHost VPS plan cards](https://ultahost.com/vps-hosting#art52hz), checked December 27, 2026.
 
-This is the server bill, not an estimate for your full application stack. Hostinger says Docker VPS includes its Docker template, manager and weekly backups; UltaHost lists free weekly backups and Hestia and CyberPanel among its one-click panels. No paid Docker license is listed as required. A commercial control panel, licensed application image, extra storage or separate backup target may cost more; none is necessary just to run Docker Engine and Compose. Confirm optional items in checkout. Sources: [Hostinger Docker VPS features](https://www.hostinger.com/docker-hosting) and [UltaHost VPS features and plan options](https://ultahost.com/vps-hosting#art52hz), checked December 23, 2026.
+This is the server bill, not your whole stack. Hostinger says Docker VPS includes an Ubuntu 24.04 Docker template, a free Docker manager and weekly backups; UltaHost lists free weekly backups and Docker as a one-click app. No paid Docker license is needed. A commercial panel, extra storage or an offsite backup target costs more; confirm optional items in checkout. Sources: [Hostinger Docker VPS features](https://www.hostinger.com/docker-hosting) and [UltaHost VPS features and plan options](https://ultahost.com/vps-hosting#art52hz), checked December 27, 2026.
 
 ## Which one should you pick?
 
 - **One small API, dashboard or test deployment:** choose Hostinger KVM 1 if you can maintain Linux and the application's documented requirements fit within 4 GB RAM and 50 GB storage. It has the lowest 48-month total in this comparison. **Winner for lowest listed 48-month cost with 4 GB RAM: Hostinger KVM 1.**
 - **A production Compose stack with an app, database and worker:** choose Hostinger KVM 2 when you want 8 GB RAM and can manage the server yourself. It costs $132 more than KVM 1 over the listed 48-month scenario, a known price for extra capacity rather than an assumed performance gain. **Winner for listed memory capacity: Hostinger KVM 2.**
 - **A small service with admin help as a buying priority:** choose UltaHost Professional only after support confirms the Docker, update and recovery tasks it will handle. It has the same 4 GB RAM as KVM 1, more listed cores and storage, but costs $318.25 more across 48 months. **Winner for the managed-service shortlist: UltaHost Professional, conditional on written support scope.**
+- **You don't want to prepay two years:** Kamatera bills monthly or by the minute with no long-term contract. Its pricing page lists 2 vCPU with 2 GB RAM at $25/month and 2 vCPU with 4 GB at $39/month, each with 20 GB NVMe and 5 TB traffic; extra storage is $0.05/GB a month (checked December 27, 2026, [Kamatera pricing](https://www.kamatera.com/pricing/)). Kept for 24 months, the 4 GB plan costs $936, so it suits short projects and tests more than a long-running stack. There is a 30-day free trial on one server (card required). We have not run our Docker stack on Kamatera. [Price a Kamatera server](https://go.cloudwm.com/visit/?bta=37743&brand=kamatera "affiliate") (affiliate link).
 - **A memory-heavy database, search index, local model or image build:** do not choose from this price table alone. Check the application's official requirements and actual peak memory and disk use first; compare a larger tier only after that. **Winner for a workload above these plans' capacity: none of the three until the needed size is measured.**
 
 ## RAM and storage: budget for the stack, not container count
@@ -93,7 +95,7 @@ Yes, if the combined peak resource use fits and you have a tested backup and res
 
 ### Is the monthly VPS price billed monthly?
 
-Not for these quoted offers. Hostinger says the plan is paid upfront, and both providers show two-year renewal terms on the cards cited above. The monthly number is an equivalent used to compare the term; budget for the whole invoice at checkout.
+Not for Hostinger or UltaHost: the whole term is paid upfront, and the monthly number is only for comparison. Kamatera is the exception in this guide, with monthly or per-minute billing.
 
 ### Does a managed VPS provider fix Docker applications?
 

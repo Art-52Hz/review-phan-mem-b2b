@@ -20,7 +20,7 @@ lastmod: 2026-12-26
 
 [See current Beautiful.ai plans through our referral link](https://beautifulai.partnerlinks.io/g272chd8gv2e)
 
-**Updated December 26, 2026:** Prices, trial terms and refund rules come from the [official pricing page](https://www.beautiful.ai/pricing) and the [Terms of Service](https://www.beautiful.ai/terms-of-service); export behavior comes from the vendor's help center. All were checked December 26, 2026. This is a buying guide built from vendor documentation, not a hands-on benchmark, so there are no speed scores or star ratings here.
+**Updated December 26, 2026:** Prices, trial terms and refund rules come from the [official pricing page](https://www.beautiful.ai/pricing) and the [Terms of Service](https://www.beautiful.ai/terms-of-service); export behavior comes from the vendor's help center. All were checked December 28, 2026. This is a buying guide built from vendor documentation, not a hands-on benchmark, so there are no speed scores or star ratings here.
 
 ## Beautiful.ai pricing at a glance (December 2026)
 

@@ -27,7 +27,7 @@ For a low-volume CPU-only Ollama trial, choose Hostinger KVM 2: 8 GB RAM and $21
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [affiliate disclosure](/affiliate-disclosure/).
 
-Prices checked December 24, 2026 on the Hostinger and UltaHost pages. Ollama sizing uses Ollama's own docs plus our test on a small home server. We have not run Ollama on these VPS plans.
+Prices checked December 28, 2026 on the Hostinger page and December 27, 2026 on UltaHost's 2-year tab (UltaHost now opens on 3-year pricing by default). Ollama sizing uses Ollama's own docs plus our test on a small home server. We have not run Ollama on these VPS plans.
 
 ## RAM is the first filter, CPU speed is the second
 

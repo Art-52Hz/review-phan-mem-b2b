@@ -22,7 +22,7 @@ cover:
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [disclosure](/affiliate-disclosure/).
 
-Prices below are public US dollar offers checked December 17, 2026. Bills exclude tax, domain renewal and optional external services; workload recommendations are editorial judgments, not benchmark results.
+Prices below are public US dollar offers checked December 25-26, 2026. Bills exclude tax, domain renewal and optional external services; workload recommendations are editorial judgments, not benchmark results.
 
 ## Compare Node.js VPS plans and cash due
 
@@ -33,9 +33,9 @@ Prices below are public US dollar offers checked December 17, 2026. Bills exclud
 | UltaHost VPS Basic | 1 GB / 1 CPU / 30 GB | **$132.49** billed every 2 years | 24 x $5.52 = **$132.48** | None listed as required; managed server and SSL included |
 | UltaHost VPS Professional | 4 GB / 3 CPU / 75 GB | **$380.89** billed every 2 years | 24 x $15.87 = **$380.88** | None listed as required; managed server and SSL included |
 
-These are actual term totals, not a single monthly equivalent. Hostinger bills plans upfront and says the renewal rate is for a two-year term. UltaHost likewise shows a 24-month term and the same rate at renewal. The current Hostinger KVM 2 offer is $8.99 per month, not the older $8.79 figure. Taxes and checkout extras can change the final invoice; verify the order summary before purchase. No paid OS or control-panel license is required in the compared Linux VPS plan cards. UltaHost lists optional Plesk and cPanel, so do not add either unless you need it.
+These are actual term totals, not a single monthly equivalent. Hostinger bills plans upfront and says the renewal rate is for a two-year term. UltaHost likewise shows a 24-month term and the same rate at renewal. Taxes and checkout extras can change the final invoice; verify the order summary before purchase. No paid OS or control-panel license is required in the compared Linux VPS plan cards. UltaHost lists optional Plesk and cPanel, so do not add either unless you need it.
 
-Sources: [Hostinger VPS plan prices, specifications and upfront billing][hostinger-pricing], checked November 28, 2026; [UltaHost VPS Basic and Professional pricing, terms and included items][ultahost-pricing], checked November 28, 2026. The multiplication is monthly offer x 24. Renewal totals are the stated renewal rate x 24.
+Sources: [Hostinger VPS plan prices, specifications and upfront billing][hostinger-pricing], checked December 26, 2026; [UltaHost VPS Basic and Professional pricing, terms and included items][ultahost-pricing], checked December 25, 2026. The multiplication is monthly offer x 24. Renewal totals are the stated renewal rate x 24.
 
 ## Which one should you pick?
 
@@ -52,13 +52,13 @@ For an exact resource comparison, see [Hostinger KVM 1 vs KVM 2](/posts/hostinge
 
 PM2 can keep a Node.js process running and restore a saved process list after reboot. It does not replace Linux updates, logs, health checks, backups or a rollback plan. On Linux, systemd is also a native service manager; choose one clear owner for boot and restart behavior rather than stacking managers without a reason.
 
-1. Install a supported Node.js LTS release and use the same major version in development, build and production. See the [Node.js release policy](https://nodejs.org/en/about/previous-releases), checked November 28, 2026.
+1. Install a supported Node.js LTS release and use the same major version in development, build and production. See the [Node.js release policy](https://nodejs.org/en/about/previous-releases), checked December 26, 2026.
 2. Run the app as a non-root service user. Keep secrets in protected environment configuration, not source control.
 3. Start the production entry point with PM2, set its working directory and environment, then save the process list and configure the documented startup integration for the selected init system.
 4. Put Nginx or another reverse proxy in front of the app, expose HTTPS publicly and restrict the app's own port.
 5. Deploy a versioned release, check health and logs, then retain the previous working version for rollback. Back up the database separately and rehearse a restore.
 
-If you need more CPU cores, multiple PM2 worker processes may use more cores, but local memory state is not shared between workers. Move shared sessions, job state and cache to an appropriate external service before scaling process count. A recent [NestJS and BullMQ community question](https://www.reddit.com/r/Nestjs_framework/comments/1uv5h0h/nest_js_bullmq_backend_on_multicore_vps/) raises this exact multi-core and shared-state issue, checked November 28, 2026.
+If you need more CPU cores, multiple PM2 worker processes may use more cores, but local memory state is not shared between workers. Move shared sessions, job state and cache to an appropriate external service before scaling process count.
 
 ## FAQs from Node.js deployment discussions
 
