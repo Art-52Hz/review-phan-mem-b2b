@@ -43,7 +43,7 @@ The listed Linux VPS has no mandatory paid software license in the base plan. A 
 {{% pick label="Choose KVM 2 if" name="KVM 2" price="$8.99/mo for 24 months" renew="$14.99/mo for 24 months" note="48-month base total $575.52 before tax" %}}Your app, database and background jobs need more headroom than 4 GB RAM, and you can name the person who will patch and monitor them. **[Compare Hostinger KVM plans](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
 {{< /picks >}}
 
-Want someone else to run the server? Compare our [UltaHost vs Hostinger VPS guide](/posts/ultahost-vs-hostinger-vps-2026/), or [managed WordPress vs VPS hosting](/posts/managed-wordpress-vps-hosting-2026/) if you only run WordPress.
+Want someone else to run the server? Compare our [UltaHost vs Hostinger VPS guide](/posts/ultahost-vs-hostinger-vps-2026/), or [managed WordPress vs VPS hosting](/posts/best-vps-for-wordpress-2026/) if you only run WordPress.
 
 ## What makes the cost different from the headline?
 

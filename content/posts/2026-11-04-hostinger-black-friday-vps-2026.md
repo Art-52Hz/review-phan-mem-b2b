@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 28/12/2026 an khoi Google (danh sach tools/gsc/danh-sach-giu-gop-an-2812.md); dao lai: xoa dong nay
 title: "Hostinger Black Friday VPS 2026 (Ended): Prices Now vs the Sale"
 date: 2026-11-04
 lastmod: 2026-12-26

@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 28/12/2026 an khoi Google (danh sach tools/gsc/danh-sach-giu-gop-an-2812.md); dao lai: xoa dong nay
 title: "Sample n8n Workflow Audit: Website Leads to Google Sheets"
 date: 2026-12-23
 lastmod: 2026-12-24

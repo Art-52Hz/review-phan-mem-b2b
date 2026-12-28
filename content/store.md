@@ -1,4 +1,5 @@
 ---
+robotsNoIndex: true  # 28/12/2026 an khoi Google (danh sach tools/gsc/danh-sach-giu-gop-an-2812.md); dao lai: xoa dong nay
 title: "n8n Workflows for Freelancers: Enquiries, Quotes, Late Invoices"
 date: 2026-12-07
 lastmod: 2026-12-25

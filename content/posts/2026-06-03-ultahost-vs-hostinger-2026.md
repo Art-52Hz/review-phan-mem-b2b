@@ -81,7 +81,7 @@ If you run n8n yourself on either one, the problem to plan for is a workflow tha
 - **A few n8n workflows:** Hostinger KVM 1 has four times the RAM of UltaHost Basic. Test your real workflows in the first 30 days, while a refund is still possible. Our [VPS guide for n8n](/posts/best-vps-for-n8n/) goes deeper.
 - **A Telegram or Discord bot:** a small bot may fit in 1 GB, so UltaHost Basic is worth a look. Check whether your location has an extra fee.
 - **MetaTrader:** you need Windows, so start with the [forex VPS guide](/posts/best-vps-for-forex-trading-2026/).
-- **A small WordPress site:** if nobody on your side wants to run a server, read [managed WordPress vs VPS](/posts/managed-wordpress-vps-hosting-2026/) first.
+- **A small WordPress site:** if nobody on your side wants to run a server, read [managed WordPress vs VPS](/posts/best-vps-for-wordpress-2026/#managed-wordpress-hosting-or-a-vps) first.
 
 ## Refunds
 
