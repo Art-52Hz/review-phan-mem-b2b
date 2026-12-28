@@ -2,6 +2,7 @@
 title: "ElevenLabs Pricing (2026): Plans, Credits and Overage Cost"
 date: 2026-10-30T09:00:00+07:00
 lastmod: 2026-12-28
+pricesChecked: 2026-12-26  # elevenlabs.io/pricing 26/12 (gia goi khop lai 28/12)
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-pricing-plans-explained"

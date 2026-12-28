@@ -2,6 +2,7 @@
 title: "Best VPS for n8n (2026): RAM Test and Real Cost"
 date: 2026-10-30
 lastmod: 2026-12-28
+pricesChecked: 2026-12-24  # Hostinger + UltaHost 24/12, Kamatera 25/12 (xem than bai)
 slug: "best-vps-for-n8n"
 summary: "Choose a VPS for n8n by memory, upfront payment, renewal and maintenance responsibility, with Hostinger and UltaHost compared."
 draft: false

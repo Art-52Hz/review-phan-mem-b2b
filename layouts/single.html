@@ -30,7 +30,12 @@
     {{- /* 23/11/2026: dai tin cay kieu trang review (WebsitePlanet): ngay kiem gia, tac gia, cach kiem, cong bo affiliate */ -}}
     {{- if and (eq .Section "posts") (not (.Param "hideMeta")) }}
     <div class="trust-bar">
-      <span class="trust-item"><strong>Prices checked:</strong> {{ (.Lastmod | default .Date).Format "Jan 2, 2006" }}</span>
+      {{- /* 28/12/2026: ngay kiem gia lay tu pricesChecked (ngay that), khong lay lastmod; khong co thi ghi Updated */ -}}
+      {{- with .Params.pricesChecked }}
+      <span class="trust-item"><strong>Prices checked:</strong> {{ (time .).Format "Jan 2, 2006" }}</span>
+      {{- else }}
+      <span class="trust-item"><strong>Updated:</strong> {{ ($.Lastmod | default $.Date).Format "Jan 2, 2006" }}</span>
+      {{- end }}
       <a class="trust-item" href="{{ "how-we-check-prices/" | relURL }}">How we check prices</a>
       {{- if in .Content "data-affiliate=\"true\"" }}
       <a class="trust-item trust-aff" href="{{ "affiliate-disclosure/" | relURL }}">Contains affiliate links</a>
