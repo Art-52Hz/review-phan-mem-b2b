@@ -16,7 +16,7 @@
   function usd(v) { return "$" + v.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
   function card(title, rows, foot) {
     var dl = rows.map(function (r) { return "<dt>" + r[0] + "</dt><dd>" + r[1] + "</dd>"; }).join("");
-    return '<div class="vps-card"><h3>' + title + "</h3><dl>" + dl + "</dl>" + (foot ? "<p>" + foot + "</p>" : "") + "</div>";
+    return '<div class="vps-card"><p class="vps-card-h">' + title + "</p><dl>" + dl + "</dl>" + (foot ? "<p>" + foot + "</p>" : "") + "</div>";
   }
 
   function render() {

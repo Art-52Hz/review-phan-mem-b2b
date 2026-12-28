@@ -10,5 +10,7 @@
 {{- /* Preconnect for performance */ -}}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+{{- /* 28/12/2026: font Inter tai khong chan hien thi (Lighthouse: chan ~1,1 s); chu hien bang font he thong roi doi (display=swap) */ -}}
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
 <link rel="dns-prefetch" href="//www.google-analytics.com">
