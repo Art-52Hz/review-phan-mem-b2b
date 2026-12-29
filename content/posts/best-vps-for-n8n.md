@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for n8n (2026): RAM Test and Real Cost"
 date: 2026-10-30
-lastmod: 2026-12-28
+lastmod: 2026-12-29
 pricesChecked: 2026-12-24  # Hostinger + UltaHost 24/12, Kamatera 25/12 (xem than bai)
 slug: "best-vps-for-n8n"
 summary: "Choose a VPS for n8n by memory, upfront payment, renewal and maintenance responsibility, with Hostinger and UltaHost compared."
@@ -23,7 +23,7 @@ cover:
 
 *Affiliate disclosure: purchase links may earn us a commission at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Prices and n8n docs checked December 24, 2026. The RAM figures come from [our own test](#ram-test).
+Prices and n8n docs checked December 24, 2026. The RAM figures come from [our own tests](#ram-test), with SQLite and [with PostgreSQL](#postgres-test).
 
 {{< picks title="Which one should you pick?" checked="Dec 24, 2026" >}}
 {{% pick rank="1" label="Best for daily production workflows" name="Hostinger KVM 2" price="$8.99/mo equivalent; $215.76 for 24 months" renew="$14.99/mo; $359.76 per 24 months" note="24-month term is paid upfront" %}}Choose this for a self-managed n8n instance with a local database and occasional overlapping jobs. It lists 2 vCPU and 8 GB RAM, while the smaller KVM 1 has one vCPU. **[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
@@ -67,6 +67,27 @@ What we took from it:
 - **Restarts are short.** After a container restart, webhooks answered again in 21 seconds. Calls that arrive during that gap fail unless the sender tries again.
 
 *Limits: a mini PC with an Intel N100 processor, not a rented VPS; one small workflow; no PostgreSQL, file handling or AI steps. Large files and AI agents can use far more. A VPS will have a different CPU speed.*
+
+## Second test: n8n with PostgreSQL, plus a backup and restore (December 29, 2026) {#postgres-test}
+
+We repeated the test with n8n 3.6.8 on PostgreSQL 17 instead of SQLite, again capped at 4 GB and 2 CPUs, with every successful run saved to the database. The workflow was the same: a webhook call, 4,000 records built in a Code node, about 1.1 MB of JSON sent back.
+
+| What ran | n8n memory | PostgreSQL memory |
+|---|---:|---:|
+| 1 minute after start | 400 MB | 86 MB |
+| 5 minutes after start, idle | 401 MB | 87 MB |
+| 10 runs at once | 515-536 MB peak | 90-107 MB |
+| 25 runs at once | 612-659 MB peak | 94-112 MB |
+| 50 runs at once | 723-740 MB peak | 105-122 MB |
+| 20 seconds after the last run | 469 MB | 121 MB |
+
+All 170 runs finished. Together, n8n and PostgreSQL stayed under 900 MB, so a 2 GB plan has room for this kind of workload, and a 4 GB plan leaves space for a reverse proxy and bigger payloads.
+
+Then we tested a backup. After 171 saved runs the database was 52 MB. `pg_dump -Fc` took 3.1 seconds and wrote a 23 MB file. Restoring it into a fresh PostgreSQL container took 9.3 seconds, and a new n8n container pointed at the restored database answered the webhook again 9 seconds after it started, with all 171 runs and the workflow in place.
+
+**The backup alone is not enough.** When we started n8n on the restored database with a different `N8N_ENCRYPTION_KEY`, it refused to start at all and exited with an error saying a stored key could not be read with this encryption key. Keep the encryption key with every database backup, and test a restore before you need one.
+
+*Limits: same N100 mini PC, not a rented VPS; one small workflow; memory peaks come from samples taken every second or two, so a very short spike could be missed. Execution history grows the database: about 0.3 MB per saved run here, because each run stored its 4,000 records. Pruning settings keep that in check.*
 
 ## Queue mode changes the stack
 
@@ -143,7 +164,7 @@ Most "my workflow stopped" questions on a fresh VPS come from defaults, not from
 | `N8N_WEBHOOK_URL` (older name `WEBHOOK_URL`, deprecated from n8n 2.35.0) | none, built from host, protocol and port | Behind a reverse proxy the editor shows an internal address on port 5678, so the URL you paste into Stripe or a form tool never reaches n8n. Set it to `https://n8n.yourdomain.com/`. |
 | `EXECUTIONS_DATA_PRUNE`, `EXECUTIONS_DATA_MAX_AGE`, `EXECUTIONS_DATA_PRUNE_MAX_COUNT` | `true`, 336 hours (14 days), 10,000 runs | Pruning is on by default. If an old guide told you to turn it off, the database keeps growing until the disk fills. If you need longer history for debugging, raise the age instead. |
 | `NODES_EXCLUDE` | Execute Command and Local File Trigger are excluded | Imported workflows that use Execute Command fail with an unrecognized node error. A separate npm install of n8n 2.50.11 that we tested rejected it the same way. Replace the step with a Code or HTTP Request node, or set `NODES_EXCLUDE="[]"` only if you accept shell access from workflows. |
-| `N8N_ENCRYPTION_KEY` | random key created on first launch, saved in `~/.n8n` | Lose it and n8n cannot decrypt your saved credentials, so every login has to be re-created. Copy it into your `.env` backup. In queue mode every worker needs the same key. |
+| `N8N_ENCRYPTION_KEY` | random key created on first launch, saved in `~/.n8n` | Lose it and n8n cannot decrypt your saved credentials; in [our restore test](#postgres-test), n8n 3.6.8 would not even start on a restored database with the wrong key. Copy it into your `.env` backup. In queue mode every worker needs the same key. |
 
 Sources: n8n docs for [timezone](https://docs.n8n.io/hosting/configuration/environment-variables/timezone-localization/), [webhook URL behind a proxy](https://docs.n8n.io/hosting/configuration/configuration-examples/webhook-url/), [execution data](https://docs.n8n.io/hosting/scaling/execution-data/), [nodes](https://docs.n8n.io/hosting/configuration/environment-variables/nodes/) and the [encryption key](https://docs.n8n.io/hosting/configuration/configuration-examples/encryption-key/).
 
