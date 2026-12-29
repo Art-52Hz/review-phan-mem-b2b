@@ -87,7 +87,7 @@ Then we tested a backup. After 171 saved runs the database was 52 MB. `pg_dump -
 
 **The backup alone is not enough.** When we started n8n on the restored database with a different `N8N_ENCRYPTION_KEY`, it refused to start at all and exited with an error saying a stored key could not be read with this encryption key. Keep the encryption key with every database backup, and test a restore before you need one.
 
-*Limits: same N100 mini PC, not a rented VPS; one small workflow; memory peaks come from samples taken every second or two, so a very short spike could be missed. Execution history grows the database: about 0.3 MB per saved run here, because each run stored its 4,000 records. Pruning settings keep that in check.*
+*Limits: same N100 mini PC, not a rented VPS; one small workflow; memory peaks come from samples taken every second or two, so a very short spike could be missed. Execution history grows the database: about 0.3 MB per saved run here, because each run stored its 4,000 records. Pruning settings keep that in check (on SQLite, pruned space is only freed after a VACUUM, for example with `DB_SQLITE_VACUUM_ON_STARTUP=true`).*
 
 ## Queue mode changes the stack
 
@@ -112,7 +112,7 @@ The totals below show cash invoices, not a monthly average multiplied by elapsed
 - **You pay 24 months up front.** The low monthly figure only exists on that term. If you are not sure n8n will stick, the hourly option below costs more per month but less at the start.
 - **KVM 1 has one vCPU.** Our 50-run burst fit in memory, but on one core bursts wait for each other.
 - **Self-managed means you are the admin.** Updates, backups and a failed container at 3 a.m. are yours. UltaHost's managed offer costs more and you still need to confirm it covers Docker and n8n.
-- **Two Hostinger product lines look alike.** The n8n VM plans further down are cheaper; VM 1 has the same 4 GB as KVM 1 with a smaller disk, and the larger VM plans have less RAM than the KVM plan with the same number.
+- **Two Hostinger product lines look alike.** The n8n VM plans further down are cheaper; VM 1 has the same 4 GB as KVM 1 with a smaller disk, and VM 2 has 6 GB against KVM 2's 8 GB.
 
 The price inputs come from [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 24 and again December 29, 2026 (UltaHost on its 2-year tab; the page opens on the 3-year term, $13.23 a month, $476.29 upfront). UltaHost lists the same $15.87 monthly rate at renewal; the renewal total is our multiplication. Taxes are excluded.
 
@@ -130,7 +130,7 @@ Self-hosted Community Edition has no per-run fee: you pay for the VPS and your o
 
 ## How to set up n8n on a Hostinger VPS in 15 minutes
 
-Hostinger also sells VM plans with n8n preinstalled on its [n8n hosting page](https://www.hostinger.com/vps/n8n-hosting). They cost less upfront than the KVM plans above, starting at $119.76 for 24 months on n8n VM 1, checked December 24, 2026. VM 1 has the same RAM as KVM 1 with less disk; the larger VM plans have less RAM and disk than the KVM plan with the same number: VM 2 has 6 GB, KVM 2 has 8 GB. Every price below is for a 24-month term paid upfront:
+Hostinger also sells VM plans with n8n preinstalled on its [n8n hosting page](https://www.hostinger.com/vps/n8n-hosting). They cost less upfront than the KVM plans above, starting at $119.76 for 24 months on n8n VM 1, checked December 24, 2026. VM 1 has the same RAM as KVM 1 with less disk; VM 2 has less RAM and disk than KVM 2: VM 2 has 6 GB, KVM 2 has 8 GB. Every price below is for a 24-month term paid upfront:
 
 | Plan | vCPU / RAM / NVMe | Intro price | First invoice (24 months) | Renewal |
 |---|---|---:|---:|---:|
@@ -139,14 +139,14 @@ Hostinger also sells VM plans with n8n preinstalled on its [n8n hosting page](ht
 | VM 3 | 3 / 8 GB / 120 GB | $9.99/mo | $239.76 | $15.99/mo |
 | VM 4 | 4 / 10 GB / 160 GB | $11.99/mo | $287.76 | $18.99/mo |
 
-VM 1 has the same 4 GB as our test above, but one vCPU instead of two, so expect bursts to take longer. Pick VM 2 for several clients or AI-agent workflows, and VM 3 or larger for queue mode with workers.
+VM 1 has the same 4 GB as our test above, but one vCPU instead of two, so expect bursts to take longer. Pick VM 2 for several clients or AI-agent workflows, and VM 3 or larger for a small queue-mode setup with one worker; our sizing table uses KVM 4 when PostgreSQL, Redis and several workers share the server.
 
 1. **Choose the n8n template.** At checkout, pick the n8n template, or the "n8n with queue mode" template if you need workers.
 2. **Create the owner account.** Open the n8n address shown in hPanel and set up the owner login straight away. Until you do, anyone who finds the URL can claim the instance.
 3. **Point your own domain.** Add an A record from a subdomain such as `n8n.yourdomain.com` to the VPS IP, then follow Hostinger's guide to change the n8n domain so HTTPS and webhook URLs use it.
-4. **Keep server settings out of workflows.** Store API keys for nodes in n8n's encrypted credentials, not in workflow fields. Put server settings and the encryption key in the `.env` file next to n8n's `docker-compose.yml`, reference them as `${NAME}` in the compose file, then run `docker compose up -d`.
-5. **Update monthly, after a snapshot, to a version you chose.** Pin the image to a version (for example `n8nio/n8n:3.6.8`, not `latest`), read the release notes, take a VPS snapshot, change the tag, then run `docker compose pull && docker compose up -d`. Webhooks stop answering for the 15-20 seconds the container restarts.
-6. **Back up the database and the key together.** A nightly database dump (`pg_dump -Fc`, or the SQLite file), plus `N8N_ENCRYPTION_KEY` and `.env` stored off the server, plus a weekly snapshot. Workflow JSON exports are useful but carry no credentials or history. In [our restore test](#postgres-test) the dump restored fine, and n8n refused to start with the wrong key.
+4. **Keep server settings out of workflows.** Store API keys for nodes in n8n's encrypted credentials, not in workflow fields. Keep n8n's data folder (`/home/node/.n8n`) on a Docker volume so its encryption key survives updates. If you move the key into `.env`, copy the existing key; never generate a new one, or n8n will not start and saved credentials become unreadable. Put server settings in the `.env` file next to n8n's `docker-compose.yml`, reference them as `${NAME}` in the compose file, then run `docker compose up -d`.
+5. **Update monthly, after a snapshot, to a version you chose.** Pin the image to a version (for example `n8nio/n8n:3.6.8`, not `latest`), read the release notes, take a VPS snapshot, change the tag, then run `docker compose pull && docker compose up -d`. Webhooks stop answering while the container restarts (9-21 seconds in our tests), so calls fail unless the sender retries. Before a major version jump (for example 2.x to 3.x), read n8n's migration notes first.
+6. **Back up the database and the key together.** A nightly database dump (`pg_dump -Fc`; for SQLite, stop the container or use `sqlite3 database.sqlite ".backup backup.sqlite"` rather than copying the live file), stored off the server together with `N8N_ENCRYPTION_KEY` and `.env`, plus a weekly snapshot. Snapshots stay with the provider and can be lost with the server, so they don't replace an off-server copy. Workflow JSON exports are useful but carry no credentials or history. In [our restore test](#postgres-test) the dump restored fine, and n8n refused to start with the wrong key.
 
 Common mistakes:
 
