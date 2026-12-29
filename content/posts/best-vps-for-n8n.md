@@ -2,7 +2,7 @@
 title: "Best VPS for n8n (2026): RAM Test and Real Cost"
 date: 2026-10-30
 lastmod: 2026-12-29
-pricesChecked: 2026-12-24  # Hostinger + UltaHost 24/12, Kamatera 25/12 (xem than bai)
+pricesChecked: 2026-12-29  # Hostinger, UltaHost (tab 2 nam), Kamatera, Hetzner doc lai 29/12
 slug: "best-vps-for-n8n"
 summary: "Choose a VPS for n8n by memory, upfront payment, renewal and maintenance responsibility, with Hostinger and UltaHost compared."
 draft: false
@@ -17,19 +17,19 @@ cover:
   relative: false
 ---
 
-**For most self-hosters, Hostinger KVM 2 is the practical starting pick: it lists 2 vCPU and 8 GB RAM for $8.99/month equivalent, billed as $215.76 for 24 months. Choose KVM 1 for one light workflow, or KVM 4 when you will run a database and queue workers together.** In [our test](#ram-test), n8n used about 390 MB at rest and peaked at 929 MB with 50 runs at once, so KVM 1's 4 GB is enough to start with light work. Payload size, Code nodes and overlapping runs matter more than how many workflows you have.
+**Our tests fit in 4 GB, so Hostinger KVM 1 (1 vCPU, 4 GB, $6.49/month equivalent, $155.76 for 24 months) is enough to start a light setup. Pick KVM 2 (2 vCPU, 8 GB, $8.99/month equivalent, $215.76 for 24 months) when runs overlap often, since a second core matters more than the extra RAM. KVM 4 is for a database plus queue workers.** In [our test](#ram-test), n8n used about 390 MB at rest and peaked at 929 MB with 50 runs at once, so KVM 1's 4 GB is enough to start with light work. Payload size, Code nodes and overlapping runs matter more than how many workflows you have.
 
 **[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**
 
 *Affiliate disclosure: purchase links may earn us a commission at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Prices and n8n docs checked December 24, 2026. The RAM figures come from [our own tests](#ram-test), with SQLite and [with PostgreSQL](#postgres-test).
+Prices rechecked on the official pages December 29, 2026; n8n docs checked December 24, 2026. The RAM figures come from [our own tests](#ram-test), with SQLite and [with PostgreSQL](#postgres-test).
 
-{{< picks title="Which one should you pick?" checked="Dec 24, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 29, 2026" >}}
 {{% pick rank="1" label="Best for daily production workflows" name="Hostinger KVM 2" price="$8.99/mo equivalent; $215.76 for 24 months" renew="$14.99/mo; $359.76 per 24 months" note="24-month term is paid upfront" %}}Choose this for a self-managed n8n instance with a local database and occasional overlapping jobs. It lists 2 vCPU and 8 GB RAM, while the smaller KVM 1 has one vCPU. **[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
 {{% pick label="Choose a lean first server" name="Hostinger KVM 1" price="$6.49/mo equivalent; $155.76 for 24 months" renew="$11.99/mo; $287.76 per 24 months" note="24-month term is paid upfront" %}}Pick this for one low-volume workflow that mostly calls external APIs and has little execution overlap. It lists 4 GB RAM but only one vCPU, so leave room for Linux and Docker. **[Start with Hostinger KVM 1](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
 {{% pick label="Choose more room for a local queue stack" name="Hostinger KVM 4" price="$12.99/mo equivalent; $311.76 for 24 months" renew="$28.99/mo; $695.76 per 24 months" note="24-month term is paid upfront" %}}Choose it when monitoring shows that n8n, PostgreSQL, Redis and worker containers need more room on one VPS. Queue mode separates work into workers, but one machine still shares its CPU, RAM and failure risk. **[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**{{% /pick %}}
-{{% pick label="Choose managed-server support" name="UltaHost VPS Professional" price="$15.87/mo equivalent; $380.89 for 24 months" renew="$15.87/mo for 2 years" note="The provider lists a 2-year term and managed server" %}}Choose this only if you value a managed-server offer and confirm that its support covers your Docker and n8n tasks. It lists 3 CPU cores and 4 GB RAM. **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**{{% /pick %}}
+{{% pick label="Choose managed-server support" name="UltaHost VPS Professional" price="$15.87/mo equivalent; $380.89 for 24 months" renew="$15.87/mo for 2 years" note="2-year term; the page opens on the 3-year term ($13.23/mo, $476.29)" %}}Choose this only if you value a managed-server offer and confirm that its support covers your Docker and n8n tasks. It lists 3 CPU cores and 4 GB RAM. **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")** (affiliate link){{% /pick %}}
 {{< /picks >}}
 
 ## Size memory by workload, not workflow count
@@ -81,7 +81,7 @@ We repeated the test with n8n 3.6.8 on PostgreSQL 17 instead of SQLite, again ca
 | 50 runs at once | 723-740 MB peak | 105-122 MB |
 | 20 seconds after the last run | 469 MB | 121 MB |
 
-All 170 runs finished. Together, n8n and PostgreSQL stayed under 900 MB, so a 2 GB plan has room for this kind of workload, and a 4 GB plan leaves space for a reverse proxy and bigger payloads.
+All 170 test runs finished (the database holds 171 because one more call checked the webhook after a restart). Together, n8n and PostgreSQL stayed under 900 MB. On paper that fits a 2 GB plan, but Linux, Docker, a reverse proxy and larger payloads need room too, so 4 GB is still the safer start (see the FAQ below).
 
 Then we tested a backup. After 171 saved runs the database was 52 MB. `pg_dump -Fc` took 3.1 seconds and wrote a 23 MB file. Restoring it into a fresh PostgreSQL container took 9.3 seconds, and a new n8n container pointed at the restored database answered the webhook again 9 seconds after it started, with all 171 runs and the workflow in place.
 
@@ -112,9 +112,9 @@ The totals below show cash invoices, not a monthly average multiplied by elapsed
 - **You pay 24 months up front.** The low monthly figure only exists on that term. If you are not sure n8n will stick, the hourly option below costs more per month but less at the start.
 - **KVM 1 has one vCPU.** Our 50-run burst fit in memory, but on one core bursts wait for each other.
 - **Self-managed means you are the admin.** Updates, backups and a failed container at 3 a.m. are yours. UltaHost's managed offer costs more and you still need to confirm it covers Docker and n8n.
-- **Two Hostinger product lines look alike.** The n8n VM plans further down are cheaper but have less RAM than the KVM plan with the same number.
+- **Two Hostinger product lines look alike.** The n8n VM plans further down are cheaper; VM 1 has the same 4 GB as KVM 1 with a smaller disk, and the larger VM plans have less RAM than the KVM plan with the same number.
 
-The price inputs come from [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 24, 2026. UltaHost lists the same $15.87 monthly rate at renewal; the renewal total is our multiplication. Taxes are excluded.
+The price inputs come from [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 24 and again December 29, 2026 (UltaHost on its 2-year tab; the page opens on the 3-year term, $13.23 a month, $476.29 upfront). UltaHost lists the same $15.87 monthly rate at renewal; the renewal total is our multiplication. Taxes are excluded.
 
 **If you would rather not pay 24 months upfront:** Kamatera bills cloud servers monthly (prepaid) or hourly, and hourly servers are billed by the minute, with no long-term contract. Its [pricing page](https://www.kamatera.com/pricing/) starts at $4 a month for 1 vCPU and 1 GB RAM; a 2 vCPU server is $25 a month with 2 GB and $39 with 4 GB (checked December 28, 2026); disk and extra traffic can change the total. In our test n8n alone peaked at 929 MB with 50 runs at once, so 1 GB leaves no room for Linux and Docker: price a 2 GB or 4 GB configuration before you order. [Price a Kamatera server](https://go.cloudwm.com/visit/?bta=37743&brand=kamatera "affiliate") (affiliate link).
 
@@ -130,7 +130,7 @@ Self-hosted Community Edition has no per-run fee: you pay for the VPS and your o
 
 ## How to set up n8n on a Hostinger VPS in 15 minutes
 
-Hostinger also sells VM plans with n8n preinstalled on its [n8n hosting page](https://www.hostinger.com/vps/n8n-hosting). They cost less upfront than the KVM plans above, starting at $119.76 for 24 months on n8n VM 1, checked December 24, 2026. They also come with less RAM and disk at each tier: VM 2 has 6 GB, KVM 2 has 8 GB. Every price below is for a 24-month term paid upfront:
+Hostinger also sells VM plans with n8n preinstalled on its [n8n hosting page](https://www.hostinger.com/vps/n8n-hosting). They cost less upfront than the KVM plans above, starting at $119.76 for 24 months on n8n VM 1, checked December 24, 2026. VM 1 has the same RAM as KVM 1 with less disk; the larger VM plans have less RAM and disk than the KVM plan with the same number: VM 2 has 6 GB, KVM 2 has 8 GB. Every price below is for a 24-month term paid upfront:
 
 | Plan | vCPU / RAM / NVMe | Intro price | First invoice (24 months) | Renewal |
 |---|---|---:|---:|---:|
@@ -221,6 +221,6 @@ The Community Edition software costs $0 for qualifying use, with no per-executio
 
 ### What about Hetzner?
 
-Many guides and AI answers name Hetzner Cloud's CX22 or CX23 as the cheapest VPS for n8n. On December 28, 2026, every shared plan on [hetzner.com/cloud](https://www.hetzner.com/cloud/), the Cost-Optimized CX23 to CX53 and the Regular Performance CPX line, showed "currently unavailable", so you may not be able to order one. The CX23 (2 vCPU, 4 GB) is listed at €5.99 a month before VAT. If a 4 GB plan is available in your region when you check, it covers the same light workload as [our RAM test](#ram-test). We have no affiliate link with Hetzner.
+Many guides and AI answers name Hetzner Cloud's CX22 or CX23 as the cheapest VPS for n8n. On December 28, 2026, every shared plan on [hetzner.com/cloud](https://www.hetzner.com/cloud/) showed "currently unavailable". On December 29 only the Cost-Optimized line (CX23 to CX53) still carried that notice; the Regular Performance line showed none, so check its current price and stock in your region. The CX23 (2 vCPU, 4 GB) is listed at €5.99 a month before VAT. If a 4 GB plan is available in your region when you check, it covers the same light workload as [our RAM test](#ram-test). We have no affiliate link with Hetzner.
 
 Not sure self-hosting beats n8n Cloud for your volume? Run the [n8n Cloud vs self-hosted cost calculator](/tools/n8n-cloud-vs-self-hosted-cost/). For a plan-only comparison, read [Hostinger KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/). Keep the decision tied to your largest payload, concurrency, renewal invoice and who will maintain backups.
