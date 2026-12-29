@@ -1,12 +1,12 @@
 ---
 title: "n8n Cloud vs Self-Hosted Cost Calculator (2026)"
 date: 2026-12-03
-lastmod: 2026-12-21
+lastmod: 2026-12-29
 description: "Compare n8n Cloud Starter and Pro with self-hosted n8n on a VPS over 12-36 months, plus our test of which runs use up your execution quota."
 keywords: ["n8n cloud vs self hosted", "n8n self hosted cost", "n8n cloud pricing", "n8n hosting cost calculator", "n8n executions count"]
 ---
 
-Type your monthly workflow executions and the calculator picks the n8n Cloud plan you would need, then prices the same period on a self-hosted VPS, renewal included. Not sure how many executions you use? [See what counts](#what-counts) first: a schedule that finds nothing can use up a whole Starter plan.
+Type your monthly workflow executions and the calculator picks the n8n Cloud plan you would need, then prices the same period on a self-hosted VPS, renewal included. You can compare Hostinger, UltaHost (managed) and Kamatera (monthly, no contract) plans with 2 GB of RAM or more. Not sure how many executions you use? [See what counts](#what-counts) first: a schedule that finds nothing can use up a whole Starter plan.
 
 {{< n8n-cost >}}
 
@@ -44,7 +44,7 @@ If the app has its own trigger in n8n, use it. n8n's docs say a polling trigger,
 
 ## What the numbers say at common volumes
 
-Two years on annual billing is $480 for Starter and $1,200 for Pro. A Hostinger KVM 2 for the same two years is $215.76. Pick 36 months in the calculator to see the higher VPS renewal rate.
+Two years on annual billing is $480 for Starter and $1,200 for Pro. A Hostinger KVM 2 for the same two years is $215.76. Pick 36 months in the calculator to see the higher VPS renewal rate. If you don't want to prepay two years, Kamatera's 2 GB plan is $25 a month with no contract, which comes to $600 over 24 months, still half of Pro. UltaHost's managed 2 GB plan is $9.78 a month on a two-year term ($234.69 upfront). Prices checked December 29, 2026.
 
 The gap closes once you price your time. One hour a month at $25 adds $600 over 24 months, so KVM 2 comes to about $816: still below Pro but above Starter. If you run fewer than 2,500 executions and don't enjoy server work, Starter is the honest answer. Past 10,000 executions there is no listed Cloud plan to compare: n8n shows Business as self-hosted only and Enterprise as contact sales.
 
