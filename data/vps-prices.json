@@ -14,7 +14,7 @@
       "renewal_monthly_usd": 11.99,
       "setup_usd": 0,
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "checked": "2026-12-27"
+      "checked": "2026-12-29"
     },
     {
       "id": "hostinger-kvm-2-linux",
@@ -24,11 +24,11 @@
       "ram_gb": 8,
       "currency": "USD",
       "term_months": 24,
-      "monthly_usd": 8.99,
+      "monthly_usd": 8.79,
       "renewal_monthly_usd": 14.99,
       "setup_usd": 0,
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "checked": "2026-12-27"
+      "checked": "2026-12-29"
     },
     {
       "id": "hostinger-kvm-4-linux",
@@ -42,7 +42,7 @@
       "renewal_monthly_usd": 28.99,
       "setup_usd": 0,
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "checked": "2026-12-27"
+      "checked": "2026-12-29"
     },
     {
       "id": "hostinger-kvm-8-linux",
@@ -56,7 +56,7 @@
       "renewal_monthly_usd": 49.99,
       "setup_usd": 0,
       "source_url": "https://www.hostinger.com/vps-hosting",
-      "checked": "2026-12-27"
+      "checked": "2026-12-29"
     },
     {
       "id": "ultahost-vps-basic-linux",

@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "UltaHost vs Contabo (2026): Price, Renewal, Support and Which VPS to Pick"
 date: 2026-06-03
-lastmod: 2026-12-17
+lastmod: 2026-12-29
 slug: "ultahost-vs-contabo-2026"
 draft: false
 description: "Compare UltaHost vs Contabo VPS by current price, renewal, support scope and real prepaid cost. See which Linux VPS fits your workload."
@@ -28,7 +28,7 @@ You want the listed managed-server service and your workload fits 1 CPU core, 1 
 
 **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz)** before ordering if you need its managed-server offer. These are affiliate links; an eligible purchase may earn us a commission. Contabo links are editorial sources. [Read our disclosure](/affiliate-disclosure/).
 
-Prices below were checked December 17, 2026 on the providers' official pages in US dollars; refund and support terms were checked November 27, 2026. Contabo shows other currencies, with or without VAT, depending on your country, so your total may differ. The comparison uses Linux base plans; it excludes optional backups and paid Windows or control-panel licenses because neither is required for this configuration.
+Prices below were checked December 17, 2026 on the providers' official pages in US dollars; UltaHost refund terms were checked December 29, 2026, and support terms November 27, 2026. Contabo shows other currencies, with or without VAT, depending on your country, so your total may differ. The comparison uses Linux base plans; it excludes optional backups and paid Windows or control-panel licenses because neither is required for this configuration.
 
 ## The plans are not equivalent
 
@@ -41,7 +41,7 @@ Prices below were checked December 17, 2026 on the providers' official pages in 
 | Backup shown | Not listed on the Basic card | One snapshot; Auto Backup is an optional paid add-on |
 | Refund detail | 30-day VPS window; 2-year refunds deduct the days used | Check the order's cancellation terms |
 
-Official pricing and policy sources, checked November 27, 2026: [UltaHost VPS prices and specifications](https://ultahost.com/vps-hosting#art52hz), [UltaHost refund policy](https://ultahost.com/refund#art52hz), [UltaHost automatic-renewal terms](https://ultahost.com/terms#art52hz), [Contabo unmanaged VPS prices and specifications](https://contabo.com/en-us/unmanaged-vps/), and [Contabo pricing, contract and setup-fee notes](https://contabo.com/en-us/vps/).
+Official pricing and policy sources (prices checked December 17, 2026, UltaHost refund policy December 29, 2026, other terms November 27, 2026): [UltaHost VPS prices and specifications](https://ultahost.com/vps-hosting#art52hz), [UltaHost refund policy](https://ultahost.com/refund#art52hz), [UltaHost automatic-renewal terms](https://ultahost.com/terms#art52hz), [Contabo unmanaged VPS prices and specifications](https://contabo.com/en-us/unmanaged-vps/), and [Contabo pricing, contract and setup-fee notes](https://contabo.com/en-us/vps/).
 
 ## What you actually pay over 12, 24 and 36 months
 
@@ -62,7 +62,7 @@ Contabo's offer includes one snapshot, but scheduled Auto Backup is a paid add-o
 - **You already patch Linux and restore your own backups:** choose Contabo Cloud VPS 4 if 8 GB RAM and 100 GB SSD suit the workload. Ask for the second-term price before committing.
 - **You want a provider plan that lists server management:** choose UltaHost VPS Basic if 1 GB RAM is sufficient. Ask support whether your named tasks, such as a failed update or application restore, are included.
 - **You need more memory for several containers or a database:** shortlist Contabo on its listed 8 GB RAM, then test your workload and set up an independent backup. The spec alone does not prove faster application performance.
-- **You need a 12-month exit or a refund on a 2-year order:** choose neither 2-year offer until the provider confirms a suitable shorter term in writing. UltaHost's policy excludes yearly, biennial and triennial VPS cancellations from refunds.
+- **You need a 12-month exit or a refund on a 2-year order:** UltaHost refunds a 2-year VPS within the first 30 days, minus the days used. After day 30 neither 2-year offer gives you a cash exit, so pick a monthly or 1-year term if you may leave early.
 - **You expect help debugging WordPress plugins or application code:** choose neither based only on the word "managed" or an infrastructure support channel. Buy a plan with written application-level responsibility.
 
 ## Support: server help and application help are different
@@ -73,7 +73,7 @@ Contabo calls Cloud VPS 4 unmanaged and describes the customer as responsible fo
 
 ## Refund and renewal checks before you order
 
-UltaHost's current refund policy, revised November 14, 2026, gives new VPS orders a 30-day refund window. For 2-year and 3-year VPS plans, it deducts the days used at the plan's monthly price; the result is not necessarily a full refund. The policy also has account and payment conditions, and lists control panels, extra IPs and several other add-ons among charges that are never refunded. Check the current policy against your exact order.
+UltaHost's current refund policy, revised December 25, 2026, gives new VPS orders a 30-day refund window. For yearly, 2-year and 3-year VPS plans, it deducts the days used at the plan's monthly price; the result is not necessarily a full refund. The policy also has account and payment conditions, and lists control panels, extra IPs and several other add-ons among charges that are never refunded. Check the current policy against your exact order.
 
 The UltaHost offer page currently states a $5.52 monthly equivalent and says it renews at $5.52/month for two years. Its terms also say renewal uses the then-current non-promotional rate. Save the checkout summary and verify that it matches the plan page. Contabo shows $7.70 next to the $6.93 offer but does not label it a guaranteed renewal price. Ask for the actual next-term invoice, backup add-on and any license cost.
 
@@ -93,7 +93,7 @@ The plan card says "Managed Server" and advertises 24/7 support, but it does not
 
 ### Is the UltaHost 2-year VPS eligible for a 30-day refund?
 
-Yes, the current policy gives new VPS orders a 30-day window, including 2-year plans. For a 2-year or 3-year VPS, UltaHost deducts the days used at the monthly plan price, so the refund can be less than the amount paid. Confirm the exact eligibility and payment method rules in the current policy.
+Yes, the current policy gives new VPS orders a 30-day window, including 2-year plans and promo orders. For a yearly or longer VPS term, UltaHost deducts the days used at the monthly plan price, so the refund can be less than the amount paid. Confirm the exact eligibility and payment method rules in the current policy.
 
 ### Do buyers report consistent Contabo performance and support?
 

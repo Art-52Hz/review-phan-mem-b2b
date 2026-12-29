@@ -12,7 +12,7 @@ cover:
   image: "/images/thumbs/cheapest-vps-crypto-payment-2026.webp"
   alt: "Cheapest VPS with Crypto Payment: aiprofreelancer.com guide cover"
   relative: false
-lastmod: 2026-12-17
+lastmod: 2026-12-29
 description: "Compare Bitcoin and crypto VPS costs across 12, 24 and 36 months, including renewal prices, wallet funding and refund limits. Updated Nov 29, 2026."
 ---
 
@@ -52,9 +52,9 @@ Namecheap accepts Bitcoin through account funds. Its support guidance says to to
 
 UltaHost's billing guide lists BTC, BCH, BNB, BUSD, USDT, TRX, LTC, DASH, DOGE, DAI, USDC, TON, XMR, VERSE, CGPT and MATIC. It says to select crypto on the invoice and send the exact amount after wallet fees. The guide describes an expected confirmation window of 30 minutes to two hours. Supported assets or processors can change, so check the invoice's currency and network before sending.
 
-The refund distinction matters more than a headline money-back badge. UltaHost's policy, revised Nov 14, 2026, says eligible crypto refunds are issued as UltaHost wallet credit, which cannot be withdrawn as cash. Its plan-specific refund rules and time limits still apply. Namecheap's Bitcoin route is a prepaid account balance rather than direct card-style checkout; read its funding rules and check the current billing screen for the applicable refund path before topping up.
+The refund distinction matters more than a headline money-back badge. UltaHost's policy, revised Dec 25, 2026, says eligible crypto refunds are issued as UltaHost wallet credit, which cannot be withdrawn as cash. Its plan-specific refund rules and time limits still apply. Namecheap's Bitcoin route is a prepaid account balance rather than direct card-style checkout; read its funding rules and check the current billing screen for the applicable refund path before topping up.
 
-Sources: [Namecheap Bitcoin payment and account-funding instructions](https://www.namecheap.com/support/payment/bitcoin/), checked Nov 29, 2026; [Namecheap cryptocurrency top-up instructions](https://www.namecheap.com/support/knowledgebase/article.aspx/10312/2200/how-do-i-add-funds-to-my-namecheap-account-using-btcpay/), checked Nov 29, 2026; [UltaHost supported crypto currencies and payment steps](https://ultahost.com/knowledge-base/account-management/billing/crypto-currency-payments/#art52hz), checked Nov 29, 2026; [UltaHost refund policy](https://ultahost.com/refund#art52hz), checked Nov 29, 2026.
+Sources: [Namecheap Bitcoin payment and account-funding instructions](https://www.namecheap.com/support/payment/bitcoin/), checked Nov 29, 2026; [Namecheap cryptocurrency top-up instructions](https://www.namecheap.com/support/knowledgebase/article.aspx/10312/2200/how-do-i-add-funds-to-my-namecheap-account-using-btcpay/), checked Nov 29, 2026; [UltaHost supported crypto currencies and payment steps](https://ultahost.com/knowledge-base/account-management/billing/crypto-currency-payments/#art52hz), checked Nov 29, 2026; [UltaHost refund policy](https://ultahost.com/refund#art52hz), checked Dec 29, 2026.
 
 ## How the crypto choice changes the decision
 

@@ -1,7 +1,7 @@
 ---
 title: "Make vs n8n vs Zapier: Cost for 1, 5 and 10 Clients"
 date: 2026-12-17T20:00:00+07:00
-lastmod: 2026-12-17
+lastmod: 2026-12-29
 slug: "make-vs-n8n-vs-zapier-freelancers"
 draft: false
 description: "What Make, n8n and Zapier cost a freelancer running automations for 1, 5 and 10 clients, with December 2026 prices and the point where each bill jumps."
@@ -63,7 +63,7 @@ Now make the workflow longer. With 12 steps instead of five, one client uses 3,3
 
 ## Self-hosting n8n
 
-The free Community Edition has no charge per run. You pay for the server, and you do the updates, backups and repairs yourself. Our [VPS guide for n8n](/posts/best-vps-for-n8n/) compares plans. A [Hostinger KVM 2](https://www.hostinger.com/vps-hosting) works out to $8.99 a month on a 24-month term paid upfront ($215.76) and renews at $14.99.
+The free Community Edition has no charge per run. You pay for the server, and you do the updates, backups and repairs yourself. Our [VPS guide for n8n](/posts/best-vps-for-n8n/) compares plans. A [Hostinger KVM 2](https://www.hostinger.com/vps-hosting) works out to $8.79 a month on a 24-month term paid upfront ($210.96, checked December 29, 2026) and renews at $14.99.
 
 Read n8n's license before you host client workflows yourself. The VPS guide explains which client work it allows.
 

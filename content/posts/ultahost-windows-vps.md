@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "UltaHost Windows VPS (2026): Plans, License Cost and RDP Setup"
 date: 2026-11-09
-lastmod: 2026-11-24
+lastmod: 2026-12-29
 slug: "ultahost-windows-vps"
 draft: false
 description: "Compare UltaHost Windows VPS plans, verify license and renewal costs, and set up a safer RDP connection. See which plan fits your workload."
@@ -99,7 +99,7 @@ Use a Microsoft Remote Desktop client available for your device, then connect to
 
 ### Can I get a refund if the Windows VPS does not fit?
 
-UltaHost's policy revised November 14, 2026 says a new VPS may be eligible within 30 days, subject to its terms and exclusions; it also states that Windows software licenses are not refunded. Check eligibility for the exact order before relying on a refund. Source: [UltaHost cancellation and refunds policy](https://ultahost.com/refund#art52hz), checked November 24, 2026.
+Yes, within 30 days of the first payment. UltaHost's policy, revised December 25, 2026, refunds monthly plans in full and longer terms minus the days used at the monthly price. Windows licenses are not refunded, and crypto or bank-wire payments come back as wallet credit. Source: [UltaHost cancellation and refunds policy](https://ultahost.com/refund#art52hz), checked December 29, 2026.
 
 ## Related VPS guides
 

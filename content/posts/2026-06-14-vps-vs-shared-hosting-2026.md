@@ -1,7 +1,7 @@
 ---
 title: "VPS vs Shared Hosting (2026): Signs You Need to Upgrade and the Real Monthly Cost"
 date: 2026-06-14
-lastmod: 2026-12-26
+lastmod: 2026-12-29
 slug: "vps-vs-shared-hosting-2026"
 draft: false
 description: "Compare shared hosting and VPS using application needs, resource limits, operating responsibility, full cost and a migration acceptance plan."
@@ -106,4 +106,4 @@ No. Traffic alone does not identify the bottleneck. Check resource reports and t
 - [Hostinger terms on renewal fees](https://www.hostinger.com/legal/universal-terms-of-service-agreement), checked November 30, 2026.
 - [UltaHost Shared Starter pricing and included features](https://ultahost.com/shared-hosting#art52hz), checked December 26, 2026.
 - [UltaHost VPS Basic pricing, resources and panel options](https://ultahost.com/vps-hosting#art52hz), checked December 26, 2026.
-- [UltaHost refund policy](https://ultahost.com/refund#art52hz), checked November 30, 2026. The policy lists plan and term exclusions; verify your exact order before relying on a refund.
+- [UltaHost refund policy](https://ultahost.com/refund#art52hz), checked December 29, 2026. The policy, revised December 25, 2026, gives VPS and shared plans 30 days from the first payment. 2 and 3-year plans are refunded minus the days used; licenses, domains and setup fees are not refunded.

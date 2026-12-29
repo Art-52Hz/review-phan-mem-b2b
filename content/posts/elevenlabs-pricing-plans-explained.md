@@ -2,7 +2,7 @@
 title: "ElevenLabs Pricing (2026): Plans, Credits and Overage Cost"
 date: 2026-10-30T09:00:00+07:00
 lastmod: 2026-12-29
-pricesChecked: 2026-12-26  # elevenlabs.io/pricing 26/12 (gia goi khop lai 28/12)
+pricesChecked: 2026-12-29  # elevenlabs.io/pricing 29/12
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-pricing-plans-explained"
@@ -19,9 +19,9 @@ cover:
 
 **Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-ElevenLabs costs **$0 (Free), $6 (Starter), $22 (Creator) or $99 (Pro) a month**, checked on [elevenlabs.io/pricing](https://elevenlabs.io/pricing) on December 26, 2026. Until January 12, Starter's first month is $1. Creator's first month is $11, with no end date shown. Free has no commercial use, so skip it for monetized videos or client work. Find your job in [the table below](#which-elevenlabs-plan-should-i-pick) to see the cheapest way to cover it. On the website every model costs 1 credit per character; the half rate for Flash v2.5 is an API price, though our December test was billed half.
+ElevenLabs costs **$0 (Free), $6 (Starter), $22 (Creator) or $99 (Pro) a month**, checked on [elevenlabs.io/pricing](https://elevenlabs.io/pricing) on December 29, 2026. Until January 12, Starter's first month is $1. Creator's first month is $11, with no end date shown. Free has no commercial use, so skip it for monetized videos or client work. Find your job in [the table below](#which-elevenlabs-plan-should-i-pick) to see the cheapest way to cover it. On the website every model costs 1 credit per character; the half rate for Flash v2.5 is an API price, though our December test was billed half.
 
-**[Start Starter: ~~$6~~ $1 for the first month](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")** (offer ends January 12, then $6 a month; checked December 26, 2026).
+**[Start Starter: ~~$6~~ $1 for the first month](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")** (offer ends January 12, then $6 a month; checked December 29, 2026).
 
 Prices and plan details below come from ElevenLabs' [official pricing page](https://elevenlabs.io/pricing), its [billing documentation](https://elevenlabs.io/docs/overview/administration/billing) and its [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked December 23, 2026; prices and credits checked December 26, 2026; seats and overage table checked December 24, 2026; refund policy December 26, 2026. Prices are USD and exclude taxes.
 
@@ -88,7 +88,7 @@ Price client work per job, not per plan. We used the same 750 characters a minut
 | 60-second ad read | ~939 | 31, $0.19 | 128, $0.17 | 639, $0.15 |
 | 5-minute YouTube voiceover | ~4,696 | 6, $0.94 | 25, $0.85 | 127, $0.77 |
 
-Cost is the regular monthly price divided by the plan's credits. A 5-minute voiceover uses about a dollar of credits on any of these plans, so what decides the plan is how many you ship a month. Speed varies by voice, model and punctuation: run a 200-character test of your own voice before you quote a client. The table assumes 1 credit per character; on Flash v2.5 our test used about half. Through the API, Flash and Turbo cost half as much as v4, v3 and Multilingual v2 ($0.04 vs $0.08 per 1,000 characters, [API pricing](https://elevenlabs.io/pricing/api), checked December 19, 2026).
+Cost is the regular monthly price divided by the plan's credits. A 5-minute voiceover uses about a dollar of credits on any of these plans, so what decides the plan is how many you ship a month. Speed varies by voice, model and punctuation: run a 200-character test of your own voice before you quote a client. The table assumes 1 credit per character; on Flash v2.5 our test used about half. Through the API, Flash and Turbo cost half as much as v4, v3 and Multilingual v2 ($0.04 vs $0.08 per 1,000 characters, [API pricing](https://elevenlabs.io/pricing/api), checked December 28, 2026).
 
 ### Non-English narration: our Vietnamese test (December 27, 2026)
 
@@ -213,7 +213,7 @@ ElevenLabs estimates about 30 minutes a month on Starter (30,000 credits) and ab
 
 ### Starter or Creator: which should I choose?
 
-Pick Starter ($6 a month, $1 for the first month until January 12) for occasional short clips: it already includes the commercial license and Instant Voice Cloning. Pick Creator ($22 a month, $11 for the first month) if you need more than about 110 minutes a month (below that, Starter plus top-ups is cheaper), or want a Professional Voice Clone of your own voice. Prices checked December 26, 2026.
+Pick Starter ($6 a month, $1 for the first month until January 12) for occasional short clips: it already includes the commercial license and Instant Voice Cloning. Pick Creator ($22 a month, $11 for the first month) if you need more than about 110 minutes a month (below that, Starter plus top-ups is cheaper), or want a Professional Voice Clone of your own voice. Prices checked December 29, 2026.
 
 ### Do unused credits carry over?
 
@@ -233,7 +233,7 @@ A reader asked us this in December. Pro ($99 a month, 600,000 credits) covers it
 
 ### Does regenerating cost credits?
 
-Usually yes: each click on Generate takes credits. On the website, Text to Speech and Voice Changer give two free regenerations if the text, voice and model stay the same, the first take is under two hours old and you haven't refreshed or left the page. The API gives none. Source: [ElevenLabs help center](https://elevenlabs.io/docs/help-center/account/general/do-i-use-quota-on-every-generation), checked December 19, 2026.
+Usually yes: each click on Generate takes credits. On the website, Text to Speech and Voice Changer give two free regenerations if the text, voice and model stay the same, the first take is under two hours old and you haven't refreshed or left the page. The API gives none. Source: [ElevenLabs help center](https://elevenlabs.io/docs/help-center/account/general/do-i-use-quota-on-every-generation), checked December 28, 2026.
 
 ### Can I use Free output in a monetized video or client project?
 

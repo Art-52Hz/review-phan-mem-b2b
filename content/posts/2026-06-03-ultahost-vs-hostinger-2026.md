@@ -1,7 +1,7 @@
 ---
 title: "UltaHost vs Hostinger VPS (2026): Real Cost After Renewal"
 date: 2026-06-03
-lastmod: 2026-12-26
+lastmod: 2026-12-29
 slug: "ultahost-vs-hostinger-vps-2026"
 aliases: ["/posts/best-vps-for-freelancers-2026/"]
 draft: false
@@ -37,9 +37,11 @@ Prices come from [Hostinger's VPS pricing page](https://www.hostinger.com/vps-ho
 | Plan | vCPU | RAM | NVMe | Paid upfront | Renewal |
 |---|---:|---:|---:|---:|---|
 | KVM 1 | 1 | 4 GB | 50 GB | $155.76 | $11.99/mo for 24 months |
-| KVM 2 | 2 | 8 GB | 100 GB | $215.76 | $14.99/mo for 24 months |
+| KVM 2 | 2 | 8 GB | 100 GB | $210.96 | $14.99/mo for 24 months |
 | KVM 4 | 4 | 16 GB | 200 GB | $311.76 | $28.99/mo for 24 months |
 | KVM 8 | 8 | 32 GB | 400 GB | $623.76 | $49.99/mo for 24 months |
+
+*Hostinger KVM prices rechecked December 29, 2026: KVM 2 is now $210.96 for 24 months, down from $215.76.*
 
 **UltaHost VPS, 2-year term, paid upfront**
 
@@ -57,7 +59,7 @@ This table assumes you buy the 24-month term and renew it once at the listed rat
 | Plan | First 24 months | Next 24 months | 48 months |
 |---|---:|---:|---:|
 | Hostinger KVM 1 (4 GB) | $155.76 | $287.76 | $443.52 |
-| Hostinger KVM 2 (8 GB) | $215.76 | $359.76 | $575.52 |
+| Hostinger KVM 2 (8 GB) | $210.96 | $359.76 | $570.72 |
 | UltaHost Basic (1 GB) | $132.49 | $132.48 | $264.97 |
 | UltaHost Business (2 GB) | $234.69 | $234.72 | $469.41 |
 | UltaHost Professional (4 GB) | $380.89 | $380.88 | $761.77 |
@@ -90,9 +92,9 @@ If you run n8n yourself on either one, the problem to plan for is a workflow tha
 | Window | 30 days from the purchase or renewal | 30 days for a new service |
 | Two-year plan | The policy doesn't say full or partial | Amount paid minus the days used, at the monthly rate |
 | Renewals | Same 30 days | 7 days, full refund if unused, once every 12 months |
-| Limits | 180 days between VPS refunds; plan upgrades and crypto payments excluded | Licences, setup fees and extra IPs excluded |
+| Limits | 180 days between VPS refunds; plan upgrades and crypto payments excluded | Licences, setup fees and extra IPs excluded; crypto and bank wire come back as wallet credit |
 
-Sources: [Hostinger refund policy](https://www.hostinger.com/legal/refund-policy), revised December 15, 2026, and [UltaHost refund policy](https://ultahost.com/refund#art52hz), revised November 14, 2026. Both were read on December 16.
+Sources: [Hostinger refund policy](https://www.hostinger.com/legal/refund-policy), revised December 15, 2026, and [UltaHost refund policy](https://ultahost.com/refund#art52hz), revised December 25, 2026. Hostinger's was read on December 16 and UltaHost's on December 29.
 
 ## Backups
 

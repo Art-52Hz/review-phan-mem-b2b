@@ -8,7 +8,7 @@
   // Hostinger and UltaHost: official pages, 24-month term, checked 2026-12-29. Kamatera: kamatera.com/pricing preset plans, checked 2026-12-29.
   var VPS = {
     kvm1: { name: "Hostinger KVM 1", spec: "1 vCPU, 4 GB", intro: 6.49, renew: 11.99, term: 24, upfront: 155.76 },
-    kvm2: { name: "Hostinger KVM 2", spec: "2 vCPU, 8 GB", intro: 8.99, renew: 14.99, term: 24, upfront: 215.76 },
+    kvm2: { name: "Hostinger KVM 2", spec: "2 vCPU, 8 GB", intro: 8.79, renew: 14.99, term: 24, upfront: 210.96 },
     kvm4: { name: "Hostinger KVM 4", spec: "4 vCPU, 16 GB", intro: 12.99, renew: 28.99, term: 24, upfront: 311.76 },
     ultabus: { name: "UltaHost VPS Business", spec: "2 cores, 2 GB, managed", intro: 9.78, renew: 9.78, term: 24, upfront: 234.69,
       aff: "https://ultahost.com/#art52hz", brand: "UltaHost" },

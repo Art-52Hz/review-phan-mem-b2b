@@ -18,8 +18,8 @@ Every deal below comes from the provider's own pricing page, with the date we la
 ## VPS hosting
 
 {{< deals >}}
-{{% deal name="Hostinger VPS" status="waiting" offer="KVM 1 $6.49/mo · KVM 2 $8.99/mo (24-month term)" checked="Dec 26, 2026" guide="/posts/hostinger-black-friday-vps-2026/" %}}
-KVM 1 is $155.76 upfront for 24 months and renews at $11.99/mo. KVM 2 (2 vCPU, 8 GB RAM) is $215.76 upfront and renews at $14.99/mo.
+{{% deal name="Hostinger VPS" status="waiting" offer="KVM 1 $6.49/mo · KVM 2 $8.79/mo (24-month term)" checked="Dec 29, 2026" guide="/posts/hostinger-black-friday-vps-2026/" %}}
+KVM 1 is $155.76 upfront for 24 months and renews at $11.99/mo. KVM 2 (2 vCPU, 8 GB RAM) is $210.96 upfront and renews at $14.99/mo.
 
 **[See Hostinger VPS prices](https://www.hostinger.com/)**
 {{% /deal %}}

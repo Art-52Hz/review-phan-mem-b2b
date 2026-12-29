@@ -44,9 +44,9 @@ If the app has its own trigger in n8n, use it. n8n's docs say a polling trigger,
 
 ## What the numbers say at common volumes
 
-Two years on annual billing is $480 for Starter and $1,200 for Pro. A Hostinger KVM 2 for the same two years is $215.76. Pick 36 months in the calculator to see the higher VPS renewal rate. If you don't want to prepay two years, Kamatera's 2 GB plan is $25 a month with no contract, which comes to $600 over 24 months, still half of Pro. UltaHost's managed 2 GB plan is $9.78 a month on a two-year term ($234.69 upfront). Prices checked December 29, 2026.
+Two years on annual billing is $480 for Starter and $1,200 for Pro. A Hostinger KVM 2 for the same two years is $210.96. Pick 36 months in the calculator to see the higher VPS renewal rate. If you don't want to prepay two years, Kamatera's 2 GB plan is $25 a month with no contract, which comes to $600 over 24 months, still half of Pro. UltaHost's managed 2 GB plan is $9.78 a month on a two-year term ($234.69 upfront). Prices checked December 29, 2026.
 
-The gap closes once you price your time. One hour a month at $25 adds $600 over 24 months, so KVM 2 comes to about $816: still below Pro but above Starter. If you run fewer than 2,500 executions and don't enjoy server work, Starter is the honest answer. Past 10,000 executions there is no listed Cloud plan to compare: n8n shows Business as self-hosted only and Enterprise as contact sales.
+The gap closes once you price your time. One hour a month at $25 adds $600 over 24 months, so KVM 2 comes to about $811: still below Pro but above Starter. If you run fewer than 2,500 executions and don't enjoy server work, Starter is the honest answer. Past 10,000 executions there is no listed Cloud plan to compare: n8n shows Business as self-hosted only and Enterprise as contact sales.
 
 ## What the calculator leaves out
 

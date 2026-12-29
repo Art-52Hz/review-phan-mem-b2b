@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Best Cheap VPS for a Discord or Telegram Bot (2026): RAM, Uptime and Monthly Cost"
 date: 2026-11-10
-lastmod: 2026-12-18
+lastmod: 2026-12-29
 slug: "best-vps-for-discord-bot"
 summary: "Hostinger KVM 1 is the cheapest sensible always-on home for a Discord or Telegram bot. Compare UltaHost, upfront costs, renewals and the specs a bot really needs."
 description: "Compare cheap VPS plans for a Discord or Telegram bot: Hostinger vs UltaHost RAM, upfront cost, renewal prices and a 24/7 setup checklist."
@@ -26,7 +26,7 @@ For one small bot with no local database, Basic costs $23.27 less upfront than H
 {{% pick label="Best for one bot plus a database" name="Hostinger KVM 1" price="$155.76 / 24 months" renew="$11.99/mo, billed for another 24 months" note="4 GB RAM and weekly backups" %}}
 Pick this if Postgres, Redis or a second service will share the machine. **[See Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**
 {{% /pick %}}
-{{% pick label="Best for several services" name="Hostinger KVM 2" price="$215.76 / 24 months" renew="$14.99/mo, billed for another 24 months" note="8 GB RAM" %}}
+{{% pick label="Best for several services" name="Hostinger KVM 2" price="$210.96 / 24 months" renew="$14.99/mo, billed for another 24 months" note="8 GB RAM" %}}
 Choose it when your bot also needs a dashboard, cache or other apps on the same VPS. **[Start with Hostinger KVM 2](https://www.hostinger.com/vps-hosting)**
 {{% /pick %}}
 {{< /picks >}}
@@ -55,7 +55,7 @@ These are the actual public offer totals, not monthly prices multiplied by a gue
 | Provider and plan | 12-month horizon: cash billed | 24-month total | 36-month total and billing detail |
 |---|---:|---:|---|
 | Hostinger KVM 1 | $155.76 for 24 months | $155.76 | $443.52 cash by month 36: $155.76 offer plus $287.76 renewal for a new 24-month term; 12 months remain prepaid |
-| Hostinger KVM 2 | $215.76 for 24 months | $215.76 | $575.52 cash by month 36: $215.76 offer plus $359.76 renewal for a new 24-month term; 12 months remain prepaid |
+| Hostinger KVM 2 | $210.96 for 24 months | $210.96 | $570.72 cash by month 36: $210.96 offer plus $359.76 renewal for a new 24-month term; 12 months remain prepaid |
 | UltaHost VPS Basic | $132.49 for 24 months | $132.49 | 36-month total not shown on the page (checked Dec 17); no renewal falls within those 36 months |
 | UltaHost VPS Business | $234.69 for 24 months | $234.69 | 36-month total not shown on the page (checked Dec 17); no renewal falls within those 36 months |
 
@@ -63,7 +63,7 @@ Hostinger bills renewal for the same 24-month term: KVM 1 at $11.99/month ($287.
 
 For comparison, UltaHost Basic's first 24-month bill is $23.27 less than KVM 1's, while KVM 1 supplies 3 GB more RAM and weekly backups. Basic is the budget choice only if one GB fits your runtime and other processes. There is no mandatory cPanel or paid panel in these Linux totals; add an optional license only if your chosen setup actually needs it. Taxes may change the invoice.
 
-Sources: [Hostinger official VPS pricing and renewals](https://www.hostinger.com/vps-hosting), checked December 17, 2026; [Hostinger plan limits](https://www.hostinger.com/support/6976044-parameters-and-limits-of-hosting-plans-in-hostinger/), checked November 28, 2026; [UltaHost official Black Friday VPS prices, specs and renewal terms](https://ultahost.com/blog/black-friday-vps-deals-2026/#art52hz), checked November 28, 2026. The UltaHost campaign says the promotional totals exclude tax and optional add-ons.
+Sources: [Hostinger official VPS pricing and renewals](https://www.hostinger.com/vps-hosting), checked December 29, 2026; [Hostinger plan limits](https://www.hostinger.com/support/6976044-parameters-and-limits-of-hosting-plans-in-hostinger/), checked November 28, 2026; [UltaHost official Black Friday VPS prices, specs and renewal terms](https://ultahost.com/blog/black-friday-vps-deals-2026/#art52hz), checked November 28, 2026. The UltaHost campaign says the promotional totals exclude tax and optional add-ons.
 
 ## Which one should you pick for your setup?
 

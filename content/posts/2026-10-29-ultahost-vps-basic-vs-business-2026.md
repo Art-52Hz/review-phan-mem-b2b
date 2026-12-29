@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "UltaHost VPS Basic vs Business (2026): Is 1 GB RAM Enough? Workloads and Renewal Cost"
 date: 2026-10-29
-lastmod: 2026-12-18
+lastmod: 2026-12-29
 slug: "ultahost-vps-basic-vs-business-2026"
 summary: "Choose UltaHost Basic for one light Linux service; choose Business for a small WordPress site or a few concurrent services. Compare the 24-month invoice, first renewal and workload limits before you commit."
 draft: false
@@ -30,7 +30,7 @@ Choose Business for a small WordPress installation, a few modest containers, or 
 
 *Affiliate disclosure: this article contains UltaHost referral links. We may earn a commission if you buy, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Based on UltaHost pricing and refund pages checked November 30, 2026. Totals use the displayed Linux VPS 24-month rates, a free Hestia or CyberPanel choice, an existing domain, and no optional paid software. Taxes and checkout-only charges are excluded.
+Based on UltaHost pricing checked November 30, 2026 and its refund policy checked December 29, 2026. Totals use the displayed Linux VPS 24-month rates, a free Hestia or CyberPanel choice, an existing domain, and no optional paid software. Taxes and checkout-only charges are excluded.
 
 ## What the 1 GB to 2 GB upgrade buys
 
@@ -86,11 +86,11 @@ For a one-service server, the lower plan can be the sensible purchase. If your w
 
 ## Refund terms change the cost of trying it
 
-UltaHost's cancellation policy was revised November 14, 2026. It lists a 30-day request window for a new Linux or Windows VPS. A monthly VPS can receive a full refund within that window; a yearly, 2-year or 3-year VPS refund is the amount paid minus days used, calculated using the monthly price of the same plan. The policy also says one refund per product type every 180 days, with other exclusions and payment-method rules.
+UltaHost's cancellation policy was revised December 25, 2026. It lists a 30-day request window for a new Linux or Windows VPS. A monthly VPS can receive a full refund within that window; a yearly, 2-year or 3-year VPS refund is the amount paid minus days used, calculated using the monthly price of the same plan. Promo orders follow the same window. A second service qualifies only if the account had no refund in the last 6 months, and crypto or bank-wire payments come back as wallet credit.
 
 That differs from the older wording that excluded longer VPS terms. Read the current policy and save the checkout terms for your order. A [Reddit discussion about an UltaHost refund request](https://www.reddit.com/r/webhosting/comments/1hwqdtb/is_ultahost_safe/) illustrates why a banner should not replace reading the policy and keeping the order record; it is one customer's account, not proof of how every request is handled.
 
-Source: [UltaHost cancellation and refunds policy](https://ultahost.com/refund#art52hz), revised November 14, 2026 and checked November 30, 2026.
+Source: [UltaHost cancellation and refunds policy](https://ultahost.com/refund#art52hz), revised December 25, 2026 and checked December 29, 2026.
 
 ## Related VPS buying guides
 
@@ -118,7 +118,7 @@ The Basic card did not list either feature. The Business card listed both. Check
 
 ### Can I get a refund on a two-year UltaHost VPS?
 
-The policy revised November 14, 2026 says a new VPS request made within 30 days may receive the amount paid minus days used for yearly and longer terms. The calculation uses the same plan's monthly price. Check other eligibility rules and payment-method limits in the policy.
+The policy revised December 25, 2026 says a new VPS request made within 30 days may receive the amount paid minus days used for yearly and longer terms. The calculation uses the same plan's monthly price. Check other eligibility rules and payment-method limits in the policy.
 
 ### Is VPS Basic or Business better for a freelancer?
 

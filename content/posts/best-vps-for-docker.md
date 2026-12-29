@@ -1,7 +1,7 @@
 ---
 title: "Best Cheap VPS for Docker (2026): RAM, Storage and Monthly Cost"
 date: 2026-11-05
-lastmod: 2026-12-27
+lastmod: 2026-12-29
 pricesChecked: 2026-12-27
 slug: "best-vps-for-docker"
 summary: "Choose Hostinger KVM 1 for a lean Docker app or KVM 2 for an app and database. Compare prepaid costs, renewals and UltaHost's managed alternative."
@@ -21,11 +21,11 @@ cover:
 
 {{< picks title="Which one should you pick?" checked="Dec 27, 2026" >}}
 {{% pick rank="1" label="Best for a lean app" name="Hostinger KVM 1" price="$6.49/mo, $155.76 upfront for 24 months" renew="$11.99/mo, $287.76 for the next 24 months" note="Docker template and weekly backups are included" %}} Choose this for a small API or a few light containers that you can administer. **[See Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**. {{% /pick %}}
-{{% pick label="Best for app plus database" name="Hostinger KVM 2" price="$8.99/mo, $215.76 upfront for 24 months" renew="$14.99/mo, $359.76 for the next 24 months" note="Docker template and weekly backups are included" %}} Choose this when a database, worker or deployment job shares the host and needs more headroom. **[Compare Hostinger plans](https://www.hostinger.com/vps-hosting)**. {{% /pick %}}
+{{% pick label="Best for app plus database" name="Hostinger KVM 2" price="$8.79/mo, $210.96 upfront for 24 months" renew="$14.99/mo, $359.76 for the next 24 months" note="Docker template and weekly backups are included" %}} Choose this when a database, worker or deployment job shares the host and needs more headroom. **[Compare Hostinger plans](https://www.hostinger.com/vps-hosting)**. {{% /pick %}}
 {{% pick label="Best for managed support" name="UltaHost VPS Professional" price="$15.87/mo, $380.89 upfront for 24 months" renew="$15.87/mo, $380.88 for the next 24 months" note="Weekly backups are listed as free" %}} Choose this when you want a managed 4 GB server; confirm in writing whether support covers your specific Docker and database tasks. **[See UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**. {{% /pick %}}
 {{< /picks >}}
 
-Based on provider pricing checked December 27, 2026 and Docker documentation checked December 23, 2026. Totals are before tax, optional products and any checkout-specific adjustments.
+Based on provider pricing checked December 27, 2026 and Docker documentation checked December 29, 2026. Totals are before tax, optional products and any checkout-specific adjustments.
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [disclosure](/affiliate-disclosure/).
 
@@ -36,17 +36,19 @@ The table adds the first 24-month prepayment to the next 24 months at the renewa
 | VPS | RAM / NVMe / vCPU | First 24 months | Next 24 months at listed renewal | 48-month hosting total | Required Docker license or add-on |
 |---|---|---:|---:|---:|---|
 | Hostinger KVM 1 | 4 GB / 50 GB / 1 | $155.76 | $287.76 | **$443.52** | $0; Docker template included |
-| Hostinger KVM 2 | 8 GB / 100 GB / 2 | $215.76 | $359.76 | **$575.52** | $0; Docker template included |
+| Hostinger KVM 2 | 8 GB / 100 GB / 2 | $210.96 | $359.76 | **$570.72** | $0; Docker template included |
 | UltaHost VPS Professional | 4 GB / 75 GB / 3 | $380.89 | $380.88 | **$761.77** | $0 listed for Docker; no paid panel needed |
 
-Hostinger's plan cards say plans are paid upfront, state the first invoice ("Today you pay $155.76 for 24 months" for KVM 1, $215.76 for KVM 2) and list renewals of $11.99/month for KVM 1 and $14.99/month for KVM 2. UltaHost's page now opens on 3-year prices; its 2 Years tab shows $15.87/month for Professional, $380.89 billed every 2 years, renewing at the same rate. Arithmetic: $6.49 x 24 = $155.76; $11.99 x 24 = $287.76; $8.99 x 24 = $215.76; $14.99 x 24 = $359.76; $15.87 x 24 = $380.88. Prices and specifications: [Hostinger VPS plan cards](https://www.hostinger.com/vps-hosting), [Hostinger Docker VPS details](https://www.hostinger.com/docker-hosting), and [UltaHost VPS plan cards](https://ultahost.com/vps-hosting#art52hz), checked December 27, 2026.
+*Hostinger KVM prices rechecked December 29, 2026: KVM 2 is now $210.96 for 24 months, down from $215.76.*
+
+Hostinger's plan cards say plans are paid upfront, state the first invoice ("Today you pay $155.76 for 24 months" for KVM 1, $210.96 for KVM 2) and list renewals of $11.99/month for KVM 1 and $14.99/month for KVM 2. UltaHost's page now opens on 3-year prices; its 2 Years tab shows $15.87/month for Professional, $380.89 billed every 2 years, renewing at the same rate. Arithmetic: $6.49 x 24 = $155.76; $11.99 x 24 = $287.76; $8.79 x 24 = $210.96; $14.99 x 24 = $359.76; $15.87 x 24 = $380.88. Prices and specifications: [Hostinger VPS plan cards](https://www.hostinger.com/vps-hosting), [Hostinger Docker VPS details](https://www.hostinger.com/docker-hosting), and [UltaHost VPS plan cards](https://ultahost.com/vps-hosting#art52hz), checked December 27, 2026.
 
 This is the server bill, not your whole stack. Hostinger says Docker VPS includes an Ubuntu 24.04 Docker template, a free Docker manager and weekly backups; UltaHost lists free weekly backups and Docker as a one-click app. No paid Docker license is needed. A commercial panel, extra storage or an offsite backup target costs more; confirm optional items in checkout. Sources: [Hostinger Docker VPS features](https://www.hostinger.com/docker-hosting) and [UltaHost VPS features and plan options](https://ultahost.com/vps-hosting#art52hz), checked December 27, 2026.
 
 ## Which one should you pick?
 
 - **One small API, dashboard or test deployment:** choose Hostinger KVM 1 if you can maintain Linux and the application's documented requirements fit within 4 GB RAM and 50 GB storage. It has the lowest 48-month total in this comparison. **Winner for lowest listed 48-month cost with 4 GB RAM: Hostinger KVM 1.**
-- **A production Compose stack with an app, database and worker:** choose Hostinger KVM 2 when you want 8 GB RAM and can manage the server yourself. It costs $132 more than KVM 1 over the listed 48-month scenario, a known price for extra capacity rather than an assumed performance gain. **Winner for listed memory capacity: Hostinger KVM 2.**
+- **A production Compose stack with an app, database and worker:** choose Hostinger KVM 2 when you want 8 GB RAM and can manage the server yourself. It costs $127.20 more than KVM 1 over the listed 48-month scenario, a known price for extra capacity rather than an assumed performance gain. **Winner for listed memory capacity: Hostinger KVM 2.**
 - **A small service with admin help as a buying priority:** choose UltaHost Professional only after support confirms the Docker, update and recovery tasks it will handle. It has the same 4 GB RAM as KVM 1, more listed cores and storage, but costs $318.25 more across 48 months. **Winner for the managed-service shortlist: UltaHost Professional, conditional on written support scope.**
 - **You don't want to prepay two years:** Kamatera bills monthly or by the minute with no long-term contract. Its pricing page lists 2 vCPU with 2 GB RAM at $25/month and 2 vCPU with 4 GB at $39/month, each with 20 GB NVMe and 5 TB traffic; extra storage is $0.05/GB a month (checked December 27, 2026, [Kamatera pricing](https://www.kamatera.com/pricing/)). Kept for 24 months, the 4 GB plan costs $936, so it suits short projects and tests more than a long-running stack. There is a 30-day free trial on one server (card required). We have not run our Docker stack on Kamatera. [Price a Kamatera server](https://go.cloudwm.com/visit/?bta=37743&brand=kamatera "affiliate") (affiliate link).
 - **A memory-heavy database, search index, local model or image build:** do not choose from this price table alone. Check the application's official requirements and actual peak memory and disk use first; compare a larger tier only after that. **Winner for a workload above these plans' capacity: none of the three until the needed size is measured.**
@@ -71,11 +73,11 @@ Small infrastructure containers barely count: Redis, Caddy and an idle WordPress
 *How we measured: one run on December 22, 2026, Docker 29 on Ubuntu 24.04 (WSL) on our Intel N100 test machine, default settings, `docker stats` 90 seconds after start. n8n had no workflows yet and WordPress was not installed, so these are floor numbers. Real traffic, imports and n8n runs add to them.*
 
 
-A container does not make its application lighter. A database import, image build or scheduled job can overlap with live traffic and use resources the idle service does not. The [Docker resource constraints guide](https://docs.docker.com/engine/containers/resource_constraints/), checked December 23, 2026, explains that containers have no resource limits by default and that host memory pressure can result in the kernel terminating processes. Set limits from each service's needs, and leave room for Linux and maintenance tasks.
+A container does not make its application lighter. A database import, image build or scheduled job can overlap with live traffic and use resources the idle service does not. The [Docker resource constraints guide](https://docs.docker.com/engine/containers/resource_constraints/), checked December 29, 2026, explains that containers have no resource limits by default and that host memory pressure can result in the kernel terminating processes. Set limits from each service's needs, and leave room for Linux and maintenance tasks.
 
 Use 4 GB as a shortlist for one modest service, not a promise that any stack will fit. For a database plus application or worker, 8 GB gives more room to operate, but still check the application's requirements. Record current and peak memory, CPU, disk use and image growth before buying or resizing. For a narrower sizing walkthrough, see [how much RAM your VPS needs](/posts/how-to-choose-vps-ram/); to compare the two Hostinger tiers, see [KVM 1 vs KVM 2](/posts/hostinger-kvm1-vs-kvm2-2026/).
 
-Budget storage for images, writable layers, database volumes, logs and backups. Persistent Docker volumes can outlive a container, but a volume on the same server is not an independent backup. Docker explains the [volume lifecycle](https://docs.docker.com/engine/storage/volumes/), checked December 23, 2026. Keep a separate recovery copy and test restoring it. For a provider-level comparison that includes operating responsibilities, see [UltaHost vs Hostinger VPS](/posts/ultahost-vs-hostinger-vps-2026/).
+Budget storage for images, writable layers, database volumes, logs and backups. Persistent Docker volumes can outlive a container, but a volume on the same server is not an independent backup. Docker explains the [volume lifecycle](https://docs.docker.com/engine/storage/volumes/), checked December 29, 2026. Keep a separate recovery copy and test restoring it. For a provider-level comparison that includes operating responsibilities, see [UltaHost vs Hostinger VPS](/posts/ultahost-vs-hostinger-vps-2026/).
 
 Two common Docker stacks have their own sizing pages: the [Nextcloud VPS guide](/posts/best-vps-for-nextcloud/) (storage-heavy) and the [Odoo ERP VPS guide](/posts/best-vps-for-odoo-erp/), which also covers a managed option if nobody on your team will patch the server.
 

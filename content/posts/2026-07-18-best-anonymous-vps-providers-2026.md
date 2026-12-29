@@ -3,7 +3,7 @@
 robotsNoIndex: true
 title: "Anonymous VPS Providers (2026): What ID Checks, Billing and Logs Really Look Like"
 date: 2026-07-18
-lastmod: 2026-11-29
+lastmod: 2026-12-29
 slug: "best-anonymous-vps-providers-2026"
 draft: false
 description: "Compare VPS identity checks, crypto billing, refund rules and 48-month cost before you buy. See what official provider policies establish and leave unknown."
@@ -15,14 +15,14 @@ cover:
   relative: false
 ---
 
-UltaHost documents crypto billing, including XMR, but does not thereby promise anonymous signup or no logs. Contabo explicitly reserves customer-data verification, including proof of address. For a crypto-paying buyer who accepts those limits, UltaHost VPS Basic is currently $132.49 for 24 months and $264.97 across two 24-month terms at its displayed renewal rate; crypto orders are not refundable under its published policy.
+UltaHost documents crypto billing, including XMR, but does not thereby promise anonymous signup or no logs. Contabo explicitly reserves customer-data verification, including proof of address. For a crypto-paying buyer who accepts those limits, UltaHost VPS Basic is currently $132.49 for 24 months and $264.97 across two 24-month terms at its displayed renewal rate; crypto refunds are paid as UltaHost wallet credit, not cash, under its published policy.
 
 **Some links are affiliate links.**
 
 **[Compare UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**
 
 {{< picks title="Which one should you pick?" checked="Nov 29, 2026" >}}
-{{% pick label="Best for documented crypto checkout" name="UltaHost VPS Basic" price="$5.52/mo - $132.49 for 24 months" renew="$5.52/mo - $132.48 for the next 24 months at today's displayed rate" note="Crypto purchases are excluded from refunds" %}}
+{{% pick label="Best for documented crypto checkout" name="UltaHost VPS Basic" price="$5.52/mo - $132.49 for 24 months" renew="$5.52/mo - $132.48 for the next 24 months at today's displayed rate" note="Crypto refunds go to UltaHost wallet credit, not cash" %}}
 Choose this only if crypto checkout is useful and you accept the account, refund and workload terms. **[Compare UltaHost plans](https://ultahost.com/#art52hz "affiliate")**
 {{% /pick %}}
 {{% pick label="Best if identity verification is a hard stop" name="Provider with a written verification policy that fits your requirement" price="Get a current written quote" renew="Confirm before ordering" note="Payment method alone is not proof of no verification" %}}
@@ -41,9 +41,9 @@ The official VPS page displays Basic at $5.52 per month, billed for 24 months, a
 
 | Cost period | VPS charge | Included panel | Required add-ons in this setup | Total before tax |
 |---|---:|---:|---:|---:|
-| First 24 months | 24 x $5.52 = $132.48 | Hestia or CyberPanel: no panel fee shown on the plan page | None assumed; use a free listed panel | $132.48 |
+| First 24 months | $132.49 billed ($5.52/mo) | Hestia or CyberPanel: no panel fee shown on the plan page | None assumed; use a free listed panel | $132.49 |
 | Next 24 months at today's displayed renewal rate | 24 x $5.52 = $132.48 | $0 | None assumed | $132.48 |
-| 48-month scenario | $264.96 | $0 | $0 | $264.96 |
+| 48-month scenario | $264.97 | $0 | $0 | $264.97 |
 
 This is a Linux VPS budget using a free panel and an existing domain. It does not include tax, currency conversion, backup purchases, a domain, or optional cPanel/Plesk licenses. The official plan card does not guarantee that today's renewal rate will still be available in two years. Confirm the checkout total and renewal line before ordering. Source: [UltaHost VPS Basic plan and renewal price](https://ultahost.com/vps-hosting#art52hz), checked November 29, 2026.
 
@@ -51,17 +51,17 @@ This is a Linux VPS budget using a free panel and an existing domain. It does no
 
 | Provider | Publicly documented | Not established by that page | Practical decision |
 |---|---|---|---|
-| UltaHost | Crypto invoice flow lists XMR; VPS Basic is $5.52/mo on a 24-month term and renews at the displayed $5.52/mo for two years | Anonymous registration, no identity checks, no activity logs, or refund for crypto orders | Consider only if its crypto option matters and the refund exclusion is acceptable |
+| UltaHost | Crypto invoice flow lists XMR; VPS Basic is $5.52/mo on a 24-month term and renews at the displayed $5.52/mo for two years | Anonymous registration, no identity checks, no activity logs, or cash refund for crypto orders | Consider only if its crypto option matters and wallet-credit refunds are acceptable |
 | Contabo | Order verification is legally required; manual requests may ask for name, address, phone and proof of address | That every order triggers the same document request, or a no-logs guarantee | Do not use when proof-of-address verification is unacceptable |
 | Other hosts | No comparable current policy and price verified for this guide | Any ranking, no-KYC guarantee, or privacy protection level | Ask for written policy and full quote before comparing |
 
-Sources: [UltaHost crypto billing instructions and supported currencies](https://ultahost.com/knowledge-base/account-management/billing/crypto-currency-payments/#art52hz), checked November 29, 2026; [UltaHost cancellation and refund policy](https://ultahost.com/refund#art52hz), checked November 29, 2026; [Contabo purchase verification requirements](https://help.contabo.com/en/support/solutions/articles/103000348466-why-do-i-need-to-verify-my-purchase-), checked November 29, 2026.
+Sources: [UltaHost crypto billing instructions and supported currencies](https://ultahost.com/knowledge-base/account-management/billing/crypto-currency-payments/#art52hz), checked November 29, 2026; [UltaHost cancellation and refund policy](https://ultahost.com/refund#art52hz), checked December 29, 2026; [Contabo purchase verification requirements](https://help.contabo.com/en/support/solutions/articles/103000348466-why-do-i-need-to-verify-my-purchase-), checked November 29, 2026.
 
 ## Payment privacy is not account privacy
 
 UltaHost's [crypto billing guide](https://ultahost.com/knowledge-base/account-management/billing/crypto-currency-payments/#art52hz), checked November 29, 2026, says customers choose a currency on the invoice payment page and lists XMR among supported currencies. The guide warns buyers to send the exact amount shown and allow time for confirmations. Availability on a public list does not guarantee every currency or network will appear on your particular invoice.
 
-The [refund policy](https://ultahost.com/refund#art52hz), checked November 29, 2026, says purchases made with cryptocurrency or other digital assets are not eligible for refunds. The same policy excludes orders bought through special promotions, promo codes or discount links. Do not treat the general 30-day wording as coverage for a crypto purchase.
+The [refund policy](https://ultahost.com/refund#art52hz), revised December 25, 2026 and checked December 29, 2026, gives a new VPS 30 days from the first payment, promo orders included. If you paid in crypto, an approved refund arrives as UltaHost wallet credit that can only be spent on UltaHost services. Treat a crypto payment as money you will not get back in coins or cash.
 
 Contabo's [verification article](https://help.contabo.com/en/support/solutions/articles/103000348466-why-do-i-need-to-verify-my-purchase-), checked November 29, 2026, says customer-data verification is required and that some orders may need manual verification. Its examples include name, address, telephone number and proof of address such as an identity document or utility bill. That is a concrete reason to rule it out if your requirement is no identity-document submission.
 
@@ -69,7 +69,7 @@ Neither a payment method nor the phrase "anonymous VPS" answers what server or n
 
 ## Which one should you pick?
 
-- **You need to pay in crypto and can accept non-refundable billing:** choose UltaHost only after confirming the coin appears on your invoice and the displayed 24-month total fits your budget.
+- **You need to pay in crypto and can accept wallet credit instead of a cash refund:** choose UltaHost only after confirming the coin appears on your invoice and the displayed 24-month total fits your budget.
 - **You cannot submit identity or proof-of-address documents:** do not choose Contabo; ask other candidates for a written verification policy before buying.
 - **You need a documented no-logs commitment:** choose no provider from this shortlist yet. Request the exact retention and access policy in writing; neither listed page establishes that commitment.
 - **You are testing an unproven workload:** avoid a crypto-funded long-term order. Choose a shorter term from a provider whose refund terms apply to your payment method and plan.
@@ -87,7 +87,7 @@ Contabo says customer-data verification is required and some orders may receive 
 
 ### Does UltaHost accept Monero for VPS invoices?
 
-Its public crypto guide lists XMR, but the actual invoice determines which currency and network are available for your order. The guide also says crypto purchases are not refundable under its published policy.
+Its public crypto guide lists XMR, but the actual invoice determines which currency and network are available for your order. Refunds on crypto orders are paid as UltaHost wallet credit, not cash.
 
 ### How much is UltaHost VPS Basic over four years?
 
