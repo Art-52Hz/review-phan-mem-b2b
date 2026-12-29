@@ -17,7 +17,7 @@ cover:
   relative: false
 ---
 
-**Our tests fit in 4 GB, so Hostinger KVM 1 (1 vCPU, 4 GB, $6.49/month equivalent, $155.76 for 24 months) is enough to start a light setup. Pick KVM 2 (2 vCPU, 8 GB, $8.99/month equivalent, $215.76 for 24 months) when runs overlap often, since a second core matters more than the extra RAM. KVM 4 is for a database plus queue workers.** In [our test](#ram-test), n8n used about 390 MB at rest and peaked at 929 MB with 50 runs at once, so KVM 1's 4 GB is enough to start with light work. Payload size, Code nodes and overlapping runs matter more than how many workflows you have.
+**For daily production workflows, Hostinger KVM 2 (2 vCPU, 8 GB, $8.99/month equivalent, $215.76 for 24 months) is the safer start: our tests used 2 CPUs and stayed under 1 GB of memory, so the second core matters more than the 8 GB. KVM 1 (1 vCPU, 4 GB, $6.49/month equivalent, $155.76 for 24 months) has the memory for a light setup, but we did not test overlapping runs on one core. KVM 4 is for a database plus queue workers.** In [our test](#ram-test), n8n used about 387 MB at rest and peaked at 929 MB with 50 runs at once, so KVM 1's 4 GB is enough to start with light work. Payload size, Code nodes and overlapping runs matter more than how many workflows you have.
 
 **[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**
 
@@ -63,7 +63,7 @@ We ran n8n 3.6.4 in Docker with its default SQLite database, capped at 4 GB of m
 What we took from it:
 
 - **4 GB is enough to start.** Even with 50 runs at once, n8n stayed under 1 GB. Linux, a reverse proxy and any database you add need their own share.
-- **Don't judge it in the first minute.** n8n used almost twice as much memory right after starting as it did five minutes later.
+- **Don't judge it in the first minute.** With SQLite, n8n used almost twice as much memory right after starting as it did five minutes later (in the PostgreSQL test below it was flat at about 400 MB).
 - **Restarts are short.** After a container restart, webhooks answered again in 21 seconds. Calls that arrive during that gap fail unless the sender tries again.
 
 *Limits: a mini PC with an Intel N100 processor, not a rented VPS; one small workflow; no PostgreSQL, file handling or AI steps. Large files and AI agents can use far more. A VPS will have a different CPU speed.*
@@ -116,7 +116,7 @@ The totals below show cash invoices, not a monthly average multiplied by elapsed
 
 The price inputs come from [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 24 and again December 29, 2026 (UltaHost on its 2-year tab; the page opens on the 3-year term, $13.23 a month, $476.29 upfront). UltaHost lists the same $15.87 monthly rate at renewal; the renewal total is our multiplication. Taxes are excluded.
 
-**If you would rather not pay 24 months upfront:** Kamatera bills cloud servers monthly (prepaid) or hourly, and hourly servers are billed by the minute, with no long-term contract. Its [pricing page](https://www.kamatera.com/pricing/) starts at $4 a month for 1 vCPU and 1 GB RAM; a 2 vCPU server is $25 a month with 2 GB and $39 with 4 GB (checked December 28, 2026); disk and extra traffic can change the total. In our test n8n alone peaked at 929 MB with 50 runs at once, so 1 GB leaves no room for Linux and Docker: price a 2 GB or 4 GB configuration before you order. [Price a Kamatera server](https://go.cloudwm.com/visit/?bta=37743&brand=kamatera "affiliate") (affiliate link).
+**If you would rather not pay 24 months upfront:** Kamatera bills cloud servers monthly (prepaid) or hourly, and hourly servers are billed by the minute, with no long-term contract. Its [pricing page](https://www.kamatera.com/pricing/) starts at $4 a month for 1 vCPU and 1 GB RAM; a 2 vCPU server is $25 a month with 2 GB and $39 with 4 GB (checked December 28 and 29, 2026); disk and extra traffic can change the total. In our test n8n alone peaked at 929 MB with 50 runs at once, so 1 GB leaves no room for Linux and Docker: price a 2 GB or 4 GB configuration before you order. [Price a Kamatera server](https://go.cloudwm.com/visit/?bta=37743&brand=kamatera "affiliate") (affiliate link).
 
 For a qualifying personal or organizational deployment, n8n Community Edition costs $0. The n8n [license guidance](https://support.n8n.io/article/can-i-use-your-license-for-my-use-case), checked December 24, 2026, also allows client work when you build and edit workflows on your own instance and clients only receive outputs. If clients can build or configure workflows, n8n says a commercial license is required; its Enterprise pricing is quote-based, so that use case cannot be added to these totals from a public price. The cost table assumes Community Edition and Redis/PostgreSQL running on the VPS. Separate backups, a custom domain, paid API/model usage, taxes and managed add-on services are optional or workload-specific and are excluded.
 
@@ -144,9 +144,9 @@ VM 1 has the same 4 GB as our test above, but one vCPU instead of two, so expect
 1. **Choose the n8n template.** At checkout, pick the n8n template, or the "n8n with queue mode" template if you need workers.
 2. **Create the owner account.** Open the n8n address shown in hPanel and set up the owner login straight away. Until you do, anyone who finds the URL can claim the instance.
 3. **Point your own domain.** Add an A record from a subdomain such as `n8n.yourdomain.com` to the VPS IP, then follow Hostinger's guide to change the n8n domain so HTTPS and webhook URLs use it.
-4. **Keep secrets out of workflows.** Put API keys in the `.env` file next to n8n's `docker-compose.yml`, reference them as `${NAME}` in the compose file, then run `docker compose up -d`.
-5. **Update monthly, after a snapshot.** Take a VPS snapshot first, then run `docker compose pull && docker compose down && docker compose up -d` in the n8n folder.
-6. **Back up three things.** Keep a weekly snapshot, export workflows as JSON (or sync them to Git), and keep a copy of `.env` off the server.
+4. **Keep server settings out of workflows.** Store API keys for nodes in n8n's encrypted credentials, not in workflow fields. Put server settings and the encryption key in the `.env` file next to n8n's `docker-compose.yml`, reference them as `${NAME}` in the compose file, then run `docker compose up -d`.
+5. **Update monthly, after a snapshot, to a version you chose.** Pin the image to a version (for example `n8nio/n8n:3.6.8`, not `latest`), read the release notes, take a VPS snapshot, change the tag, then run `docker compose pull && docker compose up -d`. Webhooks stop answering for the 15-20 seconds the container restarts.
+6. **Back up the database and the key together.** A nightly database dump (`pg_dump -Fc`, or the SQLite file), plus `N8N_ENCRYPTION_KEY` and `.env` stored off the server, plus a weekly snapshot. Workflow JSON exports are useful but carry no credentials or history. In [our restore test](#postgres-test) the dump restored fine, and n8n refused to start with the wrong key.
 
 Common mistakes:
 

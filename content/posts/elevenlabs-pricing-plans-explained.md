@@ -19,7 +19,7 @@ cover:
 
 **Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-ElevenLabs costs **$0 (Free), $6 (Starter), $22 (Creator) or $99 (Pro) a month**, checked on [elevenlabs.io/pricing](https://elevenlabs.io/pricing) on December 26, 2026. Until January 12, Starter's first month is $1. Creator's first month is $11, with no end date shown. Free has no commercial use, so skip it for monetized videos or client work. Find your job in [the table below](#which-elevenlabs-plan-should-i-pick) to see which plan covers it; on Flash v2.5 the same job costs about half the credits.
+ElevenLabs costs **$0 (Free), $6 (Starter), $22 (Creator) or $99 (Pro) a month**, checked on [elevenlabs.io/pricing](https://elevenlabs.io/pricing) on December 26, 2026. Until January 12, Starter's first month is $1. Creator's first month is $11, with no end date shown. Free has no commercial use, so skip it for monetized videos or client work. Find your job in [the table below](#which-elevenlabs-plan-should-i-pick) to see the cheapest way to cover it. On the website every model costs 1 credit per character; the half rate for Flash v2.5 is an API price, though our December test was billed half.
 
 **[Start Starter: ~~$6~~ $1 for the first month](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")** (offer ends January 12, then $6 a month; checked December 26, 2026).
 
@@ -27,15 +27,15 @@ Prices and plan details below come from ElevenLabs' [official pricing page](http
 
 ## Which ElevenLabs plan should I pick?
 
-| Your job | Characters | Credits on v4, v3 or Multilingual v2 (+20-30% retakes) | Flash v2.5 if billed at half, as in our test (+20-30% retakes) | Cheapest plan that covers it |
+| Your job | Characters | Credits on v4, v3 or Multilingual v2 (+20-30% retakes) | Flash v2.5 if billed at half, as in our test (+20-30% retakes) | Cheapest way to cover it (extra minutes ~$0.20 on Starter) |
 |---|---:|---:|---:|---|
-| One 10-minute YouTube video | ~7,500 | 9,000-9,800 | 4,500-4,900 | **Starter** ($6): 3 videos a month. A weekly upload (36,000-39,200 credits a month) needs Creator. |
-| 4 podcast episodes a month, 20 minutes each | ~60,000 | 72,000-78,000 | 36,000-39,000 | **Creator** ($22) on either model. Starter's 30,000 credits run out. |
-| One audiobook chapter, 5,000 words (~36 min) | ~26,800 | 32,200-34,900 | 16,100-17,400 | **Creator**. Starter only if Flash is billed at half on your account, as it was in our test. |
+| One 10-minute YouTube video | ~7,500 | 9,000-9,800 | 4,500-4,900 | **Starter** ($6): 3 videos a month. A weekly upload (36,000-39,200 credits) is about $11 on Starter plus one $5 top-up, half of Creator. |
+| 4 podcast episodes a month, 20 minutes each | ~60,000 | 72,000-78,000 | 36,000-39,000 | **Starter + $10 of top-ups** (~$16, ~80 minutes). Creator ($22) if you also want a Professional Voice Clone or headroom. |
+| One audiobook chapter, 5,000 words (~36 min) | ~26,800 | 32,200-34,900 | 16,100-17,400 | **Starter + one $5 top-up** (~$11). |
 
 How we counted: our 4,433-character script (826 words) ran 5:54 on Eleven v4 with the Max voice ([see the test](/posts/elevenlabs-for-youtube-voiceover/)), so about 750 characters a minute and 5.4 characters a word. Text to Speech on the website charges 1 credit per character on v4, v3 and Multilingual v2; Flash v2.5 billed half that [in our model test](#model-test-same-script-four-models-december-21-2026), but ElevenLabs' pricing FAQ (checked December 29, 2026) says every model costs 1 credit per character on the website and the half rate applies to Flash through the API, so the plan picks above use the full rate. Retakes cost credits too, except the first two when only the voice sliders changed. The 20-30% is our planning range, not an ElevenLabs figure. A slower voice fills the same minutes with fewer characters, so treat these as upper estimates.
 
-Only testing voices: Free (10,000 credits, about 10 minutes, no commercial use). More than 2 hours a month: Pro ($99, 600,000 credits). More than about 10 hours: Scale ($299, 1.8M credits). Seats are no reason to upgrade: Free to Business all include 11 Full seats.
+Only testing voices: Free (10,000 credits, about 10 minutes, no commercial use). Up to about 110 minutes a month, Starter plus top-ups is cheapest; from there to about 550 minutes, Creator plus top-ups; above that, Pro ($99, 600,000 credits). Scale ($299) only beats Pro plus top-ups above about 1,780 minutes a month. Seats are no reason to upgrade: Free to Business all include 11 Full seats.
 
 **[Start Starter for $1 (first month)](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**. Need more than about 110 minutes a month or a Professional Voice Clone? Pick Creator on the same page: $11 the first month, then $22.
 
@@ -160,6 +160,7 @@ Every self-serve plan, Free and Starter included, can buy Pay As You Go top-ups.
 
 | Plan | Monthly price | Approx. TTS minutes included (UI) | Approx. extra minute |
 |---|---:|---:|---:|
+| Free | $0 | ~10 | ~$0.36 (no commercial use) |
 | Starter | $6 | ~30 | ~$0.20 ($5 minimum top-up) |
 | Creator | $22 | ~121 | ~$0.18 |
 | Pro | $99 | ~600 | ~$0.17 |
@@ -188,7 +189,7 @@ The break-even is about 110 minutes a month at the listed extra-minute price. If
 
 - **You are deciding whether a voice can handle a brand name or accent, and will not publish it commercially:** pick **Free**. Use the 10,000 credits for a short representative sample, then generate commercial output under a paid plan if you proceed.
 - **You have one or two short paid narrations and no professional-clone requirement:** pick **Starter**. The regular $6 monthly price keeps the recurring commitment at $72 for a year, and the plan includes a commercial license and Instant Voice Cloning.
-- **Your own voice needs a Professional Voice Clone, or repeat jobs use more than Starter's 30,000 credits:** pick **Creator**. It is $22 each regular month and adds that clone tier, so the 12-month standard total is $264.
+- **Your own voice needs a Professional Voice Clone, or your month regularly goes past about 110 minutes:** pick **Creator**. It is $22 each regular month and adds that clone tier, so the 12-month standard total is $264.
 - **You regularly consume most of Creator's allowance and need 44.1 kHz PCM output through the API (Creator already lists 192 kbps):** pick **Pro**. Budget $99 per month and $1,188 over 12 monthly payments; do not choose it just to cover an undefined future workload.
 - **You need only a temporary extra-credit buffer:** stay on the smallest suitable plan and review the optional Pay As You Go terms before enabling it. Do not treat an optional usage setting as included subscription value.
 
@@ -208,11 +209,11 @@ Comparing tools? See our [ElevenLabs vs Murf comparison](/posts/elevenlabs-vs-mu
 
 ### How many minutes of audio do I get on Starter or Creator?
 
-ElevenLabs estimates about 30 minutes a month on Starter (30,000 credits) and about 121 minutes on Creator (121,000 credits), at roughly 1,000 credits per minute on the website. Retakes come out of the same pool, so finished audio is usually less. In [our model test](#model-test-same-script-four-models-december-21-2026), Flash v2.5 used half the credits, which doubles those minutes if its voice is good enough for you.
+ElevenLabs estimates about 30 minutes a month on Starter (30,000 credits) and about 121 minutes on Creator (121,000 credits), at roughly 1,000 credits per minute on the website. Retakes come out of the same pool, so finished audio is usually less. In [our model test](#model-test-same-script-four-models-december-21-2026), Flash v2.5 was billed half, but the pricing FAQ lists 1 credit per character for every model on the website, so plan with the minutes above.
 
 ### Starter or Creator: which should I choose?
 
-Pick Starter ($6 a month, $1 for the first month until January 12) for occasional short clips: it already includes the commercial license and Instant Voice Cloning. Pick Creator ($22 a month, $11 for the first month) if you publish a weekly YouTube video on v4, need more than about 30 minutes a month, or want a Professional Voice Clone of your own voice. Prices checked December 26, 2026.
+Pick Starter ($6 a month, $1 for the first month until January 12) for occasional short clips: it already includes the commercial license and Instant Voice Cloning. Pick Creator ($22 a month, $11 for the first month) if you need more than about 110 minutes a month (below that, Starter plus top-ups is cheaper), or want a Professional Voice Clone of your own voice. Prices checked December 26, 2026.
 
 ### Do unused credits carry over?
 
@@ -240,7 +241,7 @@ No. The publishing policy excludes commercial use of Free output. A later subscr
 
 ### What does ElevenLabs charge if I go over my credits?
 
-You buy Pay As You Go top-ups, from $5, on any self-serve plan including Free and Starter. The pricing page lists about $0.20 per extra minute on Starter, $0.18 on Creator and $0.17 from Pro up. Without auto top-up, usage pauses when the balance reaches $0, so there is no surprise overage bill. Top-up credits expire 12 months after purchase and are not refundable. If you switch on auto top-up, it buys $20 each time the balance drops below $10 by default, and the monthly spend cap is off until you set one. Source: [Pay As You Go docs](https://elevenlabs.io/docs/overview/administration/pay-as-you-go), checked December 19, 2026.
+You buy Pay As You Go top-ups, from $5, on any self-serve plan including Free and Starter. The pricing page lists about $0.20 per extra minute on Starter, $0.18 on Creator and $0.17 from Pro up. Without auto top-up, usage pauses when the balance reaches $0, so there is no surprise overage bill. Top-up credits expire 12 months after purchase and are not refundable. If you switch on auto top-up, it buys $20 each time the balance drops below $10 by default, and the monthly spend cap is off until you set one. Without two-factor sign-in, top-ups are capped per calendar month: $100 on Free, Starter and Creator, $200 on Pro. Source: [Pay As You Go docs](https://elevenlabs.io/docs/overview/administration/pay-as-you-go), checked December 19 and 29, 2026.
 
 ### Does Creator stay at $11 per month?
 
