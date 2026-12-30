@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Credit Calculator + Pronunciation Check (2026)"
 date: 2026-12-17
-lastmod: 2026-12-26
+lastmod: 2026-12-30
 description: "Paste a script to see its ElevenLabs credits, the cheapest plan, and which names, numbers and abbreviations are likely to be misread before you render. Free, no signup."
 keywords: ["elevenlabs credit calculator", "elevenlabs pronunciation", "text to speech mispronounced names", "elevenlabs cost calculator", "elevenlabs credits per character", "ai voiceover cost calculator"]
 ---
@@ -41,7 +41,7 @@ At 1 credit per character (v4, v3, Multilingual v2). On Flash v2.5, halve the cr
 | 10-minute course lesson | ~10,000 | ~12,500 | 2 a month | 9 a month | 48 a month |
 | 60,000-word audiobook | ~340,000 | ~426,000 | No | No | 1 a month |
 
-Long scripts need splitting. In the web app, one generation can run to 10,000 characters on Eleven v4 and 5,000 on other models, so a 60,000-word audiobook (about 340,000 characters) is at least 34 generations on v4 and 68 on other models ([pricing page FAQ](https://elevenlabs.io/pricing), checked December 25, 2026).
+Long scripts need splitting. In the web app, one generation can run to 10,000 characters on Eleven v4 and 5,000 on other models, so a 60,000-word audiobook (about 340,000 characters) is at least 34 generations on v4 and 68 on other models ([pricing page FAQ](https://elevenlabs.io/pricing), checked December 30, 2026).
 
 Only know the word count? Multiply it by about 5.7. Our 34-word test script was 193 characters with spaces and punctuation. Long words push that up, so paste the script when you can.
 
@@ -56,11 +56,11 @@ The help center says every character you turn into speech on the website uses 1 
 | Eleven Multilingual v2 | 1,011 | 1.0 |
 | **Eleven Flash v2.5** | **506** | **0.5** |
 
-Flash was charged 506 credits in two separate runs. The help center page does not mention this, so ElevenLabs may change it: run one short script and compare your balance before you plan a big job on Flash.
+Flash was charged 506 credits in two separate runs. The help center page does not mention this, so ElevenLabs may change it: run one short script and compare your balance before you plan a big job on Flash. On December 30 a 243-character Vietnamese clip on Flash v2.5 was again charged half (121 credits), and the web app's model picker labels Flash "50% cheaper".
 
 ![ElevenLabs editor after the Flash v2.5 run: 1,011 characters, 1:17 of audio](/images/elevenlabs-flash-credit-test-2026-12-21.webp)
 
-The minutes shown use 750 characters a minute, the pace of our 6-minute script on Eleven v4 (December 22, 2026). Across our tests the pace ran from 740 to 891 characters a minute, so 750 sits near the slow end and you may get a little more audio. ElevenLabs' own rule of thumb is about 1,000 credits a minute; extra-minute prices below follow that rule. The voice matters: on v4 the same script ran 1:10 with one voice and 1:22 with another ([full test](/posts/elevenlabs-pricing-plans-explained/#model-test-same-script-four-models-december-21-2026)). The API is billed differently: $0.08 per 1,000 characters for Eleven v4, v3 and Multilingual v2, and $0.04 for Flash and Turbo ([API pricing](https://elevenlabs.io/pricing/api), checked December 26, 2026). This calculator follows the website. Other products draw on the same credits at their own rates: Speech to Text 330 per minute, Music about 900 per minute, Sound Effects 200 per generation, Voice Changer and Voice Isolator 1,000 per minute, and dubbing 2,000 to 13,500 per minute ([pricing page FAQ](https://elevenlabs.io/pricing), checked December 25, 2026). They are not counted here.
+The minutes shown use 750 characters a minute, the pace of our 6-minute script on Eleven v4 (December 22, 2026). Across our tests the pace ran from 740 to 891 characters a minute, so 750 sits near the slow end and you may get a little more audio. Vietnamese goes the other way: our Vietnamese clips on Eleven v4 used about 1,025-1,050 credits a minute, so expect fewer minutes than shown here ([our Vietnamese test](/posts/elevenlabs-pricing-plans-explained/#non-english-narration-our-vietnamese-test-december-27-and-30-2026)). For Vietnamese, pick Eleven v4, v3 or Flash v2.5; ElevenLabs does not list it for Multilingual v2 ([supported languages](https://elevenlabs.io/docs/help-center/other/what-languages-do-you-support), checked December 30, 2026). ElevenLabs' own rule of thumb is about 1,000 credits a minute; extra-minute prices below follow that rule. The voice matters: on v4 the same script ran 1:10 with one voice and 1:22 with another ([full test](/posts/elevenlabs-pricing-plans-explained/#model-test-same-script-four-models-december-21-2026)). The API is billed differently: $0.08 per 1,000 characters for Eleven v4, v3 and Multilingual v2, and $0.04 for Flash and Turbo ([API pricing](https://elevenlabs.io/pricing/api), checked December 26, 2026). This calculator follows the website. Other products draw on the same credits at their own rates: Speech to Text 330 per minute, Music about 900 per minute, Sound Effects 200 per generation, Voice Changer and Voice Isolator 1,000 per minute, and dubbing 2,000 to 13,500 per minute ([pricing page FAQ](https://elevenlabs.io/pricing), checked December 25, 2026). They are not counted here.
 
 One catch: some shared voices in the Voice Library have a custom rate that multiplies the credits each character uses. Check the voice's rate before you trust these numbers.
 

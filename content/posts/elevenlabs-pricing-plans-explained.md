@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Pricing (2026): Plans, Credits and Overage Cost"
 date: 2026-10-30T09:00:00+07:00
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 pricesChecked: 2026-12-29  # elevenlabs.io/pricing 29/12
 draft: false
 author: "Vincent Pham"
@@ -90,17 +90,24 @@ Price client work per job, not per plan. We used the same 750 characters a minut
 
 Cost is the regular monthly price divided by the plan's credits. A 5-minute voiceover uses about a dollar of credits on any of these plans, so what decides the plan is how many you ship a month. Speed varies by voice, model and punctuation: run a 200-character test of your own voice before you quote a client. The table assumes 1 credit per character; on Flash v2.5 our test used about half. Through the API, Flash and Turbo cost half as much as v4, v3 and Multilingual v2 ($0.04 vs $0.08 per 1,000 characters, [API pricing](https://elevenlabs.io/pricing/api), checked December 28, 2026).
 
-### Non-English narration: our Vietnamese test (December 27, 2026)
+### Non-English narration: our Vietnamese test (December 27 and 30, 2026)
 
-Credits follow characters, not seconds, so a language that reads more slowly per character costs more per minute. We generated two Vietnamese clips on Eleven v4 in the web app and read the balance before and after each one.
+Credits follow characters, not seconds, so a language that reads more slowly per character costs more per minute. We generated two Vietnamese clips on Eleven v4 in the web app and read the balance before and after each one. On December 30 we ran the second clip again on Flash v2.5, same text and voice.
 
 | Clip | Characters | Credits charged | Audio length | Credits per minute |
 |---|---:|---:|---:|---:|
 | Vietnamese voice 1 | 253 | 253 | 14.8 s | ~1,025 |
 | Vietnamese voice 2 | 243 | 243 | 13.9 s | ~1,050 |
+| Vietnamese voice 2 on Flash v2.5 (Dec 30) | 243 | 121 | 13.8 s | ~526 |
 | English tutorial script (for comparison) | 4,433 | 4,433 | 5:54 | ~750 |
 
-Our Vietnamese clips cost about 35-40% more credits per minute than the English script. On that rate, Starter's 30,000 credits cover roughly 29 minutes of Vietnamese and Creator's 121,000 about 116 minutes, before retakes. Two short clips are a small sample, so run a 200-300 character test in your own language and voice before you pick a plan.
+Our two Vietnamese clips on Eleven v4 cost about 35-40% more credits per minute than the English script. At the v4 rate, Starter's 30,000 credits cover roughly 29 minutes of Vietnamese and Creator's 121,000 about 116 minutes, before retakes. Two short clips are a small sample, so run a 200-300 character test in your own language and voice before you pick a plan.
+
+**Which model to pick for Vietnamese.** ElevenLabs lists Vietnamese for Eleven v4, Eleven v3 and Flash v2.5, but not for Multilingual v2, which covers 29 other languages ([supported languages](https://elevenlabs.io/docs/help-center/other/what-languages-do-you-support), checked December 30, 2026). The web app's model picker listed Vietnamese for v3, Flash v2.5 and Turbo v2.5 on December 30. So don't leave a Vietnamese script on Multilingual v2.
+
+**Flash was billed at half in our tests.** The model picker labels Flash v2.5 and Turbo v2.5 "50% cheaper", and our Vietnamese clip was charged 121 credits for 243 characters, the same half rate we saw on English in [our model test](#model-test-same-script-four-models-december-21-2026). ElevenLabs' pricing FAQ still says every model costs 1 credit per character on the website (checked December 30, 2026). At the rate we were billed, Starter's 30,000 credits would cover about 57 minutes of Vietnamese on Flash and Creator's 121,000 about 230; at the FAQ rate, use the 29 and 116 above. We measured credits and length, not quality: listen to both models on a few sentences with many tone marks before you commit a long script. Budget at the FAQ rate.
+
+**Numbers and abbreviations.** ElevenLabs' advice for misread numbers, dates, symbols and acronyms is to write them out in words the way you want them spoken ([help center](https://elevenlabs.io/docs/help-center/product/core-capabilities/text-to-speech/why-are-numbers-dates-symbols-and-acronyms-not-properly-pronounced-or-spoken-in-the-correct-language), checked December 30, 2026). Normalization is on by default on the website, but if amounts like "100.000đ" or abbreviations like "TP.HCM" come out wrong, write them as full words; spelled-out words add characters, so count them in your budget.
 
 ## Model test: same script, four models (December 21, 2026)
 
