@@ -1,7 +1,7 @@
 ---
 title: "Murf AI Pricing 2026: Creator vs Business and Free Test"
 date: 2026-11-12T09:00:00+07:00
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 draft: false
 author: "Vincent Pham"
 slug: "murf-ai-pricing-explained"
@@ -23,7 +23,7 @@ Murf Studio Creator costs $228 per year and Business costs $792 per year when bi
 
 **[Try your script on Murf free (no card)](https://get.murf.ai/hebxeow3cn2z "affiliate")**
 
-Plan prices (yearly and monthly) and included voice time were checked on Murf's pricing page on December 24, 2026; voice time rules, commercial rights and refund terms on December 23, 2026. Other lines carry their own date.
+Plan prices (yearly and monthly), included voice time and the refund clauses in Murf's terms were checked on December 30, 2026; voice time rules and commercial rights on December 23, 2026. Other lines carry their own date.
 
 ## Murf Creator vs Business annual cost
 
@@ -51,7 +51,7 @@ Murf also sells both plans monthly. The rate is higher and the voice time is cou
 | Creator | $29 | 2 hours a month | $348 | $228 |
 | Business | $99 | 8 hours a month | $1,188 | $792 |
 
-For Creator, yearly billing becomes cheaper from the eighth month ($29 x 8 = $232). For one job, a single $29 month gives you downloads and commercial rights; cancel before it renews. Source: [Murf pricing, monthly and yearly toggles](https://murf.ai/pricing), checked December 23, 2026.
+For Creator, yearly billing becomes cheaper from the eighth month ($29 x 8 = $232). For one job, a single $29 month gives you downloads and commercial rights; cancel before it renews. Source: [Murf pricing, monthly and yearly toggles](https://murf.ai/pricing), checked December 30, 2026.
 
 ## Which one should you pick?
 
@@ -94,9 +94,9 @@ The lesson for the Free plan: keep blocks short. One long paragraph means every 
 
 ## Commercial rights and cancellation
 
-Murf says paid Studio plans grant commercial rights for voiceovers used in original YouTube or streaming content. It recommends a Business license when the subscriber represents a registered business. TV and commercial radio need Full Broadcasting Rights, which Murf's pricing page lists only as an Enterprise add-on (checked December 25, 2026). Confirm the publishing entity and distribution channel before you commit.
+Murf says paid Studio plans grant commercial rights for voiceovers used in original YouTube or streaming content. It recommends a Business license when the subscriber represents a registered business. TV and commercial radio need Full Broadcasting Rights, which Murf's pricing page lists only as an Enterprise add-on (checked December 30, 2026). Confirm the publishing entity and distribution channel before you commit.
 
-Murf's [terms of service](https://murf.ai/legal/terms-of-service), checked December 23, 2026, say cancellation during a subscription period does not refund the most recently charged fees. Access continues through the current period. Murf's [cancellation instructions](https://help.murf.ai/cancelling-a-murf-subscription) recommend canceling at least one day before renewal to avoid an unplanned charge.
+Murf's [terms of service](https://murf.ai/legal/terms-of-service), checked December 30, 2026, say cancellation during a subscription period does not refund the most recently charged fees. Access continues through the current period. Murf's [cancellation instructions](https://help.murf.ai/cancelling-a-murf-subscription) recommend canceling at least one day before renewal to avoid an unplanned charge.
 
 ## Questions buyers ask
 
@@ -106,7 +106,7 @@ No. Murf lists no downloads and no commercial rights on Free. Use it to preview 
 
 ### Is Creator billed $19 each month?
 
-Not on yearly billing: the listed $19 is the monthly equivalent of an annual $228 invoice. If you pay month to month, Creator is $29 with 2 hours of voice a month and Business is $99 with 8 hours (checked December 23, 2026).
+Not on yearly billing: the listed $19 is the monthly equivalent of an annual $228 invoice. If you pay month to month, Creator is $29 with 2 hours of voice a month and Business is $99 with 8 hours (checked December 30, 2026).
 
 ### Will Murf refund me if I cancel?
 

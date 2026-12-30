@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs vs Murf AI (2026): Pricing, Free Plans and Which to Choose"
 date: 2026-06-12
-lastmod: 2026-12-23
+lastmod: 2026-12-30
 slug: "elevenlabs-vs-murf-ai-2026"
 aliases: ["/posts/best-ai-voice-generator-2026/"]
 draft: false
@@ -21,7 +21,7 @@ For a small commercial voiceover, choose ElevenLabs Starter: it costs $1 for the
 
 [See ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt) or [compare Murf plans](https://get.murf.ai/hebxeow3cn2z).
 
-{{< picks title="Which one should you pick?" checked="Dec 23, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 30, 2026" >}}
 {{% pick label="Choose ElevenLabs if" name="Starter" price="$1 first month until Jan 12, then $6/mo; or $60/year" renew="$6/mo or $60/year" note="Paid Starter includes a commercial license; taxes excluded." %}}
 You make occasional client or monetized video narration, already edit elsewhere, and want the lowest published paid commitment.
 
@@ -34,7 +34,7 @@ You make recurring Canva explainers and expect enough annual work to use a time-
 {{% /pick %}}
 {{< /picks >}}
 
-Prices, allowances and license statements below were checked on the official vendor pages on December 23, 2026. Taxes are excluded.
+Prices and allowances below were checked on the official pricing pages on December 30, 2026; license statements on December 23, 2026. Taxes are excluded.
 
 Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/elevenlabs-credit-calculator/) to see the credits and the cheapest plan for your volume.
 
@@ -50,7 +50,7 @@ Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/ele
 | Delivery workflow | Voice generation plus Studio, with credits shared across products | Studio editor, Canva on Creator; PowerPoint and Business License on Business |
 | Best fit | Voice track, cloning needs or shared credit pool | Presentation workflow and an annual time budget |
 
-Sources checked December 23, 2026: [ElevenLabs official pricing](https://elevenlabs.io/pricing), [Murf official pricing](https://murf.ai/pricing), [Murf commercial-rights guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created), and [ElevenLabs publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform).
+Sources: [ElevenLabs official pricing](https://elevenlabs.io/pricing) and [Murf official pricing](https://murf.ai/pricing), checked December 30, 2026; [Murf commercial-rights guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created), and [ElevenLabs publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked December 23, 2026.
 
 The allowance units are not interchangeable. ElevenLabs counts credits: one per character on Eleven v4 in our test below, and about half that on Flash v2.5 in our [model test](/posts/elevenlabs-pricing-plans-explained/). Murf counts the length of the generated audio.
 
