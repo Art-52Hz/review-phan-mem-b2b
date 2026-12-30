@@ -2,7 +2,7 @@
 title: "AI Voiceover for Client Work (2026): ElevenLabs vs Murf Scorecard and Commercial Rights"
 robotsNoIndex: true
 date: 2026-10-03T10:00:00+07:00
-lastmod: 2026-12-26
+lastmod: 2026-12-30
 draft: false
 author: "Vincent Pham"
 slug: "voiceover-evaluation-scorecard"
@@ -51,7 +51,7 @@ These totals multiply the published yearly invoice by each renewal year. ElevenL
 
 Sources: [ElevenLabs official pricing and promotion](https://elevenlabs.io/pricing), [ElevenLabs billing and commercial-use documentation](https://elevenlabs.io/docs/overview/administration/billing), [Murf official Studio pricing](https://murf.ai/pricing), and [Murf commercial rights guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created), checked December 26, 2026.
 
-ElevenLabs measures TTS use in credits. Its billing docs say the credits used depend on the model and on whether you generate on the website or through the API; paid plans get commercial rights, and Free output is non-commercial with attribution. The price page lists 30,000 monthly credits on Starter and 121,000 on Creator. Murf sells Studio generation time: Creator includes 24 hours a year with commercial rights, Business 96 hours a year plus the Business License, and Free 10 minutes with no commercial rights. Sources: [ElevenLabs billing docs](https://elevenlabs.io/docs/overview/administration/billing), [ElevenLabs pricing](https://elevenlabs.io/pricing) and [Murf Studio pricing](https://murf.ai/pricing), checked December 26, 2026.
+ElevenLabs measures TTS use in credits. Its pricing FAQ (checked December 30, 2026) says every model costs 1 credit per character on the website, while Turbo and Flash cost 0.5 through the API; in our own website tests Flash v2.5 also charged about half. Paid plans get commercial rights, and Free output is non-commercial with attribution. The price page lists 30,000 monthly credits on Starter and 121,000 on Creator. Murf sells Studio generation time: Creator includes 24 hours a year with commercial rights, Business 96 hours a year plus the Business License, and Free 10 minutes with no commercial rights. Sources: [ElevenLabs billing docs](https://elevenlabs.io/docs/overview/administration/billing), [ElevenLabs pricing](https://elevenlabs.io/pricing) and [Murf Studio pricing](https://murf.ai/pricing), checked December 30, 2026.
 
 ## Which one should you pick?
 

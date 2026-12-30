@@ -2,7 +2,7 @@
 robotsNoIndex: true
 title: "ElevenLabs Pricing: Credits, Revisions and Your Invoice"
 date: 2026-10-11T18:10:00+07:00
-lastmod: 2026-10-31
+lastmod: 2026-12-30
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-pricing-freelancers"
@@ -20,7 +20,7 @@ cover:
 
 ElevenLabs pricing becomes useful when you connect it to a project you can describe: the script, the revisions you include and the output your client needs. Start with the actual invoice and a credit estimate before choosing a subscription.
 
-**Checked October 11, 2026:** Prices below are a dated public-page snapshot, not a quotation for your account. This guide contains planning arithmetic, not a paid production benchmark. For pronunciation and delivery evaluation, use our [ElevenLabs review](/posts/elevenlabs-ai-review-2026/) and [voiceover scorecard](/posts/voiceover-evaluation-scorecard/).
+**Checked December 30, 2026:** Prices below are a dated public-page snapshot, not a quotation for your account. The project example below is planning arithmetic; the credit rates come from our own small tests. For pronunciation and delivery evaluation, use our [ElevenLabs review](/posts/elevenlabs-ai-review-2026/) and [voiceover scorecard](/posts/voiceover-evaluation-scorecard/).
 
 [Download the blank pricing decision worksheet](/downloads/elevenlabs-pricing-decision.txt). No signup is needed.
 
@@ -28,9 +28,9 @@ ElevenLabs pricing becomes useful when you connect it to a project you can descr
 
 If reducing the recurring bill is your priority, compare [cheaper ElevenLabs alternatives for AI voiceovers](/posts/elevenlabs-alternatives/) before choosing a subscription.
 
-For a newer tier-by-tier buying guide, see [ElevenLabs Free, Starter, Creator and Pro pricing explained](/posts/elevenlabs-pricing-plans-explained/). Use that October 30 snapshot for plan selection and the worksheet below for project allocation.
+For a newer tier-by-tier buying guide, see [ElevenLabs Free, Starter, Creator and Pro pricing explained](/posts/elevenlabs-pricing-plans-explained/). Use that guide for plan selection and the worksheet below for project allocation.
 
-The [official ElevenCreative pricing page](https://elevenlabs.io/pricing), checked October 11, lists these standard monthly figures in its FAQ:
+The [official ElevenCreative pricing page](https://elevenlabs.io/pricing), checked December 30, 2026, lists these standard monthly figures in its FAQ:
 
 | Plan | Standard monthly price | Included monthly credits |
 |---|---:|---:|
@@ -38,11 +38,11 @@ The [official ElevenCreative pricing page](https://elevenlabs.io/pricing), check
 | Starter | $6 | 30,000 |
 | Creator | $22 | 121,000 |
 
-On December 27, 2026 the same page shows introductory offers: Starter $1 for the first month (ends January 12), then $6 a month, and Creator $11 for the first month, then $22. Prices exclude taxes. These are temporary offers, not the recurring amounts in the table. Check the offer presented to your account before paying.
+On December 30, 2026 the same page shows introductory offers: Starter $1 for the first month (ends January 12), then $6 a month, and Creator $11 for the first month, then $22. Prices exclude taxes. These are temporary offers, not the recurring amounts in the table. Check the offer presented to your account before paying.
 
-Its FAQ describes annual billing as ten times the standard monthly price. On that basis, Starter is $60 and Creator $220 before taxes for an annual term; an annual monthly-equivalent is not the amount paid each month.
+Its FAQ says annual billing comes with two months free: Starter is $60 and Creator $220 a year before taxes; an annual monthly-equivalent is not the amount paid each month.
 
-The page also contains differently worded temporary v4 credit promotions. We exclude bonus credits from the calculations below because the headline and promotion section are not identical. Verify the applicable model, channel and expiry in your account.
+We saw no bonus-credit promotion on the page on December 30, so the calculations below use the standard credits.
 
 ## First invoice, renewal and project allocation
 
@@ -67,7 +67,7 @@ Build the estimate from work items, not from the final recording length alone. H
 | Client rewrite | 900 characters once | 900 |
 | Total | Before further revisions | 5,100 |
 
-If the selected model charged one credit per character, this example would need 5,100 credits. At a different rate, replace the multiplier. These inputs are assumptions, not recorded output, and they do not establish finished audio minutes.
+At one credit per character, this example needs 5,100 credits. That is the rate Eleven v4 charged us on the website: 4,433 characters used 4,433 credits and gave 5:54 of audio. Flash v2.5 charged about half (121 credits against 243 for the same 243-character line), although the pricing FAQ says every model costs one credit per character on the website, so budget at the full rate. The project itself is invented; only the rates are measured.
 
 A 30,000-credit allowance divided by 5,100 gives five complete hypothetical projects with 4,500 credits remaining. That is a ceiling for this narrow scenario: it assumes the whole allowance is available, the rate stays unchanged and no other work consumes credits. It is not a recommendation to book five jobs before checking the account.
 
@@ -79,7 +79,7 @@ The [pricing FAQ](https://elevenlabs.io/pricing) says products share the credit 
 
 Record other planned usage before allocating the balance to narration. A theoretical allowance can look sufficient while the usable balance is already committed to another project.
 
-The [Pay As You Go documentation](https://elevenlabs.io/docs/overview/administration/pay-as-you-go), checked October 11, describes prepaid top-ups, with subscription credits consumed first. Top-ups do not generally replace plan feature limits; API and UI rates differ. Auto Top Up can charge the saved payment method automatically. PAYG funds expire after twelve months and top-up purchases are non-refundable under the documentation.
+The [Pay As You Go documentation](https://elevenlabs.io/docs/overview/administration/pay-as-you-go), checked December 30, 2026, describes prepaid top-ups, with subscription credits consumed first. Top-ups do not generally replace plan feature limits; API and UI rates differ. Auto Top Up can charge the saved payment method automatically. PAYG funds expire after twelve months and top-up purchases are non-refundable under the documentation.
 
 Compare a proposed top-up with the selected subscription and your required features before committing cash. This guide does not activate billing, purchase credits or change an account.
 
