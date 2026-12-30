@@ -81,7 +81,7 @@ These are the pack's own texts with sample details filled in. You can edit every
 
 ### What you need
 
-- n8n, self-hosted or n8n Cloud. Workflow 3 uses n8n Data tables, which both tested versions (2.50.11 and 3.6.4) have.
+- n8n. We tested the pack on self-hosted versions 2.50.11 and 3.6.4. It uses only built-in nodes, so it should also import on n8n Cloud, but we haven't run it there. Workflow 3 uses n8n Data tables, which both tested versions have.
 - An SMTP email account: your domain mail, Zoho, Fastmail, or Gmail. Gmail needs an app password, which Google only offers when 2-Step Verification is on, and which may be missing on work or school accounts ([Google's help page](https://support.google.com/mail/answer/185833)). Not sure? Email us your provider before you buy.
 - Step-by-step setup instructions are in the README inside the zip.
 

@@ -104,7 +104,7 @@ The [Freelancer Client Pack](/store/) saves that afternoon: three importable JSO
 
 ## FAQ
 
-**Does this work on n8n Cloud?** Yes. Workflow 3 needs Data tables, which are available on recent n8n versions, both cloud and self-hosted.
+**Does this work on n8n Cloud?** It should, but we haven't run it there. We tested the pack on self-hosted n8n 2.50.11 and 3.6.4. It uses only built-in n8n nodes, and workflow 3 needs Data tables. If we can't get it working on your n8n, you get a full refund within 14 days.
 
 **Which email account do I need?** Any SMTP account: Gmail with an app password, Zoho, Fastmail or the mailbox that comes with your domain. Emails go out from your own address, so they look like normal replies.
 
