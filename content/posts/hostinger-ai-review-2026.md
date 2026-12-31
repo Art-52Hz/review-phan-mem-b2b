@@ -2,7 +2,7 @@
 title: "Hostinger AI Website Builder Review (2026): Price, Renewal and Export Limits"
 robotsNoIndex: true
 date: 2026-06-09T20:44:59+07:00
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 draft: false
 slug: "hostinger-ai-review-2026"
 description: "Evaluate the specific Hostinger builder before buying: editing workflow, WordPress content export limits, client ownership and renewal commitment."
@@ -19,7 +19,7 @@ cover:
 
 Hostinger AI Builder suits a small site when you want hosting bundled with either a visual editor or prompt-led app building. The main trade-off is portability: manual mode exports content with gaps, while agentic mode exports a code project but leaves its integrated backend data behind. For one content site, Premium is the lower-cost fit; choose Unlimited for several sites or the included first year of ecommerce. [Start with Hostinger AI Builder](https://www.hostinger.com/).
 
-Based on Hostinger's official pricing page checked Dec 26, 2026 and help pages checked Nov 29, 2026. Prices below are USD and exclude tax.
+Based on Hostinger's official pricing page checked Dec 31, 2026 and help pages checked Nov 29, 2026. Prices below are USD and exclude tax.
 
 ## Pick the right AI Builder mode
 
@@ -33,17 +33,17 @@ Hostinger's current offer is billed upfront for 48 months. It then renews for 12
 
 | Plan | First checkout, 48 months | Next 12-month renewal | Total paid over 60 months | What the higher plan buys |
 |---|---:|---:|---:|---|
-| Premium | $143.52 ($2.99/mo) | $131.88 ($10.99/mo) | $275.40 | Up to 3 sites, 20 GB storage, 250 one-time AI credits |
-| Unlimited | $191.52 ($3.99/mo) | $203.88 ($16.99/mo) | $395.40 | Unlimited sites, 50 GB storage, 500 one-time AI credits, ecommerce for the first year |
-| Pro | $383.52 ($7.99/mo) | $311.88 ($25.99/mo) | $695.40 | Unlimited sites, 1,000 one-time AI credits, ecommerce for the first year |
+| Premium | $95.52 ($1.99/mo) | $131.88 ($10.99/mo) | $227.40 | Up to 3 sites, 20 GB storage, 250 one-time AI credits |
+| Unlimited | $143.52 ($2.99/mo) | $203.88 ($16.99/mo) | $347.40 | Unlimited sites, 50 GB storage, 500 one-time AI credits, ecommerce for the first year |
+| Pro | $335.52 ($6.99/mo) | $311.88 ($25.99/mo) | $647.40 | Unlimited sites, 1,000 one-time AI credits, ecommerce for the first year |
 
-The amounts are the displayed 48-month upfront price plus 12 months at the displayed renewal rate. The pricing page says all plans are paid upfront and the monthly figure is the total divided by the plan term. AI credits are a one-time allocation, so do not treat them as a monthly allowance. Current offer prices and renewal rates: [Hostinger AI Builder pricing](https://www.hostinger.com/ai-builder/pricing), checked Dec 26, 2026. A domain is free for year one only on eligible terms and extensions; renewal is priced for the specific domain in the cart. [Hostinger domain renewal guidance](https://www.hostinger.com/support/1583426-how-much-does-it-cost-to-register-a-new-domain-at-hostinger/), checked Nov 29, 2026.
+The amounts are the displayed 48-month upfront price plus 12 months at the displayed renewal rate. The pricing page says all plans are paid upfront and the monthly figure is the total divided by the plan term. AI credits are a one-time allocation, so do not treat them as a monthly allowance. Current offer prices and renewal rates: [Hostinger AI Builder pricing](https://www.hostinger.com/ai-builder/pricing), checked Dec 31, 2026. A domain is free for year one only on eligible terms and extensions; renewal is priced for the specific domain in the cart. [Hostinger domain renewal guidance](https://www.hostinger.com/support/1583426-how-much-does-it-cost-to-register-a-new-domain-at-hostinger/), checked Nov 29, 2026.
 
 For one portfolio or business site, Premium saves $120.00 versus Unlimited across these first and renewal terms. That difference is useful only if you need Unlimited's additional sites, storage or first-year store tools. If selling online, verify the ecommerce renewal amount separately before checkout; it is not included in the 60-month subscription totals above.
 
 ## Which one should you pick?
 
-- **You are launching one portfolio, blog or service site:** choose Premium and use manual mode if you want visual editing. It has room for up to three websites and costs $143.52 upfront for 48 months on the offer checked above.
+- **You are launching one portfolio, blog or service site:** choose Premium and use manual mode if you want visual editing. It has room for up to three websites and costs $95.52 upfront for 48 months on the offer checked above.
 - **You manage several client sites:** choose Unlimited if the site count exceeds three or you need its extra storage. Confirm who owns the Hostinger account and who pays the $16.99 per month renewal rate after the first 48 months.
 - **You need to build a small app or custom workflow:** choose an AI Builder plan with agentic mode, then budget time for code review and deployment. Use code export only if you are prepared to maintain the exported project yourself.
 - **You need a store:** choose Unlimited only after confirming the ecommerce subscription price after its included first year and checking that the store features cover the client's workflow.
@@ -81,7 +81,7 @@ Yes. The export is a React and Vite Node.js project. It excludes integrated back
 
 ### How much will I pay when the 48-month plan renews?
 
-The current pricing page lists renewal rates of $10.99 per month for Premium, $16.99 for Unlimited and $25.99 for Pro, renewed for 12 months. That is $131.88, $203.88 or $311.88 a year, before tax and any domain or optional service renewal. [Official AI Builder pricing](https://www.hostinger.com/ai-builder/pricing), checked Dec 26, 2026.
+The current pricing page lists renewal rates of $10.99 per month for Premium, $16.99 for Unlimited and $25.99 for Pro, renewed for 12 months. That is $131.88, $203.88 or $311.88 a year, before tax and any domain or optional service renewal. [Official AI Builder pricing](https://www.hostinger.com/ai-builder/pricing), checked Dec 31, 2026.
 
 ### Can I switch back from agentic mode to manual mode?
 
