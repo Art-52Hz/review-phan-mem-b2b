@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Pricing (2026): Plans, Credits and Overage Cost"
 date: 2026-10-30T09:00:00+07:00
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 pricesChecked: 2026-12-29  # elevenlabs.io/pricing 29/12
 draft: false
 author: "Vincent Pham"
@@ -217,6 +217,22 @@ Comparing tools? See our [ElevenLabs vs Murf comparison](/posts/elevenlabs-vs-mu
 ### How many minutes of audio do I get on Starter or Creator?
 
 ElevenLabs estimates about 30 minutes a month on Starter (30,000 credits) and about 121 minutes on Creator (121,000 credits), at roughly 1,000 credits per minute on the website. Retakes come out of the same pool, so finished audio is usually less. In [our model test](#model-test-same-script-four-models-december-21-2026), Flash v2.5 was billed half, but the pricing FAQ lists 1 credit per character for every model on the website, so plan with the minutes above.
+
+### How many minutes is 30k, 100k or 121k credits on ElevenLabs?
+
+It depends on the model, the voice and the language, so here are both numbers: ElevenLabs' own estimate and what we measured. Our English script ran about 750 characters a minute on Eleven v4 with the Max voice; our Vietnamese clips ran about 1,040.
+
+| Credits | ElevenLabs estimate (~1,000 per minute) | Our English test on v4 (~750 per minute) | Our Vietnamese test on v4 (~1,040 per minute) |
+|---|---:|---:|---:|
+| 30,000 (Starter) | ~30 min | ~40 min | ~29 min |
+| 100,000 | ~100 min | ~133 min | ~96 min |
+| 121,000 (Creator) | ~121 min | ~161 min | ~116 min |
+
+These are before retakes; we plan for 20-30% more. Flash v2.5 was billed at half in our tests, which would roughly double each figure, but the pricing FAQ says 1 credit per character for every model on the website, so budget with the table. To use your own script length, try the [credit calculator](/tools/elevenlabs-credit-calculator/).
+
+### Does ElevenLabs support Vietnamese, and which model should I use?
+
+Yes. ElevenLabs lists Vietnamese for Eleven v4, Eleven v3 and Flash v2.5, but not for Multilingual v2 ([supported languages](https://elevenlabs.io/docs/help-center/other/what-languages-do-you-support), checked December 30, 2026). Its [Vietnamese voices page](https://elevenlabs.io/text-to-speech/vietnamese) does not give a total count of Vietnamese voices. In our test a Vietnamese minute used about 1,040 credits on v4, roughly 35-40% more than English; details in [our Vietnamese test](#non-english-narration-our-vietnamese-test-december-27-and-30-2026).
 
 ### Starter or Creator: which should I choose?
 

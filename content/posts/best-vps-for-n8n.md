@@ -197,6 +197,14 @@ Most of the 212 is expected, because a template can't carry your own error-workf
 
 These short answers address recurring public questions about 2 GB VPS failures, queue-mode costs and hosting the database beside n8n: [2 GB server install killed](https://www.reddit.com/r/n8n/comments/1u4k7ar/which_is_the_best_server_to_deploy_n8n_workflow_on/), [queue mode and extra costs](https://www.reddit.com/r/n8n/comments/1qkw9xz/do_i_need_to_pay_additional_costs_for_selfhosted/) and [n8n with Postgres on one VPS](https://www.reddit.com/r/n8n/comments/1jcvfxb).
 
+### How much RAM does n8n use when idle?
+
+In our tests, about 400 MB: 387 MB five minutes after start on SQLite, and 401 MB on PostgreSQL, with PostgreSQL itself using another 87 MB. In the first minute on SQLite it was 735 MB, so wait a few minutes before you read the number. n8n's own [hosting prerequisites](https://docs.n8n.io/deploy/host-n8n/deploy-as-an-oem-integration/prerequisites) give a range of 320 MB to 2 GB depending on workload (checked December 31, 2026).
+
+### Can n8n run on 1 GB RAM?
+
+It can start, but we would not run real workflows on it. n8n alone idled near 400 MB and peaked at 929 MB with 50 runs at once in our test, which leaves almost nothing for Linux, Docker and a database on a 1 GB server. For one light workflow with few runs at the same time it may work; add swap and watch for the process being killed. 2 GB is the practical minimum and 4 GB the safer start.
+
 ### Is 2 GB RAM enough for self-hosted n8n?
 
 For n8n alone, usually: our 50-run peak was 929 MB. On a 2 GB server, Linux, Docker and any database share the remaining 1.1 GB or so, which gets tight once you add PostgreSQL or heavy Code nodes. One community post describes an install killed on a 2 GB server. Start at 4 GB if the workflows matter, then size up from observed peak usage rather than workflow count.
