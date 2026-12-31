@@ -8,7 +8,7 @@ description: "Compare AI voice tools for freelance narration, editing and delive
 
 Choose an AI voice tool by the audio you need to deliver. A short narration, a revised training video and a transcript-led edit create different demands on generation, editing and export. This directory connects our ElevenLabs and Murf reviews with a direct comparison, a pricing guide and a practical sample scorecard. Begin with the review for a specific product or use the shortlist to separate the jobs before choosing a plan.
 
-Write down the script length, target language, delivery format and likely revision rounds. Those details make a subscription comparison useful: the cheapest starting plan may not cover the final export or the number of regenerated passages your client needs. Read the ElevenLabs pricing guide when credits and revisions are the main budget question. Use the Murf review when trial access, downloads and client usage are the questions holding up a decision.
+Write down the script length, target language, delivery format and likely revision rounds. Those details make a subscription comparison useful: the cheapest starting plan may not cover the final export or the number of regenerated passages your client needs. Read the [ElevenLabs pricing guide](/posts/elevenlabs-pricing-plans-explained/) when credits and revisions are the main budget question. Use the Murf review when trial access, downloads and client usage are the questions holding up a decision.
 
 ## Quick choice: voice and audio guides
 

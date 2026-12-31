@@ -34,13 +34,11 @@ Prices rechecked on the official pages December 29, 2026; n8n docs checked Decem
 
 ## Size memory by workload, not workflow count
 
-Short answer: in [our test](#ram-test), n8n used 387 MB at rest and peaked at 929 MB with 50 runs at once, under a 4 GB limit. What pushes memory up is the size and overlap of each run, not how many workflows you have.
-
 n8n does not publish a fixed RAM allowance per workflow. Its [memory troubleshooting guide](https://docs.n8n.io/hosting/scaling/memory-errors/), checked December 24, 2026, identifies large JSON or binary payloads, Code nodes, execution data loaded in the editor and simultaneous executions as sources of memory pressure. A small webhook workflow and a file-processing workflow do not use the same amount of memory.
 
 | What you will run | Plan to evaluate | The decision |
 |---|---|---|
-| One low-volume automation using external APIs, little overlap | Hostinger KVM 1, 1 vCPU / 4 GB | Lowest first invoice here; watch memory and CPU before adding jobs |
+| One low-volume automation using external APIs, little overlap | Hostinger KVM 1, 1 vCPU / 4 GB | Lowest first invoice of the KVM plans; watch memory and CPU before adding jobs |
 | n8n plus PostgreSQL and daily business workflows | Hostinger KVM 2, 2 vCPU / 8 GB | More room for the database and overlapping work; no execution-count guarantee |
 | Main process, PostgreSQL, Redis and one or more workers on the same VPS | Hostinger KVM 4, 4 vCPU / 16 GB | Consider when load monitoring justifies the extra allocation; services still share one host |
 | You want server administration help and can accept a higher bill | UltaHost Professional, 3 cores / 4 GB | Ask support to confirm Docker and n8n coverage before ordering |
@@ -91,7 +89,7 @@ Then we tested a backup. After 171 saved runs the database was 52 MB. `pg_dump -
 
 ## Queue mode changes the stack
 
-Queue mode uses Redis to pass jobs from the main n8n process to workers. n8n's [queue-mode guide](https://docs.n8n.io/hosting/scaling/queue-mode/), checked December 24, 2026, says SQLite is not recommended in queue mode and documents Redis plus PostgreSQL. These can run as containers on the same VPS, so Redis and PostgreSQL have no separate software license charge in this cost model; they still consume the VPS memory, CPU and disk. A separate managed database or Redis service would add a provider charge and is not included.
+Queue mode uses Redis to pass jobs from the main n8n process to workers. n8n's [queue-mode guide](https://docs.n8n.io/hosting/scaling/queue-mode/), checked December 24, 2026, documents Redis plus PostgreSQL, and its [production requirements](https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements) say SQLite isn't supported in queue mode (checked December 31, 2026). These can run as containers on the same VPS, so Redis and PostgreSQL have no separate software license charge in this cost model; they still consume the VPS memory, CPU and disk. A separate managed database or Redis service would add a provider charge and is not included.
 
 Queue mode works in Community Edition. n8n's [pricing page](https://n8n.io/pricing/) also lists "Queue mode for scaling" under the self-hosted Business plan (checked December 24, 2026), but you don't need Business just to run Redis and a worker; a [Community Edition queue-mode discussion](https://community.n8n.io/t/are-workers-available-in-community-edition/128169) explains the difference.
 
@@ -112,11 +110,10 @@ The totals below show cash invoices, not a monthly average multiplied by elapsed
 - **You pay 24 months up front.** The low monthly figure only exists on that term. If you are not sure n8n will stick, the hourly option below costs more per month but less at the start.
 - **KVM 1 has one vCPU.** Our 50-run burst fit in memory, but on one core bursts wait for each other.
 - **Self-managed means you are the admin.** Updates, backups and a failed container at 3 a.m. are yours. UltaHost's managed offer costs more and you still need to confirm it covers Docker and n8n.
-- **Two Hostinger product lines look alike.** The two smallest n8n VM plans further down are cheaper; VM 1 has the same 4 GB as KVM 1 with a smaller disk, and VM 2 has 6 GB against KVM 2's 8 GB.
 
 The price inputs come from [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 24 and again December 29, 2026 (UltaHost on its 2-year tab; the page opens on the 3-year term, $13.23 a month, $476.29 upfront). UltaHost lists the same $15.87 monthly rate at renewal; the renewal total is our multiplication. Taxes are excluded.
 
-**If you would rather not pay 24 months upfront:** Kamatera bills cloud servers monthly (prepaid) or hourly, and hourly servers are billed by the minute, with no long-term contract. Its [pricing page](https://www.kamatera.com/pricing/) starts at $4 a month for 1 vCPU and 1 GB RAM; a 2 vCPU server is $25 a month with 2 GB and $39 with 4 GB (checked December 28 and 29, 2026); disk and extra traffic can change the total. In our test n8n alone peaked at 929 MB with 50 runs at once, so 1 GB leaves no room for Linux and Docker: price a 2 GB or 4 GB configuration before you order. [Price a Kamatera server](https://go.cloudwm.com/visit/?bta=37743&brand=kamatera "affiliate") (affiliate link).
+**If you would rather not pay 24 months upfront:** Kamatera bills cloud servers monthly (prepaid) or hourly, and hourly servers are billed by the minute, with no long-term contract. Its [pricing page](https://www.kamatera.com/pricing/) starts at $4 a month for 1 vCPU and 1 GB RAM; a 2 vCPU server is $25 a month with 2 GB and $39 with 4 GB (checked December 28 and 29, 2026). Twelve months of the 4 GB size come to $468 ($39 x 12) before any extra disk or traffic (20 GB of storage is included), so pick Kamatera for no upfront term, not for a lower total. In our test n8n alone peaked at 929 MB with 50 runs at once, so 1 GB leaves no room for Linux and Docker: price a 2 GB or 4 GB configuration before you order. [Price a Kamatera server](https://go.cloudwm.com/visit/?bta=37743&brand=kamatera "affiliate") (affiliate link).
 
 **If you want the most RAM per dollar and can run Linux yourself:** Contabo's [Cloud VPS 6](https://contabo.com/en-us/vps/) lists 6 vCPU cores, 12 GB RAM and 200 GB SSD for $8.46 a month for the first 24 months, against a $9.95 list price, with no setup fee on the 24-month term (checked December 31, 2026; the page does not show the price after 24 months). That is far more memory than the 929 MB n8n used in our 50-run test, so PostgreSQL and a few workers fit beside it. It is an unmanaged server: updates, backups and Docker are your job. [Configure Contabo Cloud VPS 6](https://www.kqzyfj.com/click-101915678-17410641 "affiliate") (affiliate link).
 
@@ -199,11 +196,11 @@ These short answers address recurring public questions about 2 GB VPS failures, 
 
 ### How much RAM does n8n use when idle?
 
-In our tests, about 400 MB: 387 MB five minutes after start on SQLite, and 401 MB on PostgreSQL, with PostgreSQL itself using another 87 MB. In the first minute on SQLite it was 735 MB, so wait a few minutes before you read the number. n8n's own [hosting prerequisites](https://docs.n8n.io/deploy/host-n8n/deploy-as-an-oem-integration/prerequisites) give a range of 320 MB to 2 GB depending on workload (checked December 31, 2026).
+In our tests, about 400 MB: 387 MB five minutes after start on SQLite, and 401 MB on PostgreSQL, with PostgreSQL itself using another 87 MB. In the first minute on SQLite it was 735 MB, so wait a few minutes before you read the number. n8n's [prerequisites for embedded (OEM) deployments](https://docs.n8n.io/deploy/host-n8n/deploy-as-an-oem-integration/prerequisites) give 320 MB to 2 GB as an illustrative example, not a requirement (checked December 31, 2026).
 
 ### Can n8n run on 1 GB RAM?
 
-It can start, but we would not run real workflows on it. n8n alone idled near 400 MB and peaked at 929 MB with 50 runs at once in our test, which leaves almost nothing for Linux, Docker and a database on a 1 GB server. For one light workflow with few runs at the same time it may work; add swap and watch for the process being killed. 2 GB is the practical minimum and 4 GB the safer start.
+It can start, but we would not run real workflows on it. n8n alone idled near 400 MB and peaked at 929 MB with 50 runs at once in our test, which leaves almost nothing for Linux, Docker and a database on a 1 GB server. For one light workflow with few runs at the same time it may work; add swap and watch for the process being killed. 2 GB is the practical minimum and 4 GB the safer start. n8n's own [Docker Compose guide](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose) asks for at least 4 GB and 2 vCPUs, but that stack also runs a sandbox for AI-generated code (checked December 31, 2026).
 
 ### Is 2 GB RAM enough for self-hosted n8n?
 
@@ -215,7 +212,7 @@ The documented queue setup uses Redis, PostgreSQL and worker processes; the soft
 
 ### Do I need PostgreSQL, or is SQLite enough?
 
-n8n uses SQLite by default ([database docs](https://docs.n8n.io/deploy/host-n8n/configure-n8n/choose-n8ns-database), checked December 26, 2026), and our RAM test ran on SQLite: all 50 concurrent runs finished. Move to PostgreSQL before you turn on queue mode, because n8n does not recommend SQLite there. PostgreSQL and Redis can run beside n8n as containers on the same VPS; they share its memory, CPU and disk.
+n8n uses SQLite by default ([database docs](https://docs.n8n.io/deploy/host-n8n/configure-n8n/choose-n8ns-database), checked December 26, 2026), and our RAM test ran on SQLite: all 50 concurrent runs finished. Move to PostgreSQL before you turn on queue mode or add several users: n8n doesn't support SQLite in queue mode and recommends PostgreSQL for production ([production requirements](https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements), checked December 31, 2026). PostgreSQL and Redis can run beside n8n as containers on the same VPS; they share its memory, CPU and disk.
 
 ### Why can memory run out when I have only a few workflows?
 

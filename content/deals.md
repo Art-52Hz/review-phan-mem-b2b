@@ -1,7 +1,7 @@
 ---
 title: "Current Deals and Prices for Freelancers: VPS, AI Voice and SEO Tools"
 date: 2026-11-23
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 url: "/deals/"
 description: "Sale status, real prices and renewal rates for Hostinger, UltaHost, ElevenLabs, TradingView, Murf, Mangools and Systeme.io, with the date we checked."
 summary: "Current sale status for the VPS, AI voice, trading and SEO tools we cover, with the price you pay now and what it renews at."
@@ -33,12 +33,12 @@ The 3-year term is $165.29 upfront and renews at the same $4.59/mo; the 2-year t
 ## AI voice
 
 {{< deals >}}
-{{% deal name="ElevenLabs" status="live" offer="Starter $1 for the first month, until Jan 12" checked="Dec 26, 2026" guide="/posts/elevenlabs-pricing-plans-explained/" %}}
+{{% deal name="ElevenLabs" status="live" offer="Starter $1 for the first month, until Jan 12" checked="Dec 31, 2026" guide="/posts/elevenlabs-pricing-plans-explained/" %}}
 Starter is $1 for month one until January 12, then $6 per month (30,000 credits, commercial license, Instant Voice Cloning). Creator is $11 for month one, then $22. Twelve months of Starter billed monthly come to $67; billed yearly it is $60, so pay yearly only if you know you need the full year.
 
 **[Get ElevenLabs Starter for $1](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
 {{% /deal %}}
-{{% deal name="Murf AI" status="waiting" offer="No sale shown · Creator $29 month to month or $19/mo billed yearly" checked="Dec 26, 2026" guide="/posts/murf-ai-pricing-explained/" %}}
+{{% deal name="Murf AI" status="waiting" offer="No sale shown · Creator $29 month to month or $19/mo billed yearly" checked="Dec 31, 2026" guide="/posts/murf-ai-pricing-explained/" %}}
 No sale banner on the official Studio pricing page. Creator is $228 billed yearly (24 hours of voice a year, commercial rights); Business is $792 a year.
 
 **[See Murf plans](https://get.murf.ai/hebxeow3cn2z)**
@@ -58,7 +58,7 @@ No Black Friday banner on the pricing page. US annual prices: Basic $452.40, Pre
 
 **[See Mangools plans](https://mangools.com/kwfinder#a5d5c1d50feebf852f6d6f462)**
 {{% /deal %}}
-{{% deal name="Systeme.io" status="waiting" offer="No sale shown · Free plan · Startup $17/mo" checked="Dec 26, 2026" guide="/posts/systeme-io-pricing-explained/" %}}
+{{% deal name="Systeme.io" status="waiting" offer="No sale shown · Free plan · Startup $17/mo" checked="Dec 31, 2026" guide="/posts/systeme-io-pricing-explained/" %}}
 The free plan covers 3 funnels and 2,000 contacts. Startup ($17/mo) raises that to 10 funnels and 5,000 contacts.
 
 **[See Systeme.io plans](https://systeme.io/?sa=sa0240953427819ac8307d665a325f6afb57632d70)**

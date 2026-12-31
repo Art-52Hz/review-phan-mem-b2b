@@ -2,7 +2,7 @@
 robotsNoIndex: true
 title: "ElevenLabs Black Friday 2026 (Ended): Current Prices and the Cheapest Way to Pay"
 date: 2026-11-04T09:00:00+07:00
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-black-friday-2026"
@@ -18,7 +18,7 @@ cover:
 
 **Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-ElevenLabs' Black Friday 2026 sale ended on December 1. The [official pricing page](https://elevenlabs.io/pricing), checked December 26, 2026, shows regular prices: Starter $6, Creator $22 and Pro $99 a month. Billed yearly they are $60, $220 and $990. Until January 12, the first month is $1 on Starter and $11 on Creator. For a short commercial job, choose Starter monthly.
+ElevenLabs' Black Friday 2026 sale ended on December 1. The [official pricing page](https://elevenlabs.io/pricing), checked December 31, 2026, shows regular prices: Starter $6, Creator $22 and Pro $99 a month. Billed yearly they are $60, $220 and $990. The first month is $1 on Starter until January 12, and $11 on Creator with no end date shown. For a short commercial job, choose Starter monthly.
 
 [Compare ElevenLabs plans through our referral link](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
@@ -26,14 +26,14 @@ ElevenLabs' Black Friday 2026 sale ended on December 1. The [official pricing pa
 
 ## What ElevenLabs costs now
 
-| Plan | Monthly | First month until Jan 12 | Billed yearly |
+| Plan | Monthly | First month | Billed yearly |
 |---|---:|---:|---:|
 | Free | $0 | - | - |
 | Starter | $6 | $1 | $60 |
 | Creator | $22 | $11 | $220 |
 | Pro | $99 | - | $990 |
 
-Source: [ElevenLabs pricing](https://elevenlabs.io/pricing), checked December 26, 2026. Prices exclude tax. The first-month price is shown for monthly billing.
+Source: [ElevenLabs pricing](https://elevenlabs.io/pricing), checked December 31, 2026. Prices exclude tax. The first-month price is shown for monthly billing.
 
 ## What will you actually pay over 12, 24 or 36 months?
 
@@ -65,7 +65,7 @@ For more detail on allowance and plan features, read our [ElevenLabs pricing gui
 
 ## FAQ
 
-Price answers use the official pricing page checked December 26, 2026.
+Price answers use the official pricing page checked December 31, 2026.
 
 ### Is the ElevenLabs Black Friday sale still on?
 

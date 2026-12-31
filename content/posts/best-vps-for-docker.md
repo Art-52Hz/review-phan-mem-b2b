@@ -1,7 +1,7 @@
 ---
 title: "Best Cheap VPS for Docker (2026): RAM, Storage and Monthly Cost"
 date: 2026-11-05
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 pricesChecked: 2026-12-27
 slug: "best-vps-for-docker"
 summary: "Choose Hostinger KVM 1 for a lean Docker app or KVM 2 for an app and database. Compare prepaid costs, renewals and UltaHost's managed alternative."
@@ -68,7 +68,7 @@ We ran a typical small stack on our test machine and read each container's memor
 | Redis 7 (Alpine) | 4 MB |
 | **Total of the seven** | **about 840 MB** |
 
-Small infrastructure containers barely count: Redis, Caddy and an idle WordPress together used under 50 MB. The application decides your plan. Here n8n took more than everything else combined, so a 2 GB server holds this stack at rest but has little room left for a busy run. For n8n plus a database and a couple of tools, start at 4 GB.
+Small infrastructure containers barely count: Redis, Caddy and an idle WordPress together used under 50 MB. The application decides your plan. Here n8n took more than everything else combined, so [a 2 GB server holds this stack at rest](/posts/best-vps-for-n8n/#is-2-gb-ram-enough-for-self-hosted-n8n) but has little room left for a busy run. For n8n plus a database and a couple of tools, start at 4 GB.
 
 *How we measured: one run on December 22, 2026, Docker 29 on Ubuntu 24.04 (WSL) on our Intel N100 test machine, default settings, `docker stats` 90 seconds after start. n8n had no workflows yet and WordPress was not installed, so these are floor numbers. Real traffic, imports and n8n runs add to them.*
 

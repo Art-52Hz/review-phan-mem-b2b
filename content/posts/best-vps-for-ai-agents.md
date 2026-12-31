@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for AI Agents (2026): RAM, Docker and Monthly Cost"
 date: 2026-10-30
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 slug: "best-vps-for-ai-agents"
 summary: "Pick a VPS for an API-based agent by its full Docker stack and renewal bill: Hostinger KVM 2 for 4 GB+ workloads, or UltaHost Professional for managed support."
 description: "Compare VPS RAM, Docker fit and 12, 24 and 36-month costs for AI agents, including prepaid terms and renewal rates for Hostinger and UltaHost."
@@ -111,7 +111,7 @@ It meets n8n's published minimum for the Assistant sandbox Docker Compose setup.
 
 ### Can I run n8n, Postgres and Docker on a 2-vCPU VPS?
 
-The official n8n Compose guide lists at least 2 vCPUs and 4 GB RAM for the full setup, sandbox runner included. Postgres and other containers share those resources, so inventory the exact setup and workload before choosing.
+The official n8n Compose guide lists at least 2 vCPUs and 4 GB RAM for the full setup, sandbox runner included. [Postgres and other containers share those resources](/posts/best-vps-for-n8n/#postgres-test), so inventory the exact setup and workload before choosing.
 
 ### Should I use Docker or install the agent directly?
 

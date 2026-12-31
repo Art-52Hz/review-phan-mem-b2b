@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Alternatives (2026): Murf, Narakeet and TTSMaker Compared"
 date: 2026-10-31T00:00:00+07:00
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-alternatives"
@@ -53,7 +53,7 @@ Narakeet charges every full build, downloaded or not, while previews are free ([
 
 - **You make short clips, have no subscription budget, and can split the script:** Choose TTSMaker Free. It lists commercial use and 20,000 characters weekly, but plan for separate 500-character conversions and check each joined passage before delivery.
 - **You narrate irregularly and want commercial rights without monthly renewals:** Choose Narakeet. A $6 top-up buys 30 minutes, the $45 pack buys 300, credits do not expire, and buying any commercial plan enables commercial use. Budget extra packs for revised full builds.
-- **You finish up to about 30 minutes a month:** Choose ElevenLabs Starter if you want Instant Voice Cloning or a fresh allowance every month. At $60 a year it costs about the same as Narakeet's cheapest packs ($57). At the rate we measured, its credits cover about 40 minutes a month; ElevenLabs' own plan table says about 30, so don't count on spare minutes until you've timed your voice. If you rarely revise and don't need cloning, Narakeet is cheaper over two or three years.
+- **You finish up to about 30 minutes a month:** Choose ElevenLabs Starter if you want Instant Voice Cloning or a fresh allowance every month. At $60 a year it costs about the same as Narakeet's cheapest packs ($57). At the rate we measured, its credits [cover about 40 minutes a month](/posts/elevenlabs-pricing-plans-explained/#how-many-minutes-is-30k-100k-or-121k-credits-on-elevenlabs); ElevenLabs' own plan table says about 30, so don't count on spare minutes until you've timed your voice. If you rarely revise and don't need cloning, Narakeet is cheaper over two or three years.
 - **You need a Professional Voice Clone, or up to 120 minutes a month of ElevenLabs voices:** Choose ElevenLabs Creator. Budget $220 a year. If any good voice will do, Narakeet covers 60 minutes a month for $100 a year, or 120 minutes for $175.
 - **You want hours of voice time and a studio editor instead of credits:** Choose [Murf Creator](https://get.murf.ai/hebxeow3cn2z). It gives 24 hours a year for $228. Test the free plan first: Murf's pricing FAQ says subscription payments aren't refunded, while its [terms of service](https://murf.ai/legal/terms-of-service) (section 2.5.3) allow a refund request within 24 hours if you used under 10 minutes.
 - **You need your own cloned voice:** Stay on ElevenLabs. Instant Voice Cloning starts on Starter; Murf Studio lists custom voice clones only as an Enterprise add-on.

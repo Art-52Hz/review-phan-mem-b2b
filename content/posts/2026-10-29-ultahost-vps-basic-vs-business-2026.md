@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "UltaHost VPS Basic vs Business (2026): Is 1 GB RAM Enough? Workloads and Renewal Cost"
 date: 2026-10-29
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 slug: "ultahost-vps-basic-vs-business-2026"
 summary: "Choose UltaHost Basic for one light Linux service; choose Business for a small WordPress site or a few concurrent services. Compare the 24-month invoice, first renewal and workload limits before you commit."
 draft: false
@@ -106,7 +106,7 @@ It can suit a very small, carefully cached site, but leaves little room for the 
 
 ### Can I run n8n on UltaHost VPS Basic?
 
-A single light service may fit, but 1 GB leaves little room for Docker, a database and other services together. Choose Business as the more practical starting point for a modest self-hosted stack, then monitor actual memory use. A [community question about a VPS for n8n and its database stack](https://www.reddit.com/r/n8n/comments/1udm079/what_vps_would_you_recommend_for_getting_started/) shows why the whole stack matters more than n8n alone.
+A single light service may fit, but [1 GB leaves little room](/posts/best-vps-for-n8n/#can-n8n-run-on-1-gb-ram) for Docker, a database and other services together. Choose Business as the more practical starting point for a modest self-hosted stack, then monitor actual memory use. A [community question about a VPS for n8n and its database stack](https://www.reddit.com/r/n8n/comments/1udm079/what_vps_would_you_recommend_for_getting_started/) shows why the whole stack matters more than n8n alone.
 
 ### How much does UltaHost VPS Basic cost for two years?
 

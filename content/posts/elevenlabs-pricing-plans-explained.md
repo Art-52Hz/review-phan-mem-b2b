@@ -2,7 +2,7 @@
 title: "ElevenLabs Pricing (2026): Plans, Credits and Overage Cost"
 date: 2026-10-30T09:00:00+07:00
 lastmod: 2026-12-31
-pricesChecked: 2026-12-29  # elevenlabs.io/pricing 29/12
+pricesChecked: 2026-12-31  # elevenlabs.io/pricing 31/12
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-pricing-plans-explained"
@@ -19,11 +19,11 @@ cover:
 
 **Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-ElevenLabs costs **$0 (Free), $6 (Starter), $22 (Creator) or $99 (Pro) a month**, checked on [elevenlabs.io/pricing](https://elevenlabs.io/pricing) on December 29, 2026. Until January 12, Starter's first month is $1. Creator's first month is $11, with no end date shown. Free has no commercial use, so skip it for monetized videos or client work. Find your job in [the table below](#which-elevenlabs-plan-should-i-pick) to see the cheapest way to cover it. On the website every model costs 1 credit per character; the half rate for Flash v2.5 is an API price, though our December test was billed half.
+ElevenLabs costs **$0 (Free), $6 (Starter), $22 (Creator) or $99 (Pro) a month**, checked on [elevenlabs.io/pricing](https://elevenlabs.io/pricing) on December 31, 2026. Until January 12, Starter's first month is $1. Creator's first month is $11, with no end date shown. Free has no commercial use, so skip it for monetized videos or client work. Find your job in [the table below](#which-elevenlabs-plan-should-i-pick) to see the cheapest way to cover it. On the website every model costs 1 credit per character; the half rate for Flash v2.5 is an API price, though our December test was billed half.
 
-**[Start Starter: ~~$6~~ $1 for the first month](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")** (offer ends January 12, then $6 a month; checked December 29, 2026).
+**[Start Starter: ~~$6~~ $1 for the first month](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")** (offer ends January 12, then $6 a month; checked December 31, 2026).
 
-Prices and plan details below come from ElevenLabs' [official pricing page](https://elevenlabs.io/pricing), its [billing documentation](https://elevenlabs.io/docs/overview/administration/billing) and its [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked December 23, 2026; prices and credits checked December 26, 2026; seats and overage table checked December 24, 2026; refund policy December 26, 2026. Prices are USD and exclude taxes.
+Prices and plan details below come from ElevenLabs' [official pricing page](https://elevenlabs.io/pricing), its [billing documentation](https://elevenlabs.io/docs/overview/administration/billing) and its [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked December 23, 2026; prices and credits checked December 31, 2026; seats and overage table checked December 24, 2026; refund policy December 26, 2026. Prices are USD and exclude taxes.
 
 ## Which ElevenLabs plan should I pick?
 
@@ -33,7 +33,7 @@ Prices and plan details below come from ElevenLabs' [official pricing page](http
 | 4 podcast episodes a month, 20 minutes each | ~60,000 | 72,000-78,000 | 36,000-39,000 | **Starter + $10 of top-ups** (~$16, ~80 minutes). Creator ($22) if you also want a Professional Voice Clone or headroom. |
 | One audiobook chapter, 5,000 words (~36 min) | ~26,800 | 32,200-34,900 | 16,100-17,400 | **Starter + one $5 top-up** (~$11). |
 
-How we counted: our 4,433-character script (826 words) ran 5:54 on Eleven v4 with the Max voice ([see the test](/posts/elevenlabs-for-youtube-voiceover/)), so about 750 characters a minute and 5.4 characters a word. Text to Speech on the website charges 1 credit per character on v4, v3 and Multilingual v2; Flash v2.5 billed half that [in our model test](#model-test-same-script-four-models-december-21-2026), but ElevenLabs' pricing FAQ (checked December 29, 2026) says every model costs 1 credit per character on the website and the half rate applies to Flash through the API, so the plan picks above use the full rate. Retakes cost credits too, except the first two when only the voice sliders changed. The 20-30% is our planning range, not an ElevenLabs figure. 750 characters a minute is the slowest rate we measured; faster voices (about 850-890 characters a minute in our other tests) fit more characters into the same minutes, so treat these credit figures as lower estimates and check the top-up note below.
+How we counted: our 4,433-character script (826 words) ran 5:54 on Eleven v4 with the Max voice ([see the test](/posts/elevenlabs-for-youtube-voiceover/)), so about 750 characters a minute and 5.4 characters a word. The plan picks use 1 credit per character, the website rate for every model in ElevenLabs' pricing FAQ (checked December 31, 2026). Retakes cost credits too, except the first two when only the voice sliders changed. The 20-30% is our planning range, not an ElevenLabs figure. 750 characters a minute is close to the slowest rate we measured (about 740); faster voices (about 850-890 characters a minute in our other tests) fit more characters into the same minutes, so treat these credit figures as lower estimates and check the top-up note below.
 
 Only testing voices: Free (10,000 credits, about 10 minutes, no commercial use). Up to about 110 minutes a month, Starter plus top-ups is cheapest; from there to about 550 minutes, Creator plus top-ups; above that, Pro ($99, 600,000 credits). Scale ($299) only beats Pro plus top-ups above about 1,780 minutes a month. Seats are no reason to upgrade: Free to Business all include 11 Full seats.
 
@@ -52,14 +52,14 @@ Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/ele
 | Creator | $22 | $11 first month | 121,000 | Professional Voice Cloning and additional credits |
 | Pro | $99 | None shown | 600,000 | 44.1 kHz PCM via API (192 kbps starts at Creator) |
 
-On December 24, 2026 the pricing page shows Starter at $1 for the first month until January 12, then $6 per month. The page says first-month offers can be used once. Creator shows $11 for month one, then $22. Treat those as checkout-dependent introductory prices, not reliable long-term budgets. The total cost table uses standard recurring prices and excludes tax.
+On December 31, 2026 the pricing page shows Starter at $1 for the first month until January 12, then $6 per month. When we read it on December 24, the page said first-month offers can be used once. Creator shows $11 for month one, then $22. Treat those as checkout-dependent introductory prices, not reliable long-term budgets. The total cost table uses standard recurring prices and excludes tax.
 
 ### What one included minute costs
 
 | Plan | Included minutes (ElevenLabs estimate) | Per minute, monthly billing | Per minute, annual billing |
 |---|---:|---:|---:|
 | Starter | ~30 | $0.200 | $0.167 |
-| Creator | ~121 | $0.182 | $0.151 |
+| Creator | ~121 | $0.182 | $0.152 |
 | Pro | ~600 | $0.165 | $0.138 |
 | Scale | ~1,800 | $0.166 | $0.138 |
 | Business | ~6,000 | $0.165 | $0.138 |
@@ -92,7 +92,7 @@ Cost is the regular monthly price divided by the plan's credits. A 5-minute voic
 
 ### Non-English narration: our Vietnamese test (December 27 and 30, 2026)
 
-Credits follow characters, not seconds, so a language that reads more slowly per character costs more per minute. We generated two Vietnamese clips on Eleven v4 in the web app and read the balance before and after each one. On December 30 we ran the second clip again on Flash v2.5, same text and voice.
+Credits follow characters, not seconds, so a language that packs more characters into each spoken minute costs more per minute. We generated two Vietnamese clips on Eleven v4 in the web app and read the balance before and after each one. On December 30 we ran the second clip again on Flash v2.5, same text and voice.
 
 | Clip | Characters | Credits charged | Audio length | Credits per minute |
 |---|---:|---:|---:|---:|
@@ -103,9 +103,9 @@ Credits follow characters, not seconds, so a language that reads more slowly per
 
 Our two Vietnamese clips on Eleven v4 cost about 35-40% more credits per minute than the English script. At the v4 rate, Starter's 30,000 credits cover roughly 29 minutes of Vietnamese and Creator's 121,000 about 116 minutes, before retakes. Two short clips are a small sample, so run a 200-300 character test in your own language and voice before you pick a plan.
 
-**Which model to pick for Vietnamese.** ElevenLabs lists Vietnamese for Eleven v4, Eleven v3 and Flash v2.5, but not for Multilingual v2, which covers 29 other languages ([supported languages](https://elevenlabs.io/docs/help-center/other/what-languages-do-you-support), checked December 30, 2026). The web app's model picker listed Vietnamese for v3, Flash v2.5 and Turbo v2.5 on December 30. So don't leave a Vietnamese script on Multilingual v2.
+**Which model to pick for Vietnamese.** ElevenLabs lists Vietnamese for Eleven v4, Eleven v3, Flash v2.5 and the older Turbo v2.5, but not for Multilingual v2, which covers 29 other languages ([models page](https://elevenlabs.io/docs/overview/models), checked December 31, 2026). The web app's model picker listed Vietnamese for v3, Flash v2.5 and Turbo v2.5 on December 30. So don't leave a Vietnamese script on Multilingual v2.
 
-**Flash was billed at half in our tests.** The model picker labels Flash v2.5 and Turbo v2.5 "50% cheaper", and our Vietnamese clip was charged 121 credits for 243 characters, the same half rate we saw on English in [our model test](#model-test-same-script-four-models-december-21-2026). ElevenLabs' pricing FAQ still says every model costs 1 credit per character on the website (checked December 30, 2026). At the rate we were billed, Starter's 30,000 credits would cover about 57 minutes of Vietnamese on Flash and Creator's 121,000 about 230; at the FAQ rate, use the 29 and 116 above. We measured credits and length, not quality: listen to both models on a few sentences with many tone marks before you commit a long script. Budget at the FAQ rate.
+**Flash was billed at half in our tests.** The model picker labels Flash v2.5 and Turbo v2.5 "50% cheaper", and our Vietnamese clip was charged 121 credits for 243 characters, the same half rate we saw on English in [our model test](#model-test-same-script-four-models-december-21-2026). ElevenLabs' pricing FAQ still says every model costs 1 credit per character on the website (checked December 31, 2026). At the rate we were billed, Starter's 30,000 credits would cover about 57 minutes of Vietnamese on Flash and Creator's 121,000 about 230; at the FAQ rate, use the 29 and 116 above. We measured credits and length, not quality: listen to both models on a few sentences with many tone marks before you commit a long script. Budget at the FAQ rate.
 
 **Numbers and abbreviations.** ElevenLabs' advice for misread numbers, dates, symbols and acronyms is to write them out in words the way you want them spoken ([help center](https://elevenlabs.io/docs/help-center/product/core-capabilities/text-to-speech/why-are-numbers-dates-symbols-and-acronyms-not-properly-pronounced-or-spoken-in-the-correct-language), checked December 30, 2026). Normalization is on by default on the website, but if amounts like "100.000đ" or abbreviations like "TP.HCM" come out wrong, write them as full words; spelled-out words add characters, so count them in your budget.
 
@@ -123,7 +123,7 @@ The help center says each character costs 1 credit on the website. We wanted to 
 
 What we took from it:
 
-- **Flash v2.5 cost half.** We ran it twice with the same voice and were charged 506 credits both times. This is not what ElevenLabs' pricing FAQ says (website: 1 credit per character on every model; checked December 29, 2026), so budget at the full rate and treat a half-price bill as a bonus.
+- **Flash v2.5 cost half.** We ran it twice with the same voice and were charged 506 credits both times. This is not what ElevenLabs' pricing FAQ says (website: 1 credit per character on every model; checked December 31, 2026), so budget at the full rate and treat a half-price bill as a bonus.
 - **The voice changes your minutes too.** On v4, Adam read the same text 12 seconds slower than Max. Same credits, about 17% more audio.
 - **You get two versions per click and pay for one.** The editor says so, and the balance matched.
 
@@ -137,7 +137,6 @@ At $6 a month, that is about $0.17 a minute on v4 and $0.08 a minute on Flash v2
 
 ### What we did not like
 
-- **The help center and the bill disagree.** It says 1 credit per character on the website; Flash v2.5 charged us half. Plan at the full rate and check your own balance.
 - **Using credits kills the refund.** The 14-day refund only applies if you used no credits in that period, so test on Free before you pay.
 - **Cancel and the rollover is gone.** Unused paid credits expire when you cancel or downgrade.
 - **One pool for everything.** Dubbing, music and sound effects eat the same credits as narration; ten minutes of automatic dubbing uses 20,000 credits with a watermark, or 30,000 (all of Starter) without one.
@@ -206,7 +205,7 @@ The break-even is about 110 minutes a month at the listed extra-minute price. If
 
 ElevenLabs says self-serve credits reset each month. Paid-plan credits can roll over, subject to the billing guide's limits and account status; Free credits do not build into a permanent balance. The billing page explains that unused paid credits expire when you cancel or downgrade, so do not subscribe early to stockpile credits for an undefined project. Source: [billing and credit rollover](https://elevenlabs.io/docs/overview/administration/billing), checked December 23, 2026.
 
-Creator's first month is shown as $11, then $22 monthly. If that offer applies at your checkout, 12 monthly payments would total $253 before tax ($11 + 11 x $22), rather than $132 or a continuing $11 rate. If you start Starter by January 12 with the $1 offer, 12 monthly payments come to $67 ($1 + 11 x $6) instead of $72; after that date the table's full $6 rate applies. Do not base a multi-year budget on a temporary first invoice.
+Creator's first month is shown as $11, then $22 monthly. If that offer applies at your checkout, 12 monthly payments would total $253 before tax ($11 + 11 x $22). If you start Starter by January 12 with the $1 offer, 12 monthly payments come to $67 ($1 + 11 x $6) instead of $72; after that date the table's full $6 rate applies. Do not base a multi-year budget on a temporary first invoice.
 
 Free output cannot be used commercially. ElevenLabs says eligible content generated on paid plans may be commercially published subject to the terms, your rights to the source material and product-specific exclusions. Later payment does not retroactively license Free generations. Read the [official publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform), checked December 23, 2026, and regenerate the final commercial take while covered by the appropriate paid plan.
 
@@ -232,11 +231,11 @@ These are before retakes; we plan for 20-30% more. Flash v2.5 was billed at half
 
 ### Does ElevenLabs support Vietnamese, and which model should I use?
 
-Yes. ElevenLabs lists Vietnamese for Eleven v4, Eleven v3 and Flash v2.5, but not for Multilingual v2 ([supported languages](https://elevenlabs.io/docs/help-center/other/what-languages-do-you-support), checked December 30, 2026). Its [Vietnamese voices page](https://elevenlabs.io/text-to-speech/vietnamese) does not give a total count of Vietnamese voices. In our test a Vietnamese minute used about 1,040 credits on v4, roughly 35-40% more than English; details in [our Vietnamese test](#non-english-narration-our-vietnamese-test-december-27-and-30-2026).
+Yes. ElevenLabs lists Vietnamese for Eleven v4, Eleven v3, Flash v2.5 and the older Turbo v2.5, but not for Multilingual v2 ([models page](https://elevenlabs.io/docs/overview/models), checked December 31, 2026). For new work it points you to Flash rather than Turbo. Its [Vietnamese voices page](https://elevenlabs.io/text-to-speech/vietnamese) does not give a total count of Vietnamese voices. In our test a Vietnamese minute used about 1,040 credits on v4, roughly 35-40% more than English; details in [our Vietnamese test](#non-english-narration-our-vietnamese-test-december-27-and-30-2026).
 
 ### Starter or Creator: which should I choose?
 
-Pick Starter ($6 a month, $1 for the first month until January 12) for occasional short clips: it already includes the commercial license and Instant Voice Cloning. Pick Creator ($22 a month, $11 for the first month) if you need more than about 110 minutes a month (below that, Starter plus top-ups is cheaper), or want a Professional Voice Clone of your own voice. Prices checked December 29, 2026.
+Pick Starter ($6 a month, $1 for the first month until January 12) for occasional short clips: it already includes the commercial license and Instant Voice Cloning. Pick Creator ($22 a month, $11 for the first month) if you need more than about 110 minutes a month (below that, Starter plus top-ups is cheaper), or want a Professional Voice Clone of your own voice. Prices checked December 31, 2026.
 
 ### Do unused credits carry over?
 
@@ -276,10 +275,10 @@ Only if you ask within 14 days of the payment and have not used any credits in t
 
 ### What do I pay after the $1 first month?
 
-Starter renews at $6 a month and Creator at $22 a month after the discounted first month ([pricing page](https://elevenlabs.io/pricing), checked December 24, 2026). You can cancel before renewal; the plan stays active until the cycle ends.
+Starter renews at $6 a month and Creator at $22 a month after the discounted first month ([pricing page](https://elevenlabs.io/pricing), checked December 31, 2026). You can cancel before renewal; the plan stays active until the cycle ends.
 
 ### Is annual billing cheaper?
 
-Yes. Billed yearly, Starter is $60, Creator $220, Pro $990, Scale $2,990 and Business $9,900 a year, about two months free compared with paying monthly. Per month that is $5 for Starter, $18.33 for Creator and $82.50 for Pro ([pricing page](https://elevenlabs.io/pricing), checked December 24, 2026). Unused paid credits are lost if you downgrade or cancel, so pay yearly only once your monthly usage is steady.
+Yes. Billed yearly, Starter is $60, Creator $220, Pro $990, Scale $2,990 and Business $9,900 a year, the same as 10 monthly payments, so yearly only saves money if you keep the plan longer than 10 months. Per month that is $5 for Starter, $18.33 for Creator and $82.50 for Pro ([pricing page](https://elevenlabs.io/pricing), checked December 31, 2026). Unused paid credits are lost if you downgrade or cancel, so pay yearly only once your monthly usage is steady.
 
 [Start with the ElevenLabs plan that fits your project](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").

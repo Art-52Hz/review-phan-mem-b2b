@@ -2,7 +2,7 @@
 robotsNoIndex: true
 title: "ElevenLabs Pricing: Credits, Revisions and Your Invoice"
 date: 2026-10-11T18:10:00+07:00
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-pricing-freelancers"
@@ -38,7 +38,7 @@ The [official ElevenCreative pricing page](https://elevenlabs.io/pricing), check
 | Starter | $6 | 30,000 |
 | Creator | $22 | 121,000 |
 
-On December 30, 2026 the same page shows introductory offers: Starter $1 for the first month (ends January 12), then $6 a month, and Creator $11 for the first month, then $22. Prices exclude taxes. These are temporary offers, not the recurring amounts in the table. Check the offer presented to your account before paying.
+On December 30, 2026 the same page shows introductory offers: Starter $1 for the first month (ends January 12), then $6 a month, and Creator $11 for the first month, then $22. Prices exclude taxes. These are temporary offers, not the recurring amounts in the table. [Check the offer presented to your account](https://try.elevenlabs.io/01vzwhie5ubt "affiliate") before paying.
 
 Its FAQ says annual billing comes with two months free: Starter is $60 and Creator $220 a year before taxes; an annual monthly-equivalent is not the amount paid each month.
 
@@ -67,7 +67,7 @@ Build the estimate from work items, not from the final recording length alone. H
 | Client rewrite | 900 characters once | 900 |
 | Total | Before further revisions | 5,100 |
 
-At one credit per character, this example needs 5,100 credits. That is the rate Eleven v4 charged us on the website: 4,433 characters used 4,433 credits and gave 5:54 of audio. Flash v2.5 charged about half (121 credits against 243 for the same 243-character line), although the pricing FAQ says every model costs one credit per character on the website, so budget at the full rate. The project itself is invented; only the rates are measured.
+At one credit per character, this example needs 5,100 credits. That is the rate Eleven v4 charged us on the website: 4,433 characters used 4,433 credits and gave 5:54 of audio. Flash v2.5 charged about half (121 credits against 243 for the same [243-character Vietnamese line](/posts/elevenlabs-pricing-plans-explained/#does-elevenlabs-support-vietnamese-and-which-model-should-i-use)), although the pricing FAQ says every model costs one credit per character on the website, so budget at the full rate. The project itself is invented; only the rates are measured.
 
 A 30,000-credit allowance divided by 5,100 gives five complete hypothetical projects with 4,500 credits remaining. That is a ceiling for this narrow scenario: it assumes the whole allowance is available, the rate stays unchanged and no other work consumes credits. It is not a recommendation to book five jobs before checking the account.
 

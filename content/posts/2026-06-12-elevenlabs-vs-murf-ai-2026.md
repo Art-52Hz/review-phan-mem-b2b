@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs vs Murf AI (2026): Pricing, Free Plans and Which to Choose"
 date: 2026-06-12
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 slug: "elevenlabs-vs-murf-ai-2026"
 aliases: ["/posts/best-ai-voice-generator-2026/"]
 draft: false
@@ -27,7 +27,7 @@ You make occasional client or monetized video narration, already edit elsewhere,
 
 **[Start with ElevenLabs](https://try.elevenlabs.io/01vzwhie5ubt)**
 {{% /pick %}}
-{{% pick label="Choose Murf if" name="Creator" price="$228/year" renew="$228/year" note="24 hours of voice generation per year; commercial rights listed." %}}
+{{% pick label="Choose Murf if" name="Creator" price="$228/year, or $29/month" renew="$228/year or $29/month" note="24 hours of voice a year on yearly billing, 2 hours a month on monthly; commercial rights listed." %}}
 You make recurring Canva explainers and expect enough annual work to use a time-based allowance.
 
 **[See Murf plans](https://get.murf.ai/hebxeow3cn2z)**
@@ -43,9 +43,9 @@ Have a script ready? Paste it into our [ElevenLabs credit calculator](/tools/ele
 | Decision | ElevenLabs | Murf Studio |
 |---|---|---|
 | Free evaluation | $0; 10,000 monthly credits; no commercial license | $0; 10 minutes voice generation; no download or commercial rights |
-| Lowest paid plan for this comparison | Starter: $6 monthly, or $60 billed yearly | Creator: $19 monthly equivalent, $228 billed yearly |
-| Higher plan useful for this comparison | Creator: $22 monthly, $220 yearly; first month $11 | Business: $66 monthly equivalent, $792 billed yearly |
-| Published allowance | Starter 30,000 credits/month; Creator 121,000/month | Creator 24 hours/year; Business 96 hours/year |
+| Lowest paid plan for this comparison | Starter: $6 monthly, or $60 billed yearly | Creator: $228 billed yearly (shown as $19/mo), or $29 month to month |
+| Higher plan useful for this comparison | Creator: $22 monthly, $220 yearly; first month $11 | Business: $792 billed yearly (shown as $66/mo), or $99 month to month |
+| Published allowance | Starter 30,000 credits/month; Creator 121,000/month | Creator 24 hours/year, or 2 hours/month on monthly billing; Business 96 hours/year, or 8 hours/month |
 | Commercial permission | Paid plans include commercial license, with product and terms exceptions | Paid plans include commercial rights; Murf recommends Business License for registered businesses |
 | Delivery workflow | Voice generation plus Studio, with credits shared across products | Studio editor, Canva on Creator; PowerPoint and Business License on Business |
 | Best fit | Voice track, cloning needs or shared credit pool | Presentation workflow and an annual time budget |

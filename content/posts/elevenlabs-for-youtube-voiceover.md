@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs for YouTube Voiceover (2026): Credits per Video and Monetization Rights"
 date: 2026-11-12T09:00:00+07:00
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-for-youtube-voiceover"
@@ -93,7 +93,7 @@ The license doesn't get you into the YouTube Partner Program. YouTube's "inauthe
 
 ### How many YouTube videos can 30,000 credits make?
 
-In our test a 5:54 narration used 4,433 credits, so 30,000 credits is about 40 minutes of v4 narration, or six videos like it, before retakes. Your script length and other product use change the count. Source: [ElevenLabs credit pricing](https://elevenlabs.io/pricing), checked December 30, 2026.
+In our test a 5:54 narration used 4,433 credits, so [30,000 credits is about 40 minutes of v4 narration](/posts/elevenlabs-pricing-plans-explained/#how-many-minutes-is-30k-100k-or-121k-credits-on-elevenlabs), or six videos like it, before retakes. Your script length and other product use change the count. Source: [ElevenLabs credit pricing](https://elevenlabs.io/pricing), checked December 30, 2026.
 
 ### Can I monetize a video made with the Free plan?
 

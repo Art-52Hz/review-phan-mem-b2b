@@ -2,7 +2,7 @@
 title: "AI Voiceover for Client Work (2026): ElevenLabs vs Murf Scorecard and Commercial Rights"
 robotsNoIndex: true
 date: 2026-10-03T10:00:00+07:00
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 draft: false
 author: "Vincent Pham"
 slug: "voiceover-evaluation-scorecard"
@@ -51,14 +51,14 @@ These totals multiply the published yearly invoice by each renewal year. ElevenL
 
 Sources: [ElevenLabs official pricing and promotion](https://elevenlabs.io/pricing), [ElevenLabs billing and commercial-use documentation](https://elevenlabs.io/docs/overview/administration/billing), [Murf official Studio pricing](https://murf.ai/pricing), and [Murf commercial rights guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created), checked December 26, 2026.
 
-ElevenLabs measures TTS use in credits. Its pricing FAQ (checked December 30, 2026) says every model costs 1 credit per character on the website, while Turbo and Flash cost 0.5 through the API; in our own website tests Flash v2.5 also charged about half. Paid plans get commercial rights, and Free output is non-commercial with attribution. The price page lists 30,000 monthly credits on Starter and 121,000 on Creator. Murf sells Studio generation time: Creator includes 24 hours a year with commercial rights, Business 96 hours a year plus the Business License, and Free 10 minutes with no commercial rights. Sources: [ElevenLabs billing docs](https://elevenlabs.io/docs/overview/administration/billing), [ElevenLabs pricing](https://elevenlabs.io/pricing) and [Murf Studio pricing](https://murf.ai/pricing), checked December 30, 2026.
+ElevenLabs measures TTS use in credits. Its pricing FAQ (checked December 30, 2026) says every model costs 1 credit per character on the website, while Turbo and Flash cost 0.5 through the API; in our own website tests Flash v2.5 also charged about half. Paid plans get commercial rights, and Free output is non-commercial with attribution. The price page lists [30,000 monthly credits on Starter and 121,000 on Creator](/posts/elevenlabs-pricing-plans-explained/#how-many-minutes-is-30k-100k-or-121k-credits-on-elevenlabs). Murf sells Studio generation time: Creator includes 24 hours a year with commercial rights, Business 96 hours a year plus the Business License, and Free 10 minutes with no commercial rights. Sources: [ElevenLabs billing docs](https://elevenlabs.io/docs/overview/administration/billing), [ElevenLabs pricing](https://elevenlabs.io/pricing) and [Murf Studio pricing](https://murf.ai/pricing), checked December 30, 2026.
 
 ## Which one should you pick?
 
 - **You have a short client narration and want the lowest published paid annual cost:** Choose ElevenLabs Starter at $60/year if its 30,000 monthly credits cover the script and revisions. Paid output has a commercial license; check the model's credit rate before quoting a fixed fee.
 - **You need professional voice cloning or a larger monthly credit pool:** Choose ElevenLabs Creator if the feature requirement justifies $220/year.
 - **You revise voiceovers on a timeline and want a yearly generation-time allowance:** Choose Murf Creator at $228/year if its Studio editor, export and commercial terms fit the job. Preview the actual script before committing to annual billing.
-- **You represent a registered business that requires Murf's Business License:** Choose Murf Business at $792/year, with the license in the listed invoice. Ask Murf for a written fit check if your deliverable is for television or commercial radio, which Murf says requires Enterprise broadcasting rights.
+- **You represent a registered business that requires Murf's Business License:** Choose Murf Business at $792/year, with the license in the listed invoice. Ask Murf for a written fit check if your deliverable is for television, radio or paid online ads, which Murf says require Enterprise broadcasting rights.
 - **You are only deciding whether a voice works:** Use free access to preview, but do not deliver the resulting audio commercially. Recreate the approved take under the paid plan whose license covers the project.
 
 For workflow detail, see our [ElevenLabs vs Murf comparison](/posts/elevenlabs-vs-murf-ai-2026/), [ElevenLabs pricing guide](/posts/elevenlabs-pricing-plans-explained/) and [Murf pricing guide](/posts/murf-ai-pricing-explained/). The scorecard is also listed in our [AI voice tools hub](/ai-voice-tools/).
@@ -81,7 +81,7 @@ No. Murf's Studio pricing page lists no downloads and no commercial rights on Fr
 
 ### Does Murf Creator allow commercial client work?
 
-Murf says all paid Studio plans offer commercial rights for voiceovers. It recommends the Business License for registered businesses; TV and commercial radio broadcasting rights require Enterprise.
+Murf says all paid Studio plans offer commercial rights for voiceovers. It recommends the Business License for registered businesses; broadcasting rights for radio, television and online ads require Enterprise.
 
 ### Is Murf's $19 Creator price charged monthly?
 
