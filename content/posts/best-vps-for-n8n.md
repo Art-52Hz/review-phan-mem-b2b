@@ -1,8 +1,8 @@
 ---
 title: "Best VPS for n8n (2026): RAM Test and Real Cost"
 date: 2026-10-30
-lastmod: 2026-12-29
-pricesChecked: 2026-12-29  # Hostinger, UltaHost (tab 2 nam), Kamatera, Hetzner doc lai 29/12
+lastmod: 2026-12-31
+pricesChecked: 2026-12-29  # Hostinger, UltaHost (tab 2 nam), Kamatera, Hetzner doc lai 29/12; Contabo Cloud VPS 6 doc 31/12
 slug: "best-vps-for-n8n"
 summary: "Choose a VPS for n8n by memory, upfront payment, renewal and maintenance responsibility, with Hostinger and UltaHost compared."
 draft: false
@@ -117,6 +117,8 @@ The totals below show cash invoices, not a monthly average multiplied by elapsed
 The price inputs come from [Hostinger's official VPS pricing](https://www.hostinger.com/vps-hosting) and [UltaHost's official VPS pricing](https://ultahost.com/vps-hosting#art52hz), checked December 24 and again December 29, 2026 (UltaHost on its 2-year tab; the page opens on the 3-year term, $13.23 a month, $476.29 upfront). UltaHost lists the same $15.87 monthly rate at renewal; the renewal total is our multiplication. Taxes are excluded.
 
 **If you would rather not pay 24 months upfront:** Kamatera bills cloud servers monthly (prepaid) or hourly, and hourly servers are billed by the minute, with no long-term contract. Its [pricing page](https://www.kamatera.com/pricing/) starts at $4 a month for 1 vCPU and 1 GB RAM; a 2 vCPU server is $25 a month with 2 GB and $39 with 4 GB (checked December 28 and 29, 2026); disk and extra traffic can change the total. In our test n8n alone peaked at 929 MB with 50 runs at once, so 1 GB leaves no room for Linux and Docker: price a 2 GB or 4 GB configuration before you order. [Price a Kamatera server](https://go.cloudwm.com/visit/?bta=37743&brand=kamatera "affiliate") (affiliate link).
+
+**If you want the most RAM per dollar and can run Linux yourself:** Contabo's [Cloud VPS 6](https://contabo.com/en-us/vps/) lists 6 vCPU cores, 12 GB RAM and 200 GB SSD for $8.46 a month for the first 24 months, against a $9.95 list price, with no setup fee on the 24-month term (checked December 31, 2026; the page does not show the price after 24 months). That is far more memory than the 929 MB n8n used in our 50-run test, so PostgreSQL and a few workers fit beside it. It is an unmanaged server: updates, backups and Docker are your job. [Configure Contabo Cloud VPS 6](https://www.kqzyfj.com/click-101915678-17410641 "affiliate") (affiliate link).
 
 For a qualifying personal or organizational deployment, n8n Community Edition costs $0. The n8n [license guidance](https://support.n8n.io/article/can-i-use-your-license-for-my-use-case), checked December 24, 2026, also allows client work when you build and edit workflows on your own instance and clients only receive outputs. If clients can build or configure workflows, n8n says a commercial license is required; its Enterprise pricing is quote-based, so that use case cannot be added to these totals from a public price. The cost table assumes Community Edition and Redis/PostgreSQL running on the VPS. Separate backups, a custom domain, paid API/model usage, taxes and managed add-on services are optional or workload-specific and are excluded.
 

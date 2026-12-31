@@ -555,6 +555,28 @@
         "checked_at": "2026-12-17",
         "note": "affiliateSource parameter exists; left blank until tested."
       }
+    },
+    {
+      "source_url": "https://contabo.com/en-us/vps/",
+      "referral_url": "https://www.kqzyfj.com/click-101915678-17410641",
+      "label": "Contabo",
+      "offer_id": "contabo-vps",
+      "program_id": "contabo",
+      "commission": {
+        "value": "20-115",
+        "kind": "flat_first_order",
+        "currency": "EUR"
+      },
+      "status": "account_link_verified",
+      "keywords": [
+        "contabo",
+        "cloud vps",
+        "cheap vps"
+      ],
+      "evidence": {
+        "source_url": "https://contabo.com/en/affiliate-program/",
+        "note": "CJ account since 29/10/2026; Contabo welcome email 18/11/2026. VPS 20-115 EUR, VDS 40-120 EUR, new customers only, not cancelled in first 30 days, no self-referral. Cookie 45 days (FAQ). No Contabo brand bidding."
+      }
     }
   ]
 }
