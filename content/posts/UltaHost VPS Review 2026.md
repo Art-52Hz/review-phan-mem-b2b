@@ -1,7 +1,7 @@
 ---
 title: "UltaHost VPS Review (2026): Real Cost, Renewal and Support"
 date: 2026-05-27T00:00:00+07:00
-lastmod: 2026-12-29
+lastmod: 2027-01-01
 draft: false
 author: "Vincent Pham"
 slug: "ultahost-vps-review"
@@ -21,7 +21,7 @@ UltaHost VPS Basic is a reasonable fit for one light Linux service if you accept
 
 Affiliate disclosure: We may earn a commission on a qualifying purchase through this marked link, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).
 
-Prices and features below are from the [official UltaHost VPS plan page](https://ultahost.com/vps-hosting#art52hz), checked on every billing term on December 26, 2026, in USD before tax. Refund terms are from the [official cancellation and refund policy](https://ultahost.com/refund#art52hz), last revised December 25, 2026 and checked December 29, 2026. Confirm the selected term and final checkout total before paying.
+Prices and features below are from the [official UltaHost VPS plan page](https://ultahost.com/vps-hosting#art52hz), checked on every billing term on December 31, 2026, in USD before tax. Refund terms are from the [official cancellation and refund policy](https://ultahost.com/refund#art52hz), last revised December 25, 2026 and checked December 29, 2026. Confirm the selected term and final checkout total before paying.
 
 ## The price you can verify
 
@@ -34,7 +34,7 @@ Each card says it renews at the same monthly rate for the same term, and the pag
 
 **Total cost through one renewal on the 2-year term:** VPS Basic $264.97 over 48 months, VPS Business $469.41. For comparison, Hostinger KVM 1 is $155.76 for the first 24 months and $287.76 for the next 24, or $443.52 over 48 months.
 
-The 48-month figures are calculations: for Basic, the $132.49 first bill plus 24 x $5.52. It assumes the renewal card remains applicable to the renewal order; it excludes taxes, currency conversion and any extras. The official page lists Hestia, CyberPanel, cPanel and Plesk as one-click panels but does not mark which cost extra (checked December 22, 2026), so confirm any panel fee at checkout. A control panel is not required to use a Linux VPS, so the base-cost example assumes SSH and no paid panel. The public pages reviewed do not expose current cPanel or Plesk license prices; add the amount shown in checkout if you require one. Do not treat an unpriced optional license as free.
+The 48-month figures are calculations: for Basic, the $132.49 first bill plus 24 x $5.52. It assumes the renewal card remains applicable to the renewal order; it excludes taxes, currency conversion and any extras. The official page lists Hestia, CyberPanel, cPanel and Plesk as one-click panels but does not mark which cost extra (checked December 31, 2026), so confirm any panel fee at checkout. A control panel is not required to use a Linux VPS, so the base-cost example assumes SSH and no paid panel. The public pages reviewed do not expose current cPanel or Plesk license prices; add the amount shown in checkout if you require one. Do not treat an unpriced optional license as free.
 
 The refund rules got friendlier. UltaHost's policy, revised December 25, 2026, gives a new VPS 30 days from the first payment, and promo or coupon orders follow the same window. A monthly plan gets a full refund. On a 1, 2 or 3-year plan you get the amount you paid minus the days used, charged at the plan's monthly price. For VPS Basic at $6.89 a month, 10 days of use is about $2.30, so a $132.49 order would return roughly $130. Three limits still matter: control panel and Windows licenses, domains, setup fees and extra IPs are never refunded; crypto and bank-wire payments come back as UltaHost wallet credit, not cash; and a second service only qualifies if the account had no refund in the last 6 months. Ask through the Client Area, a ticket or chat before you close the account. After day 30 there is no cash refund: the unused part becomes wallet credit. Contact support before opening a card or PayPal dispute, because the policy says a chargeback suspends the service at once and ends any refund.
 

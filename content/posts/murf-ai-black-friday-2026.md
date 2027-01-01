@@ -2,7 +2,7 @@
 robotsNoIndex: true
 title: "Murf AI Black Friday 2026: Is There a Discount and Which Plan to Buy"
 date: 2026-11-06
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 slug: "murf-ai-black-friday-2026"
 description: "Murf AI showed no Black Friday 2026 price. Current prices: Creator $29 a month or $228 a year, Business $99 or $792. Which plan to buy."
 summary: "We saw no 2026 Black Friday offer. Compare the regular annual baseline, choose a suitable plan and know what to check before paying."
@@ -72,7 +72,7 @@ The renewal examples assume Murf keeps the listed annual price unchanged. They a
 - **You make regular solo YouTube or course narration and need downloadable files:** choose Creator after your own script sample passes. It lists 24 generation hours per year and commercial rights.
 - **You work for a registered business that needs Murf's Business License:** choose Business only after confirming that the included license fits the intended use. Its yearly invoice is $792, versus $228 for Creator.
 - **You have one unapproved script or are checking pronunciation:** stay on Free for previewing. The free tier does not provide downloads or commercial rights.
-- **You need rights for TV, radio or paid online ads:** ask Murf for the applicable Enterprise terms and quote before budgeting. Do not assume either self-serve plan includes broadcast rights.
+- **You need rights for TV, radio or paid online ads:** ask Murf for the applicable Enterprise terms and quote before budgeting. Do not assume either self-serve plan includes [broadcast rights](/posts/murf-ai-pricing-explained/#commercial-rights-and-cancellation).
 - **You need narration once and have no follow-up jobs booked:** avoid a yearly plan for now. Compare the $29 monthly option and a lower-commitment competitor against the actual job revenue.
 
 For a fuller rights and workflow review, see the [Murf AI review](/posts/murf-ai-review-2026/). For generation budgets and billing details, read [Murf AI pricing explained](/posts/murf-ai-pricing-explained/). To compare voice workflows, use [ElevenLabs vs Murf AI](/posts/elevenlabs-vs-murf-ai-2026/).

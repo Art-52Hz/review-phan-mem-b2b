@@ -2,7 +2,7 @@
 title: "AI Voiceover for Client Work (2026): ElevenLabs vs Murf Scorecard and Commercial Rights"
 robotsNoIndex: true
 date: 2026-10-03T10:00:00+07:00
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 draft: false
 author: "Vincent Pham"
 slug: "voiceover-evaluation-scorecard"
@@ -22,7 +22,7 @@ For a paid client voiceover, choose ElevenLabs Starter if you need a low-cost co
 
 **[Compare ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
 
-Prices and license terms below are from the vendors' official pages checked December 26, 2026. The totals use the regular annual prices, in USD before tax. On monthly billing, ElevenLabs Starter's first month is $1 until January 12, then $6 a month.
+Prices and license terms below are from the vendors' official pages checked December 31, 2026. The totals use the regular annual prices, in USD before tax. On monthly billing, ElevenLabs Starter's first month is $1 until January 12, then $6 a month.
 
 ## Client-work scorecard
 
@@ -49,7 +49,7 @@ Rate each item from 1 to 5 for this particular brief and add a note with the evi
 
 These totals multiply the published yearly invoice by each renewal year. ElevenLabs Starter uses the regular annual $60 price. Murf's listed annual invoices include its paid-plan commercial rights and Business License where shown, so the required add-on line is $0. No optional credits, custom terms, tax or currency conversion are included.
 
-Sources: [ElevenLabs official pricing and promotion](https://elevenlabs.io/pricing), [ElevenLabs billing and commercial-use documentation](https://elevenlabs.io/docs/overview/administration/billing), [Murf official Studio pricing](https://murf.ai/pricing), and [Murf commercial rights guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created), checked December 26, 2026.
+Sources: [ElevenLabs official pricing and promotion](https://elevenlabs.io/pricing), [ElevenLabs billing and commercial-use documentation](https://elevenlabs.io/docs/overview/administration/billing), [Murf official Studio pricing](https://murf.ai/pricing), and [Murf commercial rights guidance](https://help.murf.ai/do-i-have-commercial-rights-over-the-voice-over-created), checked December 31, 2026.
 
 ElevenLabs measures TTS use in credits. Its pricing FAQ (checked December 30, 2026) says every model costs 1 credit per character on the website, while Turbo and Flash cost 0.5 through the API; in our own website tests Flash v2.5 also charged about half. Paid plans get commercial rights, and Free output is non-commercial with attribution. The price page lists [30,000 monthly credits on Starter and 121,000 on Creator](/posts/elevenlabs-pricing-plans-explained/#how-many-minutes-is-30k-100k-or-121k-credits-on-elevenlabs). Murf sells Studio generation time: Creator includes 24 hours a year with commercial rights, Business 96 hours a year plus the Business License, and Free 10 minutes with no commercial rights. Sources: [ElevenLabs billing docs](https://elevenlabs.io/docs/overview/administration/billing), [ElevenLabs pricing](https://elevenlabs.io/pricing) and [Murf Studio pricing](https://murf.ai/pricing), checked December 30, 2026.
 

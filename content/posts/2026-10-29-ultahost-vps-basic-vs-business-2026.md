@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "UltaHost VPS Basic vs Business (2026): Is 1 GB RAM Enough? Workloads and Renewal Cost"
 date: 2026-10-29
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 slug: "ultahost-vps-basic-vs-business-2026"
 summary: "Choose UltaHost Basic for one light Linux service; choose Business for a small WordPress site or a few concurrent services. Compare the 24-month invoice, first renewal and workload limits before you commit."
 draft: false
@@ -19,7 +19,7 @@ cover:
 
 **Choose VPS Basic for one lightweight Linux job, such as a static site, personal VPN or webhook receiver. Choose Business for one small WordPress site or a few services that need memory headroom: it doubles RAM from 1 GB to 2 GB and CPU cores from one to two. The displayed 24-month totals are $132.49 for Basic and $234.69 for Business, with the same monthly rates shown for renewal.**
 
-{{< picks title="Which one should you pick?" checked="Dec 17, 2026" >}}
+{{< picks title="Which one should you pick?" checked="Dec 31, 2026" >}}
 {{% pick label="Choose Basic if" name="UltaHost VPS Basic" price="$5.52/mo - $132.49 for 24 months" renew="$5.52/mo for 24 months" note="The current refund policy allows a request within 30 days; longer-term VPS refunds deduct days used" %}}
 Choose Basic for one low-traffic static site, personal VPN, uptime monitor or webhook service that leaves room for Linux and its supporting services inside 1 GB. [See UltaHost plans](https://ultahost.com/#art52hz "affiliate") when you are ready to check the order summary.
 {{% /pick %}}
@@ -30,7 +30,7 @@ Choose Business for a small WordPress installation, a few modest containers, or 
 
 *Affiliate disclosure: this article contains UltaHost referral links. We may earn a commission if you buy, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Based on UltaHost pricing checked November 30, 2026 and its refund policy checked December 29, 2026. Totals use the displayed Linux VPS 24-month rates, a free Hestia or CyberPanel choice, an existing domain, and no optional paid software. Taxes and checkout-only charges are excluded.
+Based on UltaHost pricing checked December 31, 2026 and its refund policy checked December 29, 2026. Totals use the displayed Linux VPS 24-month rates, a free Hestia or CyberPanel choice, an existing domain, and no optional paid software. Taxes and checkout-only charges are excluded.
 
 ## What the 1 GB to 2 GB upgrade buys
 
@@ -41,9 +41,9 @@ Based on UltaHost pricing checked November 30, 2026 and its refund policy checke
 
 Business costs $102.20 more for the first 24 months, or $4.26 more per month on the displayed term. That buys one extra CPU core, 1 GB more RAM, 20 GB more storage, and listed unlimited bandwidth and DDoS protection. Those differences matter more than the plan names: a second service can compete with WordPress for RAM even when visits are low.
 
-The plan page also offers Monthly, Yearly, 2 Years and 3 Years selectors. It exposed the exact selected 2-year rates above. For the month-to-month comparison below, UltaHost's official August 1, 2026 price update lists $6.89 for Basic and $12.29 for Business as the current monthly prices. The plan selector labels percentage discounts for longer terms, but those labels do not reconcile cleanly with the displayed 2-year card rates, so this guide does not guess 12- or 36-month prepaid invoices. Confirm the selected term's amount due and renewal amount on the checkout summary before paying.
+The plan page also offers Monthly, Yearly, 2 Years and 3 Years selectors. It exposed the exact selected 2-year rates above. For the month-to-month comparison below, UltaHost's official August 1, 2026 price update lists $6.89 for Basic and $12.29 for Business as the current monthly prices. The other terms show exact invoices too: Basic is $75.99 for a year or $165.29 for 3 years, and Business is $135.29 or $289.39, each renewing at the same monthly rate for the same term. Confirm the selected term's amount due and renewal amount on the checkout summary before paying.
 
-Sources: [UltaHost Linux VPS plan cards and term selectors](https://ultahost.com/vps-hosting#art52hz), checked December 17, 2026; [UltaHost's official monthly VPS price update](https://ultahost.com/blog/hosting-prices-ultahost-pricing-update/#art52hz), checked November 30, 2026. The plan page lists the specs and says each displayed 2-year rate renews at the same rate for 2 years. The update lists the monthly Basic and Business prices.
+Sources: [UltaHost Linux VPS plan cards and term selectors](https://ultahost.com/vps-hosting#art52hz), checked December 31, 2026; [UltaHost's official monthly VPS price update](https://ultahost.com/blog/hosting-prices-ultahost-pricing-update/#art52hz), checked November 30, 2026. The plan page lists the specs and says each displayed 2-year rate renews at the same rate for 2 years. The update lists the monthly Basic and Business prices.
 
 For a monthly-billed project, the same posted monthly price applies as the service continues. These totals use that rate for each month, not the lower 24-month promotional equivalent:
 
@@ -63,9 +63,9 @@ For a 36-month project, buying the displayed 24-month term means paying for two 
 | VPS Basic with free Hestia or CyberPanel | $132.49 | $132.49 | $198.73 | $264.97 |
 | VPS Business with free Hestia or CyberPanel | $234.69 | $234.69 | $352.05 | $469.41 |
 
-The first invoice is the total UltaHost prints: $132.49 (Basic) and $234.69 (Business). Renewal is 24 x $5.52 and 24 x $9.78. The month-36 allocated figure is the first 24-month invoice plus 12 months at the displayed renewal rate. Cash needed is two full 24-month invoices. UltaHost's VPS page lists Hestia, CyberPanel, cPanel and Plesk without marking which cost extra (checked December 22, 2026), so these totals assume no paid panel license. Taxes, a new domain, paid panels, Windows and optional add-ons are outside this Linux setup.
+The first invoice is the total UltaHost prints: $132.49 (Basic) and $234.69 (Business). Renewal is 24 x $5.52 and 24 x $9.78. The month-36 allocated figure is the first 24-month invoice plus 12 months at the displayed renewal rate. Cash needed is two full 24-month invoices. UltaHost's VPS page lists Hestia, CyberPanel, cPanel and Plesk without marking which cost extra (checked December 31, 2026), so these totals assume no paid panel license. Taxes, a new domain, paid panels, Windows and optional add-ons are outside this Linux setup.
 
-Source: [UltaHost VPS pricing and panel choices](https://ultahost.com/vps-hosting#art52hz), checked November 30, 2026. Verify selected currency, tax and required add-ons in the final cart.
+Source: [UltaHost VPS pricing and panel choices](https://ultahost.com/vps-hosting#art52hz), checked December 31, 2026. Verify selected currency, tax and required add-ons in the final cart.
 
 ## Is 1 GB enough for your workload?
 
