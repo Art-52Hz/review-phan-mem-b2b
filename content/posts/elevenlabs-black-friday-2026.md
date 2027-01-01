@@ -2,7 +2,7 @@
 robotsNoIndex: true
 title: "ElevenLabs Black Friday 2026 (Ended): Current Prices and the Cheapest Way to Pay"
 date: 2026-11-04T09:00:00+07:00
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-black-friday-2026"
@@ -18,11 +18,11 @@ cover:
 
 **Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-ElevenLabs' Black Friday 2026 sale ended on December 1. The [official pricing page](https://elevenlabs.io/pricing), checked December 31, 2026, shows regular prices: Starter $6, Creator $22 and Pro $99 a month. Billed yearly they are $60, $220 and $990. The first month is $1 on Starter until January 12, and $11 on Creator with no end date shown. For a short commercial job, choose Starter monthly.
+ElevenLabs' Black Friday 2026 sale ended on December 1. The [official pricing page](https://elevenlabs.io/pricing), checked January 1, 2027, shows regular prices: Starter $6, Creator $22 and Pro $99 a month. Billed yearly they are $60, $220 and $990. The first month is $1 on Starter until January 12, and $11 on Creator with no end date shown. For a short commercial job, choose Starter monthly.
 
 [Compare ElevenLabs plans through our referral link](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
-> **Black Friday 2026 has ended.** The $99 Creator year and the 50-55% Pro discounts are gone. The current offer is a $1 first month on Starter or an $11 first month on Creator, shown as ending January 12.
+> **Black Friday 2026 has ended.** The $99 Creator year and the 50-55% Pro discounts are gone. The current offer is a $1 first month on Starter, shown as ending January 12, or an $11 first month on Creator with no end date shown.
 
 ## What ElevenLabs costs now
 
@@ -33,7 +33,7 @@ ElevenLabs' Black Friday 2026 sale ended on December 1. The [official pricing pa
 | Creator | $22 | $11 | $220 |
 | Pro | $99 | - | $990 |
 
-Source: [ElevenLabs pricing](https://elevenlabs.io/pricing), checked December 31, 2026. Prices exclude tax. The first-month price is shown for monthly billing.
+Source: [ElevenLabs pricing](https://elevenlabs.io/pricing), checked January 1, 2027. Prices exclude tax. The first-month price is shown for monthly billing, and the page's FAQ says it can be used once.
 
 ## What will you actually pay over 12, 24 or 36 months?
 
@@ -42,11 +42,12 @@ The table repeats today's listed price every year. It is a planning estimate, no
 | Plan and billing | 12 months | 24 months | 36 months | License |
 |---|---:|---:|---:|---|
 | Starter, monthly | $72 | $144 | $216 | Commercial license included |
+| Starter, yearly | $60 | $120 | $180 | Commercial license included |
 | Creator, monthly | $264 | $528 | $792 | Included |
 | Creator, yearly | $220 | $440 | $660 | Included |
 | Pro, yearly | $990 | $1,980 | $2,970 | Included |
 
-**Calculation:** 12 x $6, 12 x $22, $220 or $990 per year. If you start a monthly plan before January 12, year one drops to $67 on Starter ($1 + 11 x $6) or $253 on Creator ($11 + 11 x $22). Taxes and optional Pay As You Go credits are excluded.
+**Calculation:** 12 x $6, 12 x $22, and $60, $220 or $990 per year on yearly billing. With the first-month offers, year one drops to $67 on Starter ($1 + 11 x $6) if you start before January 12, or $253 on Creator ($11 + 11 x $22) while its $11 first month is shown. Taxes and optional Pay As You Go credits are excluded.
 
 The rate matters less if credits expire unused. ElevenLabs says paid subscribers on the same plan can roll over unused credits up to twice their usual quota; canceling or downgrading causes remaining subscription credits to expire at the end of the current cycle. See its [credit rollover and cancellation rules](https://elevenlabs.io/docs/help-center/account/general/what-happens-to-my-subscription-and-quota-at-the-end-of-the-month), checked November 20, 2026. Credits renew on your billing date, not necessarily the first day of the calendar month.
 
@@ -55,7 +56,7 @@ The rate matters less if credits expire unused. ElevenLabs says paid subscribers
 | Your situation | Recommendation | Why |
 |---|---|---|
 | One short client narration, and you need commercial use | Starter monthly at $6 ($1 first month until January 12) | Smallest paid commitment listed with a commercial license; no annual lock-in |
-| You need Professional Voice Cloning for your own approved voice | Creator monthly at $22 ($11 first month until January 12) | The official card includes Professional Voice Cloning; monthly billing lets you stop after the project |
+| You need Professional Voice Cloning for your own approved voice | Creator monthly at $22 ($11 first month, no end date shown) | The official card includes Professional Voice Cloning; monthly billing lets you stop after the project |
 | You publish regularly and use most Creator credits | Creator yearly at $220 | $44 less than twelve $22 monthly payments, but paid up front |
 | You are testing an idea with no confirmed follow-up work | Free for evaluation, then Starter only when the commercial brief is ready | A sale does not make unused annual credits or a premature subscription cheaper |
 
@@ -65,11 +66,11 @@ For more detail on allowance and plan features, read our [ElevenLabs pricing gui
 
 ## FAQ
 
-Price answers use the official pricing page checked December 31, 2026.
+Price answers use the official pricing page checked January 1, 2027.
 
 ### Is the ElevenLabs Black Friday sale still on?
 
-No. It ended on December 1, 2026. On December 26 the pricing page showed a different offer: $1 for the first month of Starter and $11 for Creator, ending January 12.
+No. It ended on December 1, 2026. On January 1, 2027 the pricing page showed a different offer: $1 for the first month of Starter, ending January 12, and $11 for the first month of Creator, with no end date shown.
 
 ### Is there a Black Friday coupon code?
 

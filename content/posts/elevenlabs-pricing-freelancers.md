@@ -2,7 +2,7 @@
 robotsNoIndex: true
 title: "ElevenLabs Pricing: Credits, Revisions and Your Invoice"
 date: 2026-10-11T18:10:00+07:00
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-pricing-freelancers"
@@ -18,9 +18,9 @@ cover:
 
 **Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-ElevenLabs pricing becomes useful when you connect it to a project you can describe: the script, the revisions you include and the output your client needs. Start with the actual invoice and a credit estimate before choosing a subscription.
+Short answer: start on **Starter**. It is $6 a month ($1 for the first month until January 12), gives 30,000 credits (about 30 minutes of speech) and includes the commercial license you need for client work. Move to **Creator** ($22 a month, $11 for the first month) only if you need a Professional Voice Clone or more than about 110 minutes a month. The worksheet below checks that against your own script and revisions.
 
-**Checked December 30, 2026:** Prices below are a dated public-page snapshot, not a quotation for your account. The project example below is planning arithmetic; the credit rates come from our own small tests. For pronunciation and delivery evaluation, use our [ElevenLabs review](/posts/elevenlabs-ai-review-2026/) and [voiceover scorecard](/posts/voiceover-evaluation-scorecard/).
+**Checked January 1, 2027:** Prices below are a dated public-page snapshot, not a quotation for your account. The project example below is planning arithmetic; the credit rates come from our own small tests. For pronunciation and delivery evaluation, use our [ElevenLabs review](/posts/elevenlabs-ai-review-2026/) and [voiceover scorecard](/posts/voiceover-evaluation-scorecard/).
 
 [Download the blank pricing decision worksheet](/downloads/elevenlabs-pricing-decision.txt). No signup is needed.
 
@@ -30,15 +30,17 @@ If reducing the recurring bill is your priority, compare [cheaper ElevenLabs alt
 
 For a newer tier-by-tier buying guide, see [ElevenLabs Free, Starter, Creator and Pro pricing explained](/posts/elevenlabs-pricing-plans-explained/). Use that guide for plan selection and the worksheet below for project allocation.
 
-The [official ElevenCreative pricing page](https://elevenlabs.io/pricing), checked December 30, 2026, lists these standard monthly figures in its FAQ:
+The [official ElevenCreative pricing page](https://elevenlabs.io/pricing), checked January 1, 2027, lists these standard figures on its plan cards:
 
-| Plan | Standard monthly price | Included monthly credits |
-|---|---:|---:|
-| Free | $0 | 10,000 |
-| Starter | $6 | 30,000 |
-| Creator | $22 | 121,000 |
+| Plan | Standard monthly price | Billed yearly | Included monthly credits | About this much speech |
+|---|---:|---:|---:|---:|
+| Free | $0 | - | 10,000 | ~10 min |
+| Starter | $6 | $60 | 30,000 | ~30 min |
+| Creator | $22 | $220 | 121,000 | ~121 min |
 
-On December 30, 2026 the same page shows introductory offers: Starter $1 for the first month (ends January 12), then $6 a month, and Creator $11 for the first month, then $22. Prices exclude taxes. These are temporary offers, not the recurring amounts in the table. [Check the offer presented to your account](https://try.elevenlabs.io/01vzwhie5ubt "affiliate") before paying.
+The minutes are the page's own "Minutes included" estimate. Free has no commercial license, so it cannot be used for paid client work.
+
+On January 1, 2027 the same page shows introductory offers on monthly billing: Starter $1 for the first month (the banner says it ends January 12), then $6 a month, and Creator $11 for the first month, then $22, with no end date shown. The page's FAQ says these offers can be used once. Prices exclude taxes. These are temporary offers, not the recurring amounts in the table. [Check the offer presented to your account](https://try.elevenlabs.io/01vzwhie5ubt "affiliate") before paying.
 
 Its FAQ says annual billing comes with two months free: Starter is $60 and Creator $220 a year before taxes; an annual monthly-equivalent is not the amount paid each month.
 
@@ -100,4 +102,4 @@ Our [whole-project cost guide](/posts/freelance-tool-project-cost/) helps add ed
 | Consider Creator or another plan | A specific feature or measured workload requires it; not simply because a promotion looks attractive |
 | Defer payment | You do not yet know the script, revision scope, required rights or cash commitment |
 
-[Inspect ElevenLabs' current offer through our referral link](https://try.elevenlabs.io/01vzwhie5ubt). Compare it with your completed worksheet before subscribing. Choose the smallest commitment that meets the actual job; no plan is a guarantee of profitable freelance work.
+**[See Starter and Creator on ElevenLabs](https://try.elevenlabs.io/01vzwhie5ubt)** (affiliate link). If your brief fits in about 30 minutes a month, Starter monthly is the smallest paid commitment with a commercial license. Compare it with your completed worksheet before subscribing. Choose the smallest commitment that meets the actual job; no plan is a guarantee of profitable freelance work.
