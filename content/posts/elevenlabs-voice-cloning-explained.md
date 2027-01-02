@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Voice Cloning (2026): Which Plan You Need, Limits and Consent Rules"
 date: 2026-11-09T09:00:00+07:00
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-voice-cloning-explained"
@@ -37,7 +37,7 @@ Starter is enough for Instant cloning. Creator adds Professional cloning, not a 
 
 ## What will the subscription really cost?
 
-The pricing page currently shows a first-month offer of $1 for Starter and $11 for Creator, with the regular monthly renewal prices of $6 and $22. Creator annual billing is $220 per year. The Starter offer ends January 12, 2027. The totals below assume the displayed first-payment offer applies to a new eligible subscription; they exclude tax and optional purchases.
+The pricing page currently shows a first-month offer of $1 for Starter and $11 for Creator, with the regular monthly renewal prices of $6 and $22. Creator annual billing is $220 per year. The Starter offer ends January 12, 2027, and the [pricing FAQ](https://elevenlabs.io/pricing) says first-month offers can be used once (checked January 1, 2027). The totals below assume the displayed first-payment offer applies to a new eligible subscription; they exclude tax and optional purchases.
 
 | Cloning route | 12 months | 24 months | 36 months | License and required add-ons |
 |---|---:|---:|---:|---|

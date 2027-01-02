@@ -1,7 +1,7 @@
 ---
 title: "RDP vs Windows VPS (2026): What You Actually Pay For and Which to Buy"
 date: 2026-11-12
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 slug: "rdp-vs-windows-vps"
 draft: false
 description: "Compare shared RDP, a Windows VPS and MetaTrader hosting by control, session limits and 12 to 36 month costs. See which fits your MT5 or Windows workload."
@@ -46,7 +46,7 @@ The table multiplies today's listed rates by each time horizon. UltaHost prints 
 | UltaHost Business Windows VPS | $289.68 | $579.39 | $869.07 | Your own Windows license is extra; UltaHost does not sell one |
 | MetaTrader Virtual Hosting | $120 at $10/mo | $240 at today's $10/mo equivalent | $360 at today's $10/mo equivalent | 12-month plan is $10/mo; no general Windows desktop or paid add-on is listed |
 
-UltaHost's [Windows VPS pricing and specifications](https://ultahost.com/windows-hosting#art52hz), checked December 27, 2026, list Basic at $16.10/month, 2 CPU cores, 2 GB RAM and 50 GB NVMe, and Business at $24.14/month, 2 CPU cores, 4 GB RAM and 80 GB NVMe; both say they renew at the same monthly rate for two years. Its page lists a 30-day money-back guarantee and sends you to its refund policy for the conditions. UltaHost does not sell Windows licences, so you bring your own; check the order summary for tax or optional backup before paying.
+UltaHost's [Windows VPS pricing and specifications](https://ultahost.com/windows-hosting#art52hz), checked December 27, 2026, list Basic at $16.10/month, 2 CPU cores, 2 GB RAM and 50 GB NVMe, and Business at $24.14/month, 2 CPU cores, 4 GB RAM and 80 GB NVMe; both say they renew at the same monthly rate for two years. Its page lists a 30-day money-back guarantee, but on a yearly or longer order the refund policy returns only the amount paid minus the days used, and crypto or bank-transfer payments come back as wallet credit. Some locations add a monthly fee, shown at checkout. UltaHost does not sell Windows licences, so you bring your own; check the order summary for tax or optional backup before paying.
 
 MetaTrader lists $15/month for one month, $13/month for three months, $10.83/month for six months and $10/month for twelve months, and gives a full refund if you cancel in the first 24 hours. The 24- and 36-month cells extend the current annual equivalent as a planning comparison; they are not quoted future prices. Its [Virtual Hosting rules](https://www.mql5.com/en/vps/rules), checked December 27, 2026, say one rented terminal works with one trading account, users have no physical access, and DLL calls are forbidden. [Current MetaTrader pricing](https://www.mql5.com/en/vps/forex-plans), checked December 31, 2026.
 

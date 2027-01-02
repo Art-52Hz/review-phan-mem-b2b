@@ -1,7 +1,7 @@
 ---
 title: "Best Cheap VPS for Docker (2026): RAM, Storage and Monthly Cost"
 date: 2026-11-05
-lastmod: 2026-12-31
+lastmod: 2027-01-02
 pricesChecked: 2026-12-27
 slug: "best-vps-for-docker"
 summary: "Choose Hostinger KVM 1 for a lean Docker app or KVM 2 for an app and database. Compare prepaid costs, renewals and UltaHost's managed alternative."
@@ -25,7 +25,7 @@ cover:
 {{% pick label="Best for managed support" name="UltaHost VPS Professional" price="$15.87/mo, $380.89 upfront for 24 months" renew="$15.87/mo, $380.88 for the next 24 months" note="Weekly backups are listed as free" %}} Choose this when you want a managed 4 GB server; confirm in writing whether support covers your specific Docker and database tasks. **[See UltaHost VPS plans](https://ultahost.com/#art52hz "affiliate")**. {{% /pick %}}
 {{< /picks >}}
 
-Based on provider pricing checked December 27, 2026 and Docker documentation checked December 29, 2026. Totals are before tax, optional products and any checkout-specific adjustments.
+Based on provider pricing checked December 27, 2026 and Docker documentation checked December 29, 2026. Totals are before tax, optional products and any checkout-specific adjustments. UltaHost says some locations add a monthly fee, shown next to each location at checkout.
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [disclosure](/affiliate-disclosure/).
 
@@ -50,7 +50,7 @@ This is the server bill, not your whole stack. Hostinger says Docker VPS include
 - **One small API, dashboard or test deployment:** choose Hostinger KVM 1 if you can maintain Linux and the application's documented requirements fit within 4 GB RAM and 50 GB storage. It has the lowest 48-month total in this comparison. **Winner for lowest listed 48-month cost with 4 GB RAM: Hostinger KVM 1.**
 - **A production Compose stack with an app, database and worker:** choose Hostinger KVM 2 when you want 8 GB RAM and can manage the server yourself. It costs $127.20 more than KVM 1 over the listed 48-month scenario, a known price for extra capacity rather than an assumed performance gain. **Winner for listed memory capacity: Hostinger KVM 2.**
 - **A small service with admin help as a buying priority:** choose UltaHost Professional only after support confirms the Docker, update and recovery tasks it will handle. It has the same 4 GB RAM as KVM 1, more listed cores and storage, but costs $318.25 more across 48 months. **Winner for the managed-service shortlist: UltaHost Professional, conditional on written support scope.**
-- **You don't want to prepay two years:** Kamatera bills monthly or by the minute with no long-term contract. Its pricing page lists 2 vCPU with 2 GB RAM at $25/month and 2 vCPU with 4 GB at $39/month, each with 20 GB NVMe and 5 TB traffic; extra storage is $0.05/GB a month (checked December 27, 2026, [Kamatera pricing](https://www.kamatera.com/pricing/)). Kept for 24 months, the 4 GB plan costs $936, so it suits short projects and tests more than a long-running stack. There is a 30-day free trial on one server (card required). We have not run our Docker stack on Kamatera. [Price a Kamatera server](https://go.cloudwm.com/visit/?bta=37743&brand=kamatera "affiliate") (affiliate link).
+- **You don't want to prepay two years:** Kamatera bills monthly or by the minute with no long-term contract. Its pricing page lists 2 vCPU with 2 GB RAM at $25/month and 2 vCPU with 4 GB at $39/month, each with 20 GB NVMe and 5 TB traffic; extra storage is $0.05/GB a month (checked December 27, 2026, [Kamatera pricing](https://www.kamatera.com/pricing/)). Kept for 24 months, the 4 GB plan costs $936, so it suits short projects and tests more than a long-running stack. There is a 30-day free trial on one server worth up to $100, with 1 TB of traffic (card required); you are charged after 30 days unless you terminate the server. We have not run our Docker stack on Kamatera. [Price a Kamatera server](https://go.cloudwm.com/visit/?bta=37743&brand=kamatera "affiliate") (affiliate link).
 - **A memory-heavy database, search index, local model or image build:** do not choose from this price table alone. Check the application's official requirements and actual peak memory and disk use first; compare a larger tier only after that. **Winner for a workload above these plans' capacity: none of the three until the needed size is measured.**
 
 ## RAM and storage: budget for the stack, not container count

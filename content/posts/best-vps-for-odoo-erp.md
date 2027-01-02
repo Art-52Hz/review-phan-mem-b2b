@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for Odoo ERP (2026): RAM per User, Storage and Monthly Cost"
 date: 2026-11-12
-lastmod: 2026-12-29
+lastmod: 2027-01-02
 slug: "best-vps-for-odoo-erp"
 summary: "Choose an Odoo VPS by application workload, restore requirements and the full operating bill, with Hostinger and UltaHost plans compared."
 draft: false
@@ -34,7 +34,7 @@ Hostinger and UltaHost prices checked December 26, 2026; Odoo pricing and docume
 
 If you choose Odoo Community, the software license line in this comparison is $0; you still own installation, security, upgrades, backups and support. If you need Odoo Enterprise on your own VPS, Odoo's pricing page lists the Custom plan for on-premise use at $49 per user per month on annual billing for the first 12 months, then shows a $61 regular monthly price. The discount is stated for the first 12 months for initial users. A standard plan is hosted on Odoo Online and is not the self-hosting license in this calculation.
 
-The model uses five paid internal users. It assumes $49 x 5 x 12 for year one, then $61 x 5 x 12 for each following year. The later years use today's displayed regular price as an estimate; get the actual renewal quote before purchase. Portal users are not counted as paid users by Odoo. No paid VPS add-on is required by either listed offer in this model. Implementation, custom code, staff time and an independent off-site backup are excluded because their price depends on your setup. Hostinger lists weekly VPS backups; UltaHost lists snapshots. Those are recovery layers, not a substitute for a separately controlled copy and restore rehearsal.
+The model uses five paid internal users. It assumes $49 x 5 x 12 for year one, then $61 x 5 x 12 for each following year. The later years use today's displayed regular price as an estimate; get the actual renewal quote before purchase. Portal users are not counted as paid users by Odoo. No paid VPS add-on is required by either listed offer in this model. Implementation, custom code, staff time and an independent off-site backup are excluded because their price depends on your setup. UltaHost says some locations add a monthly fee, shown next to each location at checkout. Hostinger lists weekly VPS backups; UltaHost lists snapshots. Those are recovery layers, not a substitute for a separately controlled copy and restore rehearsal.
 
 ## Current shortlist and what the plans actually give you
 

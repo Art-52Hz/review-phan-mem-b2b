@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "TradingView for Forex Traders (2026): Which Plan, Alerts and MT4/MT5 Fit"
 date: 2026-10-29
-lastmod: 2026-12-26
+lastmod: 2027-01-02
 slug: "tradingview-for-forex-traders"
 summary: "Choose a TradingView plan for forex charts and alerts, compare it with MT4/MT5, and check your broker feed before paying for a second trading platform."
 draft: false
@@ -17,17 +17,15 @@ cover:
   relative: false
 ---
 
-For forex, start with TradingView Basic if one chart and manual level checks are enough; choose Essential when you need more than three price alerts or any technical alerts. Keep MT4 or MT5 for broker execution and Expert Advisors unless your broker confirms that your account and symbols are tradable through TradingView. The current US annual list price for Essential is $12.95 per month, billed as $155.40 per year.
+For forex, start with TradingView Basic if one chart and manual level checks are enough; choose Essential when you need more than three price alerts or any technical alerts. Keep MT4 or MT5 for broker execution and Expert Advisors unless your broker confirms that your account and symbols are tradable through TradingView. The current US price for Essential is a first-year special price of $12.95 per month, billed as $155.40 for the first year; renewals are charged at TradingView's regular rate.
 
 **[Compare TradingView plans](https://www.tradingview.com/?aff_id=1173587)**
 
-**Until January 1, 2027:** the pricing page in our account also offers 2-year plans at 30% to 70% off, with Premium at $676.24 for two years (checked December 26, 2026). You only see the 2-year price after you sign in to a free TradingView account. [See all four prices and the renewal catch](/posts/tradingview-plans-explained-2026/#2-year-offer-until-january-1-2027-up-to-70-off).
-
 {{< picks title="Which one should you pick?" checked="Dec 18, 2026" >}}
 {{% pick label="Choose Basic if" name="Basic" price="Free" renew="No subscription renewal" note="One chart per tab; up to 3 price alerts and no technical alerts" %}}You are learning chart layouts or marking a few levels and can check them manually. Keep execution in your broker terminal. [Open TradingView](https://www.tradingview.com/?aff_id=1173587){{% /pick %}}
-{{% pick label="Choose Essential if" name="Essential" price="$12.95/mo billed annually; $155.40 for 12 months" renew="Annual special price; confirm the renewal amount at checkout" note="2 charts per tab, 5 indicators per chart, 20 price alerts and 20 technical alerts" %}}You follow a small pair list and need a few concurrent technical or price alerts without a four-chart workspace. **[Start with TradingView Essential](https://www.tradingview.com/?aff_id=1173587)**{{% /pick %}}
-{{% pick label="Choose Plus if" name="Plus" price="$29.95/mo billed annually; $359.40 for 12 months" renew="Annual special price; confirm the renewal amount at checkout" note="4 charts per tab, 10 indicators per chart, 100 price alerts and 100 technical alerts" %}}You monitor several pairs and routinely need more than 20 active price or technical alerts. **[Compare TradingView plans](https://www.tradingview.com/?aff_id=1173587)**{{% /pick %}}
-{{% pick label="Choose Premium if" name="Premium" price="$59.95/mo billed annually; $719.40 for 12 months" renew="Annual special price; confirm the renewal amount at checkout" note="8 charts per tab, 25 indicators per chart, 400 price alerts and 400 technical alerts" %}}You can name a recurring workload that exceeds Plus limits. Do not upgrade just for a larger plan badge. **[See TradingView plan options](https://www.tradingview.com/?aff_id=1173587)**{{% /pick %}}
+{{% pick label="Choose Essential if" name="Essential" price="$12.95/mo billed annually; $155.40 for 12 months" renew="Renews at TradingView's regular rate; amount not published" note="2 charts per tab, 5 indicators per chart, 20 price alerts and 20 technical alerts" %}}You follow a small pair list and need a few concurrent technical or price alerts without a four-chart workspace. **[Start with TradingView Essential](https://www.tradingview.com/?aff_id=1173587)**{{% /pick %}}
+{{% pick label="Choose Plus if" name="Plus" price="$29.95/mo billed annually; $359.40 for 12 months" renew="Renews at TradingView's regular rate; amount not published" note="4 charts per tab, 10 indicators per chart, 100 price alerts and 100 technical alerts" %}}You monitor several pairs and routinely need more than 20 active price or technical alerts. **[Compare TradingView plans](https://www.tradingview.com/?aff_id=1173587)**{{% /pick %}}
+{{% pick label="Choose Premium if" name="Premium" price="$59.95/mo billed annually; $719.40 for 12 months" renew="Renews at TradingView's regular rate; amount not published" note="8 charts per tab, 25 indicators per chart, 400 price alerts and 400 technical alerts" %}}You can name a recurring workload that exceeds Plus limits. Do not upgrade just for a larger plan badge. **[See TradingView plan options](https://www.tradingview.com/?aff_id=1173587)**{{% /pick %}}
 {{< /picks >}}
 
 *Affiliate disclosure: This article contains TradingView referral links. We may earn a commission from eligible purchases at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
@@ -47,16 +45,16 @@ Source for current prices and plan limits: [TradingView pricing and plan compari
 
 ### The real 12, 24 and 36-month subscription total
 
-The US annual list amounts above are billed for 12 months. TradingView's public pricing page does not give a separate guaranteed future renewal quote. The table below models renewal at the same annual amount currently displayed; it is a planning estimate, not a locked rate. No separate forex charting license or mandatory forex data add-on is listed for these plans. Optional market data for other markets and applicable taxes are excluded.
+The annual amounts above are TradingView's first-year special prices, billed for 12 months. TradingView's help center says discounts apply to the first 12 months only and annual subscriptions renew at a regular rate ([renewal note](https://www.tradingview.com/support/solutions/43000473377-i-got-charged-without-receiving-a-second-year-discount/?aff_id=1173587), checked January 1, 2027). Neither that note nor the pricing page gives the regular rate in dollars, so the 24 and 36-month columns show the first payment plus renewals, not a total we can't confirm. No separate forex charting license or mandatory forex data add-on is listed for these plans. Optional market data for other markets and applicable taxes are excluded.
 
 | Plan | 12 months | 24 months | 36 months |
 | --- | ---: | ---: | ---: |
 | Basic | $0 | $0 | $0 |
-| Essential | $155.40 | $310.80 | $466.20 |
-| Plus | $359.40 | $718.80 | $1,078.20 |
-| Premium | $719.40 | $1,438.80 | $2,158.20 |
+| Essential | $155.40 | $155.40 + 1 renewal | $155.40 + 2 renewals |
+| Plus | $359.40 | $359.40 + 1 renewal | $359.40 + 2 renewals |
+| Premium | $719.40 | $719.40 + 1 renewal | $719.40 + 2 renewals |
 
-Calculation: displayed monthly annual-billing price x 12 x number of years. A different plan price at renewal changes the later-year total. TradingView's data coverage page lists ICE Data Services and IG forex data as real-time with no separate fee, but check the specific provider and symbol you intend to use: [TradingView market data coverage](https://www.tradingview.com/data-coverage/?aff_id=1173587), checked Nov 29, 2026.
+Calculation: the 12-month column is the displayed monthly annual-billing price x 12. Each renewal is charged at TradingView's regular rate, without the first-year discount; check that amount in your account before the renewal date. TradingView's data coverage page lists ICE Data Services and IG forex data as real-time with no separate fee, but check the specific provider and symbol you intend to use: [TradingView market data coverage](https://www.tradingview.com/data-coverage/?aff_id=1173587), checked Nov 29, 2026.
 
 For a second comparison of plan features and commitment length, see [TradingView plans explained](/posts/tradingview-plans-explained-2026/). If your alert needs to reach an automated receiver, read [TradingView webhook alerts and a VPS bot](/posts/tradingview-webhook-alerts-bot-vps-2026/) before budgeting for hosting.
 

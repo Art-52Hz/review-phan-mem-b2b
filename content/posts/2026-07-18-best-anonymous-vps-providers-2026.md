@@ -3,7 +3,7 @@
 robotsNoIndex: true
 title: "Anonymous VPS Providers (2026): What ID Checks, Billing and Logs Really Look Like"
 date: 2026-07-18
-lastmod: 2026-12-29
+lastmod: 2027-01-02
 slug: "best-anonymous-vps-providers-2026"
 draft: false
 description: "Compare VPS identity checks, crypto billing, refund rules and 48-month cost before you buy. See what official provider policies establish and leave unknown."
@@ -33,7 +33,7 @@ Choose Contabo only if its possible verification request is acceptable and you c
 {{% /pick %}}
 {{< /picks >}}
 
-Prices, payment and policy statements below come from provider pages checked November 29, 2026. Prices exclude taxes, exchange fees and optional paid panels unless stated.
+Prices, payment and policy statements below come from provider pages checked November 29, 2026. Prices exclude taxes, exchange fees and optional paid panels unless stated. UltaHost says some locations add a monthly fee, shown next to each location at checkout.
 
 ## The real 48-month cost of UltaHost VPS Basic
 

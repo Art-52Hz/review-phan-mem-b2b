@@ -1,11 +1,11 @@
 ---
 title: "TradingView Free vs Essential vs Plus: Price & Real-Time Data"
 date: 2026-10-29
-lastmod: 2026-12-26
+lastmod: 2027-01-02
 slug: "tradingview-plans-explained-2026"
 summary: "What each TradingView plan costs per month and per year, which limits change between tiers, and the cheapest plan that covers webhook alerts, multi-condition alerts and backtesting."
 draft: false
-description: "Essential is $12.95/mo billed yearly or $14.95 monthly, with a 2-year offer until Jan 1, 2027. What Free, Essential, Plus and Premium add. Checked Dec 28, 2026."
+description: "Essential is $12.95/mo billed yearly or $14.95 monthly. What Free, Essential, Plus and Premium add. Checked Jan 2, 2027."
 keywords: ["tradingview plans", "tradingview pricing 2026", "tradingview essential vs plus", "tradingview webhook alerts plan"]
 categories: ["Trading Tools"]
 tags: ["tradingview", "forex", "trading", "alerts"]
@@ -16,31 +16,13 @@ cover:
   relative: false
 ---
 
-**Choose Basic if three price alerts and one chart are enough. Essential is $12.95 per month billed annually for a small multi-chart workflow; Plus is $29.95 when you need 100 alerts or multi-condition alerts; Premium is $59.95 for 8 charts and 400 alerts. A 2-year offer, valid until January 1, 2027, cuts those prices by 30% to 70% ([details below](#2-year-offer-until-january-1-2027-up-to-70-off)).**
+**Choose Basic if three price alerts and one chart are enough. Essential is $12.95 per month billed annually for a small multi-chart workflow; Plus is $29.95 when you need 100 alerts or multi-condition alerts; Premium is $59.95 for 8 charts and 400 alerts.**
 
 **[Compare TradingView plans and select a tier](https://www.tradingview.com/?aff_id=1173587)**
 
 *Affiliate disclosure: some links are affiliate links. We may earn a commission if you subscribe through them, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Usual annual prices were checked December 24, 2026 on [TradingView's official pricing page](https://www.tradingview.com/pricing/?aff_id=1173587); plan limits, monthly prices and the 2-year offer were checked again December 28, and none had changed. Tax, account-specific offers and separate exchange data can change checkout totals.
-
-## 2-year offer until January 1, 2027: up to 70% off
-
-When we opened the [pricing page](https://www.tradingview.com/pricing/?aff_id=1173587) in our free account on December 25, 2026, it offered two billing choices: monthly, or a discounted 2-year plan. The page says the offer is valid until January 1, 2027. You only see the 2-year price after you sign in to a free TradingView account; signed out, we saw monthly and yearly prices only.
-
-| Plan | 2-year offer, one payment | Works out to | 2 years at the usual annual price |
-|---|---:|---:|---:|
-| Essential | $251.75 (30% off) | $10.49/mo | $310.80 |
-| Plus | $503.16 (40% off) | $20.97/mo | $718.80 |
-| Premium | $676.24 (60% off) | $28.18/mo | $1,438.80 |
-| Ultimate | $1,727.57 (70% off) | $71.98/mo | $4,798.80 |
-
-- **Premium is the standout.** Two years cost $676.24, less than one year at the usual annual price ($719.40), and $173.08 more than two years of Plus.
-- **The discount covers the first 2 years only.** After that, the page says the plan renews at the regular annual price. Set a reminder before the renewal date.
-- **Skip it if you are new to TradingView.** Basic is free, and $251.75 upfront is only a saving if you keep using the plan for two years.
-- **Your price may differ.** We saw this signed in to a free account; signed out, we saw no 2-year option. Check the total, tax and refund terms at checkout.
-
-**[Check the 2-year price in your account](https://www.tradingview.com/?aff_id=1173587)**
+Prices and plan limits were checked January 2, 2027 on [TradingView's official pricing page](https://www.tradingview.com/pricing/?aff_id=1173587). Tax, account-specific offers and separate exchange data can change checkout totals.
 
 ## TradingView plan prices and limits
 
@@ -53,14 +35,14 @@ When we opened the [pricing page](https://www.tradingview.com/pricing/?aff_id=11
 
 ## What is the real 12, 24 and 36 month cost?
 
-The normal price of Essential is $14.95 a month if you pay monthly, or $155.40 a year ($12.95 a month) if you pay yearly. Plus is $34.95 monthly and Premium $69.95 monthly. Over 12 months that is $179.40, $419.40 and $839.40, so yearly billing saves $24, $60 and $120. The pricing page does not state what an annual plan renews at, so the 24 and 36 month columns assume today's prices hold. Check the renewal amount at checkout.
+The normal price of Essential is $14.95 a month if you pay monthly, or $155.40 for the first year ($12.95 a month) if you pay yearly. Plus is $34.95 monthly and Premium $69.95 monthly. Over 12 months that is $179.40, $419.40 and $839.40, so yearly billing saves $24, $60 and $120. The pricing page calls the yearly price a special price, and TradingView's help center says discounts apply to the first 12 months only and annual plans renew at a regular rate ([renewal note](https://www.tradingview.com/support/solutions/43000473377-i-got-charged-without-receiving-a-second-year-discount/?aff_id=1173587), checked January 1, 2027). Neither page gives that regular rate in dollars, so the 24 and 36 month columns show the first payment plus renewals, not a total.
 
 | Plan | 12 months, billed yearly | 12 months, billed monthly | 24 months, billed yearly | 36 months, billed yearly |
 |---|---:|---:|---:|---:|
 | Basic | $0 | $0 | $0 | $0 |
-| Essential | $155.40 | $179.40 | $310.80 | $466.20 |
-| Plus | $359.40 | $419.40 | $718.80 | $1,078.20 |
-| Premium | $719.40 | $839.40 | $1,438.80 | $2,158.20 |
+| Essential | $155.40 | $179.40 | $155.40 + 1 renewal | $155.40 + 2 renewals |
+| Plus | $359.40 | $419.40 | $359.40 + 1 renewal | $359.40 + 2 renewals |
+| Premium | $719.40 | $839.40 | $719.40 + 1 renewal | $719.40 + 2 renewals |
 
 **What is included in the total:** software charges from the official pricing page. **What is not included:** sales tax, AI Copilot (a paid add-on whose price the pricing page does not show), exchange data feeds and any broker or webhook receiver. Feed prices depend on the exchange and on whether you count as a professional; see [TradingView's market data instructions](https://www.tradingview.com/support/solutions/43000471705-how-to-purchase-additional-market-data/?aff_id=1173587), checked December 24, 2026.
 

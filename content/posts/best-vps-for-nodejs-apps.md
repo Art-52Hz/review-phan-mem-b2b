@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for Node.js Apps (2026): RAM, PM2 Setup and Monthly Cost"
 date: 2026-11-09
-lastmod: 2026-12-29
+lastmod: 2027-01-02
 slug: "best-vps-for-nodejs-apps"
 summary: "Choose Hostinger KVM 1 for a lean Node.js API or KVM 2 for an app with a database. Compare UltaHost, upfront costs and a practical deployment checklist."
 description: "Compare cheap VPS plans for Node.js apps: Hostinger vs UltaHost specs, upfront costs, renewals and a practical setup checklist for APIs and web apps."
@@ -22,7 +22,7 @@ cover:
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. Read our [disclosure](/affiliate-disclosure/).
 
-Prices below are public US dollar offers checked December 25-26, 2026. Bills exclude tax, domain renewal and optional external services; workload recommendations are editorial judgments, not benchmark results.
+Prices below are public US dollar offers checked December 25-26, 2026. Bills exclude tax, domain renewal and optional external services; workload recommendations are editorial judgments, not benchmark results. UltaHost says some locations add a monthly fee, shown next to each location at checkout.
 
 ## Compare Node.js VPS plans and cash due
 

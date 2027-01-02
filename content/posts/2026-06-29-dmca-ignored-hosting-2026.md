@@ -3,7 +3,7 @@
 robotsNoIndex: true
 title: "DMCA Ignored Hosting (2026): What Providers Actually Promise"
 date: 2026-06-29
-lastmod: 2026-12-26
+lastmod: 2027-01-02
 slug: "dmca-ignored-hosting-2026"
 draft: false
 description: "Evaluate DMCA ignored hosting claims against actual provider policies. Check complaint handling, content permissions, backups and migration before buying."
@@ -43,7 +43,7 @@ The UltaHost **VPS Basic** card shows **$5.52/month, billed $132.49 every 2 year
 
 For comparison, Hostinger KVM 1 displays **$155.76 upfront for 24 months** ($6.49/month, as listed on the official page, checked December 26, 2026), then **$11.99/month for the next 24 months**. It includes 4 GB RAM and 50 GB NVMe, so these are different configurations, not a performance-equivalent price contest. Source: [Hostinger VPS pricing and renewal terms](https://www.hostinger.com/pricing/vps-hosting), checked December 26, 2026.
 
-The following calculation uses UltaHost Basic, Linux and a free panel, retaining the same two-year billing cycle. It assumes an existing domain and no optional paid software. Mandatory paid add-ons shown for this configuration: none; panel license: $0. Taxes depend on the buyer and are excluded. Future renewals use today's published rate, not a guaranteed future invoice.
+The following calculation uses UltaHost Basic, Linux and a free panel, retaining the same two-year billing cycle. It assumes an existing domain and no optional paid software. Mandatory paid add-ons shown for this configuration: none; panel license: $0. Taxes depend on the buyer and are excluded. UltaHost says some locations add a monthly fee, shown next to each location at checkout. Future renewals use today's published rate, not a guaranteed future invoice.
 
 | Planning horizon | Hosting allocated to months used | Required panel/add-ons | Cumulative hosting cash paid | Prepaid service left at horizon |
 |---|---|---|---|---|

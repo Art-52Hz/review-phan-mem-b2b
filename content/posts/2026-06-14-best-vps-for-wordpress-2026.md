@@ -4,7 +4,7 @@ date: 2026-06-14
 slug: "best-vps-for-wordpress-2026"
 aliases: ["/posts/managed-wordpress-vps-hosting-2026/"]  # 28/12/2026 gop bai managed WordPress vao day; ban cu tools/gsc/ban-cu-2812/
 draft: false
-lastmod: 2026-12-29
+lastmod: 2027-01-02
 description: "Compare Hostinger and UltaHost WordPress VPS plans by upfront bill, renewal, optional control panel cost, management needs and migration risk."
 keywords: ["VPS for WordPress", "WordPress VPS checklist"]
 categories: ["Hosting", "VPS"]
@@ -30,7 +30,7 @@ cover:
 
 **Affiliate disclosure:** The marked UltaHost links may earn us a commission on a qualifying purchase. Read our [affiliate disclosure](/affiliate-disclosure/).
 
-Prices were rechecked on official provider pages on December 25-26, 2026, included features on December 26, 2026. Totals exclude tax and currency conversion.
+Prices were rechecked on official provider pages on December 25-26, 2026, included features on December 26, 2026. Totals exclude tax and currency conversion. UltaHost says some locations add a monthly fee, shown next to each location at checkout.
 
 ## Hostinger vs UltaHost: plans and renewal prices
 

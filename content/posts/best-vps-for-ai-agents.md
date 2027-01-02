@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for AI Agents (2026): RAM, Docker and Monthly Cost"
 date: 2026-10-30
-lastmod: 2026-12-31
+lastmod: 2027-01-02
 slug: "best-vps-for-ai-agents"
 summary: "Pick a VPS for an API-based agent by its full Docker stack and renewal bill: Hostinger KVM 2 for 4 GB+ workloads, or UltaHost Professional for managed support."
 description: "Compare VPS RAM, Docker fit and 12, 24 and 36-month costs for AI agents, including prepaid terms and renewal rates for Hostinger and UltaHost."
@@ -22,7 +22,7 @@ cover:
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on a qualifying purchase at no extra cost to you. Read our [affiliate disclosure](/affiliate-disclosure/).
 
-Based on official plan pages checked December 26, 2026. Costs below are arithmetic on the displayed USD rates; your checkout may vary by location, taxes and selected options.
+Based on official plan pages checked December 26, 2026. Costs below are arithmetic on the displayed USD rates; your checkout may vary by location, taxes and selected options. UltaHost says some locations add a monthly fee, shown next to each location at checkout.
 
 ## Quick plan fit
 

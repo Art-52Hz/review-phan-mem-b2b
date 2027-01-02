@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Best Cheap VPS for a Discord or Telegram Bot (2026): RAM, Uptime and Monthly Cost"
 date: 2026-11-10
-lastmod: 2026-12-29
+lastmod: 2027-01-02
 slug: "best-vps-for-discord-bot"
 summary: "Hostinger KVM 1 is the cheapest sensible always-on home for a Discord or Telegram bot. Compare UltaHost, upfront costs, renewals and the specs a bot really needs."
 description: "Compare cheap VPS plans for a Discord or Telegram bot: Hostinger vs UltaHost RAM, upfront cost, renewal prices and a 24/7 setup checklist."
@@ -50,7 +50,7 @@ UltaHost labels its Linux VPS plans managed, while Hostinger's VPS gives root ac
 
 ## What the first invoice and renewal add up to
 
-These are the actual public offer totals, not monthly prices multiplied by a guessed contract. Both providers show a 24-month minimum on the quoted offer. The 12-month column is the cash invoice for the available 24-month term, so it buys another year of service beyond that horizon. No required license or add-on is listed for a basic Linux bot; tax and optional control panels are excluded.
+These are the actual public offer totals, not monthly prices multiplied by a guessed contract. Both providers show a 24-month minimum on the quoted offer. The 12-month column is the cash invoice for the available 24-month term, so it buys another year of service beyond that horizon. No required license or add-on is listed for a basic Linux bot; tax and optional control panels are excluded. UltaHost says some locations add a monthly fee, shown next to each location at checkout.
 
 | Provider and plan | 12-month horizon: cash billed | 24-month total | 36-month total and billing detail |
 |---|---:|---:|---|

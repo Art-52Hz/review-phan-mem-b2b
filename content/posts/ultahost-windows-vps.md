@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "UltaHost Windows VPS (2026): Plans, License Cost and RDP Setup"
 date: 2026-11-09
-lastmod: 2026-12-29
+lastmod: 2027-01-02
 slug: "ultahost-windows-vps"
 draft: false
 description: "Compare UltaHost Windows VPS plans, verify license and renewal costs, and set up a safer RDP connection. See which plan fits your workload."
@@ -15,7 +15,7 @@ cover:
   relative: false
 ---
 
-For one modest Windows application, shortlist UltaHost Basic; choose Business when 4 GB RAM better fits the software requirements. **You need your own Windows license:** UltaHost's FAQ says it does not sell them. Basic is $16.10/mo, billed as $386.29 for 24 months before tax, and renews at the same rate.
+For one modest Windows application, shortlist UltaHost Basic; choose Business when 4 GB RAM better fits the software requirements. **You need your own Windows license:** UltaHost's FAQ says it does not sell them. Basic is $16.10/mo, billed as $386.29 for 24 months before tax, and renews at the same rate. UltaHost says some locations add a monthly fee, shown next to each location at checkout.
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on qualifying purchases. [Read our disclosure](/affiliate-disclosure/).
 

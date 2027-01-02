@@ -1,7 +1,7 @@
 ---
 title: "How Much VPS RAM Do You Need (2026): Sizing by App with Real Plan Prices"
 date: 2026-11-05
-lastmod: 2026-12-29
+lastmod: 2027-01-02
 pricesChecked: 2026-12-27
 slug: "how-to-choose-vps-ram"
 summary: "Choose VPS RAM around your app, database and overlapping jobs. Compare Hostinger plans with UltaHost and check memory before upgrading."
@@ -61,7 +61,7 @@ Both providers charge the whole term upfront. Hostinger shows 24-month terms; Ul
 | Hostinger KVM 2 | 8 GB / 2 vCPU | $210.96 ($8.79 x 24) | $359.76 ($14.99 x 24) | $570.72 |
 | Hostinger KVM 4 | 16 GB / 4 vCPU | $311.76 ($12.99 x 24) | $695.76 ($28.99 x 24) | $1,007.52 |
 
-Sources: [Hostinger VPS plan prices, resources and billing terms](https://www.hostinger.com/vps-hosting), checked December 29, 2026; [UltaHost VPS plan prices, resources and billing terms](https://ultahost.com/vps-hosting#art52hz), checked December 27, 2026. The 36-month cash total includes the full 24-month renewal invoice even though 12 months of that renewed term remain unused at month 36. Taxes and checkout changes are excluded.
+Sources: [Hostinger VPS plan prices, resources and billing terms](https://www.hostinger.com/vps-hosting), checked December 29, 2026; [UltaHost VPS plan prices, resources and billing terms](https://ultahost.com/vps-hosting#art52hz), checked December 27, 2026. The 36-month cash total includes the full 24-month renewal invoice even though 12 months of that renewed term remain unused at month 36. Taxes and checkout changes are excluded. UltaHost says some locations add a monthly fee, shown next to each location at checkout.
 
 Neither provider's Linux cards list a required paid license or add-on, and both list free weekly backups. The table assumes no paid panel, domain or offsite backup. The real difference is service: UltaHost cards say "Managed Server", Hostinger's do not. A managed label does not say which application tasks support will handle, so confirm the scope before choosing it for client work.
 

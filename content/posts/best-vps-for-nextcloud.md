@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Best VPS for Nextcloud (2026): Storage, RAM and Real Monthly Cost"
 date: 2026-11-15
-lastmod: 2026-12-29
+lastmod: 2027-01-02
 slug: "best-vps-for-nextcloud"
 summary: "Choose a Nextcloud VPS by usable disk, memory headroom, recovery needs and the cash due at renewal."
 draft: false
@@ -40,7 +40,7 @@ Choose this if the provider confirms that its management covers your operating s
 
 *Affiliate disclosure: some links are affiliate links. We may earn a commission at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Based on official plan and documentation pages checked November 28, 2026. Costs below exclude tax, domain renewal, separately purchased backup storage and labor because no required price for those items is shown on the cited plan pages.
+Based on official plan and documentation pages checked November 28, 2026. Costs below exclude tax, domain renewal, separately purchased backup storage and labor because no required price for those items is shown on the cited plan pages. UltaHost says some locations add a monthly fee, shown next to each location at checkout.
 
 ## Current plans and what they buy
 

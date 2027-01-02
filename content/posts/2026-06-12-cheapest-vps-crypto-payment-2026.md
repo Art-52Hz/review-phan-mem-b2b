@@ -12,7 +12,7 @@ cover:
   image: "/images/thumbs/cheapest-vps-crypto-payment-2026.webp"
   alt: "Cheapest VPS with Crypto Payment: aiprofreelancer.com guide cover"
   relative: false
-lastmod: 2026-12-29
+lastmod: 2027-01-02
 description: "Compare Bitcoin and crypto VPS costs across 12, 24 and 36 months, including renewal prices, wallet funding and refund limits. Updated Nov 29, 2026."
 ---
 
@@ -29,7 +29,7 @@ For a Bitcoin VPS with a transparent annual bill, Namecheap's Spark plan costs $
 
 **Affiliate disclosure:** Some links are affiliate links. We may earn a commission on a qualifying purchase. This comparison uses published provider terms and arithmetic, not hands-on performance tests.
 
-Prices, renewals and payment rules below were checked on official provider pages on Nov 29, 2026. Crypto network fees, taxes, exchange-rate movement and any account-funding remainder are not included unless stated. Confirm the final invoice before sending a transaction.
+Prices, renewals and payment rules below were checked on official provider pages on Nov 29, 2026. Crypto network fees, taxes, exchange-rate movement and any account-funding remainder are not included unless stated. UltaHost says some locations add a monthly fee, shown next to each location at checkout. Confirm the final invoice before sending a transaction.
 
 ## Real cost for 12, 24 and 36 months
 

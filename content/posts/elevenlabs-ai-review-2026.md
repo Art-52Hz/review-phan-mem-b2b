@@ -11,13 +11,13 @@ cover:
   image: "/images/thumbs/elevenlabs-ai-review-2026.webp"
   alt: "ElevenLabs Review: aiprofreelancer.com guide cover"
   relative: false
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 description: "We ran ElevenLabs on a 6-minute script and on five hard names: what it charged, what Free can't do, and which plan to start on."
 ---
 
 **Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-ElevenLabs is the voice tool we'd start a freelancer on. On our account it charged one credit per character on Eleven v4 (4,433 credits for a 5:54 narration), about half that on Flash v2.5, and returned two takes per click. Free output can't be used for clients; Starter ($1 for the first month until January 12, then $6) is the cheapest plan with a commercial license. [Compare ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
+ElevenLabs is the voice tool we'd start a freelancer on. On our account it charged one credit per character on Eleven v4 (4,433 credits for a 5:54 narration), about half that on Flash v2.5, and returned two takes per click. Free output can't be used for clients; Starter ($1 for the first month until January 12, then $6; the [pricing FAQ](https://elevenlabs.io/pricing) says the first-month offer can be used once, checked January 1, 2027) is the cheapest plan with a commercial license. [Compare ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate").
 
 Prices checked December 31, 2026 on ElevenLabs' [pricing page](https://elevenlabs.io/pricing), output rights in its [publishing policy](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform) on December 31, 2026. Prices exclude tax. We have measured credits and length, not judged pronunciation by ear yet.
 

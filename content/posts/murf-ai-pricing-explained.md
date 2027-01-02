@@ -1,7 +1,7 @@
 ---
 title: "Murf AI Pricing 2026: Creator vs Business and Free Test"
 date: 2026-11-12T09:00:00+07:00
-lastmod: 2026-12-31
+lastmod: 2027-01-02
 draft: false
 author: "Vincent Pham"
 slug: "murf-ai-pricing-explained"
@@ -78,7 +78,7 @@ We opened a Free Murf Studio account and ran the exact 193-character script we u
 
 ![Murf export dialog on the Free plan with formats listed and a notice to upgrade to download](/images/murf-free-export-locked-2026-12-08.webp)
 
-At that rate, Free's 10 minutes cover roughly 40 previews of a short script like this one. It is enough to compare voices against ElevenLabs before paying; it is not enough to deliver anything, because there is no download. If you need a file for a client this month, that is the real difference: ElevenLabs Starter gives you downloadable, commercially licensed audio for [$1 for the first month until January 12](https://try.elevenlabs.io/01vzwhie5ubt "affiliate"), while on Murf the first downloadable plan is [Creator](https://get.murf.ai/hebxeow3cn2z "affiliate"), at $29 for one month or $228 billed annually.
+At that rate, Free's 10 minutes cover roughly 40 previews of a short script like this one. It is enough to compare voices against ElevenLabs before paying; it is not enough to deliver anything, because there is no download. If you need a file for a client this month, that is the real difference: ElevenLabs Starter gives you downloadable, commercially licensed audio for [$1 for the first month until January 12](https://try.elevenlabs.io/01vzwhie5ubt "affiliate") (the ElevenLabs [pricing FAQ](https://elevenlabs.io/pricing) says it can be used once, checked January 1, 2027), while on Murf the first downloadable plan is [Creator](https://get.murf.ai/hebxeow3cn2z "affiliate"), at $29 for one month or $228 billed annually.
 
 ### Follow-up test: one minute of a YouTube script (December 22, 2026)
 

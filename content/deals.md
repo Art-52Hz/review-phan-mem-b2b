@@ -1,10 +1,10 @@
 ---
 title: "Current Deals and Prices for Freelancers: VPS, AI Voice and SEO Tools"
 date: 2026-11-23
-lastmod: 2026-12-31
+lastmod: 2027-01-02
 url: "/deals/"
-description: "Sale status, real prices and renewal rates for Hostinger, UltaHost, ElevenLabs, TradingView, Murf, Mangools and Systeme.io, with the date we checked."
-summary: "Current sale status for the VPS, AI voice, trading and SEO tools we cover, with the price you pay now and what it renews at."
+description: "Sale status, real prices and renewal rates for Hostinger, UltaHost, ElevenLabs, Murf, Mangools and Systeme.io, with the date we checked."
+summary: "Current sale status for the VPS, AI voice, SEO and funnel tools we cover, with the price you pay now and what it renews at."
 ShowToc: false
 ShowReadingTime: false
 ShowShareButtons: true
@@ -24,7 +24,7 @@ KVM 1 is $155.76 upfront for 24 months and renews at $11.99/mo. KVM 2 (2 vCPU, 8
 **[See Hostinger VPS prices](https://www.hostinger.com/)**
 {{% /deal %}}
 {{% deal name="UltaHost VPS" status="ended" offer="Sale ended Dec 5 · VPS Basic from $4.59/mo on 3 years ($165.29)" checked="Dec 26, 2026" guide="/posts/ultahost-vps-review/" %}}
-The 3-year term is $165.29 upfront and renews at the same $4.59/mo; the 2-year term is $132.49 ($5.52/mo). Managed VPS; read the refund rules before you prepay 2 or 3 years.
+The 3-year term is $165.29 upfront and renews at the same $4.59/mo; the 2-year term is $132.49 ($5.52/mo). Managed VPS. If you cancel within 30 days on a yearly or longer term, you get back the amount paid minus the days used, and some locations add a monthly fee at checkout.
 
 **[See current UltaHost VPS prices](https://ultahost.com/#art52hz)**
 {{% /deal %}}
@@ -34,7 +34,7 @@ The 3-year term is $165.29 upfront and renews at the same $4.59/mo; the 2-year t
 
 {{< deals >}}
 {{% deal name="ElevenLabs" status="live" offer="Starter $1 for the first month, until Jan 12" checked="Dec 31, 2026" guide="/posts/elevenlabs-pricing-plans-explained/" %}}
-Starter is $1 for month one until January 12, then $6 per month (30,000 credits, commercial license, Instant Voice Cloning). Creator is $11 for month one, then $22. Twelve months of Starter billed monthly come to $67; billed yearly it is $60, so pay yearly only if you know you need the full year.
+Starter is $1 for month one until January 12, then $6 per month (30,000 credits, commercial license, Instant Voice Cloning). Creator is $11 for month one, then $22. The [pricing FAQ](https://elevenlabs.io/pricing) says first-month offers can be used once (checked January 1, 2027). Twelve months of Starter billed monthly come to $67; billed yearly it is $60, so pay yearly only if you know you need the full year.
 
 **[Get ElevenLabs Starter for $1](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
 {{% /deal %}}
@@ -45,14 +45,9 @@ No sale banner on the official Studio pricing page. Creator is $228 billed yearl
 {{% /deal %}}
 {{< /deals >}}
 
-## Trading and SEO tools
+## SEO and funnel tools
 
 {{< deals >}}
-{{% deal name="TradingView" status="live" offer="2-year plans 30% to 70% off, until Jan 1, 2027" checked="Dec 28, 2026" guide="/posts/tradingview-plans-explained-2026/" %}}
-One payment for 2 years: Essential $251.75, Plus $503.16, Premium $676.24, Ultimate $1,727.57. After that it renews at the regular annual price. Premium for 2 years costs less than one year at its usual annual price ($719.40). You only see these prices after you sign in to a free TradingView account; signed out, we saw monthly and yearly prices only.
-
-**[See TradingView plans](https://www.tradingview.com/?aff_id=1173587)**
-{{% /deal %}}
 {{% deal name="Mangools (KWFinder)" status="waiting" offer="No sale shown · Basic $452.40/yr for US visitors" checked="Nov 26, 2026" guide="/posts/mangools-pricing-explained/" %}}
 No Black Friday banner on the pricing page. US annual prices: Basic $452.40, Premium $632.40. Mangools shows lower prices in some countries (Basic was $226.20 a year from Vietnam on December 18, 2026), so check the page from where you are.
 

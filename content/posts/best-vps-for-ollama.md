@@ -1,7 +1,7 @@
 ---
 title: "Best VPS for Ollama (2026): RAM, CPU-Only Speed and Real Monthly Cost"
 date: 2026-11-18
-lastmod: 2026-12-29
+lastmod: 2027-01-02
 slug: "best-vps-for-ollama"
 summary: "Choose a CPU-only VPS for small Ollama models, compare Hostinger and UltaHost prices, and learn when a GPU server is the better buy."
 draft: false
@@ -37,7 +37,7 @@ That tradeoff appeared in a real r/ollama question: a user on an 8 GB VPS had on
 
 ## Plan specs and the bill you actually commit to
 
-Hostinger says its plans are paid upfront and that the monthly equivalent is the total divided by the term. The figures below use the official U.S. page's 24-month offer and its displayed renewal rate. The 36-month column is a planning total: the 24-month first invoice plus 12 months at the displayed renewal rate. The provider quotes renewal for another 24-month term, so the 36-month figure is not a separate checkout quote. Tax and checkout-only options are excluded because the public pages do not show a fixed amount for them. No paid license is required for the Linux Ollama setup described here.
+Hostinger says its plans are paid upfront and that the monthly equivalent is the total divided by the term. The figures below use the official U.S. page's 24-month offer and its displayed renewal rate. The 36-month column is a planning total: the 24-month first invoice plus 12 months at the displayed renewal rate. The provider quotes renewal for another 24-month term, so the 36-month figure is not a separate checkout quote. Tax and checkout-only options are excluded because the public pages do not show a fixed amount for them. UltaHost says some locations add a monthly fee, shown next to each location at checkout. No paid license is required for the Linux Ollama setup described here.
 
 | Plan | Resources | 12 months | First 24-month invoice | Cash paid by month 36, estimate | Next 24-month renewal quote |
 |---|---|---:|---:|---:|---:|

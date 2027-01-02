@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs vs Murf AI (2026): Pricing, Free Plans and Which to Choose"
 date: 2026-06-12
-lastmod: 2026-12-31
+lastmod: 2027-01-02
 slug: "elevenlabs-vs-murf-ai-2026"
 aliases: ["/posts/best-ai-voice-generator-2026/"]
 draft: false
@@ -17,7 +17,7 @@ cover:
 
 **Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. We may receive compensation from Murf AI for purchases made through Murf links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-For a small commercial voiceover, choose ElevenLabs Starter: it costs $1 for the first month (until January 12, 2027), then $6 month to month, or $60 for a year, and includes a commercial license. Choose Murf Creator when Canva narration and a predictable 24-hour annual allowance matter more than a smaller first invoice. Murf's free trial cannot export audio, so it is a preview rather than a zero-cost delivery plan.
+For a small commercial voiceover, choose ElevenLabs Starter: it costs $1 for the first month (until January 12, 2027; the [pricing FAQ](https://elevenlabs.io/pricing) says it can be used once, checked January 1, 2027), then $6 month to month, or $60 for a year, and includes a commercial license. Choose Murf Creator when Canva narration and a predictable 24-hour annual allowance matter more than a smaller first invoice. Murf's free trial cannot export audio, so it is a preview rather than a zero-cost delivery plan.
 
 [See ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt) or [compare Murf plans](https://get.murf.ai/hebxeow3cn2z).
 

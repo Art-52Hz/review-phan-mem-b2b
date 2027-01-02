@@ -2,7 +2,7 @@
 title: "AI Voiceover for Client Work (2026): ElevenLabs vs Murf Scorecard and Commercial Rights"
 robotsNoIndex: true
 date: 2026-10-03T10:00:00+07:00
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 draft: false
 author: "Vincent Pham"
 slug: "voiceover-evaluation-scorecard"
@@ -22,7 +22,7 @@ For a paid client voiceover, choose ElevenLabs Starter if you need a low-cost co
 
 **[Compare ElevenLabs plans](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**
 
-Prices and license terms below are from the vendors' official pages checked December 31, 2026. The totals use the regular annual prices, in USD before tax. On monthly billing, ElevenLabs Starter's first month is $1 until January 12, then $6 a month.
+Prices and license terms below are from the vendors' official pages checked December 31, 2026. The totals use the regular annual prices, in USD before tax. On monthly billing, ElevenLabs Starter's first month is $1 until January 12, then $6 a month. ElevenLabs' [pricing FAQ](https://elevenlabs.io/pricing) says first-month offers can be used once (checked January 1, 2027).
 
 ## Client-work scorecard
 

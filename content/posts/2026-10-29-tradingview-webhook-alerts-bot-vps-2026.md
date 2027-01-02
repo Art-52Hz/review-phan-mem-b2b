@@ -1,7 +1,7 @@
 ---
 title: "TradingView Webhook Alerts to a VPS Bot (2026): Plan Needed, Setup and Monthly Cost"
 date: 2026-10-29
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 slug: "tradingview-webhook-alerts-bot-vps-2026"
 summary: "How to receive TradingView webhook alerts on your own VPS: the plan you need, TradingView's port, timeout and 2FA rules, a minimal receiver, and what the setup costs per month."
 draft: false
@@ -16,7 +16,7 @@ cover:
   relative: false
 ---
 
-**For a self-hosted TradingView webhook receiver, start with Essential, enable 2FA, and use an always-on Linux VPS with HTTPS on port 443.** TradingView Essential costs $155.40 for 12 months on annual billing; Hostinger KVM 1 adds a $155.76 upfront 24-month commitment, so the first checkout is $311.16 before tax. A webhook sends a message to your endpoint; your own code or a separate execution service decides what to do with it.
+**For a self-hosted TradingView webhook receiver, start with Essential, enable 2FA, and use an always-on Linux VPS with HTTPS on port 443.** TradingView Essential costs $155.40 for the first 12 months on annual billing (renewals are at TradingView's regular rate); Hostinger KVM 1 adds a $155.76 upfront 24-month commitment, so the first checkout is $311.16 before tax. A webhook sends a message to your endpoint; your own code or a separate execution service decides what to do with it.
 
 **[Choose a TradingView subscription](https://www.tradingview.com/?aff_id=1173587)** · **[Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting)**
 
@@ -25,9 +25,9 @@ cover:
 ## Which one should you pick?
 
 {{< picks title="Which one should you pick?" checked="Jan 1, 2027" >}}
-{{% pick label="Choose Essential if" name="TradingView Essential" price="$155.40 for 12 months" renew="Confirm at checkout; modeled at $155.40 a year" note="Annual billing at $12.95/mo; tax may apply" %}}You need webhook alerts and fit within 20 price alerts and 20 technical alerts. [Choose a TradingView subscription](https://www.tradingview.com/?aff_id=1173587).{{% /pick %}}
+{{% pick label="Choose Essential if" name="TradingView Essential" price="$155.40 for 12 months" renew="Renews at TradingView's regular rate; amount not published" note="Annual billing at $12.95/mo; tax may apply" %}}You need webhook alerts and fit within 20 price alerts and 20 technical alerts. [Choose a TradingView subscription](https://www.tradingview.com/?aff_id=1173587).{{% /pick %}}
 {{% pick label="Choose a small Linux VPS if" name="Hostinger KVM 1" price="$155.76 for 24 months" renew="$11.99/mo for a 24-month term" note="Billed upfront; Linux needs no Windows license" %}}You want to receive alerts on your own server and can maintain a Linux service. [Compare Hostinger VPS plans](https://www.hostinger.com/vps-hosting).{{% /pick %}}
-{{% pick label="Choose hourly billing if" name="Kamatera cloud server" price="From $4/mo (1 vCPU, 1 GB)" renew="Billed by the hour, no long-term contract" note="Calculator price checked Dec 25, 2026; disk and extra traffic can add to it" %}}You would rather not pay 24 months upfront, or you want to test a receiver for a few weeks first. Size the server for your own bot code, then [price a Kamatera server](https://go.cloudwm.com/visit/?bta=37743&brand=kamatera "affiliate") (affiliate link).{{% /pick %}}
+{{% pick label="Choose hourly billing if" name="Kamatera cloud server" price="From $4/mo (Type A, 1 vCPU, 1 GB)" renew="Monthly, or hourly billed by the minute; no long-term contract" note="Calculator price checked Jan 1, 2027; Type A has no guaranteed resources; extra disk and traffic add to it" %}}You would rather not pay 24 months upfront, or you want to test a receiver for a few weeks first. Kamatera's 30-day free trial covers one server worth up to $100 (card required); you are charged after 30 days unless you terminate the server. Size the server for your own bot code, then [price a Kamatera server](https://go.cloudwm.com/visit/?bta=37743&brand=kamatera "affiliate") (affiliate link).{{% /pick %}}
 {{% pick label="Choose a hosted webhook service if" name="A managed receiver" price="Check provider quote" renew="Check provider quote" note="No VPS administration" %}}You do not want to patch a server or manage process restarts. Compare the provider's per-alert limits, retry policy, broker support and total subscription cost before connecting a live account.{{% /pick %}}
 {{% pick label="Keep alerts on TradingView if" name="App, email or push alerts" price="$0 on Basic" renew="$0" note="No VPS or webhook receiver" %}}You only need a notification to review manually; a server is unnecessary for that workflow.{{% /pick %}}
 {{< /picks >}}
@@ -40,15 +40,15 @@ The official [TradingView plan page](https://www.tradingview.com/pricing/?aff_id
 
 ## Real cost for 12, 24 and 36 months
 
-This model uses today's US public prices, before tax, and assumes the listed renewal rates stay unchanged. The official [plan pricing](https://www.tradingview.com/pricing/?aff_id=1173587), checked January 1, 2027, shows Essential at $12.95 per month billed annually, or $155.40 for 12 months at the current annual price. TradingView says discounts apply to the first 12 months only and annual subscriptions renew at a regular rate; this estimate uses the current annual displayed rate for each renewal. The page calls $12.95 a special price and says it saves $24 a year, so if your renewal comes at the undiscounted rate, allow up to about $24 more for each renewed year. Hostinger's [KVM 1 plan card](https://www.hostinger.com/vps-hosting), checked January 1, 2027, says $155.76 today for 24 months, then $11.99 per month for another 24-month term.
+This model uses today's US public prices, before tax, and assumes Hostinger's listed renewal rate stays unchanged. The official [plan pricing](https://www.tradingview.com/pricing/?aff_id=1173587), checked January 1, 2027, shows Essential at $12.95 per month billed annually, or $155.40 for 12 months at the current annual price. TradingView says discounts apply to the first 12 months only and annual subscriptions renew at a regular rate ([renewal note](https://www.tradingview.com/support/solutions/43000473377-i-got-charged-without-receiving-a-second-year-discount/?aff_id=1173587), checked January 1, 2027), but it does not publish that rate in dollars. So the table shows TradingView renewals as a count, not a dollar figure. The $24 saving on the pricing page is measured against paying monthly ($179.40 a year), not against the renewal price. Hostinger's [KVM 1 plan card](https://www.hostinger.com/vps-hosting), checked January 1, 2027, says $155.76 today for 24 months, then $11.99 per month for another 24-month term.
 
 | Horizon | TradingView paid invoices | VPS paid invoices | Total cash paid by that point | What it covers |
 |---|---:|---:|---:|---|
 | 12 months | $155.40 | $155.76 | **$311.16** | VPS is prepaid for 24 months |
-| 24 months | $310.80 | $155.76 | **$466.56** | Two $155.40 annual bills; original VPS term still active |
-| 36 months | $466.20 | $443.52 | **$909.72** | Three $155.40 annual bills; VPS renews for another 24 months at month 25 |
+| 24 months | $155.40 + 1 renewal | $155.76 | **$311.16 + 1 TradingView renewal** | First annual bill plus one renewal at the regular rate; original VPS term still active |
+| 36 months | $155.40 + 2 renewals | $443.52 | **$598.92 + 2 TradingView renewals** | First annual bill plus two renewals; VPS renews for another 24 months at month 25 |
 
-The 36-month cash figure includes a full 24-month VPS renewal invoice paid at month 25, so it prepays months 37-48. Of that VPS invoice, $143.88 is the 12-month share through month 36; the other half covers months 37-48. The equivalent cost attributable to the first 36 months is therefore $765.84, while **$909.72 is the actual cash paid by month 36**. This distinction matters because a one-year webhook project still requires the VPS 24-month commitment at the quoted price.
+The 36-month cash figure includes a full 24-month VPS renewal invoice paid at month 25, so it prepays months 37-48. Of that VPS invoice, $143.88 is the 12-month share through month 36; the other half covers months 37-48. For the VPS alone, the cost attributable to the first 36 months is therefore $299.64, while **$443.52 is the VPS cash actually paid by month 36**; add TradingView's first payment and two renewals on top. This distinction matters because a one-year webhook project still requires the VPS 24-month commitment at the quoted price.
 
 Linux is the chosen operating system, so there is no Windows license in this estimate. A domain is optional if you already have one; TLS certificates can be issued by Caddy at no charge. Tax can be added depending on location, and prices can change; confirm both renewal amounts and the payment period shown at checkout. For other server sizes, see the [VPS cost calculator](/tools/vps-cost-calculator/).
 

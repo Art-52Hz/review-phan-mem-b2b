@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs for YouTube Voiceover (2026): Credits per Video and Monetization Rights"
 date: 2026-11-12T09:00:00+07:00
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-for-youtube-voiceover"
@@ -69,7 +69,7 @@ Annual billing gives two months free: Starter is $60 a year, Creator $220 and Pr
 | Creator annual, $220 each year | $220 | $440 | $660 |
 | Pro annual, $990 each year | $990 | $1,980 | $2,970 |
 
-Monthly prices are $6 Starter, $22 Creator and $99 Pro. Until January 12, 2027, Starter's first month is $1; Creator's first month is $11, with no end date shown. On annual plans the credits still arrive monthly, not as one yearly pool. Prices checked December 30, 2026 on [ElevenLabs pricing](https://elevenlabs.io/pricing); credit allocation from the [billing docs](https://elevenlabs.io/docs/overview/administration/billing), checked December 25, 2026.
+Monthly prices are $6 Starter, $22 Creator and $99 Pro. Until January 12, 2027, Starter's first month is $1; Creator's first month is $11, with no end date shown. The [pricing FAQ](https://elevenlabs.io/pricing) says these first-month offers can be used once (checked January 1, 2027). On annual plans the credits still arrive monthly, not as one yearly pool. Prices checked December 30, 2026 on [ElevenLabs pricing](https://elevenlabs.io/pricing); credit allocation from the [billing docs](https://elevenlabs.io/docs/overview/administration/billing), checked December 25, 2026.
 
 If you are still validating your voice and upload cadence, monthly billing has a smaller initial commitment. A $1 Starter first month (until January 12) is the cheapest way to time one real script before you commit to a year.
 

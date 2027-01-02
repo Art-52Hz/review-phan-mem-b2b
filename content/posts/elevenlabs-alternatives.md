@@ -1,7 +1,7 @@
 ---
 title: "ElevenLabs Alternatives (2026): Murf, Narakeet and TTSMaker Compared"
 date: 2026-10-31T00:00:00+07:00
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 draft: false
 author: "Vincent Pham"
 slug: "elevenlabs-alternatives"
@@ -19,7 +19,7 @@ cover:
 
 For about 30 finished minutes a month, ElevenLabs Starter is $60 a year, Narakeet's one-time credits cost $57 to $72 depending on the packs you buy, ElevenLabs Creator is $220 and Murf Creator is $228. TTSMaker Free is $0 and allows commercial use, but stops at 500 characters per conversion. In [our YouTube voiceover test](/posts/elevenlabs-for-youtube-voiceover/) a 6-minute script used 4,433 credits on Eleven v4; at that rate Starter's 30,000 credits cover about 40 minutes, so revisions decide the winner, not the headline price. [Skip to the pick for your workload](#which-one-should-you-pick).
 
-[Check ElevenLabs Starter and Creator](https://try.elevenlabs.io/01vzwhie5ubt): Starter fits about 30 finished minutes a month, Creator is for more volume or a Professional Voice Clone. Creator is $11 for the first month, then $22. Starter is $1 for the first month until January 12, then $6. Prices exclude taxes. [ElevenLabs pricing](https://elevenlabs.io/pricing), checked December 31, 2026.
+[Check ElevenLabs Starter and Creator](https://try.elevenlabs.io/01vzwhie5ubt): Starter fits about 30 finished minutes a month, Creator is for more volume or a Professional Voice Clone. Creator is $11 for the first month, then $22. Starter is $1 for the first month until January 12, then $6. The [pricing FAQ](https://elevenlabs.io/pricing) says first-month offers can be used once (checked January 1, 2027). Prices exclude taxes. [ElevenLabs pricing](https://elevenlabs.io/pricing), checked December 31, 2026.
 
 Want a studio editor instead of credits? [Try your script on Murf free](https://get.murf.ai/hebxeow3cn2z).
 

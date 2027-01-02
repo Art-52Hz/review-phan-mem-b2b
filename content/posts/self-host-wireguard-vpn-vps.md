@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Self-Host WireGuard on a VPS (2026): Cheapest Specs, Bandwidth and Monthly Cost"
 date: 2026-11-09
-lastmod: 2026-12-29
+lastmod: 2027-01-02
 slug: "self-host-wireguard-vpn-vps"
 summary: "Choose a WireGuard VPS by its real prepaid bill, bandwidth disclosure, UDP reachability and the amount of Linux administration you can handle."
 description: "Compare WireGuard VPS specs, prepaid and renewal bills, bandwidth limits, refund terms and network checks before choosing a server."
@@ -36,7 +36,7 @@ Both plans below are displayed on a 24-month billing term. The monthly figures a
 | UltaHost VPS Basic | $132.49 ($5.52/mo) | $132.49 | $132.49 | $132.49 | $264.97 | 1 CPU core, 1 GB RAM, 30 GB NVMe; unmetered traffic per the page FAQ, no number given |
 | Hostinger KVM 1 | $155.76 ($6.49/mo) | $287.76 ($11.99/mo) | $155.76 | $155.76 | $443.52 | 1 vCPU, 4 GB RAM, 50 GB NVMe, 4 TB bandwidth |
 
-Sources: [UltaHost official VPS pricing and billing terms](https://ultahost.com/vps-hosting#art52hz), checked Dec 17, 2026; [Hostinger official KVM VPS prices and renewal terms](https://www.hostinger.com/vps-hosting?lang=en), checked Dec 17, 2026. Totals are the published monthly equivalent x 24 months. The month 36 column includes the full second 24-month renewal invoice charged at month 24; that payment also covers months 37-48. Taxes and checkout changes are excluded.
+Sources: [UltaHost official VPS pricing and billing terms](https://ultahost.com/vps-hosting#art52hz), checked Dec 17, 2026; [Hostinger official KVM VPS prices and renewal terms](https://www.hostinger.com/vps-hosting?lang=en), checked Dec 17, 2026. Totals are the published monthly equivalent x 24 months. The month 36 column includes the full second 24-month renewal invoice charged at month 24; that payment also covers months 37-48. Taxes and checkout changes are excluded. UltaHost says some locations add a monthly fee, shown next to each location at checkout.
 
 UltaHost's VPS page FAQ says VPS Basic has unmetered traffic, with normal use under its bandwidth policy (checked December 29, 2026), but the Basic card gives no number. Do not treat the headline on the general VPS page or Business card as a Basic allowance. Ask support for the exact cap, overage rule and UDP restrictions for the chosen location before paying. Hostinger publishes 4 TB for KVM 1. On a simple 30-day model, 4 TB is about 133 GB/day, or a continuous average of about 12.3 Mbps if all transfer were counted together. This is a planning conversion, not a speed promise; verify how the provider counts upload and download traffic.
 

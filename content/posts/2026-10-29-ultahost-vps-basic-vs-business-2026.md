@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "UltaHost VPS Basic vs Business (2026): Is 1 GB RAM Enough? Workloads and Renewal Cost"
 date: 2026-10-29
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 slug: "ultahost-vps-basic-vs-business-2026"
 summary: "Choose UltaHost Basic for one light Linux service; choose Business for a small WordPress site or a few concurrent services. Compare the 24-month invoice, first renewal and workload limits before you commit."
 draft: false
@@ -30,7 +30,7 @@ Choose Business for a small WordPress installation, a few modest containers, or 
 
 *Affiliate disclosure: this article contains UltaHost referral links. We may earn a commission if you buy, at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Based on UltaHost pricing checked December 31, 2026 and its refund policy checked December 29, 2026. Totals use the displayed Linux VPS 24-month rates, a free Hestia or CyberPanel choice, an existing domain, and no optional paid software. Taxes and checkout-only charges are excluded.
+Based on UltaHost pricing checked December 31, 2026 and its refund policy checked December 29, 2026. Totals use the displayed Linux VPS 24-month rates, a free Hestia or CyberPanel choice, an existing domain, and no optional paid software. Taxes and checkout-only charges, such as the monthly fee UltaHost adds for some locations, are excluded.
 
 ## What the 1 GB to 2 GB upgrade buys
 

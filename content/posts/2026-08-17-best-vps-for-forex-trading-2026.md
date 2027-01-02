@@ -2,7 +2,7 @@
 robotsNoIndex: true  # 23/12/2026 don trang: khong so do rieng, 0 tin hieu 90 ngay (GSC/Bing/GA4); dao lai: xoa dong nay
 title: "Best Forex VPS 2026: MT4/MT5 Specs and Prices"
 date: 2026-08-17
-lastmod: 2026-12-29
+lastmod: 2027-01-02
 slug: "best-vps-for-forex-trading-2026"
 aliases: ["/posts/cheapest-vps-for-mt4/"]
 summary: "Check platform compatibility, the full invoice, operating responsibility and recovery before choosing infrastructure for a trading terminal."
@@ -63,7 +63,7 @@ Prices, specifications and policy details were checked November 23, 2026. Totals
 
 *Hostinger KVM prices rechecked December 29, 2026: KVM 2 is now $210.96 for 24 months, down from $215.76.*
 
-UltaHost's Basic and Business Windows plans are $16.10 and $24.14 per month on a 24-month term, with the same rates at renewal. Its FAQ says it does not sell Windows licenses: you bring your own and activate Windows with it (UltaHost checked December 21, 2026; an earlier version of this page said the license was included). The stated 30-day refund policy has conditions and excludes software licenses, so it is not a substitute for checking the invoice.
+UltaHost's Basic and Business Windows plans are $16.10 and $24.14 per month on a 24-month term, with the same rates at renewal. Its FAQ says it does not sell Windows licenses: you bring your own and activate Windows with it (UltaHost checked December 21, 2026; an earlier version of this page said the license was included). UltaHost gives a new Windows VPS 30 days to ask for a refund, but on a yearly or longer term you get back the amount paid minus the days used, and Windows licences are never refunded. Some locations also add a monthly fee, shown at checkout, so check the location next to your broker before paying.
 
 Hostinger's VPS plans use Linux templates. MetaQuotes publishes an MT5 installation route using Wine, but that is not a guarantee for every broker build, plug-in or EA. A separate Windows environment would change the cost comparison.
 
@@ -80,7 +80,7 @@ Both providers display the offers below on a 24-month billing term. Therefore, t
 | Hostinger KVM 1 | $155.76 | $155.76 | $443.52 | $155.76 initial + $287.76 renewal; Linux template |
 | Hostinger KVM 2 | $210.96 | $210.96 | $570.72 | $210.96 initial + $359.76 renewal; Linux template |
 
-A strict 12-month commitment is not shown for these offers. Ask for a monthly checkout quote if you need to leave after one year; dividing a 24-month rate by 12 does not produce a 12-month price. Hostinger advertises a 30-day money-back guarantee, and UltaHost publishes a 30-day window for eligible VPS requests. Check the official policy and your order for eligibility before purchase.
+A strict 12-month commitment is not shown for these offers. Ask for a monthly checkout quote if you need to leave after one year; dividing a 24-month rate by 12 does not produce a 12-month price. Hostinger advertises a 30-day money-back guarantee, and UltaHost gives a new VPS 30 days, and a yearly or longer order gets back only the amount paid minus the days used. Check the official policy and your order for eligibility before purchase.
 
 ## Which one should you pick?
 

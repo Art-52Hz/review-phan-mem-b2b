@@ -1,7 +1,7 @@
 ---
 title: "Self-Host an Email Server on a VPS (2026): Port 25, Deliverability and Real Cost"
 date: 2026-11-17
-lastmod: 2026-12-26
+lastmod: 2027-01-02
 slug: "self-host-email-server-vps"
 summary: "Check port 25 approval, reverse DNS and the full prepaid and renewal bill before choosing a VPS for email."
 draft: false
@@ -26,7 +26,7 @@ For a small self-hosted mail server, shortlist UltaHost VPS Business only after 
 
 *Affiliate disclosure: some links are affiliate links. We may earn a commission on qualifying purchases at no extra cost to you. [Read our disclosure](/affiliate-disclosure/).*
 
-Prices and UltaHost's port 25 policy checked December 26, 2026. Renewal projections use the currently displayed renewal rate and can change. Tax, domain registration, storage, administrator time and optional services are excluded unless shown.
+Prices and UltaHost's port 25 policy checked December 26, 2026. Renewal projections use the currently displayed renewal rate and can change. Tax, domain registration, storage, administrator time and optional services are excluded unless shown. UltaHost says some locations add a monthly fee, shown next to each location at checkout.
 
 ## Check port 25 before choosing a VPS
 

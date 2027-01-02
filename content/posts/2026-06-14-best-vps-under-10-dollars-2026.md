@@ -1,7 +1,7 @@
 ---
 title: "Best VPS Under $10 (2026): Real Renewal Cost and Specs Compared"
 date: 2026-06-14
-lastmod: 2026-12-29
+lastmod: 2027-01-02
 slug: "best-vps-under-10-dollars-2026"
 draft: false
 description: "Compare Hostinger KVM 1 and UltaHost VPS Basic by RAM, upfront bill and 48-month cost, including renewal pricing and who each plan actually fits."
@@ -77,7 +77,7 @@ For a broader quote check, use the [VPS cost calculator](/tools/vps-cost-calcula
 
 ### Is a VPS under $10 actually less than $10 per month?
 
-The advertised first-term equivalents are below $10, but both providers bill 24 months upfront. On these public offers, you pay $155.76 to Hostinger or $132.49 to UltaHost before tax for the first term.
+The advertised first-term equivalents are below $10, but both providers bill 24 months upfront. On these public offers, you pay $155.76 to Hostinger or $132.49 to UltaHost before tax for the first term. UltaHost says some locations add a monthly fee, shown next to each location at checkout.
 
 ### Which plan gives more RAM for less than $10 per month?
 
