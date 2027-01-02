@@ -10,12 +10,19 @@ Choose an AI voice tool by the audio you need to deliver. A short narration, a r
 
 Write down the script length, target language, delivery format and likely revision rounds. Those details make a subscription comparison useful: the cheapest starting plan may not cover the final export or the number of regenerated passages your client needs. Read the [ElevenLabs pricing guide](/posts/elevenlabs-pricing-plans-explained/) when credits and revisions are the main budget question. Use the Murf review when trial access, downloads and client usage are the questions holding up a decision.
 
+## Start here by job
+
+- **YouTube or client voiceovers:** read [ElevenLabs for YouTube Voiceovers](/posts/elevenlabs-for-youtube-voiceover/), then enter your script length in the [ElevenLabs credit calculator](/tools/elevenlabs-credit-calculator/) to see which plan covers a month of videos.
+- **Long narration, podcasts or training audio:** compare the two main options in [ElevenLabs vs Murf AI](/posts/elevenlabs-vs-murf-ai-2026/) before paying for either.
+- **Editing speech you already recorded:** start with the [Descript review](/posts/descript-review-2026/), because that is an editing job, not a generation job.
+
 ## Quick choice: voice and audio guides
 
 | Your next reading | Use it to decide |
 |---|---|
 | [ElevenLabs Review 2026](/posts/elevenlabs-ai-review-2026/) | Pricing, Free Limits and Paid Plans |
 | [ElevenLabs Pricing](/posts/elevenlabs-pricing-plans-explained/) | Free, Starter, Creator and Pro Credits |
+| [ElevenLabs Credit Calculator](/tools/elevenlabs-credit-calculator/) | Turn script length and revisions into monthly credits and a matching plan |
 | [ElevenLabs Voice Cloning](/posts/elevenlabs-voice-cloning-explained/) | Instant vs Professional, required plans, recording preparation and voice rights |
 | [ElevenLabs for YouTube Voiceovers](/posts/elevenlabs-for-youtube-voiceover/) | Credits per video, 12 to 36 month renewal totals, commercial rights and YouTube monetization |
 | [ElevenLabs Alternatives](/posts/elevenlabs-alternatives/) | Cheaper Voice Tools by Cost and Rights |
