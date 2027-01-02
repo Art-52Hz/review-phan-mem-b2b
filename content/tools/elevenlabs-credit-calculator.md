@@ -1,18 +1,18 @@
 ---
-title: "ElevenLabs Credit Calculator + Pronunciation Check (2026)"
+title: "ElevenLabs Credit Calculator + Pronunciation Check (2027)"
 date: 2026-12-17
-lastmod: 2027-01-01
+lastmod: 2027-01-02
 description: "Paste a script to see its ElevenLabs credits, the cheapest plan, and which names, numbers and abbreviations are likely to be misread before you render. Free, no signup."
 keywords: ["elevenlabs credit calculator", "elevenlabs pronunciation", "text to speech mispronounced names", "elevenlabs cost calculator", "elevenlabs credits per character", "ai voiceover cost calculator"]
 ---
 
 **Affiliate disclosure:** We are an independent affiliate of ElevenLabs and may receive compensation for referrals made through ElevenLabs links on this page. It costs you nothing extra. [Read our disclosure](/affiliate-disclosure/).
 
-Short answer: Starter ($6 a month, $1 for the first month until January 12) covers about 30 minutes of speech and includes a commercial license; Creator ($22) only pays off above about 110 minutes a month or if you need a Professional Voice Clone. To check your own number, paste a script and say how many like it you make each month. Pick your model too: Flash v2.5 used half the credits of Eleven v4 in our test. The calculator counts the credits, adds room for retakes and finds the plan with the lowest monthly bill, top-ups included. Your script is counted in your browser and is never sent to us.
+Short answer: [Starter](https://try.elevenlabs.io/01vzwhie5ubt "affiliate") ($6 a month, $1 for the first month until January 12) covers about 30 minutes of speech and includes a commercial license; Creator ($22) only pays off above about 110 minutes a month or if you need a Professional Voice Clone. Paste a script below and say how many like it you make each month: the calculator adds room for retakes and shows the plan with the lowest monthly bill, top-ups included. Your script is counted in your browser and is never sent to us.
 
 {{< voice-credits >}}
 
-**[See the plan the calculator picked on ElevenLabs](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**. Until January 12, Starter's first month is $1 and then $6 a month. Creator's first month is $11, then $22, with no end date shown. Both first-month prices are on monthly billing. The calculator uses the regular prices (checked January 1, 2027).
+**[See the plan the calculator picked on ElevenLabs](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")**. Until January 12, Starter's first month is $1 and then $6 a month. Creator's first month is $11, then $22, with no end date shown. Both first-month prices are on monthly billing. The calculator uses the regular prices (checked January 2, 2027).
 
 ## The pronunciation check
 
@@ -29,17 +29,17 @@ Fix the flagged words before the full render. In [our credit test](/posts/eleven
 | Creator | $22 ($11 first month) | $220 | 121,000 | 121 min | ~$0.18 |
 | Pro | $99 | $990 | 600,000 | 600 min | ~$0.17 |
 
-Prices exclude tax. Yearly billing works out to two months free. Prices, credits, extra-minute rates and first-month offers checked January 1, 2027 on the [ElevenLabs pricing page](https://elevenlabs.io/pricing).
+Prices exclude tax. Yearly billing works out to two months free. Prices, credits, extra-minute rates and first-month offers checked January 2, 2027 on the [ElevenLabs pricing page](https://elevenlabs.io/pricing).
 
 ## What common jobs use
 
-At 1 credit per character (v4, v3, Multilingual v2). Flash v2.5 was billed at half in our tests, which would double the jobs, but ElevenLabs' pricing FAQ lists 1 credit per character for every model on the website, so budget at the full rate.
+At 1 credit per character (v4, v3, Multilingual v2) and about 750 characters a minute, the pace we measured. Flash v2.5 was billed at half in our tests, which would double the jobs, but ElevenLabs' pricing FAQ lists 1 credit per character for every model on the website, so budget at the full rate.
 
 | Job | Characters | With 25% retakes | Starter | Creator | Pro |
 |---|---:|---:|---:|---:|---:|
-| 8-minute YouTube voiceover | ~8,000 | ~10,000 | 3 a month | 12 a month | 60 a month |
-| 10-minute course lesson | ~10,000 | ~12,500 | 2 a month | 9 a month | 48 a month |
-| 60,000-word audiobook | ~324,000 | ~405,000 | No | No | 1 a month |
+| 8-minute YouTube voiceover | ~6,000 | ~7,500 | 4 a month | 16 a month | 80 a month |
+| 10-minute course lesson | ~7,500 | ~9,375 | 3 a month | 12 a month | 64 a month |
+| 60,000-word audiobook | ~324,000 | ~405,000 | With top-ups, ~$81 | With top-ups, ~$73 | 1 a month |
 
 Long scripts need splitting. In the web app, one generation can run to 10,000 characters on Eleven v4 and 5,000 on other models, so a 60,000-word audiobook (about 324,000 characters) is at least 33 generations on v4 and 65 on other models ([pricing page FAQ](https://elevenlabs.io/pricing), checked December 30, 2026).
 
@@ -79,10 +79,12 @@ At regular prices, Starter plus top-ups costs less than Creator up to about 110 
 - **Commercial use:** Free does not include a commercial license. If you monetize the video or deliver it to a client, start at Starter.
 - **Voice cloning:** Instant cloning starts at Starter, and Professional cloning starts at Creator.
 - **Test first:** Free gives you 10,000 credits, enough to hear one real script before you spend anything.
-- **First month:** the $1 price is for Starter on monthly billing, and the banner says it ends January 12. The pricing FAQ says first-month offers can be used once (checked January 1, 2027), so confirm the amount at checkout if you have paid before.
+- **First month:** the $1 price is for Starter on monthly billing, and the banner says it ends January 12. The pricing FAQ says first-month offers can be used once (checked January 2, 2027), so confirm the amount at checkout if you have paid before.
+
+**[Choose Starter on ElevenLabs](https://try.elevenlabs.io/01vzwhie5ubt "affiliate")** once your test script sounds right: $6 a month, 30,000 credits, commercial license included.
 
 Not sure ElevenLabs is the right tool? Read [ElevenLabs vs Murf](/posts/elevenlabs-vs-murf-ai-2026/). Quoting a client? Add your own time with the [hourly rate calculator](/tools/freelance-rate-calculator/).
 
 ## How we checked
 
-Plan prices, included credits, extra-minute rates and first-month offers come from the [ElevenLabs pricing page](https://elevenlabs.io/pricing), checked again January 1, 2027. Top-up rules come from the [Pay As You Go docs](https://elevenlabs.io/docs/overview/administration/pay-as-you-go), checked December 26, 2026.
+Plan prices, included credits, extra-minute rates and first-month offers come from the [ElevenLabs pricing page](https://elevenlabs.io/pricing), checked again January 2, 2027. Top-up rules come from the [Pay As You Go docs](https://elevenlabs.io/docs/overview/administration/pay-as-you-go), checked December 26, 2026.

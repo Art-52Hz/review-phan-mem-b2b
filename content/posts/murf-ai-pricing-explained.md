@@ -23,7 +23,7 @@ Murf Studio Creator costs $228 per year and Business costs $792 per year when bi
 
 **[Try your script on Murf free (no card)](https://get.murf.ai/hebxeow3cn2z "affiliate")**
 
-Plan prices (yearly and monthly), included voice time and the refund clauses in Murf's terms were checked on December 31, 2026; voice time rules and commercial rights on December 23, 2026. Other lines carry their own date.
+Plan prices (yearly and monthly) and included voice time were checked on January 2, 2027; the refund clauses in Murf's terms on December 31, 2026; voice time rules and commercial rights on December 23, 2026. Other lines carry their own date.
 
 ## Murf Creator vs Business annual cost
 
@@ -40,11 +40,11 @@ Changing the text and rendering again uses up voice time; changing the voice, pi
 
 ### What the plan difference buys
 
-Business costs $564 more per year than Creator and adds 72 hours of annual generation capacity. If you can use all of that extra allowance, the difference works out to $7.83 per additional hour ($564 divided by 72). This is a marginal comparison, not a reason by itself to upgrade: the Business license and editing controls may matter to your organization even when you use less than 24 hours, while unused capacity does not reduce the invoice.
+Business costs $564 more per year than Creator and adds 72 hours of annual generation capacity. If you can use all of that extra allowance, the difference works out to $7.83 per additional hour ($564 divided by 72). This is a marginal comparison, not a reason by itself to upgrade: the Business license and editing controls may matter to your organization even when you use less than 24 hours, while unused capacity does not reduce the invoice. Business also lifts the project cap from 100 to 500 (Free has 10), which matters if you keep one project per client job (Murf pricing, checked January 2, 2027).
 
 ### Paying month to month
 
-Murf also sells both plans monthly. The rate is higher and the voice time is counted per month.
+Murf also sells both plans monthly. The rate is higher and the voice time is counted per month. Yearly billing has no monthly cap: the 24 or 96 hours are one pool for the year, so a busy month can use more than 2 hours on Creator (Murf pricing page FAQ, checked January 2, 2027).
 
 | Plan | Monthly price | Voice time | If you keep it 12 months | Yearly billing |
 |---|---:|---:|---:|---:|
@@ -57,8 +57,8 @@ If you will keep Creator for 8 months or more, yearly billing is cheaper ($29 x 
 
 - **Solo freelancer with recurring client narration:** Choose Creator if your work is individual and the 24 hour yearly pool covers drafts and revisions. It already includes commercial rights for eligible voiceovers.
 - **Registered organization producing internal or external content:** Choose Business when you need Murf's business license. Murf recommends it for registered businesses; its listed extra fee is already part of the $792 annual plan price.
-- **Course or training team generating voiceovers every week:** Choose Business if the 96 hour allowance and features such as Emphasis, Variability, Say It My Way or PowerPoint integration match the workflow. Both self-serve plans list one editor, so do not buy Business expecting extra editor seats.
-- **One short project or an unapproved voice sample:** Use Murf's free plan to preview first, but do not budget it for delivery: the free tier has no downloads or commercial rights. If you need an export, pay for one month of Creator ($29).
+- **Course or training team generating voiceovers every week:** Choose Business if the 96 hour allowance and features such as Emphasis, Variability, Say It My Way, PowerPoint integration or Audio to Text match the workflow. Both self-serve plans list one editor, so do not buy Business expecting extra editor seats.
+- **One short project or an unapproved voice sample:** Use Murf's free plan to preview first. Its plan card says it includes everything in Business except downloads, so you can try Emphasis or Say It My Way before deciding whether Business is worth $564 more a year on yearly billing. Do not budget it for delivery: the free tier has no downloads or commercial rights. If you need an export, pay for one month of Creator ($29).
 - **Developer who needs voice inside an app:** Murf's API is a separate product with its own pay-as-you-go pricing; it cannot be combined with a Studio subscription. Check the API tab on the [pricing page](https://murf.ai/pricing) instead of buying Creator.
 - **Student, school or non-profit:** Murf offers 20% off subscriptions. Email Murf's community team from your school or non-profit email address with an ID issued by that organization; details are on Murf's [educators and non-profits page](https://murf.ai/educators-and-non-profits). The coupon works on one account and expires after a week, so apply when you are ready to buy.
 - **TV, radio or paid online ads:** Ask Murf about Enterprise. Murf reserves broadcasting rights for Enterprise, so Creator or Business should not be treated as covering them.
@@ -102,7 +102,7 @@ Murf's [terms of service](https://murf.ai/legal/terms-of-service), checked Decem
 
 ### Can I download a voiceover from the free plan?
 
-No. Murf lists no downloads and no commercial rights on Free. Use it to preview a voice, then choose a paid plan for an export.
+No. Murf lists no downloads and no commercial rights on Free. Use it to preview a voice, then choose a paid plan for an export. Testing first does not waste your free minutes: Murf's pricing FAQ says unused ones are added to your account as Additional minutes when you upgrade (checked January 2, 2027).
 
 ### Is Creator billed $19 each month?
 
